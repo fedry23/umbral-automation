@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-29",
+  "title": "La llave gemela",
+  "episode_number": 31,
+  "instagram_media_id": "18100853033466496",
+  "published_at": "2026-11-29T08:00:05+0000",
+  "verification": "published_media_read_back",
+  "cover_url_sent": "https://fedry23.github.io/umbral-automation/reels/2026-11-29_09.jpg",
+  "slot": "09",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 71.309,
+  "editorial_protocol": "fixed-v1",
+  "permalink": "https://www.instagram.com/reel/DgUTbtNTQBF/",
+  "cover_verification": {
+    "matched": true,
+    "mean_pixel_error": 0.0,
+    "method": "center-crop resize mean absolute RGB error <18/255"
+  }
+}
