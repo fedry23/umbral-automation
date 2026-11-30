@@ -21,3 +21,5 @@
 2026-11-28 | recuperación nocturna oficial autorizada por propietario; El cristal empañado; descripción revisada; reconciliar Meta, bloqueo compartido y validar fecha, regenerar si procede; no duplicar.
 
 2026-11-29 | comprobación preventiva 18:20, slot oficial 21:00; La puerta del andén; reconciliar, bloqueo compartido, regenerar si procede, no publicar antes de hora
+
+2026-11-30T20:20+01:00 | comprobación preventiva 20:20, slot oficial 21:00; El asiento vacío; reconciliar, bloqueo compartido, regenerar si procede; no publicar antes de hora
