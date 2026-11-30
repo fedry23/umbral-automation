@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-30",
+  "container": "17941166271185965",
+  "status": "publish_intent",
+  "episode_number": 34,
+  "slot": "21",
+  "title": "El asiento vac\u00edo",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 72.68508333333334,
+  "editorial_protocol": "fixed-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-11-30.jpg"
+}
