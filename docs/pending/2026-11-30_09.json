@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-30",
+  "container": "17941043616185965",
+  "status": "publish_intent",
+  "episode_number": 33,
+  "slot": "09",
+  "title": "El timbre del taller",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "music-minus-1.4db",
+    "music_gain": 0.85
+  },
+  "duration_seconds": 70.20854166666666,
+  "editorial_protocol": "fixed-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-11-30_09.jpg"
+}
