@@ -12,6 +12,14 @@ import unicodedata
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
+try:
+    from .series_identity import badge
+except ImportError:
+    try:
+        from scripts.series_identity import badge
+    except ModuleNotFoundError:
+        from series_identity import badge
+
 WIDTH, HEIGHT = 1080, 1920
 MAX_BYTES = 8_000_000
 FONT_REGULAR = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
@@ -89,7 +97,7 @@ def make_thumbnail(story, images, destination):
     cx = WIDTH // 2
     d.rounded_rectangle((cx - 65, 545, cx + 65, 550), radius=3, fill=(188, 24, 44))
     _center_text(d, 575, "UMBRAL", _font(True, 90), (245, 237, 236), stroke_width=1)
-    _center_text(d, 697, f"HISTORIA N.º {episode:02d}", _font(True, 36), (233, 108, 119))
+    _center_text(d, 697, badge({**story, "episode_number": episode}), _font(True, 36), (233, 108, 119))
 
     title_lines = None
     font = None

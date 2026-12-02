@@ -12,6 +12,14 @@ import random
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+try:
+    from .series_identity import badge
+except ImportError:
+    try:
+        from scripts.series_identity import badge
+    except ModuleNotFoundError:
+        from series_identity import badge
+
 SIZE = (512, 896)
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 NORMAL = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
@@ -95,7 +103,7 @@ def make_brand_cards(story, out):
                fill=(max(38, 155 - i * 15), 15, 27), width=thick)
     d.rectangle((123, 476, 389, 610), fill=(12, 7, 15))
     centered(d, 'UMBRAL', 97, font(67), white)
-    centered(d, 'HISTORIA N.º ' + str(episode).zfill(2), 206,
+    centered(d, badge({**story, "episode_number": episode}), 206,
              font(27), (239, 105, 117))
     title_font, title_lines = fit_title(d, str(story.get('title', '')))
     line_h = title_font.size + 13

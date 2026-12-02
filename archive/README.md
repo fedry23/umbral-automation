@@ -1,0 +1,14 @@
+# Archivo UMBRAL
+Short, sourced non-fiction, numbered independently of Historias. When a scheduled story makes room for this series, preserve the original long and short forms in a deferred editorial file for a later unused slot. Never replace a pending or published item. Receipts stay keyed to their date and civil slot. Missing series on a historical receipt means Historia.
+
+## Archivo 1: 3 sonidos que parecen de terror
+- [Parks Canada: Red Fox, Riding Mountain National Park](https://parks.canada.ca/pn-np/mb/riding/nature/animals/mammals/renard-fox). The red fox can give a scream-like call, including when playing or fighting.
+- [National Park Service: Eureka Dunes](https://www.nps.gov/places/eureka-dunes.htm). Very dry avalanching sand at Eureka makes a low organ-like sound.
+- [NOAA: The Bloop](https://oceanservice.noaa.gov/facts/bloop.html). Recorded by distant Pacific hydrophones, attributed by NOAA to Antarctic ice fracture.
+
+No field recordings are embedded. The foley is original, illustrative and labelled as a recreation in the caption. Visuals are original illustrations, two matched shots per fact; they are not presented as documentary footage. The six selected portrait frames are pinned by SHA-256 and exact shot list in the visual pack.
+
+## Archivo 2: El falso cielo de la cueva
+- [Department of Conservation NZ: Clifden Caves](https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/clifden-area/things-to-do/caving-at-clifden-caves/). Glowworm larvae attract prey to sticky silk lines using their light.
+
+The four-week trial slots are listed in trial-slots.json. They alternate between morning and evening without adding posts. The editorial task fills them with verified material. If a candidate cannot be verified before scheduling, keep the dated story. Once scheduled, the long version of the same Archivo is the audiovisual fallback. Log any difference between the plan and actual publication.

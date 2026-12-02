@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "title": "3 sonidos que parecen de terror",
+  "scenes": [
+    "Empty trail between dense trunks under faint moonlight, pine forest at night, cold blue night lighting, photorealistic documentary horror film still, one visible subject, no text",
+    "A red fox tilts its head and opens its mouth beside a fallen branch, adult red fox, pine forest at night, silvery rim light, photorealistic documentary horror film still, one visible subject, no text",
+    "Dark sand slipping down a steep dune ridge at twilight, Eureka sand dunes, deep amber horizon, photorealistic documentary horror film still, one visible subject, no text",
+    "Macro detail of a sheet of dry grains cascading down a dune face, Eureka sand dunes, raking sidelight, photorealistic documentary horror film still, one visible subject, no text",
+    "A hydrophone hanging in dark open water far below the surface, Antarctic coastal waters, dim underwater blue light, photorealistic documentary horror film still, one visible subject, no text",
+    "A bright fracture splitting a towering iceberg at the waterline, large fractured iceberg, Antarctic coastal waters, pale steel blue twilight, photorealistic documentary horror film still, one visible subject, no text"
+  ],
+  "assets": [
+    {
+      "file": "forest.jpg",
+      "sha256": "90ffbe7bd06475f8605c957e5a6446bf0a5eb3845dc711453b0972358087a674"
+    },
+    {
+      "file": "red-fox.jpg",
+      "sha256": "7a6186c038974ab3edf68b9bd5732756a3339aff66675d3de7a3bb2bff81494d"
+    },
+    {
+      "file": "dune.jpg",
+      "sha256": "3c91c1de26f6f61fa853914ef299a2bbcb1ce25640a4da67d069a9d128e6295d"
+    },
+    {
+      "file": "sand-grains.jpg",
+      "sha256": "8a0715ed6cd921796357c7a394a964fb55f4d2a4d9b4386a656c69cf5e3d39c3"
+    },
+    {
+      "file": "hydrophone.jpg",
+      "sha256": "fcf35047adecd47f4287acb46f1b8c4f6f761cfe26026c94de9b321ecbf83e53"
+    },
+    {
+      "file": "iceberg.jpg",
+      "sha256": "4d06381dba782fa806e3a3aa3a21a18c849eb9049e78ae09e2e9e6d1edaf16fc"
+    }
+  ]
+}

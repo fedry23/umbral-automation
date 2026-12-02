@@ -1208,90 +1208,90 @@
     "editorial_protocol": "fixed-v1"
   },
   {
-    "title": "Los cristales de la pecera",
-    "hook": "La pecera vacía tenía una marea propia.",
-    "narration": "La pecera vacía tenía una marea propia. Cada mañana subía una marca de humedad por el cristal. Dentro no había agua, ni peces, solo grava. A los tres días vi dedos detrás del cristal. Eran marcas pequeñas y estaban por dentro. Las limpié por fuera y dejaron de moverse hasta que aparté el trapo. Levanté la tapa y oí una ola romper bajo el mostrador. Me agaché. El suelo seguía seco. El ruido volvió con una fuerza que hizo vibrar las monedas de la caja. La siguiente marca de mano era del tamaño de la mía. Puse la palma al otro lado por curiosidad. Los dedos impresos se cerraron alrededor de la sombra de mi mano. Solté el cristal. Mi manga salió chorreando. La dejé colgada hasta el cierre. Cuando me la puse, encontré un puñado de grava dentro del puño de la camisa. Esta mañana el agua ha bajado. En el fondo había unas llaves. Son las de mi casa.",
-    "caption": "En la pecera vacía había una marca de agua que subía sola. ¿Habrías mirado desde el otro lado? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "title": "El falso cielo de la cueva",
+    "hook": "Las estrellas de esta cueva son trampas.",
+    "narration": "Las estrellas de esta cueva son trampas. En las cuevas húmedas de Nueva Zelanda, la oscuridad puede llenarse de puntitos que parecen hechos para guiarte. Apaga la linterna y mira al techo. Parecen estrellas, pero están vivas. Lo que brilla no es la roca ni el reflejo del agua. En Clifden, la luz viene de larvas de mosquita. La luz sale de su cuerpo. Vistas de cerca, esas larvas no se parecen en nada a una estrella. Cada larva deja caer hilos de seda pegajosa. Las pequeñas gotas transparentes quedan suspendidas en la oscuridad, debajo del punto luminoso que las hace casi invisibles. Otros insectos se acercan a la luz y quedan atrapados. La larva recoge el hilo y se come lo que ha pescado sin moverse del techo. Lo que parecía un cielo nocturno está lleno de anzuelos. Eso es lo inquietante de Clifden. Lo más bonito que ves también es la trampa.",
+    "caption": "Parece un cielo estrellado. En realidad, cada punto de luz tiene un sedal debajo. ¿Habrías mirado hacia arriba? Fuente: Department of Conservation de Nueva Zelanda. Imágenes ilustrativas. #ArchivoUmbral #TerrorReal #Cuevas",
     "scenes": [
-      "A rising water line on empty aquarium glass, empty glass fish tank, closed aquarium shop, hard sidelight, photorealistic horror film still, vertical, no text",
-      "Fingerprints appearing on the inside glass, empty glass fish tank, closed aquarium shop, diffused window light, photorealistic horror film still, vertical, no text",
-      "A shopkeeper lifting the open tank lid, shopkeeper in a dark denim shirt, empty glass fish tank, narrow task light, photorealistic horror film still, vertical, no text",
-      "A handprint high above black gravel, empty glass fish tank, closed aquarium shop, cold overhead light, photorealistic horror film still, vertical, no text",
-      "A shopkeeper pulling back from aquarium glass, shopkeeper in a dark denim shirt, closed aquarium shop, deep directional shadows, photorealistic horror film still, vertical, no text",
-      "A glass tank beside a shuttered shop window, empty glass fish tank, closed aquarium shop, faint rim light, photorealistic horror film still, vertical, no text"
+      "Inside a black cavern, dozens of tiny cold points shine above the entrance, blue glowworm lights, wet limestone cave in New Zealand, low blue fill, photorealistic documentary horror still, clear foreground, no text",
+      "Upward view of cold pinpoints following the shape of the bare ceiling, blue glowworm lights, wet limestone cave in New Zealand, dark indigo light, photorealistic documentary horror still, clear foreground, no text",
+      "A translucent slender cave larva with glowing tail hugs moist rock, glowworm larva on cave ceiling, dim cyan rim light, photorealistic documentary horror still, clear foreground, no text",
+      "Pearled threads hang vertically in a narrow shallow focus macro view, sticky hanging silk lines, faint cyan highlights, photorealistic documentary horror still, clear foreground, no text",
+      "A tiny gnat caught in one pearled thread in the dark, sticky hanging silk lines, single cold highlight, photorealistic documentary horror still, clear foreground, no text",
+      "Wide upward angle showing pinpoints above hundreds of faint threads, blue glowworm lights, sticky hanging silk lines, wet limestone cave in New Zealand, faint blue bioluminescence, photorealistic documentary horror still, clear foreground, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "place": "closed aquarium shop",
-        "object": "empty glass fish tank",
-        "person": "shopkeeper in a dark denim shirt"
+        "cave": "wet limestone cave in New Zealand",
+        "lights": "blue glowworm lights",
+        "silk": "sticky hanging silk lines",
+        "larva": "glowworm larva on cave ceiling"
       },
       "shots": [
         {
-          "action": "A rising water line on empty aquarium glass",
-          "references": [
-            "object",
-            "place"
-          ],
+          "narration": "Las estrellas de esta cueva son trampas. En las cuevas húmedas de Nueva Zelanda, la oscuridad puede llenarse de puntitos que parecen hechos para guiarte.",
+          "action": "Inside a black cavern, dozens of tiny cold points shine above the entrance",
           "camera": "wide",
-          "narration": "La pecera vacía tenía una marea propia. Cada mañana subía una marca de humedad por el cristal. Dentro no había agua, ni peces, solo grava.",
-          "prompt": "A rising water line on empty aquarium glass, empty glass fish tank, closed aquarium shop, hard sidelight, photorealistic horror film still, vertical, no text"
+          "references": [
+            "lights",
+            "cave"
+          ],
+          "prompt": "Inside a black cavern, dozens of tiny cold points shine above the entrance, blue glowworm lights, wet limestone cave in New Zealand, low blue fill, photorealistic documentary horror still, clear foreground, no text"
         },
         {
-          "action": "Fingerprints appearing on the inside glass",
-          "references": [
-            "object",
-            "place"
-          ],
-          "camera": "detail",
-          "narration": "A los tres días vi dedos detrás del cristal. Eran marcas pequeñas y estaban por dentro. Las limpié por fuera y dejaron de moverse hasta que aparté el trapo.",
-          "prompt": "Fingerprints appearing on the inside glass, empty glass fish tank, closed aquarium shop, diffused window light, photorealistic horror film still, vertical, no text"
-        },
-        {
-          "action": "A shopkeeper lifting the open tank lid",
-          "references": [
-            "person",
-            "object"
-          ],
-          "camera": "medium",
-          "narration": "Levanté la tapa y oí una ola romper bajo el mostrador. Me agaché. El suelo seguía seco. El ruido volvió con una fuerza que hizo vibrar las monedas de la caja.",
-          "prompt": "A shopkeeper lifting the open tank lid, shopkeeper in a dark denim shirt, empty glass fish tank, narrow task light, photorealistic horror film still, vertical, no text"
-        },
-        {
-          "action": "A handprint high above black gravel",
-          "references": [
-            "object",
-            "place"
-          ],
+          "narration": "Apaga la linterna y mira al techo. Parecen estrellas, pero están vivas. Lo que brilla no es la roca ni el reflejo del agua.",
+          "action": "Upward view of cold pinpoints following the shape of the bare ceiling",
           "camera": "wide",
-          "narration": "La siguiente marca de mano era del tamaño de la mía. Puse la palma al otro lado por curiosidad. Los dedos impresos se cerraron alrededor de la sombra de mi mano.",
-          "prompt": "A handprint high above black gravel, empty glass fish tank, closed aquarium shop, cold overhead light, photorealistic horror film still, vertical, no text"
+          "references": [
+            "lights",
+            "cave"
+          ],
+          "prompt": "Upward view of cold pinpoints following the shape of the bare ceiling, blue glowworm lights, wet limestone cave in New Zealand, dark indigo light, photorealistic documentary horror still, clear foreground, no text"
         },
         {
-          "action": "A shopkeeper pulling back from aquarium glass",
-          "references": [
-            "person",
-            "place"
-          ],
+          "narration": "En Clifden, la luz viene de larvas de mosquita. La luz sale de su cuerpo. Vistas de cerca, esas larvas no se parecen en nada a una estrella.",
+          "action": "A translucent slender cave larva with glowing tail hugs moist rock",
           "camera": "detail",
-          "narration": "Solté el cristal. Mi manga salió chorreando. La dejé colgada hasta el cierre. Cuando me la puse, encontré un puñado de grava dentro del puño de la camisa.",
-          "prompt": "A shopkeeper pulling back from aquarium glass, shopkeeper in a dark denim shirt, closed aquarium shop, deep directional shadows, photorealistic horror film still, vertical, no text"
+          "references": [
+            "larva"
+          ],
+          "prompt": "A translucent slender cave larva with glowing tail hugs moist rock, glowworm larva on cave ceiling, dim cyan rim light, photorealistic documentary horror still, clear foreground, no text"
         },
         {
-          "action": "A glass tank beside a shuttered shop window",
+          "narration": "Cada larva deja caer hilos de seda pegajosa. Las pequeñas gotas transparentes quedan suspendidas en la oscuridad, debajo del punto luminoso que las hace casi invisibles.",
+          "action": "Pearled threads hang vertically in a narrow shallow focus macro view",
+          "camera": "detail",
           "references": [
-            "object",
-            "place"
+            "silk"
           ],
-          "camera": "medium",
-          "narration": "Esta mañana el agua ha bajado. En el fondo había unas llaves. Son las de mi casa.",
-          "prompt": "A glass tank beside a shuttered shop window, empty glass fish tank, closed aquarium shop, faint rim light, photorealistic horror film still, vertical, no text"
+          "prompt": "Pearled threads hang vertically in a narrow shallow focus macro view, sticky hanging silk lines, faint cyan highlights, photorealistic documentary horror still, clear foreground, no text"
+        },
+        {
+          "narration": "Otros insectos se acercan a la luz y quedan atrapados. La larva recoge el hilo y se come lo que ha pescado sin moverse del techo.",
+          "action": "A tiny gnat caught in one pearled thread in the dark",
+          "camera": "detail",
+          "references": [
+            "silk"
+          ],
+          "prompt": "A tiny gnat caught in one pearled thread in the dark, sticky hanging silk lines, single cold highlight, photorealistic documentary horror still, clear foreground, no text"
+        },
+        {
+          "narration": "Lo que parecía un cielo nocturno está lleno de anzuelos. Eso es lo inquietante de Clifden. Lo más bonito que ves también es la trampa.",
+          "action": "Wide upward angle showing pinpoints above hundreds of faint threads",
+          "camera": "wide",
+          "references": [
+            "lights",
+            "silk",
+            "cave"
+          ],
+          "prompt": "Wide upward angle showing pinpoints above hundreds of faint threads, blue glowworm lights, sticky hanging silk lines, wet limestone cave in New Zealand, faint blue bioluminescence, photorealistic documentary horror still, clear foreground, no text"
         }
       ]
     },
+    "series": "archive",
     "publish_date": "2026-12-06",
-    "editorial_protocol": "fixed-v1"
+    "visual_pack": "cave-lights"
   },
   {
     "title": "El hilo de coser",

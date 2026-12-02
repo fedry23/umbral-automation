@@ -1190,88 +1190,94 @@
     "editorial_protocol": "fixed-v1"
   },
   {
-    "title": "La cabina de secado",
-    "hook": "La secadora devolvió el guante que llevaba puesto.",
-    "caption": "La secadora devolvió un guante que todavía llevaba puesto. Al parar el tambor, algo dentro siguió golpeando el cristal. ¿Habrías abierto la tapa? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
-    "narration": "La secadora devolvió el guante que llevaba puesto. Estaba cerrando la lavandería. Había dejado el tambor vacío y apagado. Vi un guante rojo golpeando el cristal desde dentro. Miré mis manos. Yo llevaba los dos. El de dentro tenía el mismo remiendo en el pulgar. Paré la máquina con el interruptor de la pared. El guante se quedó pegado al cristal. Sus dedos se cerraron de uno en uno. Mi mano izquierda repitió el movimiento. Tiré de la tapa con la derecha para quitarme el guante de encima. La puerta cedió y el guante rojo cayó al suelo. El tambor olía a lana mojada. Me incliné a recogerlo. Mi guante izquierdo ya no estaba. Al extender las manos vi que los dos pulgares quedaban en el mismo lado. Intenté girar la muñeca, pero no cambió nada. Desde dentro de la secadora llegó un roce. Cinco dedos desnudos fueron apareciendo en el borde, uno detrás de otro. El puño de mi manga izquierda también empezaba a salir del tambor.",
+    "title": "3 sonidos que parecen de terror",
+    "hook": "Un chillido cruza el bosque.",
+    "narration": "Un chillido cruza el bosque. Si lo oyes a oscuras, te puede recordar a una persona pidiendo ayuda. Pero aquí no hay nadie entre los árboles. Es un zorro rojo. Su llamada puede sonar como un grito. Este animal también ladra y usa sonidos agudos cuando juega o se enfrenta a otro. En el desierto, algo retumba bajo la arena. Parece una nota de órgano, tan grave que cuesta situarla. En las dunas Eureka no hace falta que haya maquinaria cerca. En las dunas Eureka, la arena seca suena al deslizarse. Cuando una capa baja por la ladera, el movimiento de los granos puede producir ese zumbido. Y el Bloop se oyó desde sensores separados por miles de kilómetros. En 1997, unos micrófonos submarinos registraron aquel sonido grave en el Pacífico. La NOAA lo atribuyó al hielo antártico al fracturarse. No era una criatura, sino un gran bloque de hielo quebrándose. ¿Cuál de los tres te inquieta más?",
+    "caption": "Un chillido en el bosque, una duna que retumba y un ruido que cruzó el Pacífico. ¿Cuál te pondría más nervioso a oscuras? Son recreaciones sonoras, no grabaciones de campo. Fuentes: Parks Canada, National Park Service y NOAA. Sigue a UMBRAL para más misterios reales. #ArchivoUmbral #TerrorReal #CuriosidadesInquietantes",
     "scenes": [
-      "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-      "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-      "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-      "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-      "Medium shot of a woman in a blue work apron recoiling with her hands raised in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-      "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+      "Empty trail between dense trunks under faint moonlight, pine forest at night, cold blue night lighting, photorealistic documentary horror film still, one visible subject, no text",
+      "A red fox tilts its head and opens its mouth beside a fallen branch, adult red fox, pine forest at night, silvery rim light, photorealistic documentary horror film still, one visible subject, no text",
+      "Dark sand slipping down a steep dune ridge at twilight, Eureka sand dunes, deep amber horizon, photorealistic documentary horror film still, one visible subject, no text",
+      "Macro detail of a sheet of dry grains cascading down a dune face, Eureka sand dunes, raking sidelight, photorealistic documentary horror film still, one visible subject, no text",
+      "A hydrophone hanging in dark open water far below the surface, Antarctic coastal waters, dim underwater blue light, photorealistic documentary horror film still, one visible subject, no text",
+      "A bright fracture splitting a towering iceberg at the waterline, large fractured iceberg, Antarctic coastal waters, pale steel blue twilight, photorealistic documentary horror film still, one visible subject, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "anchor0": "woman in a blue work apron",
-        "anchor1": "red wool glove",
-        "anchor2": "empty laundromat"
+        "forest": "pine forest at night",
+        "fox": "adult red fox",
+        "dune": "Eureka sand dunes",
+        "ocean": "Antarctic coastal waters",
+        "ice": "large fractured iceberg"
       },
       "shots": [
         {
-          "narration": "La secadora devolvió el guante que llevaba puesto. Estaba cerrando la lavandería. Había dejado el tambor vacío y apagado.",
-          "action": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat",
-          "camera": "detail",
+          "narration": "Un chillido cruza el bosque. Si lo oyes a oscuras, te puede recordar a una persona pidiendo ayuda. Pero aquí no hay nadie entre los árboles.",
+          "action": "Empty trail between dense trunks under faint moonlight",
+          "camera": "wide",
           "references": [
-            "anchor1",
-            "anchor2"
+            "forest"
           ],
-          "prompt": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+          "prompt": "Empty trail between dense trunks under faint moonlight, pine forest at night, cold blue night lighting, photorealistic documentary horror film still, one visible subject, no text"
         },
         {
-          "narration": "Vi un guante rojo golpeando el cristal desde dentro. Miré mis manos. Yo llevaba los dos. El de dentro tenía el mismo remiendo en el pulgar.",
-          "action": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat",
+          "narration": "Es un zorro rojo. Su llamada puede sonar como un grito. Este animal también ladra y usa sonidos agudos cuando juega o se enfrenta a otro.",
+          "action": "A red fox tilts its head and opens its mouth beside a fallen branch",
           "camera": "medium",
           "references": [
-            "anchor0",
-            "anchor2"
+            "fox",
+            "forest"
           ],
-          "prompt": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+          "prompt": "A red fox tilts its head and opens its mouth beside a fallen branch, adult red fox, pine forest at night, silvery rim light, photorealistic documentary horror film still, one visible subject, no text"
         },
         {
-          "narration": "Paré la máquina con el interruptor de la pared. El guante se quedó pegado al cristal. Sus dedos se cerraron de uno en uno. Mi mano izquierda repitió el movimiento.",
-          "action": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer",
+          "narration": "En el desierto, algo retumba bajo la arena. Parece una nota de órgano, tan grave que cuesta situarla. En las dunas Eureka no hace falta que haya maquinaria cerca.",
+          "action": "Dark sand slipping down a steep dune ridge at twilight",
+          "camera": "wide",
+          "references": [
+            "dune"
+          ],
+          "prompt": "Dark sand slipping down a steep dune ridge at twilight, Eureka sand dunes, deep amber horizon, photorealistic documentary horror film still, one visible subject, no text"
+        },
+        {
+          "narration": "En las dunas Eureka, la arena seca suena al deslizarse. Cuando una capa baja por la ladera, el movimiento de los granos puede producir ese zumbido.",
+          "action": "Macro detail of a sheet of dry grains cascading down a dune face",
           "camera": "detail",
           "references": [
-            "anchor1"
+            "dune"
           ],
-          "prompt": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+          "prompt": "Macro detail of a sheet of dry grains cascading down a dune face, Eureka sand dunes, raking sidelight, photorealistic documentary horror film still, one visible subject, no text"
         },
         {
-          "narration": "Tiré de la tapa con la derecha para quitarme el guante de encima. La puerta cedió y el guante rojo cayó al suelo. El tambor olía a lana mojada.",
-          "action": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat",
-          "camera": "detail",
-          "references": [
-            "anchor1",
-            "anchor2"
-          ],
-          "prompt": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
-        },
-        {
-          "narration": "Me incliné a recogerlo. Mi guante izquierdo ya no estaba. Al extender las manos vi que los dos pulgares quedaban en el mismo lado. Intenté girar la muñeca, pero no cambió nada.",
-          "action": "Medium shot of a woman in a blue work apron recoiling with her hands raised in an empty laundromat",
+          "narration": "Y el Bloop se oyó desde sensores separados por miles de kilómetros. En 1997, unos micrófonos submarinos registraron aquel sonido grave en el Pacífico.",
+          "action": "A hydrophone hanging in dark open water far below the surface",
           "camera": "medium",
           "references": [
-            "anchor0",
-            "anchor2"
+            "ocean"
           ],
-          "prompt": "Medium shot of a woman in a blue work apron recoiling with her hands raised in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+          "prompt": "A hydrophone hanging in dark open water far below the surface, Antarctic coastal waters, dim underwater blue light, photorealistic documentary horror film still, one visible subject, no text"
         },
         {
-          "narration": "Desde dentro de la secadora llegó un roce. Cinco dedos desnudos fueron apareciendo en el borde, uno detrás de otro. El puño de mi manga izquierda también empezaba a salir del tambor.",
-          "action": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove",
+          "narration": "La NOAA lo atribuyó al hielo antártico al fracturarse. No era una criatura, sino un gran bloque de hielo quebrándose. ¿Cuál de los tres te inquieta más?",
+          "action": "A bright fracture splitting a towering iceberg at the waterline",
           "camera": "detail",
           "references": [
-            "anchor1"
+            "ice",
+            "ocean"
           ],
-          "prompt": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+          "prompt": "A bright fracture splitting a towering iceberg at the waterline, large fractured iceberg, Antarctic coastal waters, pale steel blue twilight, photorealistic documentary horror film still, one visible subject, no text"
         }
       ]
     },
+    "series": "archive",
+    "recreated_sounds": [
+      "fox",
+      "sand",
+      "ice"
+    ],
     "publish_date": "2026-12-03",
-    "editorial_protocol": "fixed-v1"
+    "visual_pack": "three-sounds"
   },
   {
     "title": "La caseta de peaje",

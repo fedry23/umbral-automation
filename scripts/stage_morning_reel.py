@@ -11,6 +11,14 @@ import urllib.parse
 import zipfile
 from zoneinfo import ZoneInfo
 
+try:
+    from .series_identity import caption_heading, series_of
+except ImportError:
+    try:
+        from scripts.series_identity import caption_heading, series_of
+    except ModuleNotFoundError:
+        from series_identity import caption_heading, series_of
+
 REPO = "fedry23/umbral-automation"
 WORKFLOW = "UMBRAL - Generación 09:00"
 OUT = Path("staged")
@@ -148,16 +156,16 @@ def extract_run_zip(raw, date):
                 from .episode_state import validate_episode
             except ImportError:
                 from episode_state import validate_episode
-            validate_episode(date, "09", story.get("episode_number"))
+            validate_episode(date, "09", story.get("episode_number"), series=series_of(story))
             try:
                 from .technical_learning import load_profile
             except ImportError:
                 from technical_learning import load_profile
             if story.get("technical_profile") != load_profile(date, "09"):
                 raise ValueError("Artefacto obsoleto: perfil audiovisual distinto al vigente")
-            if not caption.startswith(f"Historia {story['episode_number']}: {story['title']}\n"):
+            if not caption.startswith(caption_heading(story) + "\n"):
                 raise ValueError("Descripción y número de episodio no coinciden")
-            comparison_keys = ("title", "narration", "caption", "scenes", "editorial_protocol")
+            comparison_keys = ("title", "narration", "caption", "scenes", "editorial_protocol", "series", "visual_pack", "recreated_sounds")
         else:
             comparison_keys = ("title", "episode_number", "narration")
         variant = story.get("cinematic_render")

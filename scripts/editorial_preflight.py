@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfo
 
 from scripts.cinematic5 import validate as validate_cut
 from scripts.cinematic5_policy import enabled
+from scripts.series_identity import series_of
 from scripts.umbral3_reserve import story_key
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,6 +52,7 @@ def inspect(start, days, slots=("09", "21"), root=ROOT, *,
                     raise ValueError(f"{len(matches)} relatos fechados; se necesita exactamente uno")
                 story = matches[0]
                 story_key(story)
+                series_of(story)
                 if len(story["scenes"]) != 6 or "episode_number" in story:
                     raise ValueError("El respaldo necesita seis escenas y numeración dinámica")
                 if any(frequencies[field][_identity(story[field])] != 1 for field in frequencies):
@@ -61,8 +63,10 @@ def inspect(start, days, slots=("09", "21"), root=ROOT, *,
                     if not isinstance(cut, dict):
                         raise ValueError("Falta el corte Cinematic")
                     validate_cut(cut)
-                    if any(cut[field] != story[field] for field in ("title", "caption")):
-                        raise ValueError("El corte y el respaldo no tienen el mismo título y texto")
+                    if series_of(cut) != series_of(story):
+                        raise ValueError("Serie distinta entre corte y respaldo")
+                    if any(cut.get(field) != story.get(field) for field in ("title", "caption", "visual_pack", "recreated_sounds")):
+                        raise ValueError("El corte y el respaldo no tienen los mismos metadatos editoriales")
             except (ValueError, KeyError, TypeError, AttributeError) as error:
                 problems.append((offset, day, slot, str(error)))
     return problems

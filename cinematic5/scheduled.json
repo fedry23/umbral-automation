@@ -1103,113 +1103,138 @@
     "image_seed_base": 59000
   },
   "2026-12-03_21": {
-    "title": "La cabina de secado",
-    "hook": "La secadora devolvió el guante que llevaba puesto.",
-    "caption": "La secadora devolvió un guante que todavía llevaba puesto. Al parar el tambor, algo dentro siguió golpeando el cristal. ¿Habrías abierto la tapa? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
-    "narration": "La secadora devolvió el guante que llevaba puesto. Cerraba la lavandería y el tambor estaba vacío. Aun así, el guante golpeaba el cristal. Paré la máquina. Mi mano izquierda siguió el movimiento de la de dentro. Abrí la tapa con la derecha. Cayó al suelo un guante rojo. Quise recogerlo. Tenía dos manos derechas. Desde el tambor, cinco dedos desnudos empezaron a tantear el borde.",
+    "title": "3 sonidos que parecen de terror",
+    "hook": "Un chillido cruza el bosque.",
+    "narration": "Un chillido cruza el bosque. Es un zorro rojo. Su llamada puede sonar como un grito. En el desierto, algo retumba bajo la arena. En las dunas Eureka, la arena seca suena al deslizarse. Y el Bloop se oyó desde sensores separados por miles de kilómetros. La NOAA lo atribuyó al hielo antártico al fracturarse. ¿Cuál te inquieta más?",
+    "caption": "Un chillido en el bosque, una duna que retumba y un ruido que cruzó el Pacífico. ¿Cuál te pondría más nervioso a oscuras? Son recreaciones sonoras, no grabaciones de campo. Fuentes: Parks Canada, National Park Service y NOAA. Sigue a UMBRAL para más misterios reales. #ArchivoUmbral #TerrorReal #CuriosidadesInquietantes",
     "scenes": [
-      "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-      "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-      "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-      "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-      "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+      "Empty trail between dense trunks under faint moonlight, pine forest at night, cold blue night lighting, photorealistic documentary horror film still, one visible subject, no text",
+      "A red fox tilts its head and opens its mouth beside a fallen branch, adult red fox, pine forest at night, silvery rim light, photorealistic documentary horror film still, one visible subject, no text",
+      "Dark sand slipping down a steep dune ridge at twilight, Eureka sand dunes, deep amber horizon, photorealistic documentary horror film still, one visible subject, no text",
+      "Macro detail of a sheet of dry grains cascading down a dune face, Eureka sand dunes, raking sidelight, photorealistic documentary horror film still, one visible subject, no text",
+      "A hydrophone hanging in dark open water far below the surface, Antarctic coastal waters, dim underwater blue light, photorealistic documentary horror film still, one visible subject, no text",
+      "A bright fracture splitting a towering iceberg at the waterline, large fractured iceberg, Antarctic coastal waters, pale steel blue twilight, photorealistic documentary horror film still, one visible subject, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "anchor0": "woman in a blue work apron",
-        "anchor1": "red wool glove",
-        "anchor2": "empty laundromat"
+        "forest": "pine forest at night",
+        "fox": "adult red fox",
+        "dune": "Eureka sand dunes",
+        "ocean": "Antarctic coastal waters",
+        "ice": "large fractured iceberg"
       },
       "shots": [
         {
-          "narration": "La secadora devolvió el guante que llevaba puesto.",
-          "action": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat",
-          "camera": "detail",
+          "narration": "Un chillido cruza el bosque.",
+          "action": "Empty trail between dense trunks under faint moonlight",
+          "camera": "wide",
           "references": [
-            "anchor1",
-            "anchor2"
+            "forest"
           ],
-          "prompt": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-          "location": "empty laundromat",
-          "lighting": "cool fluorescent light",
-          "wardrobe": "woman in a blue work apron",
-          "emotion": "suspense",
-          "framing": "detail",
-          "characters": "offscreen narrator",
-          "objects": "red wool glove, empty laundromat"
+          "prompt": "Empty trail between dense trunks under faint moonlight, pine forest at night, cold blue night lighting, photorealistic documentary horror film still, one visible subject, no text",
+          "location": "pine forest at night",
+          "lighting": "cold blue night lighting",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "pine forest at night"
         },
         {
-          "narration": "Cerraba la lavandería y el tambor estaba vacío. Aun así, el guante golpeaba el cristal.",
-          "action": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat",
+          "narration": "Es un zorro rojo. Su llamada puede sonar como un grito.",
+          "action": "A red fox tilts its head and opens its mouth beside a fallen branch",
           "camera": "medium",
           "references": [
-            "anchor0",
-            "anchor2"
+            "fox",
+            "forest"
           ],
-          "prompt": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-          "location": "empty laundromat",
-          "lighting": "cool fluorescent light",
-          "wardrobe": "woman in a blue work apron",
-          "emotion": "suspense",
+          "prompt": "A red fox tilts its head and opens its mouth beside a fallen branch, adult red fox, pine forest at night, silvery rim light, photorealistic documentary horror film still, one visible subject, no text",
+          "location": "pine forest at night",
+          "lighting": "silvery rim light",
+          "emotion": "unease",
           "framing": "medium",
-          "characters": "woman in a blue work apron",
-          "objects": "woman in a blue work apron, empty laundromat"
+          "wardrobe": "no people",
+          "characters": "adult red fox",
+          "objects": "adult red fox, pine forest at night"
         },
         {
-          "narration": "Paré la máquina. Mi mano izquierda siguió el movimiento de la de dentro.",
-          "action": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer",
-          "camera": "detail",
+          "narration": "En el desierto, algo retumba bajo la arena.",
+          "action": "Dark sand slipping down a steep dune ridge at twilight",
+          "camera": "wide",
           "references": [
-            "anchor1"
+            "dune"
           ],
-          "prompt": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-          "location": "empty laundromat",
-          "lighting": "cool fluorescent light",
-          "wardrobe": "woman in a blue work apron",
-          "emotion": "suspense",
-          "framing": "detail",
-          "characters": "offscreen narrator",
-          "objects": "red wool glove"
+          "prompt": "Dark sand slipping down a steep dune ridge at twilight, Eureka sand dunes, deep amber horizon, photorealistic documentary horror film still, one visible subject, no text",
+          "location": "Eureka sand dunes",
+          "lighting": "deep amber horizon",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "Eureka sand dunes"
         },
         {
-          "narration": "Abrí la tapa con la derecha. Cayó al suelo un guante rojo.",
-          "action": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat",
+          "narration": "En las dunas Eureka, la arena seca suena al deslizarse.",
+          "action": "Macro detail of a sheet of dry grains cascading down a dune face",
           "camera": "detail",
           "references": [
-            "anchor1",
-            "anchor2"
+            "dune"
           ],
-          "prompt": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-          "location": "empty laundromat",
-          "lighting": "cool fluorescent light",
-          "wardrobe": "woman in a blue work apron",
-          "emotion": "suspense",
+          "prompt": "Macro detail of a sheet of dry grains cascading down a dune face, Eureka sand dunes, raking sidelight, photorealistic documentary horror film still, one visible subject, no text",
+          "location": "Eureka sand dunes",
+          "lighting": "raking sidelight",
+          "emotion": "unease",
           "framing": "detail",
-          "characters": "offscreen narrator",
-          "objects": "red wool glove, empty laundromat"
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "Eureka sand dunes"
         },
         {
-          "narration": "Quise recogerlo. Tenía dos manos derechas. Desde el tambor, cinco dedos desnudos empezaron a tantear el borde.",
-          "action": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove",
+          "narration": "Y el Bloop se oyó desde sensores separados por miles de kilómetros.",
+          "action": "A hydrophone hanging in dark open water far below the surface",
+          "camera": "medium",
+          "references": [
+            "ocean"
+          ],
+          "prompt": "A hydrophone hanging in dark open water far below the surface, Antarctic coastal waters, dim underwater blue light, photorealistic documentary horror film still, one visible subject, no text",
+          "location": "Antarctic coastal waters",
+          "lighting": "dim underwater blue light",
+          "emotion": "unease",
+          "framing": "medium",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "Antarctic coastal waters"
+        },
+        {
+          "narration": "La NOAA lo atribuyó al hielo antártico al fracturarse. ¿Cuál te inquieta más?",
+          "action": "A bright fracture splitting a towering iceberg at the waterline",
           "camera": "detail",
           "references": [
-            "anchor1"
+            "ice",
+            "ocean"
           ],
-          "prompt": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
-          "location": "empty laundromat",
-          "lighting": "cool fluorescent light",
-          "wardrobe": "woman in a blue work apron",
-          "emotion": "dread",
+          "prompt": "A bright fracture splitting a towering iceberg at the waterline, large fractured iceberg, Antarctic coastal waters, pale steel blue twilight, photorealistic documentary horror film still, one visible subject, no text",
+          "location": "Antarctic coastal waters",
+          "lighting": "pale steel blue twilight",
+          "emotion": "unease",
           "framing": "detail",
-          "characters": "offscreen narrator",
-          "objects": "red wool glove"
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "large fractured iceberg, Antarctic coastal waters"
         }
       ]
     },
+    "series": "archive",
+    "recreated_sounds": [
+      "fox",
+      "sand",
+      "ice"
+    ],
     "format": "cinematic-5",
     "episode_number": 0,
-    "image_seed_base": 59200
+    "image_seed_base": 73603,
+    "visual_pack": "three-sounds"
   },
   "2026-12-04_09": {
     "title": "El hilo de cobre",
@@ -1718,133 +1743,134 @@
     "image_seed_base": 62004
   },
   "2026-12-06_09": {
-    "title": "Los cristales de la pecera",
-    "hook": "La pecera vacía tenía una marea propia.",
-    "narration": "La pecera vacía tenía una marea propia. A los tres días vi dedos detrás del cristal. Levanté la tapa y oí una ola romper bajo el mostrador. La siguiente marca de mano era del tamaño de la mía. Solté el cristal. Mi manga salió chorreando. Esta mañana el agua ha bajado. En el fondo había unas llaves.",
-    "caption": "En la pecera vacía había una marca de agua que subía sola. ¿Habrías mirado desde el otro lado? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "title": "El falso cielo de la cueva",
+    "hook": "Las estrellas de esta cueva son trampas.",
+    "narration": "Las estrellas de esta cueva son trampas. Apaga la linterna y mira al techo. Parecen estrellas, pero están vivas. En Clifden, la luz viene de larvas de mosquita. Cada larva deja caer hilos de seda pegajosa. Otros insectos se acercan a la luz y quedan atrapados. Lo que parecía un cielo nocturno está lleno de anzuelos.",
+    "caption": "Parece un cielo estrellado. En realidad, cada punto de luz tiene un sedal debajo. ¿Habrías mirado hacia arriba? Fuente: Department of Conservation de Nueva Zelanda. Imágenes ilustrativas. #ArchivoUmbral #TerrorReal #Cuevas",
     "scenes": [
-      "A rising water line on empty aquarium glass, empty glass fish tank, closed aquarium shop, hard sidelight, photorealistic horror film still, vertical, no text",
-      "Fingerprints appearing on the inside glass, empty glass fish tank, closed aquarium shop, diffused window light, photorealistic horror film still, vertical, no text",
-      "A shopkeeper lifting the open tank lid, shopkeeper in a dark denim shirt, empty glass fish tank, narrow task light, photorealistic horror film still, vertical, no text",
-      "A handprint high above black gravel, empty glass fish tank, closed aquarium shop, cold overhead light, photorealistic horror film still, vertical, no text",
-      "A shopkeeper pulling back from aquarium glass, shopkeeper in a dark denim shirt, closed aquarium shop, deep directional shadows, photorealistic horror film still, vertical, no text",
-      "A glass tank beside a shuttered shop window, empty glass fish tank, closed aquarium shop, faint rim light, photorealistic horror film still, vertical, no text"
+      "Inside a black cavern, dozens of tiny cold points shine above the entrance, blue glowworm lights, wet limestone cave in New Zealand, low blue fill, photorealistic documentary horror still, clear foreground, no text",
+      "Upward view of cold pinpoints following the shape of the bare ceiling, blue glowworm lights, wet limestone cave in New Zealand, dark indigo light, photorealistic documentary horror still, clear foreground, no text",
+      "A translucent slender cave larva with glowing tail hugs moist rock, glowworm larva on cave ceiling, dim cyan rim light, photorealistic documentary horror still, clear foreground, no text",
+      "Pearled threads hang vertically in a narrow shallow focus macro view, sticky hanging silk lines, faint cyan highlights, photorealistic documentary horror still, clear foreground, no text",
+      "A tiny gnat caught in one pearled thread in the dark, sticky hanging silk lines, single cold highlight, photorealistic documentary horror still, clear foreground, no text",
+      "Wide upward angle showing pinpoints above hundreds of faint threads, blue glowworm lights, sticky hanging silk lines, wet limestone cave in New Zealand, faint blue bioluminescence, photorealistic documentary horror still, clear foreground, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "place": "closed aquarium shop",
-        "object": "empty glass fish tank",
-        "person": "shopkeeper in a dark denim shirt"
+        "cave": "wet limestone cave in New Zealand",
+        "lights": "blue glowworm lights",
+        "silk": "sticky hanging silk lines",
+        "larva": "glowworm larva on cave ceiling"
       },
       "shots": [
         {
-          "action": "A rising water line on empty aquarium glass",
-          "references": [
-            "object",
-            "place"
-          ],
+          "narration": "Las estrellas de esta cueva son trampas.",
+          "action": "Inside a black cavern, dozens of tiny cold points shine above the entrance",
           "camera": "wide",
-          "narration": "La pecera vacía tenía una marea propia.",
-          "prompt": "A rising water line on empty aquarium glass, empty glass fish tank, closed aquarium shop, hard sidelight, photorealistic horror film still, vertical, no text",
-          "location": "closed aquarium shop",
-          "lighting": "hard sidelight",
+          "references": [
+            "lights",
+            "cave"
+          ],
+          "prompt": "Inside a black cavern, dozens of tiny cold points shine above the entrance, blue glowworm lights, wet limestone cave in New Zealand, low blue fill, photorealistic documentary horror still, clear foreground, no text",
+          "location": "wet limestone cave in New Zealand",
+          "lighting": "low blue fill",
           "emotion": "unease",
           "framing": "wide",
-          "wardrobe": "shopkeeper in a dark denim shirt",
-          "characters": "no visible person",
-          "objects": "empty glass fish tank"
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "blue glowworm lights, wet limestone cave in New Zealand"
         },
         {
-          "action": "Fingerprints appearing on the inside glass",
-          "references": [
-            "object",
-            "place"
-          ],
-          "camera": "detail",
-          "narration": "A los tres días vi dedos detrás del cristal.",
-          "prompt": "Fingerprints appearing on the inside glass, empty glass fish tank, closed aquarium shop, diffused window light, photorealistic horror film still, vertical, no text",
-          "location": "closed aquarium shop",
-          "lighting": "diffused window light",
-          "emotion": "unease",
-          "framing": "detail",
-          "wardrobe": "shopkeeper in a dark denim shirt",
-          "characters": "no visible person",
-          "objects": "empty glass fish tank"
-        },
-        {
-          "action": "A shopkeeper lifting the open tank lid",
-          "references": [
-            "person",
-            "object"
-          ],
-          "camera": "medium",
-          "narration": "Levanté la tapa y oí una ola romper bajo el mostrador.",
-          "prompt": "A shopkeeper lifting the open tank lid, shopkeeper in a dark denim shirt, empty glass fish tank, narrow task light, photorealistic horror film still, vertical, no text",
-          "location": "closed aquarium shop",
-          "lighting": "narrow task light",
-          "emotion": "unease",
-          "framing": "medium",
-          "wardrobe": "shopkeeper in a dark denim shirt",
-          "characters": "shopkeeper in a dark denim shirt",
-          "objects": "empty glass fish tank"
-        },
-        {
-          "action": "A handprint high above black gravel",
-          "references": [
-            "object",
-            "place"
-          ],
+          "narration": "Apaga la linterna y mira al techo. Parecen estrellas, pero están vivas.",
+          "action": "Upward view of cold pinpoints following the shape of the bare ceiling",
           "camera": "wide",
-          "narration": "La siguiente marca de mano era del tamaño de la mía.",
-          "prompt": "A handprint high above black gravel, empty glass fish tank, closed aquarium shop, cold overhead light, photorealistic horror film still, vertical, no text",
-          "location": "closed aquarium shop",
-          "lighting": "cold overhead light",
+          "references": [
+            "lights",
+            "cave"
+          ],
+          "prompt": "Upward view of cold pinpoints following the shape of the bare ceiling, blue glowworm lights, wet limestone cave in New Zealand, dark indigo light, photorealistic documentary horror still, clear foreground, no text",
+          "location": "wet limestone cave in New Zealand",
+          "lighting": "dark indigo light",
           "emotion": "unease",
           "framing": "wide",
-          "wardrobe": "shopkeeper in a dark denim shirt",
-          "characters": "no visible person",
-          "objects": "empty glass fish tank"
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "blue glowworm lights, wet limestone cave in New Zealand"
         },
         {
-          "action": "A shopkeeper pulling back from aquarium glass",
-          "references": [
-            "person",
-            "place"
-          ],
+          "narration": "En Clifden, la luz viene de larvas de mosquita.",
+          "action": "A translucent slender cave larva with glowing tail hugs moist rock",
           "camera": "detail",
-          "narration": "Solté el cristal. Mi manga salió chorreando.",
-          "prompt": "A shopkeeper pulling back from aquarium glass, shopkeeper in a dark denim shirt, closed aquarium shop, deep directional shadows, photorealistic horror film still, vertical, no text",
-          "location": "closed aquarium shop",
-          "lighting": "deep directional shadows",
-          "emotion": "dread",
+          "references": [
+            "larva"
+          ],
+          "prompt": "A translucent slender cave larva with glowing tail hugs moist rock, glowworm larva on cave ceiling, dim cyan rim light, photorealistic documentary horror still, clear foreground, no text",
+          "location": "wet limestone cave in New Zealand",
+          "lighting": "dim cyan rim light",
+          "emotion": "unease",
           "framing": "detail",
-          "wardrobe": "shopkeeper in a dark denim shirt",
-          "characters": "shopkeeper in a dark denim shirt",
-          "objects": "no featured prop"
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "glowworm larva on cave ceiling"
         },
         {
-          "action": "A glass tank beside a shuttered shop window",
+          "narration": "Cada larva deja caer hilos de seda pegajosa.",
+          "action": "Pearled threads hang vertically in a narrow shallow focus macro view",
+          "camera": "detail",
           "references": [
-            "object",
-            "place"
+            "silk"
           ],
-          "camera": "medium",
-          "narration": "Esta mañana el agua ha bajado. En el fondo había unas llaves.",
-          "prompt": "A glass tank beside a shuttered shop window, empty glass fish tank, closed aquarium shop, faint rim light, photorealistic horror film still, vertical, no text",
-          "location": "closed aquarium shop",
-          "lighting": "faint rim light",
-          "emotion": "dread",
-          "framing": "medium",
-          "wardrobe": "shopkeeper in a dark denim shirt",
-          "characters": "no visible person",
-          "objects": "empty glass fish tank"
+          "prompt": "Pearled threads hang vertically in a narrow shallow focus macro view, sticky hanging silk lines, faint cyan highlights, photorealistic documentary horror still, clear foreground, no text",
+          "location": "wet limestone cave in New Zealand",
+          "lighting": "faint cyan highlights",
+          "emotion": "unease",
+          "framing": "detail",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "sticky hanging silk lines"
+        },
+        {
+          "narration": "Otros insectos se acercan a la luz y quedan atrapados.",
+          "action": "A tiny gnat caught in one pearled thread in the dark",
+          "camera": "detail",
+          "references": [
+            "silk"
+          ],
+          "prompt": "A tiny gnat caught in one pearled thread in the dark, sticky hanging silk lines, single cold highlight, photorealistic documentary horror still, clear foreground, no text",
+          "location": "wet limestone cave in New Zealand",
+          "lighting": "single cold highlight",
+          "emotion": "unease",
+          "framing": "detail",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "sticky hanging silk lines"
+        },
+        {
+          "narration": "Lo que parecía un cielo nocturno está lleno de anzuelos.",
+          "action": "Wide upward angle showing pinpoints above hundreds of faint threads",
+          "camera": "wide",
+          "references": [
+            "lights",
+            "silk",
+            "cave"
+          ],
+          "prompt": "Wide upward angle showing pinpoints above hundreds of faint threads, blue glowworm lights, sticky hanging silk lines, wet limestone cave in New Zealand, faint blue bioluminescence, photorealistic documentary horror still, clear foreground, no text",
+          "location": "wet limestone cave in New Zealand",
+          "lighting": "faint blue bioluminescence",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "blue glowworm lights, sticky hanging silk lines, wet limestone cave in New Zealand"
         }
       ]
     },
+    "series": "archive",
     "format": "cinematic-5",
     "episode_number": 0,
-    "image_seed_base": 62109
+    "image_seed_base": 73606,
+    "visual_pack": "cave-lights"
   },
   "2026-12-06_21": {
     "title": "La butaca diecisiete",

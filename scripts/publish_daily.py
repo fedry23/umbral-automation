@@ -15,6 +15,14 @@ import urllib.error
 import urllib.request
 from zoneinfo import ZoneInfo
 
+try:
+    from .series_identity import caption_heading, is_archive, receipt_marker_suffix, series_of
+except ImportError:
+    try:
+        from scripts.series_identity import caption_heading, is_archive, receipt_marker_suffix, series_of
+    except ModuleNotFoundError:
+        from series_identity import caption_heading, is_archive, receipt_marker_suffix, series_of
+
 GRAPH = "https://graph.facebook.com/" + os.getenv("GRAPH_API_VERSION", "v25.0")
 TZ = ZoneInfo("Europe/Madrid")
 ACCOUNT = "17841465578937909"
@@ -73,7 +81,7 @@ def full_caption(text, day):
     marker = daily_marker(day)
     if not test_release_allowed(day):
         story = json.loads((OUT / "story_used.json").read_text(encoding="utf-8"))
-        marker += " · EPISODIO " + str(story["episode_number"])
+        marker += receipt_marker_suffix(story)
     if marker in text:
         return text
     return text[:2200-len(marker)-2] + "\n\n" + marker
@@ -157,15 +165,15 @@ def already_published(day):
     if test_release_allowed(day):
         expected = marker
     else:
-        expected = marker + " · EPISODIO " + str(story["episode_number"])
-    prefix = marker + " · EPISODIO "
+        expected = marker + receipt_marker_suffix(story)
+    prefixes = (marker + " · EPISODIO ", marker + " · ARCHIVO ")
     for item in owned_media():
         if item.get("media_product_type") != "REELS":
             continue
         lines = (item.get("caption") or "").splitlines()
         if expected in lines:
             return item
-        if not test_release_allowed(day) and any(line.startswith(prefix) for line in lines):
+        if not test_release_allowed(day) and any(line.startswith(prefixes) for line in lines):
             raise RuntimeError("Official slot already published with a different number; reconcile, do not POST")
     return None
 
@@ -226,7 +234,7 @@ def prepare(day, video_url, cover_url=None):
         return
     if intent_path(day).exists():
         raise RuntimeError("Hay un intento persistente sin resolver; verificar Instagram, NO publicar de nuevo")
-    check_episode(day, story.get("episode_number"))
+    check_episode(day, story.get("episode_number"), series=series_of(story))
     payload = {"media_type": "REELS", "video_url": video_url,
                "caption": full_caption(caption, day), "share_to_feed": "true"}
     if cover_url:
@@ -332,7 +340,7 @@ def render_metadata(day, story):
     if story.get("technical_profile") != profile:
         raise ValueError("Stale render profile")
     _, caption = read_story(day)
-    if not caption.startswith(f"Historia {story['episode_number']}: {story['title']}\n"):
+    if not caption.startswith(caption_heading(story) + "\n"):
         raise ValueError("Stale caption number")
     duration = json.loads((OUT / "branding_timing.json").read_text())["duration"]
     import math
@@ -343,6 +351,8 @@ def render_metadata(day, story):
         raise ValueError("Unknown editorial protocol")
     metadata = {"slot": SLOT, "technical_profile": profile, "duration_seconds": duration,
                 "editorial_protocol": editorial}
+    if is_archive(story):
+        metadata["series"] = series_of(story)
     if story.get("cinematic_render") is not None:
         try:
             from .cinematic5_policy import indexed_cut
@@ -354,13 +364,13 @@ def render_metadata(day, story):
     return metadata
 
 
-def check_episode(day, number):
+def check_episode(day, number, *, series=None):
     if os.getenv("UMBRAL_DYNAMIC_EPISODES") == "1" and not test_release_allowed(day):
         try:
             from .episode_state import validate_episode
         except ImportError:
             from episode_state import validate_episode
-        validate_episode(day, SLOT, number)
+        validate_episode(day, SLOT, number, series=series)
 
 
 def persist_intent(day, data):
@@ -372,7 +382,7 @@ def persist_intent(day, data):
     path = intent_path(day)
     if path.exists():
         raise RuntimeError("Existing intent after refresh; do not POST")
-    check_episode(day, data.get("episode_number"))
+    check_episode(day, data.get("episode_number"), series=series_of(data))
     story, _ = read_story(day)
     if story.get("episode_number") != data.get("episode_number"):
         raise ValueError("Prepared container episode mismatch")
@@ -387,10 +397,9 @@ def persist_intent(day, data):
                                "title": data.get("title"), "technical_profile": data.get("technical_profile"),
                                "duration_seconds": data.get("duration_seconds"), "editorial_protocol": data.get("editorial_protocol"),
                                "cover_url": data.get("cover_url")}, indent=2))
-    if "render_format" in data:
-        record = json.loads(path.read_text())
-        record["render_format"] = data["render_format"]
-        path.write_text(json.dumps(record,indent=2))
+    record = json.loads(path.read_text())
+    record.update({key:data[key] for key in ("series","render_format") if key in data})
+    path.write_text(json.dumps(record,indent=2))
     for args in (["git","add",str(path)],
                  ["git","commit","-m","UMBRAL: registrar intento antes de publicar " + day],
                  ["git","push","origin","HEAD:main"]):
@@ -403,7 +412,7 @@ def record_verified(day, media_id, data):
               "episode_number":data.get("episode_number"),
               "instagram_media_id":media_id,"published_at":now_local().isoformat(),
               "verification":"pending","cover_url_sent":data.get("cover_url")}
-    for key in ("slot", "technical_profile", "duration_seconds", "editorial_protocol", "render_format"):
+    for key in ("slot", "technical_profile", "duration_seconds", "editorial_protocol", "render_format", "series"):
         if key in data:
             output[key] = data[key]
     path = OUT / "published.json"

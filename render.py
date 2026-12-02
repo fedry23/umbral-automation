@@ -9,6 +9,8 @@ import subprocess
 import time
 from zoneinfo import ZoneInfo
 
+from scripts.series_identity import caption_heading, is_archive, series_of
+
 BASE = Path(__file__).resolve().parent
 OUT = BASE / 'output'
 WIDTH, HEIGHT = 720, 1280
@@ -67,6 +69,8 @@ def episode_intro(story):
     number = story.get('episode_number')
     if not isinstance(number, int) or isinstance(number, bool) or number < 1:
         raise ValueError('La historia necesita un episode_number fijo y positivo')
+    if is_archive(story):
+        return f"Archivo UMBRAL número {number}: {story['title']}."
     return f"Historia número {number}: {story['title']}."
 
 
@@ -172,6 +176,9 @@ def apply_visual_tone(image, tone):
     return image.point(lut)
 
 def generate_images(story, out, *, model_revision=None):
+    if story.get('visual_pack') is not None:
+        from scripts.archive_art import load_pinned_images
+        return load_pinned_images(story, out)
     from PIL import Image
     import torch
     from diffusers import AutoPipelineForText2Image
@@ -503,7 +510,7 @@ def render():
         from scripts.episode_state import planned_episode
         story = {**story, 'episode_number': planned_episode(
             date.isoformat(), '09' if morning else '21', BASE,
-            anticipate_morning=os.getenv('UMBRAL_ANTICIPATE_MORNING') == '1')}
+            anticipate_morning=os.getenv('UMBRAL_ANTICIPATE_MORNING') == '1', series=series_of(story))}
         from scripts.technical_learning import load_profile
         active_profile = load_profile(date.isoformat(), '09' if morning else '21', BASE)
         story['technical_profile'] = active_profile
@@ -548,6 +555,8 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
         from scripts.storyboard import shot_boundaries
         branding = json.loads((out / 'branding_timing.json').read_text(encoding='utf-8'))
         bounds = shot_boundaries(storyboard, cues, branding)
+        from scripts.archive_sound import add_archive_foley
+        add_archive_foley(story, bounds, out)
         (out / 'shot_timeline.json').write_text(json.dumps([
             {'shot': i + 1, 'start': bounds[i], 'end': bounds[i + 1],
              'narration': shot['narration']}
@@ -613,8 +622,8 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
     print(json.dumps(timings), flush=True)
     (out / 'story_used.json').write_text(json.dumps({'date': str(date), **story}, ensure_ascii=False, indent=2))
     (out / 'caption.txt').write_text(
-        f"Historia {story['episode_number']}: {story['title']}\n"
-        + story['caption'] + '\n#UmbralTerror #RelatosDeTerror\n',
+        caption_heading(story) + "\n"
+        + story['caption'] + ('\n' if is_archive(story) else '\n#UmbralTerror #RelatosDeTerror\n'),
         encoding='utf-8')
     print(f'Vídeo verificado: {outfile} ({duration:.2f}s)')
     return outfile

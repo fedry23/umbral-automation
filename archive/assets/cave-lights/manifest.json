@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "title": "El falso cielo de la cueva",
+  "scenes": [
+    "Inside a black cavern, dozens of tiny cold points shine above the entrance, blue glowworm lights, wet limestone cave in New Zealand, low blue fill, photorealistic documentary horror still, clear foreground, no text",
+    "Upward view of cold pinpoints following the shape of the bare ceiling, blue glowworm lights, wet limestone cave in New Zealand, dark indigo light, photorealistic documentary horror still, clear foreground, no text",
+    "A translucent slender cave larva with glowing tail hugs moist rock, glowworm larva on cave ceiling, dim cyan rim light, photorealistic documentary horror still, clear foreground, no text",
+    "Pearled threads hang vertically in a narrow shallow focus macro view, sticky hanging silk lines, faint cyan highlights, photorealistic documentary horror still, clear foreground, no text",
+    "A tiny gnat caught in one pearled thread in the dark, sticky hanging silk lines, single cold highlight, photorealistic documentary horror still, clear foreground, no text",
+    "Wide upward angle showing pinpoints above hundreds of faint threads, blue glowworm lights, sticky hanging silk lines, wet limestone cave in New Zealand, faint blue bioluminescence, photorealistic documentary horror still, clear foreground, no text"
+  ],
+  "assets": [
+    {
+      "file": "cavern.jpg",
+      "sha256": "2cdc0384a82c5dbc7b422c73bd5c1a00cfd6b66d9e45cf633cb356bc25634959"
+    },
+    {
+      "file": "ceiling.jpg",
+      "sha256": "09e25a8e945ed654d518f3edeec586ea3c66c27491efeba263843447e7493efd"
+    },
+    {
+      "file": "larva.jpg",
+      "sha256": "e9dd6187d5afddd29bba2346ba10cacbf47e91b7e70a68c86f58abdb30e30784"
+    },
+    {
+      "file": "silk-lines.jpg",
+      "sha256": "82edfe657b6a8c55536852ed3d56e40b5d64155a3cadc223165e5c9cb17c7fac"
+    },
+    {
+      "file": "trapped-gnat.jpg",
+      "sha256": "3fd966785c19d62b45893ccf094ab440c4918a67a8263e0e02eedc7f69ecb209"
+    },
+    {
+      "file": "trap-reveal.jpg",
+      "sha256": "af114211dc8403eb681a9e7d3d641112f73ce91b8cfa5e1d93c156c8d23be78e"
+    }
+  ]
+}

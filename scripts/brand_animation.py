@@ -10,6 +10,7 @@ from functools import lru_cache
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
+from scripts.series_identity import is_archive
 from scripts.brand_cards import font, fit_title
 
 W, H, FPS = 720, 1280, 24
@@ -148,7 +149,7 @@ def frame(story, kind, t, duration):
         od.text(((W-width)/2,y),text,font=f,fill=(*color,int(255*alpha)),stroke_width=1,stroke_fill=(0,0,0,int(200*alpha)))
     center('UMBRAL', 165+int((1-alpha)*16), font(86), (233,224,218))
     if not closing:
-        center('HISTORIA '+str(story['episode_number']).zfill(2),290,font(27),(231,93,87))
+        center(('ARCHIVO ' if is_archive(story) else 'HISTORIA ')+str(story['episode_number']).zfill(2),290,font(27),(231,93,87))
         style, lines = fit_title(od, story['title'], max_width=610)
         for i,line in enumerate(lines):
             center(line,730+i*(style.size+12),style,(239,231,225))

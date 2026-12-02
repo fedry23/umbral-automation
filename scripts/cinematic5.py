@@ -6,6 +6,7 @@ import re
 import subprocess
 from pathlib import Path
 
+from scripts.series_identity import caption_heading, is_archive, series_of
 from scripts.storyboard import validate_storyboard, shot_boundaries
 from scripts.cinematic5_policy import enabled, indexed_cut
 
@@ -21,6 +22,7 @@ def validate(story):
         raise ValueError("Unsupported format")
     if any(k in story for k in ("publish_date", "test_date", "technical_profile")):
         raise ValueError("Preview cannot enter the daily queue")
+    series_of(story)
     shots = validate_storyboard(story)
     narration = story["narration"]
     if not MIN_WORDS <= len(narration.split()) <= MAX_WORDS:
@@ -92,6 +94,8 @@ def render_preview(story, out, *, episode_number=0, music_gain=1.0):
     bounds = shot_boundaries(shots, cues, {"intro_end":0,"outro_start":duration})
     write_subtitles(cues, out/"subtitles.ass")
     generate_ambient_score(duration, cues, out, seed=story["image_seed_base"])
+    from scripts.archive_sound import add_archive_foley
+    add_archive_foley(story, bounds, out)
     previous = os.environ.get("UMBRAL_SEMANTIC_RANKING")
     os.environ["UMBRAL_SEMANTIC_RANKING"] = "1"
     try:
@@ -115,13 +119,15 @@ def render_preview(story, out, *, episode_number=0, music_gain=1.0):
         clip = out/f"shot_{i:02}.mp4"
         frames = max(1, round(bounds[i+1]*24)-round(bounds[i]*24))
         subprocess.run(["ffmpeg","-v","error","-y","-loop","1","-i",str(frame_path),
-                        "-vf","scale=2160:3840,zoompan=z='min(1+on*0.00035,1.055)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=1080x1920:fps=24",
+                        "-vf","scale=2160:3840:out_range=tv,format=yuv420p,zoompan=z='min(1+on*0.00035,1.055)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=1080x1920:fps=24",
                         "-frames:v",str(frames),"-c:v","libx264","-threads","2","-preset","veryfast",
-                        "-crf","20","-pix_fmt","yuv420p",str(clip)],check=True)
+                        "-crf","20","-pix_fmt","yuv420p","-color_range","tv",str(clip)],check=True)
         clips.append(clip)
     (out/"clips.txt").write_text("".join(f"file '{p.name}'\n" for p in clips))
     # Separate text file avoids filter injection from episode titles.
     title = f"{episode_number:02d} · {story['title']}" if episode_number else story["title"]
+    if episode_number and is_archive(story):
+        title = f"ARCHIVO UMBRAL {episode_number:02d}\n{story['title']}"
     (out/"title.txt").write_text(title,encoding="utf-8")
     font = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
     overlay = (f"drawtext=fontfile={font}:textfile=title.txt:expansion=none:fontsize=46:fontcolor=white:borderw=2:x=65:y=230:enable=\'lt(t,2)\',"
@@ -129,9 +135,9 @@ def render_preview(story, out, *, episode_number=0, music_gain=1.0):
     target = out/"preview.mp4"
     subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","1","-i","clips.txt",
                     "-i","voice.wav","-i","music.wav","-filter_complex",
-                    f"[0:v]{overlay},ass=subtitles.ass[v];[2:a]volume={music_gain:g}[music];[1:a][music]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.92[a]",
+                    f"[0:v]{overlay},ass=subtitles.ass,scale=out_range=tv,format=yuv420p[v];[2:a]volume={music_gain:g}[music];[1:a][music]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.92[a]",
                     "-map","[v]","-map","[a]","-t",str(duration),"-c:v","libx264","-threads","2",
-                    "-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k",
+                    "-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-color_range","tv","-c:a","aac","-b:a","160k",
                     "-ar","48000","-movflags","+faststart",target.name],cwd=out,check=True)
     probe=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-show_format","-of","json",str(target)]))
     v=next(s for s in probe["streams"] if s["codec_type"]=="video")
@@ -155,7 +161,7 @@ def scheduled_variant(story, day, slot):
     if not enabled():
         return None
     variant = indexed_cut(day,slot)
-    if variant is None or variant.get("title") != story.get("title"):
+    if variant is None or variant.get("title") != story.get("title") or series_of(variant) != series_of(story):
         return None
     validate(variant)
     return variant
@@ -192,7 +198,7 @@ def render_scheduled(story, variant, out, date, filename, music_gain=1.0):
         sheet.save(folder/"scene_contact_sheet.jpg",quality=85)
         official={**story,"date":str(date),"caption":variant["caption"],"cinematic_render":variant}
         (folder/"story_used.json").write_text(json.dumps(official,ensure_ascii=False,indent=2),encoding="utf-8")
-        (folder/"caption.txt").write_text(f"Historia {number}: {story['title']}\n{variant['caption']}\n",encoding="utf-8")
+        (folder/"caption.txt").write_text(f"{caption_heading(story)}\n{variant['caption']}\n",encoding="utf-8")
         (folder/"branding_timing.json").write_text(json.dumps({"format":"cinematic-5","intro_end":0,"outro_start":duration-1.5,"duration":duration}))
         (folder/"timings.json").write_text(json.dumps({"total_seconds":monotonic()-start,"format":"cinematic-5"}))
         for name in ("story_used.json","caption.txt","branding_timing.json","timings.json","music.wav","cover.jpg","intro_card.png","outro_card.png","scene_contact_sheet.jpg","image_quality_report.json"):

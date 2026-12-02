@@ -1,0 +1,196 @@
+{
+  "reason": "Space for the first Archivo UMBRAL; the original is preserved for a future slot.",
+  "long": {
+    "title": "La cabina de secado",
+    "hook": "La secadora devolvió el guante que llevaba puesto.",
+    "caption": "La secadora devolvió un guante que todavía llevaba puesto. Al parar el tambor, algo dentro siguió golpeando el cristal. ¿Habrías abierto la tapa? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "La secadora devolvió el guante que llevaba puesto. Estaba cerrando la lavandería. Había dejado el tambor vacío y apagado. Vi un guante rojo golpeando el cristal desde dentro. Miré mis manos. Yo llevaba los dos. El de dentro tenía el mismo remiendo en el pulgar. Paré la máquina con el interruptor de la pared. El guante se quedó pegado al cristal. Sus dedos se cerraron de uno en uno. Mi mano izquierda repitió el movimiento. Tiré de la tapa con la derecha para quitarme el guante de encima. La puerta cedió y el guante rojo cayó al suelo. El tambor olía a lana mojada. Me incliné a recogerlo. Mi guante izquierdo ya no estaba. Al extender las manos vi que los dos pulgares quedaban en el mismo lado. Intenté girar la muñeca, pero no cambió nada. Desde dentro de la secadora llegó un roce. Cinco dedos desnudos fueron apareciendo en el borde, uno detrás de otro. El puño de mi manga izquierda también empezaba a salir del tambor.",
+    "scenes": [
+      "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Medium shot of a woman in a blue work apron recoiling with her hands raised in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "anchor0": "woman in a blue work apron",
+        "anchor1": "red wool glove",
+        "anchor2": "empty laundromat"
+      },
+      "shots": [
+        {
+          "narration": "La secadora devolvió el guante que llevaba puesto. Estaba cerrando la lavandería. Había dejado el tambor vacío y apagado.",
+          "action": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat",
+          "camera": "detail",
+          "references": [
+            "anchor1",
+            "anchor2"
+          ],
+          "prompt": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Vi un guante rojo golpeando el cristal desde dentro. Miré mis manos. Yo llevaba los dos. El de dentro tenía el mismo remiendo en el pulgar.",
+          "action": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat",
+          "camera": "medium",
+          "references": [
+            "anchor0",
+            "anchor2"
+          ],
+          "prompt": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Paré la máquina con el interruptor de la pared. El guante se quedó pegado al cristal. Sus dedos se cerraron de uno en uno. Mi mano izquierda repitió el movimiento.",
+          "action": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer",
+          "camera": "detail",
+          "references": [
+            "anchor1"
+          ],
+          "prompt": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Tiré de la tapa con la derecha para quitarme el guante de encima. La puerta cedió y el guante rojo cayó al suelo. El tambor olía a lana mojada.",
+          "action": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat",
+          "camera": "detail",
+          "references": [
+            "anchor1",
+            "anchor2"
+          ],
+          "prompt": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Me incliné a recogerlo. Mi guante izquierdo ya no estaba. Al extender las manos vi que los dos pulgares quedaban en el mismo lado. Intenté girar la muñeca, pero no cambió nada.",
+          "action": "Medium shot of a woman in a blue work apron recoiling with her hands raised in an empty laundromat",
+          "camera": "medium",
+          "references": [
+            "anchor0",
+            "anchor2"
+          ],
+          "prompt": "Medium shot of a woman in a blue work apron recoiling with her hands raised in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Desde dentro de la secadora llegó un roce. Cinco dedos desnudos fueron apareciendo en el borde, uno detrás de otro. El puño de mi manga izquierda también empezaba a salir del tambor.",
+          "action": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove",
+          "camera": "detail",
+          "references": [
+            "anchor1"
+          ],
+          "prompt": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        }
+      ]
+    },
+    "publish_date": "2026-12-03",
+    "editorial_protocol": "fixed-v1"
+  },
+  "cinematic": {
+    "title": "La cabina de secado",
+    "hook": "La secadora devolvió el guante que llevaba puesto.",
+    "caption": "La secadora devolvió un guante que todavía llevaba puesto. Al parar el tambor, algo dentro siguió golpeando el cristal. ¿Habrías abierto la tapa? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "La secadora devolvió el guante que llevaba puesto. Cerraba la lavandería y el tambor estaba vacío. Aun así, el guante golpeaba el cristal. Paré la máquina. Mi mano izquierda siguió el movimiento de la de dentro. Abrí la tapa con la derecha. Cayó al suelo un guante rojo. Quise recogerlo. Tenía dos manos derechas. Desde el tambor, cinco dedos desnudos empezaron a tantear el borde.",
+    "scenes": [
+      "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "anchor0": "woman in a blue work apron",
+        "anchor1": "red wool glove",
+        "anchor2": "empty laundromat"
+      },
+      "shots": [
+        {
+          "narration": "La secadora devolvió el guante que llevaba puesto.",
+          "action": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat",
+          "camera": "detail",
+          "references": [
+            "anchor1",
+            "anchor2"
+          ],
+          "prompt": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "suspense",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "red wool glove, empty laundromat"
+        },
+        {
+          "narration": "Cerraba la lavandería y el tambor estaba vacío. Aun así, el guante golpeaba el cristal.",
+          "action": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat",
+          "camera": "medium",
+          "references": [
+            "anchor0",
+            "anchor2"
+          ],
+          "prompt": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "suspense",
+          "framing": "medium",
+          "characters": "woman in a blue work apron",
+          "objects": "woman in a blue work apron, empty laundromat"
+        },
+        {
+          "narration": "Paré la máquina. Mi mano izquierda siguió el movimiento de la de dentro.",
+          "action": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer",
+          "camera": "detail",
+          "references": [
+            "anchor1"
+          ],
+          "prompt": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "suspense",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "red wool glove"
+        },
+        {
+          "narration": "Abrí la tapa con la derecha. Cayó al suelo un guante rojo.",
+          "action": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat",
+          "camera": "detail",
+          "references": [
+            "anchor1",
+            "anchor2"
+          ],
+          "prompt": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "suspense",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "red wool glove, empty laundromat"
+        },
+        {
+          "narration": "Quise recogerlo. Tenía dos manos derechas. Desde el tambor, cinco dedos desnudos empezaron a tantear el borde.",
+          "action": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove",
+          "camera": "detail",
+          "references": [
+            "anchor1"
+          ],
+          "prompt": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "dread",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "red wool glove"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 59200
+  }
+}

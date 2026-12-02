@@ -3,6 +3,14 @@ import datetime as dt
 import json
 from pathlib import Path
 
+try:
+    from .series_identity import series_of
+except ImportError:
+    try:
+        from scripts.series_identity import series_of
+    except ModuleNotFoundError:
+        from series_identity import series_of
+
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = Path("cinematic5/scheduled.json")
 POLICY = Path("cinematic5/policy.json")
@@ -35,6 +43,6 @@ def selected(day,slot,root=ROOT):
             return False
         path=Path(root)/("stories_morning.json" if slot=="09" else "stories.json")
         matches=[s for s in json.loads(path.read_text(encoding="utf-8")) if s.get("publish_date")==day]
-        return len(matches)==1 and cut.get("title")==matches[0].get("title")
+        return len(matches)==1 and cut.get("title")==matches[0].get("title") and series_of(cut)==series_of(matches[0])
     except (OSError,ValueError,TypeError,AttributeError,KeyError):
         return False

@@ -10,9 +10,11 @@ from zoneinfo import ZoneInfo
 
 try:
     from .episode_state import OFFICIAL_KEY, inventory
+    from .series_identity import receipt_marker_suffix, series_of
     from . import publish_daily
 except ImportError:
     from episode_state import OFFICIAL_KEY, inventory
+    from series_identity import receipt_marker_suffix, series_of
     import publish_daily
 
 def load(path):
@@ -48,7 +50,10 @@ def reconcile_one(key, intent, old, media_rows, fetch_media):
         raise ValueError("Intent date/slot mismatch")
     if old and (old.get("date") != day or old.get("episode_number") != number):
         raise ValueError("Receipt and intent disagree")
-    marker = "🩸 UMBRAL · OFICIAL · " + day + (" · MAÑANA" if slot == "09" else "") + " · EPISODIO " + str(number)
+    if intent and old and series_of(old) != series_of(intent):
+        raise ValueError("Receipt and intent series disagree")
+    identity = {**(intent or old), "episode_number": number}
+    marker = "🩸 UMBRAL · OFICIAL · " + day + (" · MAÑANA" if slot == "09" else "") + receipt_marker_suffix(identity)
     matches = [m for m in media_rows if m.get("media_product_type") == "REELS"
                and marker in (m.get("caption") or "").splitlines()]
     if len(matches) != 1:
@@ -73,7 +78,7 @@ def reconcile_one(key, intent, old, media_rows, fetch_media):
                "verification": "published_media_read_back",
                "reconciliation": "unique_official_marker_and_media_read_back"}
     # No claim about historical cover matching without its pixels.
-    for name in ("technical_profile", "duration_seconds", "editorial_protocol", "render_format"):
+    for name in ("technical_profile", "duration_seconds", "editorial_protocol", "render_format", "series"):
         if name in intent and name not in receipt:
             receipt[name] = intent[name]
     if intent.get("cover_url") and "cover_url_sent" not in receipt:
