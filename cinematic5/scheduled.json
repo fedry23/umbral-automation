@@ -864,5 +864,135 @@
         }
       ]
     }
+  },
+  "2026-12-02_21": {
+    "title": "La casilla del muerto",
+    "hook": "La maleta respiraba dentro de la taquilla.",
+    "narration": "La maleta respiraba dentro de la taquilla. Cerraba la consigna. Pensé que habría un animal al otro lado de la chapa. Abrí con mi llave maestra. Solo había una maleta roja. En la cremallera había un billete para mañana, con mi nombre. Abrí la maleta. Estaba vacía. La respiración volvió, ahora a mi altura. Me tapé la boca. El ruido siguió saliendo entre mis dedos.",
+    "caption": "En la consigna quedaba una maleta. Lo que sonó dentro no era un reloj. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "A shut suitcase vibrating inside locker twelve, scuffed red suitcase, underground station locker room, cold fluorescent light, photorealistic horror film still, vertical, no text",
+      "A guard listening at a dented locker door, night guard in a dark green jacket, underground station locker room, flickering overhead light, photorealistic horror film still, vertical, no text",
+      "An open locker with a suitcase on its lowest shelf, scuffed red suitcase, underground station locker room, cold fluorescent light, photorealistic horror film still, vertical, no text",
+      "An expired rail ticket caught in the luggage zipper, scuffed red suitcase, underground station locker room, narrow flashlight beam, photorealistic horror film still, vertical, no text",
+      "A guard opening a suitcase in silence, night guard in a dark green jacket, scuffed red suitcase, sharp sidelight, photorealistic horror film still, vertical, no text",
+      "A guard covering his mouth beside an open suitcase, night guard in a dark green jacket, scuffed red suitcase, underground station locker room, dim exit light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "underground station locker room",
+        "object": "scuffed red suitcase",
+        "person": "night guard in a dark green jacket"
+      },
+      "shots": [
+        {
+          "action": "A shut suitcase vibrating inside locker twelve",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "La maleta respiraba dentro de la taquilla.",
+          "prompt": "A shut suitcase vibrating inside locker twelve, scuffed red suitcase, underground station locker room, cold fluorescent light, photorealistic horror film still, vertical, no text",
+          "location": "underground station locker room",
+          "lighting": "cold fluorescent light",
+          "emotion": "unease",
+          "framing": "detail",
+          "wardrobe": "dark green jacket when character is shown",
+          "characters": "no visible person",
+          "objects": "scuffed red suitcase"
+        },
+        {
+          "action": "A guard listening at a dented locker door",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Cerraba la consigna. Pensé que habría un animal al otro lado de la chapa.",
+          "prompt": "A guard listening at a dented locker door, night guard in a dark green jacket, underground station locker room, flickering overhead light, photorealistic horror film still, vertical, no text",
+          "location": "underground station locker room",
+          "lighting": "flickering overhead light",
+          "emotion": "unease",
+          "framing": "medium",
+          "wardrobe": "dark green jacket when character is shown",
+          "characters": "night guard in a dark green jacket",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "An open locker with a suitcase on its lowest shelf",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "Abrí con mi llave maestra. Solo había una maleta roja.",
+          "prompt": "An open locker with a suitcase on its lowest shelf, scuffed red suitcase, underground station locker room, cold fluorescent light, photorealistic horror film still, vertical, no text",
+          "location": "underground station locker room",
+          "lighting": "cold fluorescent light",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "dark green jacket when character is shown",
+          "characters": "no visible person",
+          "objects": "scuffed red suitcase"
+        },
+        {
+          "action": "An expired rail ticket caught in the luggage zipper",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "En la cremallera había un billete para mañana, con mi nombre.",
+          "prompt": "An expired rail ticket caught in the luggage zipper, scuffed red suitcase, underground station locker room, narrow flashlight beam, photorealistic horror film still, vertical, no text",
+          "location": "underground station locker room",
+          "lighting": "narrow flashlight beam",
+          "emotion": "unease",
+          "framing": "detail",
+          "wardrobe": "dark green jacket when character is shown",
+          "characters": "no visible person",
+          "objects": "scuffed red suitcase"
+        },
+        {
+          "action": "A guard opening a suitcase in silence",
+          "references": [
+            "person",
+            "object"
+          ],
+          "camera": "medium",
+          "narration": "Abrí la maleta. Estaba vacía. La respiración volvió, ahora a mi altura.",
+          "prompt": "A guard opening a suitcase in silence, night guard in a dark green jacket, scuffed red suitcase, sharp sidelight, photorealistic horror film still, vertical, no text",
+          "location": "underground station locker room",
+          "lighting": "sharp sidelight",
+          "emotion": "dread",
+          "framing": "medium",
+          "wardrobe": "dark green jacket when character is shown",
+          "characters": "night guard in a dark green jacket",
+          "objects": "scuffed red suitcase"
+        },
+        {
+          "action": "A guard covering his mouth beside an open suitcase",
+          "references": [
+            "person",
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Me tapé la boca. El ruido siguió saliendo entre mis dedos.",
+          "prompt": "A guard covering his mouth beside an open suitcase, night guard in a dark green jacket, scuffed red suitcase, underground station locker room, dim exit light, photorealistic horror film still, vertical, no text",
+          "location": "underground station locker room",
+          "lighting": "dim exit light",
+          "emotion": "dread",
+          "framing": "medium",
+          "wardrobe": "dark green jacket when character is shown",
+          "characters": "night guard in a dark green jacket",
+          "objects": "scuffed red suitcase"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 61021
   }
 }

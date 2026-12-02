@@ -1101,5 +1101,92 @@
         }
       ]
     }
+  },
+  {
+    "title": "La casilla del muerto",
+    "hook": "La maleta respiraba dentro de la taquilla.",
+    "narration": "La maleta respiraba dentro de la taquilla. Lo oí cuando cerré la consigna de la estación, un segundo después de que se apagara la megafonía. Me acerqué a la doce. Al otro lado de la chapa, alguien arrastraba aire con el esfuerzo de quien intenta no hacer ruido. Pensé que se había colado un animal. Abrí la puerta con la llave maestra. Dentro solo había una maleta roja. La cerradura tenía metido un billete de tren, doblado por la mitad. La fecha del billete era la de mañana. En el reverso aparecía mi nombre, escrito a lápiz. Tiré de la cremallera y el ruido se cortó de golpe. La maleta estaba vacía. La dejé abierta sobre el suelo. Entonces oí otra vez aquella respiración, mucho más cerca. Empezaba justo cuando yo terminaba de tomar aire. Me tapé la boca y aguanté. El sonido siguió saliendo entre mis dedos. En la taquilla, la maleta vacía empezó a empañarse por dentro.",
+    "caption": "En la consigna quedaba una maleta. Lo que sonó dentro no era un reloj. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "A shut suitcase vibrating inside locker twelve, scuffed red suitcase, underground station locker room, cold fluorescent light, photorealistic horror film still, vertical, no text",
+      "A guard listening at a dented locker door, night guard in a dark green jacket, underground station locker room, flickering overhead light, photorealistic horror film still, vertical, no text",
+      "An open locker with a suitcase on its lowest shelf, scuffed red suitcase, underground station locker room, cold fluorescent light, photorealistic horror film still, vertical, no text",
+      "An expired rail ticket caught in the luggage zipper, scuffed red suitcase, underground station locker room, narrow flashlight beam, photorealistic horror film still, vertical, no text",
+      "A guard opening a suitcase in silence, night guard in a dark green jacket, scuffed red suitcase, sharp sidelight, photorealistic horror film still, vertical, no text",
+      "A guard covering his mouth beside an open suitcase, night guard in a dark green jacket, scuffed red suitcase, underground station locker room, dim exit light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "underground station locker room",
+        "object": "scuffed red suitcase",
+        "person": "night guard in a dark green jacket"
+      },
+      "shots": [
+        {
+          "action": "A shut suitcase vibrating inside locker twelve",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "La maleta respiraba dentro de la taquilla. Lo oí cuando cerré la consigna de la estación, un segundo después de que se apagara la megafonía.",
+          "prompt": "A shut suitcase vibrating inside locker twelve, scuffed red suitcase, underground station locker room, cold fluorescent light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A guard listening at a dented locker door",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Me acerqué a la doce. Al otro lado de la chapa, alguien arrastraba aire con el esfuerzo de quien intenta no hacer ruido. Pensé que se había colado un animal.",
+          "prompt": "A guard listening at a dented locker door, night guard in a dark green jacket, underground station locker room, flickering overhead light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "An open locker with a suitcase on its lowest shelf",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "Abrí la puerta con la llave maestra. Dentro solo había una maleta roja. La cerradura tenía metido un billete de tren, doblado por la mitad.",
+          "prompt": "An open locker with a suitcase on its lowest shelf, scuffed red suitcase, underground station locker room, cold fluorescent light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "An expired rail ticket caught in the luggage zipper",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "La fecha del billete era la de mañana. En el reverso aparecía mi nombre, escrito a lápiz. Tiré de la cremallera y el ruido se cortó de golpe.",
+          "prompt": "An expired rail ticket caught in the luggage zipper, scuffed red suitcase, underground station locker room, narrow flashlight beam, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A guard opening a suitcase in silence",
+          "references": [
+            "person",
+            "object"
+          ],
+          "camera": "medium",
+          "narration": "La maleta estaba vacía. La dejé abierta sobre el suelo. Entonces oí otra vez aquella respiración, mucho más cerca. Empezaba justo cuando yo terminaba de tomar aire.",
+          "prompt": "A guard opening a suitcase in silence, night guard in a dark green jacket, scuffed red suitcase, sharp sidelight, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A guard covering his mouth beside an open suitcase",
+          "references": [
+            "person",
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Me tapé la boca y aguanté. El sonido siguió saliendo entre mis dedos. En la taquilla, la maleta vacía empezó a empañarse por dentro.",
+          "prompt": "A guard covering his mouth beside an open suitcase, night guard in a dark green jacket, scuffed red suitcase, underground station locker room, dim exit light, photorealistic horror film still, vertical, no text"
+        }
+      ]
+    },
+    "publish_date": "2026-12-02",
+    "editorial_protocol": "fixed-v1"
   }
 ]
