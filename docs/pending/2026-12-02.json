@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "container": "17941581297185965",
+  "status": "publish_intent",
+  "episode_number": 37,
+  "slot": "21",
+  "title": "La casilla del muerto",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 68.80925,
+  "editorial_protocol": "fixed-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-02.jpg"
+}
