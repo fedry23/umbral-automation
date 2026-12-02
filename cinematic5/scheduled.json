@@ -994,5 +994,727 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 61021
+  },
+  "2026-12-03_09": {
+    "title": "El sello de goma",
+    "hook": "El sello imprimió una boca en el sobre.",
+    "caption": "El sello dejó una boca impresa en el sobre. Al partir el papel, algo empezó a hablar dentro del cajón. ¿Habrías abierto el sobre o lo habrías dejado donde estaba? Comparte este relato con quien guarde cartas antiguas. #UmbralTerror #RelatosDeTerror #TerrorSonoro",
+    "narration": "El sello imprimió una boca en el sobre. Yo cerraba la oficina de correos. La boca se movió y pidió que apartara el tintero. Lo levanté. Debajo había otro sobre, doblado para que no pudiera abrirse. Rasgué una esquina y oí mi voz pidiendo que no la dejara salir. Bajé la persiana. Desde la calle, alguien llamó al cristal. Era yo, con la boca cerrada.",
+    "scenes": [
+      "Macro shot of a lip-shaped ink impression on a cream envelope beside a round rubber stamp, soft amber desk light, realistic horror film still, visible subject, natural shadows, no text",
+      "Medium shot of a woman in a mustard cardigan lifting a black inkwell in an old postal sorting room, soft amber desk light, realistic horror film still, visible subject, natural shadows, no text",
+      "Close-up of a folded brown envelope under a black inkwell in an old postal sorting room, soft amber desk light, realistic horror film still, visible subject, natural shadows, no text",
+      "Close-up of a woman in a mustard cardigan tearing a corner from a folded brown envelope, soft amber desk light, realistic horror film still, visible subject, natural shadows, no text",
+      "View through street glass of a woman in a mustard cardigan touching a finger to her closed lips, soft amber desk light, realistic horror film still, visible subject, natural shadows, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "anchor0": "woman in a mustard cardigan",
+        "anchor1": "round rubber stamp",
+        "anchor2": "old postal sorting room"
+      },
+      "shots": [
+        {
+          "narration": "El sello imprimió una boca en el sobre.",
+          "action": "Macro shot of a lip-shaped ink impression on a cream envelope beside a round rubber stamp",
+          "camera": "detail",
+          "references": [
+            "anchor1"
+          ],
+          "prompt": "Macro shot of a lip-shaped ink impression on a cream envelope beside a round rubber stamp, soft amber desk light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "old postal sorting room",
+          "lighting": "soft amber desk light",
+          "wardrobe": "woman in a mustard cardigan",
+          "emotion": "suspense",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "round rubber stamp"
+        },
+        {
+          "narration": "Yo cerraba la oficina de correos. La boca se movió y pidió que apartara el tintero.",
+          "action": "Medium shot of a woman in a mustard cardigan lifting a black inkwell in an old postal sorting room",
+          "camera": "medium",
+          "references": [
+            "anchor0",
+            "anchor2"
+          ],
+          "prompt": "Medium shot of a woman in a mustard cardigan lifting a black inkwell in an old postal sorting room, soft amber desk light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "old postal sorting room",
+          "lighting": "soft amber desk light",
+          "wardrobe": "woman in a mustard cardigan",
+          "emotion": "suspense",
+          "framing": "medium",
+          "characters": "woman in a mustard cardigan",
+          "objects": "woman in a mustard cardigan, old postal sorting room"
+        },
+        {
+          "narration": "Lo levanté. Debajo había otro sobre, doblado para que no pudiera abrirse.",
+          "action": "Close-up of a folded brown envelope under a black inkwell in an old postal sorting room",
+          "camera": "detail",
+          "references": [
+            "anchor2"
+          ],
+          "prompt": "Close-up of a folded brown envelope under a black inkwell in an old postal sorting room, soft amber desk light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "old postal sorting room",
+          "lighting": "soft amber desk light",
+          "wardrobe": "woman in a mustard cardigan",
+          "emotion": "suspense",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "old postal sorting room"
+        },
+        {
+          "narration": "Rasgué una esquina y oí mi voz pidiendo que no la dejara salir.",
+          "action": "Close-up of a woman in a mustard cardigan tearing a corner from a folded brown envelope",
+          "camera": "detail",
+          "references": [
+            "anchor0"
+          ],
+          "prompt": "Close-up of a woman in a mustard cardigan tearing a corner from a folded brown envelope, soft amber desk light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "old postal sorting room",
+          "lighting": "soft amber desk light",
+          "wardrobe": "woman in a mustard cardigan",
+          "emotion": "suspense",
+          "framing": "detail",
+          "characters": "woman in a mustard cardigan",
+          "objects": "woman in a mustard cardigan"
+        },
+        {
+          "narration": "Bajé la persiana. Desde la calle, alguien llamó al cristal. Era yo, con la boca cerrada.",
+          "action": "View through street glass of a woman in a mustard cardigan touching a finger to her closed lips",
+          "camera": "medium",
+          "references": [
+            "anchor0"
+          ],
+          "prompt": "View through street glass of a woman in a mustard cardigan touching a finger to her closed lips, soft amber desk light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "old postal sorting room",
+          "lighting": "soft amber desk light",
+          "wardrobe": "woman in a mustard cardigan",
+          "emotion": "dread",
+          "framing": "medium",
+          "characters": "woman in a mustard cardigan",
+          "objects": "woman in a mustard cardigan"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 59000
+  },
+  "2026-12-03_21": {
+    "title": "La cabina de secado",
+    "hook": "La secadora devolvió el guante que llevaba puesto.",
+    "caption": "La secadora devolvió un guante que todavía llevaba puesto. Al parar el tambor, algo dentro siguió golpeando el cristal. ¿Habrías abierto la tapa? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "La secadora devolvió el guante que llevaba puesto. Cerraba la lavandería y el tambor estaba vacío. Aun así, el guante golpeaba el cristal. Paré la máquina. Mi mano izquierda siguió el movimiento de la de dentro. Abrí la tapa con la derecha. Cayó al suelo un guante rojo. Quise recogerlo. Tenía dos manos derechas. Desde el tambor, cinco dedos desnudos empezaron a tantear el borde.",
+    "scenes": [
+      "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "anchor0": "woman in a blue work apron",
+        "anchor1": "red wool glove",
+        "anchor2": "empty laundromat"
+      },
+      "shots": [
+        {
+          "narration": "La secadora devolvió el guante que llevaba puesto.",
+          "action": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat",
+          "camera": "detail",
+          "references": [
+            "anchor1",
+            "anchor2"
+          ],
+          "prompt": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "suspense",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "red wool glove, empty laundromat"
+        },
+        {
+          "narration": "Cerraba la lavandería y el tambor estaba vacío. Aun así, el guante golpeaba el cristal.",
+          "action": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat",
+          "camera": "medium",
+          "references": [
+            "anchor0",
+            "anchor2"
+          ],
+          "prompt": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "suspense",
+          "framing": "medium",
+          "characters": "woman in a blue work apron",
+          "objects": "woman in a blue work apron, empty laundromat"
+        },
+        {
+          "narration": "Paré la máquina. Mi mano izquierda siguió el movimiento de la de dentro.",
+          "action": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer",
+          "camera": "detail",
+          "references": [
+            "anchor1"
+          ],
+          "prompt": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "suspense",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "red wool glove"
+        },
+        {
+          "narration": "Abrí la tapa con la derecha. Cayó al suelo un guante rojo.",
+          "action": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat",
+          "camera": "detail",
+          "references": [
+            "anchor1",
+            "anchor2"
+          ],
+          "prompt": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "suspense",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "red wool glove, empty laundromat"
+        },
+        {
+          "narration": "Quise recogerlo. Tenía dos manos derechas. Desde el tambor, cinco dedos desnudos empezaron a tantear el borde.",
+          "action": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove",
+          "camera": "detail",
+          "references": [
+            "anchor1"
+          ],
+          "prompt": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "dread",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "red wool glove"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 59200
+  },
+  "2026-12-04_09": {
+    "title": "El hilo de cobre",
+    "hook": "La radio hablaba sin estar enchufada.",
+    "narration": "La radio hablaba sin estar enchufada. Le faltaba el altavoz. Solo quedaba una bobina de cobre. Dijo mi nombre y luego marcó las nueve y sesenta. El reloj se quedó quieto. Afuera también se paró el tráfico. La voz pidió que volviera a conectar la bobina. La calle volvió a moverse. Ahora la radio respira cuando yo callo.",
+    "caption": "La radio daba la hora con mi voz. Luego anunció un minuto que no existe. ¿La habrías desenchufado? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "A disconnected radio with its dial glowing, dusty radio repair shop, hard sidelight, photorealistic horror film still, vertical, no text",
+      "Copper windings beside a torn speaker cone, copper wire coil, diffused window light, photorealistic horror film still, vertical, no text",
+      "A woman leaning over a silent radio cabinet, repairwoman in a brown apron, dusty radio repair shop, narrow task light, photorealistic horror film still, vertical, no text",
+      "A motionless clock behind a repair bench, dusty radio repair shop, cold overhead light, photorealistic horror film still, vertical, no text",
+      "Hands wrapping copper around a speaker frame, repairwoman in a brown apron, copper wire coil, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A lit radio dial reflected in a dark window, dusty radio repair shop, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "dusty radio repair shop",
+        "object": "copper wire coil",
+        "person": "repairwoman in a brown apron"
+      },
+      "shots": [
+        {
+          "action": "A disconnected radio with its dial glowing",
+          "references": [
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "La radio hablaba sin estar enchufada.",
+          "prompt": "A disconnected radio with its dial glowing, dusty radio repair shop, hard sidelight, photorealistic horror film still, vertical, no text",
+          "location": "dusty radio repair shop",
+          "lighting": "hard sidelight",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "repairwoman in a brown apron",
+          "characters": "no visible person",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "Copper windings beside a torn speaker cone",
+          "references": [
+            "object"
+          ],
+          "camera": "detail",
+          "narration": "Le faltaba el altavoz. Solo quedaba una bobina de cobre.",
+          "prompt": "Copper windings beside a torn speaker cone, copper wire coil, diffused window light, photorealistic horror film still, vertical, no text",
+          "location": "dusty radio repair shop",
+          "lighting": "diffused window light",
+          "emotion": "unease",
+          "framing": "detail",
+          "wardrobe": "repairwoman in a brown apron",
+          "characters": "no visible person",
+          "objects": "copper wire coil"
+        },
+        {
+          "action": "A woman leaning over a silent radio cabinet",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Dijo mi nombre y luego marcó las nueve y sesenta.",
+          "prompt": "A woman leaning over a silent radio cabinet, repairwoman in a brown apron, dusty radio repair shop, narrow task light, photorealistic horror film still, vertical, no text",
+          "location": "dusty radio repair shop",
+          "lighting": "narrow task light",
+          "emotion": "unease",
+          "framing": "medium",
+          "wardrobe": "repairwoman in a brown apron",
+          "characters": "repairwoman in a brown apron",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "A motionless clock behind a repair bench",
+          "references": [
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "El reloj se quedó quieto. Afuera también se paró el tráfico.",
+          "prompt": "A motionless clock behind a repair bench, dusty radio repair shop, cold overhead light, photorealistic horror film still, vertical, no text",
+          "location": "dusty radio repair shop",
+          "lighting": "cold overhead light",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "repairwoman in a brown apron",
+          "characters": "no visible person",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "Hands wrapping copper around a speaker frame",
+          "references": [
+            "person",
+            "object"
+          ],
+          "camera": "detail",
+          "narration": "La voz pidió que volviera a conectar la bobina.",
+          "prompt": "Hands wrapping copper around a speaker frame, repairwoman in a brown apron, copper wire coil, deep directional shadows, photorealistic horror film still, vertical, no text",
+          "location": "dusty radio repair shop",
+          "lighting": "deep directional shadows",
+          "emotion": "dread",
+          "framing": "detail",
+          "wardrobe": "repairwoman in a brown apron",
+          "characters": "repairwoman in a brown apron",
+          "objects": "copper wire coil"
+        },
+        {
+          "action": "A lit radio dial reflected in a dark window",
+          "references": [
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "La calle volvió a moverse. Ahora la radio respira cuando yo callo.",
+          "prompt": "A lit radio dial reflected in a dark window, dusty radio repair shop, faint rim light, photorealistic horror film still, vertical, no text",
+          "location": "dusty radio repair shop",
+          "lighting": "faint rim light",
+          "emotion": "dread",
+          "framing": "medium",
+          "wardrobe": "repairwoman in a brown apron",
+          "characters": "no visible person",
+          "objects": "no featured prop"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 62001
+  },
+  "2026-12-04_21": {
+    "title": "La caseta de peaje",
+    "hook": "La barrera subía para dejar pasar coches invisibles.",
+    "narration": "La barrera subía para dejar pasar coches invisibles. La impresora soltó un recibo por cada coche. Me asomé al carril. El asfalto se hundió bajo un peso invisible. El siguiente recibo salió caliente y llevaba mi matrícula. Mi coche avanzó solo hasta la ventanilla. Me escondí en la caseta. El recibo cambió a «regreso» y volvió a salir.",
+    "caption": "La barrera se levantaba para un coche que no se veía. En la caseta quedó el recibo. ¿Lo habrías cogido? Compártelo con quien conduce de noche. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "A raised barrier over an empty motorway lane, abandoned toll booth, hard sidelight, photorealistic horror film still, vertical, no text",
+      "An untouched receipt emerging from a dusty printer, white thermal receipt, abandoned toll booth, diffused window light, photorealistic horror film still, vertical, no text",
+      "A raincoated inspector bending toward a lane window, toll inspector in an orange raincoat, abandoned toll booth, narrow task light, photorealistic horror film still, vertical, no text",
+      "A hand gripping a receipt beside an intercom, toll inspector in an orange raincoat, white thermal receipt, cold overhead light, photorealistic horror film still, vertical, no text",
+      "An empty driver seat beyond a toll window, abandoned toll booth, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A lit receipt on the floor of a booth, white thermal receipt, abandoned toll booth, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "abandoned toll booth",
+        "object": "white thermal receipt",
+        "person": "toll inspector in an orange raincoat"
+      },
+      "shots": [
+        {
+          "action": "A raised barrier over an empty motorway lane",
+          "references": [
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "La barrera subía para dejar pasar coches invisibles.",
+          "prompt": "A raised barrier over an empty motorway lane, abandoned toll booth, hard sidelight, photorealistic horror film still, vertical, no text",
+          "location": "abandoned toll booth",
+          "lighting": "hard sidelight",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "toll inspector in an orange raincoat",
+          "characters": "no visible person",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "An untouched receipt emerging from a dusty printer",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "La impresora soltó un recibo por cada coche.",
+          "prompt": "An untouched receipt emerging from a dusty printer, white thermal receipt, abandoned toll booth, diffused window light, photorealistic horror film still, vertical, no text",
+          "location": "abandoned toll booth",
+          "lighting": "diffused window light",
+          "emotion": "unease",
+          "framing": "detail",
+          "wardrobe": "toll inspector in an orange raincoat",
+          "characters": "no visible person",
+          "objects": "white thermal receipt"
+        },
+        {
+          "action": "A raincoated inspector bending toward a lane window",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Me asomé al carril. El asfalto se hundió bajo un peso invisible.",
+          "prompt": "A raincoated inspector bending toward a lane window, toll inspector in an orange raincoat, abandoned toll booth, narrow task light, photorealistic horror film still, vertical, no text",
+          "location": "abandoned toll booth",
+          "lighting": "narrow task light",
+          "emotion": "unease",
+          "framing": "medium",
+          "wardrobe": "toll inspector in an orange raincoat",
+          "characters": "toll inspector in an orange raincoat",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "A hand gripping a receipt beside an intercom",
+          "references": [
+            "person",
+            "object"
+          ],
+          "camera": "wide",
+          "narration": "El siguiente recibo salió caliente y llevaba mi matrícula.",
+          "prompt": "A hand gripping a receipt beside an intercom, toll inspector in an orange raincoat, white thermal receipt, cold overhead light, photorealistic horror film still, vertical, no text",
+          "location": "abandoned toll booth",
+          "lighting": "cold overhead light",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "toll inspector in an orange raincoat",
+          "characters": "toll inspector in an orange raincoat",
+          "objects": "white thermal receipt"
+        },
+        {
+          "action": "An empty driver seat beyond a toll window",
+          "references": [
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Mi coche avanzó solo hasta la ventanilla.",
+          "prompt": "An empty driver seat beyond a toll window, abandoned toll booth, deep directional shadows, photorealistic horror film still, vertical, no text",
+          "location": "abandoned toll booth",
+          "lighting": "deep directional shadows",
+          "emotion": "dread",
+          "framing": "detail",
+          "wardrobe": "toll inspector in an orange raincoat",
+          "characters": "no visible person",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "A lit receipt on the floor of a booth",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Me escondí en la caseta. El recibo cambió a «regreso» y volvió a salir.",
+          "prompt": "A lit receipt on the floor of a booth, white thermal receipt, abandoned toll booth, faint rim light, photorealistic horror film still, vertical, no text",
+          "location": "abandoned toll booth",
+          "lighting": "faint rim light",
+          "emotion": "dread",
+          "framing": "medium",
+          "wardrobe": "toll inspector in an orange raincoat",
+          "characters": "no visible person",
+          "objects": "white thermal receipt"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 62002
+  },
+  "2026-12-05_09": {
+    "title": "El corcho de la cocina",
+    "hook": "El agua subía por el aire en mi cocina.",
+    "narration": "El agua subía por el aire en mi cocina. En medio flotaba un corcho quemado, con una fecha escrita. Toqué el agua y oí golpes al otro lado. Saqué el corcho. Los golpes se convirtieron en mi timbre. Al volver, la columna había desaparecido. Lo extraño era el techo. Puse el corcho en el sumidero. Esta mañana lo he encontrado en la cerradura.",
+    "caption": "El agua del fregadero subió hasta el techo sin mojar nada. Solo dejó un corcho. ¿Lo habrías tocado? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "A column of water hanging above a kitchen sink, small kitchen with beige tiles, hard sidelight, photorealistic horror film still, vertical, no text",
+      "A dark cork floating high inside suspended water, blackened wine cork, small kitchen with beige tiles, diffused window light, photorealistic horror film still, vertical, no text",
+      "A tenant reaching for the water column, tenant in a striped grey shirt, small kitchen with beige tiles, narrow task light, photorealistic horror film still, vertical, no text",
+      "A wet hand holding a cork under a kitchen lamp, tenant in a striped grey shirt, blackened wine cork, cold overhead light, photorealistic horror film still, vertical, no text",
+      "A kitchen sink under a perfectly dry ceiling, small kitchen with beige tiles, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A cork wedged in the keyhole of a kitchen door, blackened wine cork, small kitchen with beige tiles, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "small kitchen with beige tiles",
+        "object": "blackened wine cork",
+        "person": "tenant in a striped grey shirt"
+      },
+      "shots": [
+        {
+          "action": "A column of water hanging above a kitchen sink",
+          "references": [
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "El agua subía por el aire en mi cocina.",
+          "prompt": "A column of water hanging above a kitchen sink, small kitchen with beige tiles, hard sidelight, photorealistic horror film still, vertical, no text",
+          "location": "small kitchen with beige tiles",
+          "lighting": "hard sidelight",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "tenant in a striped grey shirt",
+          "characters": "no visible person",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "A dark cork floating high inside suspended water",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "En medio flotaba un corcho quemado, con una fecha escrita.",
+          "prompt": "A dark cork floating high inside suspended water, blackened wine cork, small kitchen with beige tiles, diffused window light, photorealistic horror film still, vertical, no text",
+          "location": "small kitchen with beige tiles",
+          "lighting": "diffused window light",
+          "emotion": "unease",
+          "framing": "detail",
+          "wardrobe": "tenant in a striped grey shirt",
+          "characters": "no visible person",
+          "objects": "blackened wine cork"
+        },
+        {
+          "action": "A tenant reaching for the water column",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Toqué el agua y oí golpes al otro lado.",
+          "prompt": "A tenant reaching for the water column, tenant in a striped grey shirt, small kitchen with beige tiles, narrow task light, photorealistic horror film still, vertical, no text",
+          "location": "small kitchen with beige tiles",
+          "lighting": "narrow task light",
+          "emotion": "unease",
+          "framing": "medium",
+          "wardrobe": "tenant in a striped grey shirt",
+          "characters": "tenant in a striped grey shirt",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "A wet hand holding a cork under a kitchen lamp",
+          "references": [
+            "person",
+            "object"
+          ],
+          "camera": "wide",
+          "narration": "Saqué el corcho. Los golpes se convirtieron en mi timbre.",
+          "prompt": "A wet hand holding a cork under a kitchen lamp, tenant in a striped grey shirt, blackened wine cork, cold overhead light, photorealistic horror film still, vertical, no text",
+          "location": "small kitchen with beige tiles",
+          "lighting": "cold overhead light",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "tenant in a striped grey shirt",
+          "characters": "tenant in a striped grey shirt",
+          "objects": "blackened wine cork"
+        },
+        {
+          "action": "A kitchen sink under a perfectly dry ceiling",
+          "references": [
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Al volver, la columna había desaparecido. Lo extraño era el techo.",
+          "prompt": "A kitchen sink under a perfectly dry ceiling, small kitchen with beige tiles, deep directional shadows, photorealistic horror film still, vertical, no text",
+          "location": "small kitchen with beige tiles",
+          "lighting": "deep directional shadows",
+          "emotion": "dread",
+          "framing": "detail",
+          "wardrobe": "tenant in a striped grey shirt",
+          "characters": "no visible person",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "A cork wedged in the keyhole of a kitchen door",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Puse el corcho en el sumidero. Esta mañana lo he encontrado en la cerradura.",
+          "prompt": "A cork wedged in the keyhole of a kitchen door, blackened wine cork, small kitchen with beige tiles, faint rim light, photorealistic horror film still, vertical, no text",
+          "location": "small kitchen with beige tiles",
+          "lighting": "faint rim light",
+          "emotion": "dread",
+          "framing": "medium",
+          "wardrobe": "tenant in a striped grey shirt",
+          "characters": "no visible person",
+          "objects": "blackened wine cork"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 62003
+  },
+  "2026-12-05_21": {
+    "title": "El plano de evacuación",
+    "hook": "El plano del hotel dibujó una puerta nueva.",
+    "narration": "El plano del hotel dibujó una puerta nueva. Tras la puerta dibujada había una figura arrodillada. En la pared real apareció una línea vertical. Caminé hacia las escaleras. El plano encendió otra flecha. Algo deslizó mi llave por debajo de la puerta. Bajé por las escaleras. En recepción había un plano igual, con la figura ya fuera.",
+    "caption": "El plano del hotel dibujó una habitación que no existía. Dentro había alguien esperando. ¿Habrías seguido la flecha? Compártelo con quien viaja solo. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "A lit wall map with an impossible room, backlit evacuation map, narrow roadside hotel corridor, hard sidelight, photorealistic horror film still, vertical, no text",
+      "A guest tracing a route on a wall map, guest in a charcoal wool coat, backlit evacuation map, diffused window light, photorealistic horror film still, vertical, no text",
+      "A seam slowly appearing in empty wallpaper, narrow roadside hotel corridor, narrow task light, photorealistic horror film still, vertical, no text",
+      "A guest backing away from a dark door seam, guest in a charcoal wool coat, narrow roadside hotel corridor, cold overhead light, photorealistic horror film still, vertical, no text",
+      "A hotel key beneath a narrow door gap, narrow roadside hotel corridor, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A wall map showing a figure outside a room, backlit evacuation map, narrow roadside hotel corridor, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "narrow roadside hotel corridor",
+        "object": "backlit evacuation map",
+        "person": "guest in a charcoal wool coat"
+      },
+      "shots": [
+        {
+          "action": "A lit wall map with an impossible room",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "El plano del hotel dibujó una puerta nueva.",
+          "prompt": "A lit wall map with an impossible room, backlit evacuation map, narrow roadside hotel corridor, hard sidelight, photorealistic horror film still, vertical, no text",
+          "location": "narrow roadside hotel corridor",
+          "lighting": "hard sidelight",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "guest in a charcoal wool coat",
+          "characters": "no visible person",
+          "objects": "backlit evacuation map"
+        },
+        {
+          "action": "A guest tracing a route on a wall map",
+          "references": [
+            "person",
+            "object"
+          ],
+          "camera": "detail",
+          "narration": "Tras la puerta dibujada había una figura arrodillada.",
+          "prompt": "A guest tracing a route on a wall map, guest in a charcoal wool coat, backlit evacuation map, diffused window light, photorealistic horror film still, vertical, no text",
+          "location": "narrow roadside hotel corridor",
+          "lighting": "diffused window light",
+          "emotion": "unease",
+          "framing": "detail",
+          "wardrobe": "guest in a charcoal wool coat",
+          "characters": "guest in a charcoal wool coat",
+          "objects": "backlit evacuation map"
+        },
+        {
+          "action": "A seam slowly appearing in empty wallpaper",
+          "references": [
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "En la pared real apareció una línea vertical.",
+          "prompt": "A seam slowly appearing in empty wallpaper, narrow roadside hotel corridor, narrow task light, photorealistic horror film still, vertical, no text",
+          "location": "narrow roadside hotel corridor",
+          "lighting": "narrow task light",
+          "emotion": "unease",
+          "framing": "medium",
+          "wardrobe": "guest in a charcoal wool coat",
+          "characters": "no visible person",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "A guest backing away from a dark door seam",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "Caminé hacia las escaleras. El plano encendió otra flecha.",
+          "prompt": "A guest backing away from a dark door seam, guest in a charcoal wool coat, narrow roadside hotel corridor, cold overhead light, photorealistic horror film still, vertical, no text",
+          "location": "narrow roadside hotel corridor",
+          "lighting": "cold overhead light",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "guest in a charcoal wool coat",
+          "characters": "guest in a charcoal wool coat",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "A hotel key beneath a narrow door gap",
+          "references": [
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Algo deslizó mi llave por debajo de la puerta.",
+          "prompt": "A hotel key beneath a narrow door gap, narrow roadside hotel corridor, deep directional shadows, photorealistic horror film still, vertical, no text",
+          "location": "narrow roadside hotel corridor",
+          "lighting": "deep directional shadows",
+          "emotion": "dread",
+          "framing": "detail",
+          "wardrobe": "guest in a charcoal wool coat",
+          "characters": "no visible person",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "A wall map showing a figure outside a room",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Bajé por las escaleras. En recepción había un plano igual, con la figura ya fuera.",
+          "prompt": "A wall map showing a figure outside a room, backlit evacuation map, narrow roadside hotel corridor, faint rim light, photorealistic horror film still, vertical, no text",
+          "location": "narrow roadside hotel corridor",
+          "lighting": "faint rim light",
+          "emotion": "dread",
+          "framing": "medium",
+          "wardrobe": "guest in a charcoal wool coat",
+          "characters": "no visible person",
+          "objects": "backlit evacuation map"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 62004
   }
 }

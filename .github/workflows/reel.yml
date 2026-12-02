@@ -28,6 +28,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Confirmar que existe el relato original de hoy antes de descargar modelos
+        if: github.event_name == 'schedule' || github.event_name == 'push'
+        run: python -m scripts.editorial_preflight --slot "21"
       - uses: ./.github/actions/setup-render
         with:
           models: "true"

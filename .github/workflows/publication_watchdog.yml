@@ -2,6 +2,7 @@ name: UMBRAL - Control de publicación y recuperación
 on:
   schedule:
     - cron: '13,43 7-9,19-21 * * *'
+    - cron: '20 11 * * *' # One daytime editorial reserve check
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,7 +21,11 @@ jobs:
         with:
           ref: main
           persist-credentials: false
+      - name: Check both Madrid slots in the next seven dates
+        if: github.event.schedule == '20 11 * * *'
+        run: python -m scripts.editorial_preflight --reserve
       - name: Verify confirmed receipt and safely request missing dated publication
+        if: github.event.schedule != '20 11 * * *'
         env:
           GH_TOKEN: ${{ github.token }}
         run: python -m scripts.publication_reliability --mode watchdog

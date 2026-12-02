@@ -1188,5 +1188,257 @@
     },
     "publish_date": "2026-12-02",
     "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "La cabina de secado",
+    "hook": "La secadora devolvió el guante que llevaba puesto.",
+    "caption": "La secadora devolvió un guante que todavía llevaba puesto. Al parar el tambor, algo dentro siguió golpeando el cristal. ¿Habrías abierto la tapa? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "La secadora devolvió el guante que llevaba puesto. Estaba cerrando la lavandería. Había dejado el tambor vacío y apagado. Vi un guante rojo golpeando el cristal desde dentro. Miré mis manos. Yo llevaba los dos. El de dentro tenía el mismo remiendo en el pulgar. Paré la máquina con el interruptor de la pared. El guante se quedó pegado al cristal. Sus dedos se cerraron de uno en uno. Mi mano izquierda repitió el movimiento. Tiré de la tapa con la derecha para quitarme el guante de encima. La puerta cedió y el guante rojo cayó al suelo. El tambor olía a lana mojada. Me incliné a recogerlo. Mi guante izquierdo ya no estaba. Al extender las manos vi que los dos pulgares quedaban en el mismo lado. Intenté girar la muñeca, pero no cambió nada. Desde dentro de la secadora llegó un roce. Cinco dedos desnudos fueron apareciendo en el borde, uno detrás de otro. El puño de mi manga izquierda también empezaba a salir del tambor.",
+    "scenes": [
+      "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Medium shot of a woman in a blue work apron recoiling with her hands raised in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "anchor0": "woman in a blue work apron",
+        "anchor1": "red wool glove",
+        "anchor2": "empty laundromat"
+      },
+      "shots": [
+        {
+          "narration": "La secadora devolvió el guante que llevaba puesto. Estaba cerrando la lavandería. Había dejado el tambor vacío y apagado.",
+          "action": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat",
+          "camera": "detail",
+          "references": [
+            "anchor1",
+            "anchor2"
+          ],
+          "prompt": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Vi un guante rojo golpeando el cristal desde dentro. Miré mis manos. Yo llevaba los dos. El de dentro tenía el mismo remiendo en el pulgar.",
+          "action": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat",
+          "camera": "medium",
+          "references": [
+            "anchor0",
+            "anchor2"
+          ],
+          "prompt": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Paré la máquina con el interruptor de la pared. El guante se quedó pegado al cristal. Sus dedos se cerraron de uno en uno. Mi mano izquierda repitió el movimiento.",
+          "action": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer",
+          "camera": "detail",
+          "references": [
+            "anchor1"
+          ],
+          "prompt": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Tiré de la tapa con la derecha para quitarme el guante de encima. La puerta cedió y el guante rojo cayó al suelo. El tambor olía a lana mojada.",
+          "action": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat",
+          "camera": "detail",
+          "references": [
+            "anchor1",
+            "anchor2"
+          ],
+          "prompt": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Me incliné a recogerlo. Mi guante izquierdo ya no estaba. Al extender las manos vi que los dos pulgares quedaban en el mismo lado. Intenté girar la muñeca, pero no cambió nada.",
+          "action": "Medium shot of a woman in a blue work apron recoiling with her hands raised in an empty laundromat",
+          "camera": "medium",
+          "references": [
+            "anchor0",
+            "anchor2"
+          ],
+          "prompt": "Medium shot of a woman in a blue work apron recoiling with her hands raised in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Desde dentro de la secadora llegó un roce. Cinco dedos desnudos fueron apareciendo en el borde, uno detrás de otro. El puño de mi manga izquierda también empezaba a salir del tambor.",
+          "action": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove",
+          "camera": "detail",
+          "references": [
+            "anchor1"
+          ],
+          "prompt": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        }
+      ]
+    },
+    "publish_date": "2026-12-03",
+    "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "La caseta de peaje",
+    "hook": "La barrera subía para dejar pasar coches invisibles.",
+    "narration": "La barrera subía para dejar pasar coches invisibles. Fui a revisar el peaje antes de desmontarlo. Llevaba varios años cerrado, pero alguien había vuelto a encender la caseta. La impresora soltó un recibo por cada coche. En todos aparecía la misma matrícula. Era la del utilitario con el que mi padre nunca regresó de un viaje. Me asomé al carril. El asfalto se hundió bajo un peso invisible. Vi cómo dos charcos se abrían a la altura de unas ruedas. La barrera bajó sin que yo la tocara. El siguiente recibo salió caliente y llevaba mi matrícula. En la línea del importe ponía una hora. Faltaba apenas un minuto. Llamé por el interfono y saltó el contestador. Mi coche avanzó solo hasta la ventanilla. Tenía la puerta del conductor abierta y la calefacción puesta. En el asiento alguien acababa de dejar mi cartera y las llaves. Me escondí en la caseta. El recibo cambió a «regreso» y volvió a salir. Se quedó atrapado en el rodillo.",
+    "caption": "La barrera se levantaba para un coche que no se veía. En la caseta quedó el recibo. ¿Lo habrías cogido? Compártelo con quien conduce de noche. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "A raised barrier over an empty motorway lane, abandoned toll booth, hard sidelight, photorealistic horror film still, vertical, no text",
+      "An untouched receipt emerging from a dusty printer, white thermal receipt, abandoned toll booth, diffused window light, photorealistic horror film still, vertical, no text",
+      "A raincoated inspector bending toward a lane window, toll inspector in an orange raincoat, abandoned toll booth, narrow task light, photorealistic horror film still, vertical, no text",
+      "A hand gripping a receipt beside an intercom, toll inspector in an orange raincoat, white thermal receipt, cold overhead light, photorealistic horror film still, vertical, no text",
+      "An empty driver seat beyond a toll window, abandoned toll booth, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A lit receipt on the floor of a booth, white thermal receipt, abandoned toll booth, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "abandoned toll booth",
+        "object": "white thermal receipt",
+        "person": "toll inspector in an orange raincoat"
+      },
+      "shots": [
+        {
+          "action": "A raised barrier over an empty motorway lane",
+          "references": [
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "La barrera subía para dejar pasar coches invisibles. Fui a revisar el peaje antes de desmontarlo. Llevaba varios años cerrado, pero alguien había vuelto a encender la caseta.",
+          "prompt": "A raised barrier over an empty motorway lane, abandoned toll booth, hard sidelight, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "An untouched receipt emerging from a dusty printer",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "La impresora soltó un recibo por cada coche. En todos aparecía la misma matrícula. Era la del utilitario con el que mi padre nunca regresó de un viaje.",
+          "prompt": "An untouched receipt emerging from a dusty printer, white thermal receipt, abandoned toll booth, diffused window light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A raincoated inspector bending toward a lane window",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Me asomé al carril. El asfalto se hundió bajo un peso invisible. Vi cómo dos charcos se abrían a la altura de unas ruedas. La barrera bajó sin que yo la tocara.",
+          "prompt": "A raincoated inspector bending toward a lane window, toll inspector in an orange raincoat, abandoned toll booth, narrow task light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A hand gripping a receipt beside an intercom",
+          "references": [
+            "person",
+            "object"
+          ],
+          "camera": "wide",
+          "narration": "El siguiente recibo salió caliente y llevaba mi matrícula. En la línea del importe ponía una hora. Faltaba apenas un minuto. Llamé por el interfono y saltó el contestador.",
+          "prompt": "A hand gripping a receipt beside an intercom, toll inspector in an orange raincoat, white thermal receipt, cold overhead light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "An empty driver seat beyond a toll window",
+          "references": [
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Mi coche avanzó solo hasta la ventanilla. Tenía la puerta del conductor abierta y la calefacción puesta. En el asiento alguien acababa de dejar mi cartera y las llaves.",
+          "prompt": "An empty driver seat beyond a toll window, abandoned toll booth, deep directional shadows, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A lit receipt on the floor of a booth",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Me escondí en la caseta. El recibo cambió a «regreso» y volvió a salir. Se quedó atrapado en el rodillo.",
+          "prompt": "A lit receipt on the floor of a booth, white thermal receipt, abandoned toll booth, faint rim light, photorealistic horror film still, vertical, no text"
+        }
+      ]
+    },
+    "publish_date": "2026-12-04",
+    "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "El plano de evacuación",
+    "hook": "El plano del hotel dibujó una puerta nueva.",
+    "narration": "El plano del hotel dibujó una puerta nueva. Lo vi frente al ascensor. La flecha de salida estaba torcida y apuntaba hacia un tramo de pared sin ninguna abertura. Tras la puerta dibujada había una figura arrodillada. Parecía el símbolo de un muñeco, pero cada vez que apartaba la mirada encontraba el punto de su cabeza un poco más alto. En la pared real apareció una línea vertical. Puse la oreja contra el papel pintado. De dentro llegaba el sonido de alguien que pasaba una página con mucho cuidado. Caminé hacia las escaleras. El plano encendió otra flecha. La nueva ruta terminaba justo detrás de mí. No quise volver la cabeza. Apreté el marco del ascensor hasta hacerme daño. Algo deslizó mi llave por debajo de la puerta. La reconocí por la etiqueta de plástico. Bajé por las escaleras. En recepción había un plano igual, con la figura ya fuera. El recepcionista lo tapó en cuanto me vio mirar.",
+    "caption": "El plano del hotel dibujó una habitación que no existía. Dentro había alguien esperando. ¿Habrías seguido la flecha? Compártelo con quien viaja solo. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "A lit wall map with an impossible room, backlit evacuation map, narrow roadside hotel corridor, hard sidelight, photorealistic horror film still, vertical, no text",
+      "A guest tracing a route on a wall map, guest in a charcoal wool coat, backlit evacuation map, diffused window light, photorealistic horror film still, vertical, no text",
+      "A seam slowly appearing in empty wallpaper, narrow roadside hotel corridor, narrow task light, photorealistic horror film still, vertical, no text",
+      "A guest backing away from a dark door seam, guest in a charcoal wool coat, narrow roadside hotel corridor, cold overhead light, photorealistic horror film still, vertical, no text",
+      "A hotel key beneath a narrow door gap, narrow roadside hotel corridor, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A wall map showing a figure outside a room, backlit evacuation map, narrow roadside hotel corridor, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "narrow roadside hotel corridor",
+        "object": "backlit evacuation map",
+        "person": "guest in a charcoal wool coat"
+      },
+      "shots": [
+        {
+          "action": "A lit wall map with an impossible room",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "El plano del hotel dibujó una puerta nueva. Lo vi frente al ascensor. La flecha de salida estaba torcida y apuntaba hacia un tramo de pared sin ninguna abertura.",
+          "prompt": "A lit wall map with an impossible room, backlit evacuation map, narrow roadside hotel corridor, hard sidelight, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A guest tracing a route on a wall map",
+          "references": [
+            "person",
+            "object"
+          ],
+          "camera": "detail",
+          "narration": "Tras la puerta dibujada había una figura arrodillada. Parecía el símbolo de un muñeco, pero cada vez que apartaba la mirada encontraba el punto de su cabeza un poco más alto.",
+          "prompt": "A guest tracing a route on a wall map, guest in a charcoal wool coat, backlit evacuation map, diffused window light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A seam slowly appearing in empty wallpaper",
+          "references": [
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "En la pared real apareció una línea vertical. Puse la oreja contra el papel pintado. De dentro llegaba el sonido de alguien que pasaba una página con mucho cuidado.",
+          "prompt": "A seam slowly appearing in empty wallpaper, narrow roadside hotel corridor, narrow task light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A guest backing away from a dark door seam",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "Caminé hacia las escaleras. El plano encendió otra flecha. La nueva ruta terminaba justo detrás de mí. No quise volver la cabeza. Apreté el marco del ascensor hasta hacerme daño.",
+          "prompt": "A guest backing away from a dark door seam, guest in a charcoal wool coat, narrow roadside hotel corridor, cold overhead light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A hotel key beneath a narrow door gap",
+          "references": [
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Algo deslizó mi llave por debajo de la puerta. La reconocí por la etiqueta de plástico.",
+          "prompt": "A hotel key beneath a narrow door gap, narrow roadside hotel corridor, deep directional shadows, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A wall map showing a figure outside a room",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Bajé por las escaleras. En recepción había un plano igual, con la figura ya fuera. El recepcionista lo tapó en cuanto me vio mirar.",
+          "prompt": "A wall map showing a figure outside a room, backlit evacuation map, narrow roadside hotel corridor, faint rim light, photorealistic horror film still, vertical, no text"
+        }
+      ]
+    },
+    "publish_date": "2026-12-05",
+    "editorial_protocol": "fixed-v1"
   }
 ]
