@@ -1206,5 +1206,346 @@
     },
     "publish_date": "2026-12-05",
     "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "Los cristales de la pecera",
+    "hook": "La pecera vacía tenía una marea propia.",
+    "narration": "La pecera vacía tenía una marea propia. Cada mañana subía una marca de humedad por el cristal. Dentro no había agua, ni peces, solo grava. A los tres días vi dedos detrás del cristal. Eran marcas pequeñas y estaban por dentro. Las limpié por fuera y dejaron de moverse hasta que aparté el trapo. Levanté la tapa y oí una ola romper bajo el mostrador. Me agaché. El suelo seguía seco. El ruido volvió con una fuerza que hizo vibrar las monedas de la caja. La siguiente marca de mano era del tamaño de la mía. Puse la palma al otro lado por curiosidad. Los dedos impresos se cerraron alrededor de la sombra de mi mano. Solté el cristal. Mi manga salió chorreando. La dejé colgada hasta el cierre. Cuando me la puse, encontré un puñado de grava dentro del puño de la camisa. Esta mañana el agua ha bajado. En el fondo había unas llaves. Son las de mi casa.",
+    "caption": "En la pecera vacía había una marca de agua que subía sola. ¿Habrías mirado desde el otro lado? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "A rising water line on empty aquarium glass, empty glass fish tank, closed aquarium shop, hard sidelight, photorealistic horror film still, vertical, no text",
+      "Fingerprints appearing on the inside glass, empty glass fish tank, closed aquarium shop, diffused window light, photorealistic horror film still, vertical, no text",
+      "A shopkeeper lifting the open tank lid, shopkeeper in a dark denim shirt, empty glass fish tank, narrow task light, photorealistic horror film still, vertical, no text",
+      "A handprint high above black gravel, empty glass fish tank, closed aquarium shop, cold overhead light, photorealistic horror film still, vertical, no text",
+      "A shopkeeper pulling back from aquarium glass, shopkeeper in a dark denim shirt, closed aquarium shop, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A glass tank beside a shuttered shop window, empty glass fish tank, closed aquarium shop, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "closed aquarium shop",
+        "object": "empty glass fish tank",
+        "person": "shopkeeper in a dark denim shirt"
+      },
+      "shots": [
+        {
+          "action": "A rising water line on empty aquarium glass",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "La pecera vacía tenía una marea propia. Cada mañana subía una marca de humedad por el cristal. Dentro no había agua, ni peces, solo grava.",
+          "prompt": "A rising water line on empty aquarium glass, empty glass fish tank, closed aquarium shop, hard sidelight, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "Fingerprints appearing on the inside glass",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "A los tres días vi dedos detrás del cristal. Eran marcas pequeñas y estaban por dentro. Las limpié por fuera y dejaron de moverse hasta que aparté el trapo.",
+          "prompt": "Fingerprints appearing on the inside glass, empty glass fish tank, closed aquarium shop, diffused window light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A shopkeeper lifting the open tank lid",
+          "references": [
+            "person",
+            "object"
+          ],
+          "camera": "medium",
+          "narration": "Levanté la tapa y oí una ola romper bajo el mostrador. Me agaché. El suelo seguía seco. El ruido volvió con una fuerza que hizo vibrar las monedas de la caja.",
+          "prompt": "A shopkeeper lifting the open tank lid, shopkeeper in a dark denim shirt, empty glass fish tank, narrow task light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A handprint high above black gravel",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "La siguiente marca de mano era del tamaño de la mía. Puse la palma al otro lado por curiosidad. Los dedos impresos se cerraron alrededor de la sombra de mi mano.",
+          "prompt": "A handprint high above black gravel, empty glass fish tank, closed aquarium shop, cold overhead light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A shopkeeper pulling back from aquarium glass",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Solté el cristal. Mi manga salió chorreando. La dejé colgada hasta el cierre. Cuando me la puse, encontré un puñado de grava dentro del puño de la camisa.",
+          "prompt": "A shopkeeper pulling back from aquarium glass, shopkeeper in a dark denim shirt, closed aquarium shop, deep directional shadows, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A glass tank beside a shuttered shop window",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Esta mañana el agua ha bajado. En el fondo había unas llaves. Son las de mi casa.",
+          "prompt": "A glass tank beside a shuttered shop window, empty glass fish tank, closed aquarium shop, faint rim light, photorealistic horror film still, vertical, no text"
+        }
+      ]
+    },
+    "publish_date": "2026-12-06",
+    "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "El hilo de coser",
+    "hook": "La máquina cosía sin tela debajo de la aguja.",
+    "narration": "La máquina cosía sin tela debajo de la aguja. Era la primera vez que trabajaba a solas en el local. Pensé que había dejado el pedal enganchado con la silla. El carrete giraba, pero el hilo cruzaba toda la mesa. Llegaba hasta mi abrigo, que colgaba del respaldo. Una puntada nueva cerró el desgarrón de la manga delante de mí. Retrocedí. El hilo salió tirante de mi propio puño. No me había pinchado. Aun así cada vuelta del carrete recogía un trozo de la sombra que hacía mi brazo. Lo corté con unas tijeras. El extremo suelto cayó hacia arriba. Se quedó prendido en una esquina del techo. Apagué el interruptor, pero el pedal dio dos golpes contra el suelo. Mi abrigo se levantó de la silla y me ofreció la manga. Pesaba como si llevara algo puesto por dentro. Lo doblé sin mirar más y lo saqué al rellano. Ahora siempre dejo la máquina vacía. A veces amanece con mi talla. En el cajón aparecen recortes del mismo forro.",
+    "caption": "La máquina cosió una manga que no tocaba. ¿Qué habrías hecho al ver moverse el hilo? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "A sewing machine running with no fabric under it, small tailoring workshop, hard sidelight, photorealistic horror film still, vertical, no text",
+      "A taut white thread extending from a free spool, spool of white thread, diffused window light, photorealistic horror film still, vertical, no text",
+      "A tailor taking a step back from a sewing machine, tailor in a plum vest, small tailoring workshop, narrow task light, photorealistic horror film still, vertical, no text",
+      "A pair of scissors above stretched white thread, spool of white thread, small tailoring workshop, cold overhead light, photorealistic horror film still, vertical, no text",
+      "An unfinished coat suspended above a tailor table, small tailoring workshop, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A tailor beside a motionless spool at dawn, tailor in a plum vest, spool of white thread, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "small tailoring workshop",
+        "object": "spool of white thread",
+        "person": "tailor in a plum vest"
+      },
+      "shots": [
+        {
+          "action": "A sewing machine running with no fabric under it",
+          "references": [
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "La máquina cosía sin tela debajo de la aguja. Era la primera vez que trabajaba a solas en el local. Pensé que había dejado el pedal enganchado con la silla.",
+          "prompt": "A sewing machine running with no fabric under it, small tailoring workshop, hard sidelight, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A taut white thread extending from a free spool",
+          "references": [
+            "object"
+          ],
+          "camera": "detail",
+          "narration": "El carrete giraba, pero el hilo cruzaba toda la mesa. Llegaba hasta mi abrigo, que colgaba del respaldo. Una puntada nueva cerró el desgarrón de la manga delante de mí.",
+          "prompt": "A taut white thread extending from a free spool, spool of white thread, diffused window light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A tailor taking a step back from a sewing machine",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Retrocedí. El hilo salió tirante de mi propio puño. No me había pinchado. Aun así cada vuelta del carrete recogía un trozo de la sombra que hacía mi brazo.",
+          "prompt": "A tailor taking a step back from a sewing machine, tailor in a plum vest, small tailoring workshop, narrow task light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A pair of scissors above stretched white thread",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "Lo corté con unas tijeras. El extremo suelto cayó hacia arriba. Se quedó prendido en una esquina del techo. Apagué el interruptor, pero el pedal dio dos golpes contra el suelo.",
+          "prompt": "A pair of scissors above stretched white thread, spool of white thread, small tailoring workshop, cold overhead light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "An unfinished coat suspended above a tailor table",
+          "references": [
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Mi abrigo se levantó de la silla y me ofreció la manga. Pesaba como si llevara algo puesto por dentro. Lo doblé sin mirar más y lo saqué al rellano.",
+          "prompt": "An unfinished coat suspended above a tailor table, small tailoring workshop, deep directional shadows, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A tailor beside a motionless spool at dawn",
+          "references": [
+            "person",
+            "object"
+          ],
+          "camera": "medium",
+          "narration": "Ahora siempre dejo la máquina vacía. A veces amanece con mi talla. En el cajón aparecen recortes del mismo forro.",
+          "prompt": "A tailor beside a motionless spool at dawn, tailor in a plum vest, spool of white thread, faint rim light, photorealistic horror film still, vertical, no text"
+        }
+      ]
+    },
+    "publish_date": "2026-12-07",
+    "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "Los restos de la nevada",
+    "hook": "Los copos subían desde el suelo hacia mi ventana.",
+    "narration": "Los copos subían desde el suelo hacia mi ventana. No había nevado en toda la noche. Miré las antenas de los edificios de enfrente. Estaban limpias y secas. Debajo del tendedero se abrió un paraguas de niño. Mi hijo lo había perdido en septiembre. Reconocí la varilla doblada por una caída y el mango atado con cinta. Llamé a mi hijo. Me contestó dormido desde su cuarto. En el patio, algo que no alcancé a ver tosió justo después. El paraguas se cerró con un golpe seco. El paraguas empezó a subir pegado a la fachada. Al pasar frente a mi ventana pude ver que tenía el interior cubierto de vaho, excepto por dos círculos limpios. Cerré las contraventanas. La nieve no volvió a caer. En el pasillo encontré todos los zapatos de mi hijo colocados delante de la puerta, con las suelas hacia arriba. El paraguas sigue en el patio. Cada mañana está un piso más arriba. Ayer apareció junto al segundo tendedero.",
+    "caption": "En el patio nevaba hacia arriba. Entre los copos subió algo que llevaba meses buscando. ¿Habrías salido a cogerlo? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text",
+      "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text",
+      "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text",
+      "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text",
+      "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "enclosed apartment courtyard at dawn",
+        "object": "child sized blue umbrella",
+        "person": "neighbor in a rust colored robe"
+      },
+      "shots": [
+        {
+          "action": "Snowflakes rising above a concrete courtyard",
+          "references": [
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "Los copos subían desde el suelo hacia mi ventana. No había nevado en toda la noche. Miré las antenas de los edificios de enfrente. Estaban limpias y secas.",
+          "prompt": "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "An upturned blue umbrella on wet paving",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Debajo del tendedero se abrió un paraguas de niño. Mi hijo lo había perdido en septiembre. Reconocí la varilla doblada por una caída y el mango atado con cinta.",
+          "prompt": "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A neighbor at an open courtyard window",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Llamé a mi hijo. Me contestó dormido desde su cuarto. En el patio, algo que no alcancé a ver tosió justo después. El paraguas se cerró con un golpe seco.",
+          "prompt": "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "An umbrella moving uphill against a concrete wall",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "El paraguas empezó a subir pegado a la fachada. Al pasar frente a mi ventana pude ver que tenía el interior cubierto de vaho, excepto por dos círculos limpios.",
+          "prompt": "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A neighbor closing window shutters with snow outside",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Cerré las contraventanas. La nieve no volvió a caer. En el pasillo encontré todos los zapatos de mi hijo colocados delante de la puerta, con las suelas hacia arriba.",
+          "prompt": "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A wet blue umbrella standing behind a patio door",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "El paraguas sigue en el patio. Cada mañana está un piso más arriba. Ayer apareció junto al segundo tendedero.",
+          "prompt": "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text"
+        }
+      ]
+    },
+    "publish_date": "2026-12-08",
+    "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "La piedra numerada",
+    "hook": "La piedra amaneció con un número grabado.",
+    "narration": "La piedra amaneció con un número grabado. Estaba en el primer peldaño del edificio. Creí que la había dejado un niño, así que la aparté al descansillo. Al día siguiente tenía un dos. No parecía pintado. Pasé la uña por la hendidura. Había empezado a llenarse de polvo blanco, todavía húmedo en los bordes. Esa noche oí un golpe. Le faltaba una esquina al escalón. En el agujero reconocí la forma de la piedra. La encajé un momento y el número desapareció bajo mis dedos. Me la llevé arriba. Amaneció en el tercer peldaño. La portera me dijo que aquel tramo siempre había tenido solo dos. Los contamos juntos y nos salieron tres. Cada mañana aparece otro escalón. La puerta de mi casa se aleja. Ya no alcanzo el timbre desde el último rellano. He dejado de subir en cuanto apagan las luces de la escalera. Hoy la piedra no tiene número. Tiene el relieve de mi llave. La he dejado abajo.",
+    "caption": "Encontré una piedra que amanecía con un número distinto. ¿La habrías dejado en el mismo sitio otra noche? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "A flat stone sitting on an empty first stair, flat numbered river stone, stone stairwell in an old apartment block, hard sidelight, photorealistic horror film still, vertical, no text",
+      "A river stone turning in a resident's hand, resident in a pale blue sweater, flat numbered river stone, diffused window light, photorealistic horror film still, vertical, no text",
+      "A stone beside a scar in an apartment stair, flat numbered river stone, stone stairwell in an old apartment block, narrow task light, photorealistic horror film still, vertical, no text",
+      "A resident carrying a stone up a dark stairwell, resident in a pale blue sweater, flat numbered river stone, stone stairwell in an old apartment block, cold overhead light, photorealistic horror film still, vertical, no text",
+      "A new stone stair below a locked apartment door, stone stairwell in an old apartment block, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A resident looking down at a stone on the lowest stair, resident in a pale blue sweater, flat numbered river stone, stone stairwell in an old apartment block, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "stone stairwell in an old apartment block",
+        "object": "flat numbered river stone",
+        "person": "resident in a pale blue sweater"
+      },
+      "shots": [
+        {
+          "action": "A flat stone sitting on an empty first stair",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "La piedra amaneció con un número grabado. Estaba en el primer peldaño del edificio. Creí que la había dejado un niño, así que la aparté al descansillo.",
+          "prompt": "A flat stone sitting on an empty first stair, flat numbered river stone, stone stairwell in an old apartment block, hard sidelight, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A river stone turning in a resident's hand",
+          "references": [
+            "person",
+            "object"
+          ],
+          "camera": "detail",
+          "narration": "Al día siguiente tenía un dos. No parecía pintado. Pasé la uña por la hendidura. Había empezado a llenarse de polvo blanco, todavía húmedo en los bordes.",
+          "prompt": "A river stone turning in a resident's hand, resident in a pale blue sweater, flat numbered river stone, diffused window light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A stone beside a scar in an apartment stair",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Esa noche oí un golpe. Le faltaba una esquina al escalón. En el agujero reconocí la forma de la piedra. La encajé un momento y el número desapareció bajo mis dedos.",
+          "prompt": "A stone beside a scar in an apartment stair, flat numbered river stone, stone stairwell in an old apartment block, narrow task light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A resident carrying a stone up a dark stairwell",
+          "references": [
+            "person",
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "Me la llevé arriba. Amaneció en el tercer peldaño. La portera me dijo que aquel tramo siempre había tenido solo dos. Los contamos juntos y nos salieron tres.",
+          "prompt": "A resident carrying a stone up a dark stairwell, resident in a pale blue sweater, flat numbered river stone, stone stairwell in an old apartment block, cold overhead light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A new stone stair below a locked apartment door",
+          "references": [
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Cada mañana aparece otro escalón. La puerta de mi casa se aleja. Ya no alcanzo el timbre desde el último rellano. He dejado de subir en cuanto apagan las luces de la escalera.",
+          "prompt": "A new stone stair below a locked apartment door, stone stairwell in an old apartment block, deep directional shadows, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A resident looking down at a stone on the lowest stair",
+          "references": [
+            "person",
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Hoy la piedra no tiene número. Tiene el relieve de mi llave. La he dejado abajo.",
+          "prompt": "A resident looking down at a stone on the lowest stair, resident in a pale blue sweater, flat numbered river stone, stone stairwell in an old apartment block, faint rim light, photorealistic horror film still, vertical, no text"
+        }
+      ]
+    },
+    "publish_date": "2026-12-09",
+    "editorial_protocol": "fixed-v1"
   }
 ]
