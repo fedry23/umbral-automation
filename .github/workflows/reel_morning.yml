@@ -9,7 +9,7 @@ on:
       - 'ops/generate-morning-kick.txt'
   # El workflow de generación NO publica en Instagram.
   schedule:
-    - cron: '17 0 * * *' # Generar de madrugada, listo antes de las 21:00 Europe/Madrid
+    - cron: '17 0 * * *' # Generar de madrugada, listo antes de las 09:00 Europe/Madrid
   # PR test renders disabled to avoid redundant CPU-heavy runs.
   # Daily schedule and manual dispatch remain available.
 
@@ -28,27 +28,40 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Confirmar que existe el relato original de hoy antes de descargar modelos
+      - name: Comprobar si la franja matinal sigue abierta y no tiene recibo
+        id: morning
         if: github.event_name == 'schedule' || github.event_name == 'push'
-        run: python -m scripts.editorial_preflight --slot "09"
+        run: python -m scripts.publication_reliability --mode morning-generation >> "$GITHUB_OUTPUT"
+      - name: Confirmar que existe el relato original de hoy antes de descargar modelos
+        if: steps.morning.outputs.render == 'true'
+        env:
+          UMBRAL_DATE: ${{ steps.morning.outputs.date }}
+        run: python -m scripts.editorial_preflight --slot "09" --date "$UMBRAL_DATE"
       - uses: ./.github/actions/setup-render
+        if: steps.morning.outputs.render != 'false'
         with:
           models: "true"
       - name: Autorreparación segura y validación previa de relatos
+        if: steps.morning.outputs.render != 'false'
         env:
           UMBRAL_DYNAMIC_EPISODES: '1'
         run: python scripts/auto_repair.py --fix --file stories_morning.json
       - name: Pruebas de sincronización y codificación
+        if: steps.morning.outputs.render != 'false'
         run: python -m unittest discover -s tests -v
       - name: Crear Reel con regeneración limitada si falla el render
+        if: steps.morning.outputs.render != 'false'
         env:
           UMBRAL_SPEED: '1.08'
           UMBRAL_DYNAMIC_EPISODES: '1'
           UMBRAL_SLOT: '09'
+          UMBRAL_DATE: ${{ steps.morning.outputs.date }}
           UMBRAL_REQUIRE_DATED_STORY: ${{ (github.event_name == 'schedule' || github.event_name == 'push') && '1' || '0' }}
         shell: bash
         run: |
           set -uo pipefail
+          # Manual renders leave the date unset and retain the original behavior.
+          if [ -z "$UMBRAL_DATE" ]; then unset UMBRAL_DATE; fi
           for attempt in 1 2; do
             echo "UMBRAL: intento de render $attempt/2"
             if /usr/bin/time -v python -u render.py; then
@@ -64,6 +77,7 @@ jobs:
             sleep 15
           done
       - name: Guardar artefacto
+        if: steps.morning.outputs.render != 'false'
         uses: actions/upload-artifact@v4
         with:
           name: umbral-reel-09

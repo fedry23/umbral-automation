@@ -48,6 +48,14 @@ def verified(path, day, slot):
             and isinstance(row.get("permalink"), str)
             and row["permalink"].startswith("https://www.instagram.com/reel/"))
 
+def morning_generation(now=None, root=Path(".")):
+    """Generate only for the open Madrid morning slot; never roll over early."""
+    now = local(now)
+    day = now.date().isoformat()
+    receipt = Path(root) / "docs/published" / (key_for(day, "09") + ".json")
+    return day, now.hour < 15 and not verified(receipt, day, "09")
+
+
 def gh_json(path):
     return json.loads(subprocess.check_output(["gh","api",path], text=True))
 
@@ -117,7 +125,7 @@ def watchdog(now=None, root=Path(".")):
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument("--mode",choices=("window","watchdog","push-slot"),required=True)
+    p.add_argument("--mode",choices=("window","watchdog","push-slot","morning-generation"),required=True)
     p.add_argument("--date")
     p.add_argument("--slot",choices=tuple(WORKFLOWS))
     a=p.parse_args()
@@ -126,6 +134,9 @@ def main():
             p.error("date and slot required")
         if not in_window(a.date,a.slot):
             raise SystemExit(1)
+    elif a.mode == "morning-generation":
+        day, render = morning_generation()
+        print(f"date={day}\nrender={str(render).lower()}")
     elif a.mode == "push-slot":
         print(event_push_slot())
     else:
