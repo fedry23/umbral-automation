@@ -1785,5 +1785,165 @@
     },
     "publish_date": "2026-12-09",
     "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "El piso de la campana",
+    "hook": "La cuerda tiró de mí desde abajo.",
+    "caption": "La campana lleva años muda. Esta noche, la cuerda se tensa hacia abajo desde un piso que clausuraron. ¿Habrías soltado el nudo? #UmbralTerror #RelatoDeTerror #TerrorNocturno",
+    "narration": "La cuerda tiró de mí desde abajo. La revisaba cada invierno, aunque hacía veinte años que la campana no tenía badajo. Esta vez alguien había añadido un nudo rojo. Miré arriba. La campana seguía quieta y sin badajo. Aparté la linterna del bronce y seguí la cuerda hasta un agujero nuevo entre las baldosas. El nudo desapareció por el agujero del suelo. Me tumbé para mirar. Debajo había un piso de piedra idéntico al mío y otra linterna encendida. Abajo, alguien alumbraba el techo con mi misma linterna. Llevaba la manga remendada justo donde la llevo yo. Soltó la cuerda y levantó la mano vacía. Rodeé la cuerda con los dedos. Alguien me agarró. Vi la misma cicatriz en los dos pulgares cuando nuestras manos llegaron a tocarse dentro del agujero. Sonó la campana. Yo miraba el suelo desde abajo. Al otro lado, mi linterna se apagó sin que yo hubiera tocado el interruptor.",
+    "scenes": [
+      "taut rope cutting down through stone floor, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+      "silent bronze bell above tense motionless upper rope, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+      "rope disappearing through narrow hole in flagstones, caretaker in a brown wool coat, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+      "matching sleeve and flashlight seen through floor hole, caretaker in a brown wool coat, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+      "matching scarred hands meet beside frayed rope, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+      "view up from dark lower chamber at vanishing flashlight, caretaker in a brown wool coat, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "person": "caretaker in a brown wool coat",
+        "object": "frayed hemp bell rope with a red knot"
+      },
+      "shots": [
+        {
+          "narration": "La cuerda tiró de mí desde abajo. La revisaba cada invierno, aunque hacía veinte años que la campana no tenía badajo. Esta vez alguien había añadido un nudo rojo.",
+          "action": "taut rope cutting down through stone floor",
+          "camera": "low diagonal close-up",
+          "prompt": "taut rope cutting down through stone floor, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+          "references": [
+            "object"
+          ]
+        },
+        {
+          "narration": "Miré arriba. La campana seguía quieta y sin badajo. Aparté la linterna del bronce y seguí la cuerda hasta un agujero nuevo entre las baldosas.",
+          "action": "silent bronze bell above tense motionless upper rope",
+          "camera": "upward wide frame",
+          "prompt": "silent bronze bell above tense motionless upper rope, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+          "references": [
+            "object"
+          ]
+        },
+        {
+          "narration": "El nudo desapareció por el agujero del suelo. Me tumbé para mirar. Debajo había un piso de piedra idéntico al mío y otra linterna encendida.",
+          "action": "rope disappearing through narrow hole in flagstones",
+          "camera": "over-shoulder downward view",
+          "prompt": "rope disappearing through narrow hole in flagstones, caretaker in a brown wool coat, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+          "references": [
+            "person",
+            "object"
+          ]
+        },
+        {
+          "narration": "Abajo, alguien alumbraba el techo con mi misma linterna. Llevaba la manga remendada justo donde la llevo yo. Soltó la cuerda y levantó la mano vacía.",
+          "action": "matching sleeve and flashlight seen through floor hole",
+          "camera": "narrow downward close-up",
+          "prompt": "matching sleeve and flashlight seen through floor hole, caretaker in a brown wool coat, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+          "references": [
+            "person"
+          ]
+        },
+        {
+          "narration": "Rodeé la cuerda con los dedos. Alguien me agarró. Vi la misma cicatriz en los dos pulgares cuando nuestras manos llegaron a tocarse dentro del agujero.",
+          "action": "matching scarred hands meet beside frayed rope",
+          "camera": "tight floor-level frame",
+          "prompt": "matching scarred hands meet beside frayed rope, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+          "references": [
+            "object"
+          ]
+        },
+        {
+          "narration": "Sonó la campana. Yo miraba el suelo desde abajo. Al otro lado, mi linterna se apagó sin que yo hubiera tocado el interruptor.",
+          "action": "view up from dark lower chamber at vanishing flashlight",
+          "camera": "upward point of view",
+          "prompt": "view up from dark lower chamber at vanishing flashlight, caretaker in a brown wool coat, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+          "references": [
+            "person"
+          ]
+        }
+      ]
+    },
+    "publish_date": "2026-12-10",
+    "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "El pliegue de la postal",
+    "hook": "La postal mojaba la mesa por dentro.",
+    "caption": "La postal enseña una playa vacía en invierno. Cada vez que la doblan, el agua queda más cerca del borde. ¿La abrirías una vez más? #UmbralTerror #RelatoDeTerror #TerrorCostero",
+    "narration": "La postal mojaba la mesa por dentro. La madera se oscurecía debajo, aunque el cartón estaba seco. Mostraba una playa de invierno, con una línea de espuma casi recta. La doblé. Al abrirla, la espuma estaba más cerca. Usé la uña para medir el margen. La ola había avanzado lo mismo que medía el pliegue. La volví del revés. Oí romper una ola. Vino de la mesa, muy cerca de mi oído. Al levantar una esquina salieron tres granos de arena. Me lavé las manos. El agua del grifo sabía a sal. Cerré la llave y volví a la mesa. En el suelo había un hilo de agua entre el escritorio y la puerta. La playa ya no cabía en la foto. El mar cubría casi toda la postal y una línea de espuma recorría el canto del escritorio. Al otro lado de la puerta, vi la marea subir. Por debajo entró una ola pequeña que trajo la postal de vuelta a mis pies.",
+    "scenes": [
+      "postcard above a spreading dark stain in wood, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+      "foam line close to fresh crease under a fingernail, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+      "visitor lifting a corner as three grains spill, visitor in a dark green knitted jumper, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+      "thin water trail leads from desk to closed room door, visitor in a dark green knitted jumper, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+      "postcard almost filled with sea beside real desk foam, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+      "small cold wave carrying the postcard under a doorway, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "person": "visitor in a dark green knitted jumper",
+        "object": "creased vintage postcard of an empty winter beach"
+      },
+      "shots": [
+        {
+          "narration": "La postal mojaba la mesa por dentro. La madera se oscurecía debajo, aunque el cartón estaba seco. Mostraba una playa de invierno, con una línea de espuma casi recta.",
+          "action": "postcard above a spreading dark stain in wood",
+          "camera": "macro corner frame",
+          "prompt": "postcard above a spreading dark stain in wood, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+          "references": [
+            "object"
+          ]
+        },
+        {
+          "narration": "La doblé. Al abrirla, la espuma estaba más cerca. Usé la uña para medir el margen. La ola había avanzado lo mismo que medía el pliegue.",
+          "action": "foam line close to fresh crease under a fingernail",
+          "camera": "tight overhead frame",
+          "prompt": "foam line close to fresh crease under a fingernail, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+          "references": [
+            "object"
+          ]
+        },
+        {
+          "narration": "La volví del revés. Oí romper una ola. Vino de la mesa, muy cerca de mi oído. Al levantar una esquina salieron tres granos de arena.",
+          "action": "visitor lifting a corner as three grains spill",
+          "camera": "ear-level side view",
+          "prompt": "visitor lifting a corner as three grains spill, visitor in a dark green knitted jumper, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+          "references": [
+            "person",
+            "object"
+          ]
+        },
+        {
+          "narration": "Me lavé las manos. El agua del grifo sabía a sal. Cerré la llave y volví a la mesa. En el suelo había un hilo de agua entre el escritorio y la puerta.",
+          "action": "thin water trail leads from desk to closed room door",
+          "camera": "low floor view",
+          "prompt": "thin water trail leads from desk to closed room door, visitor in a dark green knitted jumper, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+          "references": [
+            "person"
+          ]
+        },
+        {
+          "narration": "La playa ya no cabía en la foto. El mar cubría casi toda la postal y una línea de espuma recorría el canto del escritorio.",
+          "action": "postcard almost filled with sea beside real desk foam",
+          "camera": "close raking angle",
+          "prompt": "postcard almost filled with sea beside real desk foam, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+          "references": [
+            "object"
+          ]
+        },
+        {
+          "narration": "Al otro lado de la puerta, vi la marea subir. Por debajo entró una ola pequeña que trajo la postal de vuelta a mis pies.",
+          "action": "small cold wave carrying the postcard under a doorway",
+          "camera": "ground-level doorway close-up",
+          "prompt": "small cold wave carrying the postcard under a doorway, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+          "references": [
+            "object"
+          ]
+        }
+      ]
+    },
+    "publish_date": "2026-12-11",
+    "editorial_protocol": "fixed-v1"
   }
 ]
