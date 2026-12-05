@@ -1644,16 +1644,17 @@
     "scenes": [
       "A cracked rearview mirror lying on a gravel shoulder, wide ground level, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
       "Two headlight points inside a cracked rearview mirror at night, mirror close up, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
-      "A cracked rearview mirror resting against the top of a roadside post, near angle detail, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
+      "A driver sets a cracked rearview mirror on a short post, medium three quarter roadside view, deserted mountain road shoulder, cracked rectangular rearview mirror, short-haired man with a grey quilted vest and dark jeans, single photographic film still",
       "A still car with an open passenger door facing the empty shoulder, wide outside passenger side, deserted mountain road shoulder, low natural light, single photographic film still",
-      "A single empty passenger seat with a wet patch in the fabric, side door close up, deserted mountain road shoulder, low natural light, single photographic film still",
+      "A driver leans into the open driver door beside an empty wet passenger seat, medium view from the passenger side, deserted mountain road shoulder, short-haired man with a grey quilted vest and dark jeans, single photographic film still",
       "A cracked rearview mirror mounted inside one car cabin, dashboard level detail, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "deserted mountain road shoulder",
-        "object": "cracked rectangular rearview mirror"
+        "object": "cracked rectangular rearview mirror",
+        "driver": "short-haired man with a grey quilted vest and dark jeans"
       },
       "shots": [
         {
@@ -1664,7 +1665,8 @@
           ],
           "camera": "wide ground level",
           "narration": "El retrovisor de la cuneta reflejaba un coche invisible. Me había parado a descansar después de la curva. Llovía a intervalos y en la carretera no se veía ninguna luz.",
-          "prompt": "A cracked rearview mirror lying on a gravel shoulder, wide ground level, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still"
+          "prompt": "A cracked rearview mirror lying on a gravel shoulder, wide ground level, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
+          "visible_cast": []
         },
         {
           "action": "Two headlight points inside a cracked rearview mirror at night",
@@ -1674,17 +1676,23 @@
           ],
           "camera": "mirror close up",
           "narration": "Dos faros se acercaban en el cristal agrietado. Lo levanté para ver si venían de detrás de mí. A mi espalda solo estaba mi coche, con todas las luces apagadas.",
-          "prompt": "Two headlight points inside a cracked rearview mirror at night, mirror close up, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still"
+          "prompt": "Two headlight points inside a cracked rearview mirror at night, mirror close up, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
+          "visible_cast": []
         },
         {
-          "action": "A cracked rearview mirror resting against the top of a roadside post",
+          "action": "A driver sets a cracked rearview mirror on a short post",
           "references": [
             "place",
-            "object"
+            "object",
+            "driver"
           ],
-          "camera": "near angle detail",
+          "camera": "medium three quarter roadside view",
           "narration": "Dejé el retrovisor en un poste. El reflejo empezó a frenar. Me quedé tan quieto que oí caer gotas de mi ropa. De pronto se encendieron las luces de freno de mi coche.",
-          "prompt": "A cracked rearview mirror resting against the top of a roadside post, near angle detail, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still"
+          "prompt": "A driver sets a cracked rearview mirror on a short post, medium three quarter roadside view, deserted mountain road shoulder, cracked rectangular rearview mirror, short-haired man with a grey quilted vest and dark jeans, single photographic film still",
+          "visible_cast": [
+            "driver"
+          ],
+          "character_framing": "medium"
         },
         {
           "action": "A still car with an open passenger door facing the empty shoulder",
@@ -1693,16 +1701,22 @@
           ],
           "camera": "wide outside passenger side",
           "narration": "La puerta del copiloto se abrió hacia el arcén. En el cristal agrietado se veía cerrar otra puerta. Las dos hicieron el mismo ruido aunque solo una llegó a moverse.",
-          "prompt": "A still car with an open passenger door facing the empty shoulder, wide outside passenger side, deserted mountain road shoulder, low natural light, single photographic film still"
+          "prompt": "A still car with an open passenger door facing the empty shoulder, wide outside passenger side, deserted mountain road shoulder, low natural light, single photographic film still",
+          "visible_cast": []
         },
         {
-          "action": "A single empty passenger seat with a wet patch in the fabric",
+          "action": "A driver leans into the open driver door beside an empty wet passenger seat",
           "references": [
-            "place"
+            "place",
+            "driver"
           ],
-          "camera": "side door close up",
+          "camera": "medium view from the passenger side",
           "narration": "Entré por el lado del conductor. El asiento de al lado estaba mojado. Apreté el cinturón y arranqué sin mirar más.",
-          "prompt": "A single empty passenger seat with a wet patch in the fabric, side door close up, deserted mountain road shoulder, low natural light, single photographic film still"
+          "prompt": "A driver leans into the open driver door beside an empty wet passenger seat, medium view from the passenger side, deserted mountain road shoulder, short-haired man with a grey quilted vest and dark jeans, single photographic film still",
+          "visible_cast": [
+            "driver"
+          ],
+          "character_framing": "occluded"
         },
         {
           "action": "A cracked rearview mirror mounted inside one car cabin",
@@ -1712,8 +1726,12 @@
           ],
           "camera": "dashboard level detail",
           "narration": "Miré mi retrovisor. Tenía exactamente la grieta del otro. En la carretera quedaron dos faros apagándose lentamente.",
-          "prompt": "A cracked rearview mirror mounted inside one car cabin, dashboard level detail, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still"
+          "prompt": "A cracked rearview mirror mounted inside one car cabin, dashboard level detail, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
+          "visible_cast": []
         }
+      ],
+      "cast": [
+        "driver"
       ]
     },
     "publish_date": "2026-12-08",

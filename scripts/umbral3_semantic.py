@@ -13,6 +13,8 @@ def choose_candidate(candidates):
         if c["reasons"]:
             continue
         score, margin, technical = c["semantic_score"], c["semantic_margin"], c["score"]
+        if score is None and margin is None:
+            continue
         if not all(isinstance(x, (int, float)) and math.isfinite(x) for x in (score, margin, technical)):
             raise ValueError("Non-finite semantic result")
         # Being the best of several wrong images is not evidence of alignment.
@@ -22,7 +24,28 @@ def choose_candidate(candidates):
         valid.append(((margin, score, technical, -i), i))
     if not valid:
         raise RuntimeError("No technically valid candidate with positive target-shot margin")
-    return max(valid)[1]
+    best = max(valid)
+    # Appearance is a tie-breaker, never a way to rescue the wrong shot.
+    near = [(key, i) for key, i in valid if key[0] >= best[0][0] - 0.75
+            and isinstance(candidates[i].get("reference_similarity"), (int, float))
+            and math.isfinite(candidates[i]["reference_similarity"])]
+    if not near:
+        return best[1]
+    return max(near, key=lambda entry: (candidates[entry[1]]["reference_similarity"], entry[0]))[1]
+
+
+def appearance_similarity(reference, candidate):
+    """Cosine similarity of normalized visual features, not face recognition."""
+    if reference is None or candidate is None:
+        return None
+    if len(reference) != len(candidate) or not reference:
+        raise ValueError("Invalid appearance vector")
+    dot = sum(a*b for a,b in zip(reference,candidate))
+    denom = math.sqrt(sum(a*a for a in reference)*sum(b*b for b in candidate))
+    if not denom or not math.isfinite(dot) or not math.isfinite(denom):
+        raise ValueError("Invalid appearance vector")
+    return max(-1.0, min(1.0, dot / denom))
+
 
 class SceneRanker:
     def __init__(self, prompts, revision):
@@ -40,14 +63,20 @@ class SceneRanker:
         self.tokens = tokens
 
     def score(self, image, index):
+        target, margin, _ = self.measure(image, index)
+        return target, margin
+
+    def measure(self, image, index):
         # Letterbox so the portrait composition is not silently center-cropped.
         from PIL import ImageOps
         square = ImageOps.pad(image.convert("RGB"), (224, 224), color=(127, 127, 127))
         inputs = self.processor(images=square, return_tensors="pt")
         with self.torch.inference_mode():
-            logits = self.model(**self.tokens, **inputs).logits_per_image[0].tolist()
+            output = self.model(**self.tokens, **inputs)
+            logits = output.logits_per_image[0].tolist()
+            appearance = output.image_embeds[0].tolist()
         target = float(logits[index])
         competitors = [float(v) for i, v in enumerate(logits) if i != index]
         if not all(math.isfinite(v) for v in [target, *competitors]):
             raise ValueError("Non-finite CLIP logits")
-        return target, target - max(competitors)
+        return target, target - max(competitors), appearance

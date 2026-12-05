@@ -2407,16 +2407,17 @@
     "scenes": [
       "A cracked rearview mirror lying on a gravel shoulder, wide ground level, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
       "Two headlight points inside a cracked rearview mirror at night, mirror close up, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
-      "A cracked rearview mirror resting against the top of a roadside post, near angle detail, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
+      "A driver sets a cracked rearview mirror on a short post, medium three quarter roadside view, deserted mountain road shoulder, cracked rectangular rearview mirror, short-haired man with a grey quilted vest and dark jeans, single photographic film still",
       "A still car with an open passenger door facing the empty shoulder, wide outside passenger side, deserted mountain road shoulder, low natural light, single photographic film still",
-      "A single empty passenger seat with a wet patch in the fabric, side door close up, deserted mountain road shoulder, low natural light, single photographic film still",
+      "A driver leans into the open driver door beside an empty wet passenger seat, medium view from the passenger side, deserted mountain road shoulder, short-haired man with a grey quilted vest and dark jeans, single photographic film still",
       "A cracked rearview mirror mounted inside one car cabin, dashboard level detail, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "deserted mountain road shoulder",
-        "object": "cracked rectangular rearview mirror"
+        "object": "cracked rectangular rearview mirror",
+        "driver": "short-haired man with a grey quilted vest and dark jeans"
       },
       "shots": [
         {
@@ -2434,7 +2435,8 @@
           "framing": "wide ground level",
           "wardrobe": "not visible",
           "characters": "unoccupied scene",
-          "objects": "A cracked rearview mirror lying on a gravel shoulder"
+          "objects": "A cracked rearview mirror lying on a gravel shoulder",
+          "visible_cast": []
         },
         {
           "action": "Two headlight points inside a cracked rearview mirror at night",
@@ -2451,24 +2453,30 @@
           "framing": "mirror close up",
           "wardrobe": "not visible",
           "characters": "unoccupied scene",
-          "objects": "Two headlight points inside a cracked rearview mirror at night"
+          "objects": "Two headlight points inside a cracked rearview mirror at night",
+          "visible_cast": []
         },
         {
-          "action": "A cracked rearview mirror resting against the top of a roadside post",
+          "action": "A driver sets a cracked rearview mirror on a short post",
           "references": [
             "place",
-            "object"
+            "object",
+            "driver"
           ],
-          "camera": "near angle detail",
+          "camera": "medium three quarter roadside view",
           "narration": "Dejé el retrovisor en un poste. El reflejo empezó a frenar.",
-          "prompt": "A cracked rearview mirror resting against the top of a roadside post, near angle detail, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
+          "prompt": "A driver sets a cracked rearview mirror on a short post, medium three quarter roadside view, deserted mountain road shoulder, cracked rectangular rearview mirror, short-haired man with a grey quilted vest and dark jeans, single photographic film still",
           "location": "deserted mountain road shoulder",
           "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "near angle detail",
-          "wardrobe": "not visible",
-          "characters": "unoccupied scene",
-          "objects": "A cracked rearview mirror resting against the top of a roadside post"
+          "framing": "medium three quarter roadside view",
+          "wardrobe": "grey quilted vest and dark jeans",
+          "characters": "short-haired man with a grey quilted vest and dark jeans",
+          "objects": "A cracked rearview mirror resting against the top of a roadside post",
+          "visible_cast": [
+            "driver"
+          ],
+          "character_framing": "medium"
         },
         {
           "action": "A still car with an open passenger door facing the empty shoulder",
@@ -2484,23 +2492,29 @@
           "framing": "wide outside passenger side",
           "wardrobe": "not visible",
           "characters": "unoccupied scene",
-          "objects": "A still car with an open passenger door facing the empty shoulder"
+          "objects": "A still car with an open passenger door facing the empty shoulder",
+          "visible_cast": []
         },
         {
-          "action": "A single empty passenger seat with a wet patch in the fabric",
+          "action": "A driver leans into the open driver door beside an empty wet passenger seat",
           "references": [
-            "place"
+            "place",
+            "driver"
           ],
-          "camera": "side door close up",
+          "camera": "medium view from the passenger side",
           "narration": "Entré por el lado del conductor. El asiento de al lado estaba mojado.",
-          "prompt": "A single empty passenger seat with a wet patch in the fabric, side door close up, deserted mountain road shoulder, low natural light, single photographic film still",
+          "prompt": "A driver leans into the open driver door beside an empty wet passenger seat, medium view from the passenger side, deserted mountain road shoulder, short-haired man with a grey quilted vest and dark jeans, single photographic film still",
           "location": "deserted mountain road shoulder",
           "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "side door close up",
-          "wardrobe": "not visible",
-          "characters": "unoccupied scene",
-          "objects": "A single empty passenger seat with a wet patch in the fabric"
+          "framing": "medium view from the passenger side",
+          "wardrobe": "grey quilted vest and dark jeans",
+          "characters": "short-haired man with a grey quilted vest and dark jeans",
+          "objects": "A single empty passenger seat with a wet patch in the fabric",
+          "visible_cast": [
+            "driver"
+          ],
+          "character_framing": "occluded"
         },
         {
           "action": "A cracked rearview mirror mounted inside one car cabin",
@@ -2517,8 +2531,12 @@
           "framing": "dashboard level detail",
           "wardrobe": "not visible",
           "characters": "unoccupied scene",
-          "objects": "A cracked rearview mirror mounted inside one car cabin"
+          "objects": "A cracked rearview mirror mounted inside one car cabin",
+          "visible_cast": []
         }
+      ],
+      "cast": [
+        "driver"
       ]
     },
     "format": "cinematic-5",

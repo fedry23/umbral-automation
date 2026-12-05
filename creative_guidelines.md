@@ -91,3 +91,11 @@ control de estructura comprueba que las referencias no desaparezcan del
 guion visual; solo la revisión del fotograma comprueba la anatomía, la
 identidad y la posición reales. Si un plano falla visualmente, regenerar el
 plano con la misma referencia y pose más sencilla antes de fijar sus imágenes.
+
+Para un solo personaje declarado por plano, el generador conserva como
+referencia el primer fotograma válido de ese personaje. Compara los planos
+posteriores solo entre candidatos que ya encajen con la acción. La semejanza
+visual ordena candidatos próximos; no certifica que sea la misma cara. En el
+respaldo prueba como máximo dos candidatos en esos planos y mantiene la vía
+normal si el modelo de comparación no está disponible. Este ajuste no usa
+reconocimiento facial ni reemplaza la revisión del resultado.

@@ -226,16 +226,23 @@ def generate_images(story, out, *, model_revision=None):
         from scripts.storyboard import validate_storyboard
         authored = validate_storyboard(story)
     prior = load_prior() if authored else {}
-    ranker = None
-    if semantic == '1':
-        if 'storyboard' not in story:
+    strict_semantic = semantic == '1'
+    has_cast = authored and any(len(shot.get("visible_cast", [])) == 1 for shot in authored)
+    ranker, role_references = None, {}
+    if strict_semantic or has_cast:
+        if not authored:
             raise ValueError('Semantic experiment requires authored storyboard')
-        from scripts.umbral3_semantic import SceneRanker, MODEL
-        from huggingface_hub import model_info
-        revision = os.getenv('UMBRAL_CLIP_REVISION') or model_info(MODEL, timeout=30).sha
-        if not revision or len(revision) != 40:
-            raise RuntimeError('Cannot pin semantic model')
-        ranker = SceneRanker(semantic_targets(authored, story["storyboard"]["continuity"]), revision)
+        from scripts.umbral3_semantic import SceneRanker, MODEL, appearance_similarity
+        try:
+            from huggingface_hub import model_info
+            revision = os.getenv('UMBRAL_CLIP_REVISION') or model_info(MODEL, timeout=30).sha
+            if not revision or len(revision) != 40:
+                raise RuntimeError('Cannot pin semantic model')
+            ranker = SceneRanker(semantic_targets(authored, story["storyboard"]["continuity"]), revision)
+        except Exception as exc:
+            if strict_semantic:
+                raise
+            print(f'Comparación de personaje no disponible en respaldo ({type(exc).__name__})', flush=True)
     paths, report = [], []
     total_start = time.monotonic()
     max_attempts = int(os.getenv('UMBRAL_IMAGE_ATTEMPTS', '3'))
@@ -255,8 +262,13 @@ def generate_images(story, out, *, model_revision=None):
                 len(pipe.tokenizer(value, truncation=False).input_ids)
                 <= pipe.tokenizer.model_max_length))
         best_image, best_score, best_reasons = None, float('-inf'), []
-        attempts, candidates = [], []
-        for attempt in range(max_attempts):
+        attempts, candidates, appearances = [], [], []
+        cast = authored[i].get('visible_cast', []) if authored else []
+        # An image embedding of a group cannot tell which person belongs to a role.
+        role = cast[0] if len(cast) == 1 else None
+        rank_shot = ranker is not None and (strict_semantic or role is not None)
+        attempt_limit = min(max_attempts, 2) if rank_shot and not strict_semantic else max_attempts
+        for attempt in range(attempt_limit):
             seed = int(story.get('image_seed_base', 7300)) + i + attempt * 1009
             image = pipe(prompt=prompt, num_inference_steps=steps, guidance_scale=guidance,
                          height=height, width=width,
@@ -267,17 +279,34 @@ def generate_images(story, out, *, model_revision=None):
                     score, reasons = assess_image(image, prev)
             else:
                 score, reasons = assess_image(image)
-            if ranker is not None:
-                # Compare all earlier shots rather than only adjacent frames.
-                for previous in paths[:-1]:
-                    with Image.open(previous) as prev:
-                        _, prior_reasons = assess_image(image, prev)
-                    if 'near_duplicate' in prior_reasons and 'near_duplicate' not in reasons:
-                        reasons.append('near_duplicate')
-                target, margin = (None, None) if reasons else ranker.score(image, i)
+            if rank_shot:
+                if strict_semantic:
+                    for previous in paths[:-1]:
+                        with Image.open(previous) as prev:
+                            _, prior_reasons = assess_image(image, prev)
+                        if 'near_duplicate' in prior_reasons and 'near_duplicate' not in reasons:
+                            reasons.append('near_duplicate')
+                target, margin, appearance = None, None, None
+                if not reasons:
+                    try:
+                        if role is None:
+                            target, margin = ranker.score(image, i)
+                        else:
+                            target, margin, appearance = ranker.measure(image, i)
+                    except Exception:
+                        if strict_semantic:
+                            raise
+                        # Preserve the unaided long cut if model inference fails.
+                        pass
+                try:
+                    similarity = appearance_similarity(role_references.get(role), appearance)
+                except ValueError:
+                    similarity, appearance = None, None
                 attempts.append({'seed': seed, 'score': score, 'reasons': reasons,
-                                 'semantic_score': target, 'semantic_margin': margin})
+                                 'semantic_score': target, 'semantic_margin': margin,
+                                 'reference_similarity': similarity})
                 candidates.append(image if not reasons else None)
+                appearances.append(appearance)
                 continue
             attempts.append({'seed': seed, 'score': score, 'reasons': reasons})
             if not reasons:
@@ -287,21 +316,28 @@ def generate_images(story, out, *, model_revision=None):
                 best_image, best_score, best_reasons = image, score, reasons
             print(f'Imagen {i + 1}: intento {attempt + 1} rechazado '
                   f'({", ".join(reasons)}); regenerando', flush=True)
-        if ranker is not None:
+        if rank_shot:
             from scripts.umbral3_semantic import choose_candidate
+            semantic_match = True
             try:
                 selected = choose_candidate(attempts)
             except (RuntimeError, ValueError):
-                report.append({'scene': i + 1, 'attempts': attempts,
-                               'accepted_score': None, 'selected_candidate': None,
-                               'semantic_revision': revision, 'visual_approved': False,
-                               'failure': 'no_acceptable_semantic_candidate'})
-                (out / 'image_quality_report.json').write_text(
-                    json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
-                print(f'Plano {i + 1}: sin candidato visual que supere la comparación semántica', flush=True)
-                raise
+                semantic_match = False
+                selected = next((j for j, candidate in enumerate(candidates) if candidate is not None), None)
+                if strict_semantic or selected is None:
+                    report.append({'scene': i + 1, 'attempts': attempts,
+                                   'accepted_score': None, 'selected_candidate': None,
+                                   'semantic_revision': revision, 'visual_approved': False,
+                                   'failure': 'no_acceptable_semantic_candidate'})
+                    (out / 'image_quality_report.json').write_text(
+                        json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
+                    print(f'Plano {i + 1}: sin candidato visual que supere la comparación semántica', flush=True)
+                    raise
             best_image = candidates[selected]
             best_score, best_reasons = attempts[selected]['score'], []
+            if semantic_match and role is not None and appearances[selected] is not None:
+                # The first matching view stays the reference for that character.
+                role_references.setdefault(role, appearances[selected])
         if best_reasons:
             # Do not silently publish an objectively defective frame.
             raise RuntimeError(f'Imagen {i + 1} sin candidato válido tras '
@@ -312,7 +348,7 @@ def generate_images(story, out, *, model_revision=None):
                        'accepted_score': best_score,
                        'prompt_profile': ('review-informed' if authored and prompt != scene else 'original'),
                        **({'selected_candidate': selected, 'semantic_revision': revision,
-                           'visual_approved': False} if ranker is not None else {})})
+                           'semantic_match': semantic_match, 'visual_approved': False} if rank_shot else {})})
         print(f'Imagen: {i + 1}/{len(story["scenes"])} '
               f'({time.monotonic() - scene_start:.1f}s; '
               f'{len(attempts)} intento(s))', flush=True)
