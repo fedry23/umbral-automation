@@ -25,3 +25,13 @@
 8. Medir a 24, 72 y 168 horas cuando haya observaciones reales; no inventar instantáneas pasadas ni mezclar el formato largo con el corto.
 
 Cobertura inicial: 28/11/2026–01/12/2026, ambas franjas. Después de esa fecha, hay que ampliar scheduled.json junto a los nuevos relatos. No se garantiza el primer estreno hasta recibir un recibo real. Se mantiene la decisión del propietario de evaluar creativamente en publicaciones reales, sin renderizar pilotos adicionales.
+
+### Ilustraciones verificadas para Historias
+
+Para una Historia que tenga imágenes revisadas, registra un pack de nombre
+fijo en `scripts/archive_art.py` y adjunta el manifiesto con título, lista
+exacta de escenas y SHA-256 de cada JPEG vertical en `cinematic5/assets`. El
+mismo pack se usa para corte y respaldo cuando ambos describen el mismo
+plano. El render no sustituye un pack por imágenes al azar. Las imágenes
+pueden tener procedencia generativa, pero se revisan una por una antes de
+fijarlas. La primera Historia cubierta es «La butaca diecisiete».

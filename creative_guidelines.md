@@ -55,3 +55,25 @@ el encuadre. Añadir después solo los rasgos de continuidad imprescindibles. No
 anteponer un párrafo común largo: el codificador puede recortarlo y perder la
 acción. Revisar las imágenes generadas: pasar validación MP4 no demuestra que
 los seis dibujos representen correctamente los seis momentos de la historia.
+
+### Pautas de la revisión visual de diciembre
+
+La revisión de 39 MP4 vinculados a recibos (incluidas las pruebas históricas)
+registró patrones, no puntuaciones de audiencia. Conservar el sujeto y el lugar
+entre planos; empezar por una acción que realmente se vea en ese fragmento.
+Elegir la huella o consecuencia visible si una acción completa exigiría varias
+personas encadenadas, reflejos ambiguos o manos sobrepuestas. Si una persona es
+indispensable, usar una figura, encuadre holgado, perspectiva real y oclusión
+intencionada. Para un detalle anatómico, mantener la conexión visible (p. ej.
+mano y muñeca); no usar cuerpos cortados como atajo. El terror debe salir de
+una anomalía concreta, no de anatomía accidental ni fondos abstractos.
+
+En `learning/visual-review.json` registrar el ID del recibo y solo las etiquetas
+de fallos realmente vistos al contrastar MP4 y narración. Con dos Reels distintos
+por defecto, `scripts/visual_feedback.py` añade un máximo de dos indicaciones
+cortas a futuros prompts, según la escena y la frecuencia observada. Si no
+caben en el modelo, se conserva la indicación original. La comparación
+semántica se centra en la acción del storyboard, no en la estética que
+se repite entre planos. No presentar esa comparación como verificación
+anatómica. Mantener el respaldo y la duración, y revisar resultados reales
+antes de afirmar una mejora.

@@ -1878,127 +1878,125 @@
     "narration": "La butaca diecisiete bajó sola al terminar la sesión. El terciopelo se hundía como si alguien siguiera sentado. El proyector arrancó sin película. En pantalla apareció el pasillo. Me quedé quieto. Mi figura de la pantalla siguió andando. Corté la corriente. Solo se apagó la luz del pasillo. Dentro de la butaca había dos huecos, uno detrás del otro.",
     "caption": "En el cine vacío, la butaca diecisiete bajó sola. Lo raro fue lo que proyectó. ¿Te habrías sentado? Compártelo con quien se queda hasta los créditos. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
     "scenes": [
-      "One red cinema seat folded down in an empty row, seat seventeen with red velvet, empty single-screen cinema, hard sidelight, photorealistic horror film still, vertical, no text",
-      "A projectionist looking at an occupied seat cushion, projectionist in a navy cardigan, seat seventeen with red velvet, empty single-screen cinema, diffused window light, photorealistic horror film still, vertical, no text",
-      "A dark movie screen showing a cinema aisle, empty single-screen cinema, narrow task light, photorealistic horror film still, vertical, no text",
-      "A projectionist standing still beside a folded seat, projectionist in a navy cardigan, seat seventeen with red velvet, cold overhead light, photorealistic horror film still, vertical, no text",
-      "A projection booth with one switch turned off, empty single-screen cinema, deep directional shadows, photorealistic horror film still, vertical, no text",
-      "Two impressions in a single velvet cinema seat, seat seventeen with red velvet, empty single-screen cinema, faint rim light, photorealistic horror film still, vertical, no text"
+      "A single red velvet seat lowered between upright seats, wide from aisle, empty single-screen cinema, red velvet cinema seat with dark oak armrests, low natural light, single photographic film still",
+      "A shallow depression in an unoccupied red velvet seat cushion, close up from front, empty single-screen cinema, red velvet cinema seat with dark oak armrests, low natural light, single photographic film still",
+      "A cinema screen showing a photograph of an empty theatre aisle, wide from rear seats, empty single-screen cinema, low natural light, single photographic film still",
+      "A single small figure in natural proportions walking away inside the projected aisle, medium on projection screen, empty single-screen cinema, low natural light, single photographic film still",
+      "An industrial toggle switch on a projection booth wall beside a dark doorway, close up eye level, empty single-screen cinema, low natural light, single photographic film still",
+      "Two shallow dents one behind the other in the same velvet seat, low angle close up, empty single-screen cinema, red velvet cinema seat with dark oak armrests, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "empty single-screen cinema",
-        "object": "seat seventeen with red velvet",
-        "person": "projectionist in a navy cardigan"
+        "object": "red velvet cinema seat with dark oak armrests"
       },
       "shots": [
         {
-          "action": "One red cinema seat folded down in an empty row",
+          "action": "A single red velvet seat lowered between upright seats",
           "references": [
-            "object",
-            "place"
-          ],
-          "camera": "wide",
-          "narration": "La butaca diecisiete bajó sola al terminar la sesión.",
-          "prompt": "One red cinema seat folded down in an empty row, seat seventeen with red velvet, empty single-screen cinema, hard sidelight, photorealistic horror film still, vertical, no text",
-          "location": "empty single-screen cinema",
-          "lighting": "hard sidelight",
-          "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "projectionist in a navy cardigan",
-          "characters": "no visible person",
-          "objects": "seat seventeen with red velvet"
-        },
-        {
-          "action": "A projectionist looking at an occupied seat cushion",
-          "references": [
-            "person",
-            "object",
-            "place"
-          ],
-          "camera": "detail",
-          "narration": "El terciopelo se hundía como si alguien siguiera sentado.",
-          "prompt": "A projectionist looking at an occupied seat cushion, projectionist in a navy cardigan, seat seventeen with red velvet, empty single-screen cinema, diffused window light, photorealistic horror film still, vertical, no text",
-          "location": "empty single-screen cinema",
-          "lighting": "diffused window light",
-          "emotion": "unease",
-          "framing": "detail",
-          "wardrobe": "projectionist in a navy cardigan",
-          "characters": "projectionist in a navy cardigan",
-          "objects": "seat seventeen with red velvet"
-        },
-        {
-          "action": "A dark movie screen showing a cinema aisle",
-          "references": [
-            "place"
-          ],
-          "camera": "medium",
-          "narration": "El proyector arrancó sin película. En pantalla apareció el pasillo.",
-          "prompt": "A dark movie screen showing a cinema aisle, empty single-screen cinema, narrow task light, photorealistic horror film still, vertical, no text",
-          "location": "empty single-screen cinema",
-          "lighting": "narrow task light",
-          "emotion": "unease",
-          "framing": "medium",
-          "wardrobe": "projectionist in a navy cardigan",
-          "characters": "no visible person",
-          "objects": "no featured prop"
-        },
-        {
-          "action": "A projectionist standing still beside a folded seat",
-          "references": [
-            "person",
+            "place",
             "object"
           ],
-          "camera": "wide",
-          "narration": "Me quedé quieto. Mi figura de la pantalla siguió andando.",
-          "prompt": "A projectionist standing still beside a folded seat, projectionist in a navy cardigan, seat seventeen with red velvet, cold overhead light, photorealistic horror film still, vertical, no text",
+          "camera": "wide from aisle",
+          "narration": "La butaca diecisiete bajó sola al terminar la sesión.",
+          "prompt": "A single red velvet seat lowered between upright seats, wide from aisle, empty single-screen cinema, red velvet cinema seat with dark oak armrests, low natural light, single photographic film still",
           "location": "empty single-screen cinema",
-          "lighting": "cold overhead light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "projectionist in a navy cardigan",
-          "characters": "projectionist in a navy cardigan",
-          "objects": "seat seventeen with red velvet"
+          "framing": "wide from aisle",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A single red velvet seat lowered between upright seats"
         },
         {
-          "action": "A projection booth with one switch turned off",
+          "action": "A shallow depression in an unoccupied red velvet seat cushion",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close up from front",
+          "narration": "El terciopelo se hundía como si alguien siguiera sentado.",
+          "prompt": "A shallow depression in an unoccupied red velvet seat cushion, close up from front, empty single-screen cinema, red velvet cinema seat with dark oak armrests, low natural light, single photographic film still",
+          "location": "empty single-screen cinema",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "close up from front",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A shallow depression in an unoccupied red velvet seat cushion"
+        },
+        {
+          "action": "A cinema screen showing a photograph of an empty theatre aisle",
           "references": [
             "place"
           ],
-          "camera": "detail",
+          "camera": "wide from rear seats",
+          "narration": "El proyector arrancó sin película. En pantalla apareció el pasillo.",
+          "prompt": "A cinema screen showing a photograph of an empty theatre aisle, wide from rear seats, empty single-screen cinema, low natural light, single photographic film still",
+          "location": "empty single-screen cinema",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "wide from rear seats",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A cinema screen showing a photograph of an empty theatre aisle"
+        },
+        {
+          "action": "A single small figure in natural proportions walking away inside the projected aisle",
+          "references": [
+            "place"
+          ],
+          "camera": "medium on projection screen",
+          "narration": "Me quedé quieto. Mi figura de la pantalla siguió andando.",
+          "prompt": "A single small figure in natural proportions walking away inside the projected aisle, medium on projection screen, empty single-screen cinema, low natural light, single photographic film still",
+          "location": "empty single-screen cinema",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "medium on projection screen",
+          "wardrobe": "dark plain clothing",
+          "characters": "one small projected figure",
+          "objects": "A single small figure in natural proportions walking away inside the projected aisle"
+        },
+        {
+          "action": "An industrial toggle switch on a projection booth wall beside a dark doorway",
+          "references": [
+            "place"
+          ],
+          "camera": "close up eye level",
           "narration": "Corté la corriente. Solo se apagó la luz del pasillo.",
-          "prompt": "A projection booth with one switch turned off, empty single-screen cinema, deep directional shadows, photorealistic horror film still, vertical, no text",
+          "prompt": "An industrial toggle switch on a projection booth wall beside a dark doorway, close up eye level, empty single-screen cinema, low natural light, single photographic film still",
           "location": "empty single-screen cinema",
-          "lighting": "deep directional shadows",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "detail",
-          "wardrobe": "projectionist in a navy cardigan",
-          "characters": "no visible person",
-          "objects": "no featured prop"
+          "framing": "close up eye level",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "An industrial toggle switch on a projection booth wall beside a dark doorway"
         },
         {
-          "action": "Two impressions in a single velvet cinema seat",
+          "action": "Two shallow dents one behind the other in the same velvet seat",
           "references": [
-            "object",
-            "place"
+            "place",
+            "object"
           ],
-          "camera": "medium",
+          "camera": "low angle close up",
           "narration": "Dentro de la butaca había dos huecos, uno detrás del otro.",
-          "prompt": "Two impressions in a single velvet cinema seat, seat seventeen with red velvet, empty single-screen cinema, faint rim light, photorealistic horror film still, vertical, no text",
+          "prompt": "Two shallow dents one behind the other in the same velvet seat, low angle close up, empty single-screen cinema, red velvet cinema seat with dark oak armrests, low natural light, single photographic film still",
           "location": "empty single-screen cinema",
-          "lighting": "faint rim light",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "medium",
-          "wardrobe": "projectionist in a navy cardigan",
-          "characters": "no visible person",
-          "objects": "seat seventeen with red velvet"
+          "framing": "low angle close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "Two shallow dents one behind the other in the same velvet seat"
         }
       ]
     },
     "format": "cinematic-5",
     "episode_number": 0,
-    "image_seed_base": 62121
+    "image_seed_base": 62121,
+    "visual_pack": "butaca-diecisiete"
   },
   "2026-12-07_09": {
     "title": "El hilo de coser",
@@ -2006,119 +2004,116 @@
     "narration": "La máquina cosía sin tela debajo de la aguja. El carrete giraba, pero el hilo cruzaba toda la mesa. Retrocedí. El hilo salió tirante de mi propio puño. Lo corté con unas tijeras. El extremo suelto cayó hacia arriba. Mi abrigo se levantó de la silla y me ofreció la manga. Ahora siempre dejo la máquina vacía. A veces amanece con mi talla.",
     "caption": "La máquina cosió una manga que no tocaba. ¿Qué habrías hecho al ver moverse el hilo? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
     "scenes": [
-      "A sewing machine running with no fabric under it, small tailoring workshop, hard sidelight, photorealistic horror film still, vertical, no text",
-      "A taut white thread extending from a free spool, spool of white thread, diffused window light, photorealistic horror film still, vertical, no text",
-      "A tailor taking a step back from a sewing machine, tailor in a plum vest, small tailoring workshop, narrow task light, photorealistic horror film still, vertical, no text",
-      "A pair of scissors above stretched white thread, spool of white thread, small tailoring workshop, cold overhead light, photorealistic horror film still, vertical, no text",
-      "An unfinished coat suspended above a tailor table, small tailoring workshop, deep directional shadows, photorealistic horror film still, vertical, no text",
-      "A tailor beside a motionless spool at dawn, tailor in a plum vest, spool of white thread, faint rim light, photorealistic horror film still, vertical, no text"
+      "A sewing machine needle above its bare steel plate, needle level macro, small tailoring workshop, low natural light, single photographic film still",
+      "White sewing thread stretched from a spool across a wooden bench, bench level close up, small tailoring workshop, spool of white thread, low natural light, single photographic film still",
+      "Taut white thread caught in an empty coat cuff hanging over a chair, side close up, small tailoring workshop, low natural light, single photographic film still",
+      "Open dressmaking scissors beside a cut thread on the workbench, overhead detail, small tailoring workshop, low natural light, single photographic film still",
+      "A suspended coat sleeve above the chair back, chair level medium, small tailoring workshop, low natural light, single photographic film still",
+      "A quiet sewing machine with matching coat lining scraps in an open drawer, wide from table edge, small tailoring workshop, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "small tailoring workshop",
-        "object": "spool of white thread",
-        "person": "tailor in a plum vest"
+        "object": "spool of white thread"
       },
       "shots": [
         {
-          "action": "A sewing machine running with no fabric under it",
+          "action": "A sewing machine needle above its bare steel plate",
           "references": [
             "place"
           ],
-          "camera": "wide",
+          "camera": "needle level macro",
           "narration": "La máquina cosía sin tela debajo de la aguja.",
-          "prompt": "A sewing machine running with no fabric under it, small tailoring workshop, hard sidelight, photorealistic horror film still, vertical, no text",
+          "prompt": "A sewing machine needle above its bare steel plate, needle level macro, small tailoring workshop, low natural light, single photographic film still",
           "location": "small tailoring workshop",
-          "lighting": "hard sidelight",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "tailor in a plum vest",
-          "characters": "no visible person",
-          "objects": "no featured prop"
+          "framing": "needle level macro",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A sewing machine needle above its bare steel plate"
         },
         {
-          "action": "A taut white thread extending from a free spool",
+          "action": "White sewing thread stretched from a spool across a wooden bench",
           "references": [
+            "place",
             "object"
           ],
-          "camera": "detail",
+          "camera": "bench level close up",
           "narration": "El carrete giraba, pero el hilo cruzaba toda la mesa.",
-          "prompt": "A taut white thread extending from a free spool, spool of white thread, diffused window light, photorealistic horror film still, vertical, no text",
+          "prompt": "White sewing thread stretched from a spool across a wooden bench, bench level close up, small tailoring workshop, spool of white thread, low natural light, single photographic film still",
           "location": "small tailoring workshop",
-          "lighting": "diffused window light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "detail",
-          "wardrobe": "tailor in a plum vest",
-          "characters": "no visible person",
-          "objects": "spool of white thread"
+          "framing": "bench level close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "White sewing thread stretched from a spool across a wooden bench"
         },
         {
-          "action": "A tailor taking a step back from a sewing machine",
+          "action": "Taut white thread caught in an empty coat cuff hanging over a chair",
           "references": [
-            "person",
             "place"
           ],
-          "camera": "medium",
+          "camera": "side close up",
           "narration": "Retrocedí. El hilo salió tirante de mi propio puño.",
-          "prompt": "A tailor taking a step back from a sewing machine, tailor in a plum vest, small tailoring workshop, narrow task light, photorealistic horror film still, vertical, no text",
+          "prompt": "Taut white thread caught in an empty coat cuff hanging over a chair, side close up, small tailoring workshop, low natural light, single photographic film still",
           "location": "small tailoring workshop",
-          "lighting": "narrow task light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "medium",
-          "wardrobe": "tailor in a plum vest",
-          "characters": "tailor in a plum vest",
-          "objects": "no featured prop"
+          "framing": "side close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "Taut white thread caught in an empty coat cuff hanging over a chair"
         },
         {
-          "action": "A pair of scissors above stretched white thread",
+          "action": "Open dressmaking scissors beside a cut thread on the workbench",
           "references": [
-            "object",
             "place"
           ],
-          "camera": "wide",
+          "camera": "overhead detail",
           "narration": "Lo corté con unas tijeras. El extremo suelto cayó hacia arriba.",
-          "prompt": "A pair of scissors above stretched white thread, spool of white thread, small tailoring workshop, cold overhead light, photorealistic horror film still, vertical, no text",
+          "prompt": "Open dressmaking scissors beside a cut thread on the workbench, overhead detail, small tailoring workshop, low natural light, single photographic film still",
           "location": "small tailoring workshop",
-          "lighting": "cold overhead light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "tailor in a plum vest",
-          "characters": "no visible person",
-          "objects": "spool of white thread"
+          "framing": "overhead detail",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "Open dressmaking scissors beside a cut thread on the workbench"
         },
         {
-          "action": "An unfinished coat suspended above a tailor table",
+          "action": "A suspended coat sleeve above the chair back",
           "references": [
             "place"
           ],
-          "camera": "detail",
+          "camera": "chair level medium",
           "narration": "Mi abrigo se levantó de la silla y me ofreció la manga.",
-          "prompt": "An unfinished coat suspended above a tailor table, small tailoring workshop, deep directional shadows, photorealistic horror film still, vertical, no text",
+          "prompt": "A suspended coat sleeve above the chair back, chair level medium, small tailoring workshop, low natural light, single photographic film still",
           "location": "small tailoring workshop",
-          "lighting": "deep directional shadows",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "detail",
-          "wardrobe": "tailor in a plum vest",
-          "characters": "no visible person",
-          "objects": "no featured prop"
+          "framing": "chair level medium",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A suspended coat sleeve above the chair back"
         },
         {
-          "action": "A tailor beside a motionless spool at dawn",
+          "action": "A quiet sewing machine with matching coat lining scraps in an open drawer",
           "references": [
-            "person",
-            "object"
+            "place"
           ],
-          "camera": "medium",
+          "camera": "wide from table edge",
           "narration": "Ahora siempre dejo la máquina vacía. A veces amanece con mi talla.",
-          "prompt": "A tailor beside a motionless spool at dawn, tailor in a plum vest, spool of white thread, faint rim light, photorealistic horror film still, vertical, no text",
+          "prompt": "A quiet sewing machine with matching coat lining scraps in an open drawer, wide from table edge, small tailoring workshop, low natural light, single photographic film still",
           "location": "small tailoring workshop",
-          "lighting": "faint rim light",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "medium",
-          "wardrobe": "tailor in a plum vest",
-          "characters": "tailor in a plum vest",
-          "objects": "spool of white thread"
+          "framing": "wide from table edge",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A quiet sewing machine with matching coat lining scraps in an open drawer"
         }
       ]
     },
@@ -2132,120 +2127,119 @@
     "narration": "La escalera tenía un peldaño más cada vez que contaba. Marqué el noveno con tiza. Al bajar encontré el décimo. Abajo alguien contó once en voz alta. Era mi voz. Subí hasta la tapa sin volver a mirar abajo. Empujé la tapa. Al otro lado olía a mi cocina. Conté nueve para tranquilizarme. Debajo del suelo, alguien dijo diez.",
     "caption": "La escalera del aljibe ganaba peldaños cada vez que miraba. ¿Habrías bajado uno más? Compártelo con quien nunca se saltaría un escalón. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
     "scenes": [
-      "A rusted ladder descending through a cistern hatch, rusted iron ladder, old masonry cistern entrance, hard sidelight, photorealistic horror film still, vertical, no text",
-      "A caretaker shining a light through a round hatch, caretaker in a tan utility jacket, old masonry cistern entrance, diffused window light, photorealistic horror film still, vertical, no text",
-      "A clear lower rung above a dark water surface, rusted iron ladder, narrow task light, photorealistic horror film still, vertical, no text",
-      "A caretaker climbing toward a narrowing hatch, caretaker in a tan utility jacket, rusted iron ladder, cold overhead light, photorealistic horror film still, vertical, no text",
-      "An iron rung close below a closed cistern hatch, rusted iron ladder, old masonry cistern entrance, deep directional shadows, photorealistic horror film still, vertical, no text",
-      "A black hatch opening in a shallow flooded floor, old masonry cistern entrance, faint rim light, photorealistic horror film still, vertical, no text"
+      "A rung of an iron ladder extending through a round masonry hatch, high angle wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
+      "Two rusted ladder rungs bearing chalk marks at different depths, slanted close up, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
+      "An iron ladder ending just above dark still water, low level wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
+      "A stretching line of iron rungs below a narrow shaft of light, upward angle medium, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
+      "A heavy cistern lid lifted slightly toward a tiled kitchen floor, floor level detail, old masonry cistern entrance, low natural light, single photographic film still",
+      "A dark round cistern hatch in a shallow flooded floor, eye level wide, old masonry cistern entrance, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "old masonry cistern entrance",
-        "object": "rusted iron ladder",
-        "person": "caretaker in a tan utility jacket"
+        "object": "rusted iron ladder"
       },
       "shots": [
         {
-          "action": "A rusted ladder descending through a cistern hatch",
+          "action": "A rung of an iron ladder extending through a round masonry hatch",
           "references": [
-            "object",
-            "place"
+            "place",
+            "object"
           ],
-          "camera": "wide",
+          "camera": "high angle wide",
           "narration": "La escalera tenía un peldaño más cada vez que contaba.",
-          "prompt": "A rusted ladder descending through a cistern hatch, rusted iron ladder, old masonry cistern entrance, hard sidelight, photorealistic horror film still, vertical, no text",
+          "prompt": "A rung of an iron ladder extending through a round masonry hatch, high angle wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
           "location": "old masonry cistern entrance",
-          "lighting": "hard sidelight",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "caretaker in a tan utility jacket",
-          "characters": "no visible person",
-          "objects": "rusted iron ladder"
+          "framing": "high angle wide",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A rung of an iron ladder extending through a round masonry hatch"
         },
         {
-          "action": "A caretaker shining a light through a round hatch",
+          "action": "Two rusted ladder rungs bearing chalk marks at different depths",
           "references": [
-            "person",
-            "place"
+            "place",
+            "object"
           ],
-          "camera": "detail",
+          "camera": "slanted close up",
           "narration": "Marqué el noveno con tiza. Al bajar encontré el décimo.",
-          "prompt": "A caretaker shining a light through a round hatch, caretaker in a tan utility jacket, old masonry cistern entrance, diffused window light, photorealistic horror film still, vertical, no text",
+          "prompt": "Two rusted ladder rungs bearing chalk marks at different depths, slanted close up, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
           "location": "old masonry cistern entrance",
-          "lighting": "diffused window light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "detail",
-          "wardrobe": "caretaker in a tan utility jacket",
-          "characters": "caretaker in a tan utility jacket",
-          "objects": "no featured prop"
+          "framing": "slanted close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "Two rusted ladder rungs bearing chalk marks at different depths"
         },
         {
-          "action": "A clear lower rung above a dark water surface",
+          "action": "An iron ladder ending just above dark still water",
           "references": [
+            "place",
             "object"
           ],
-          "camera": "medium",
+          "camera": "low level wide",
           "narration": "Abajo alguien contó once en voz alta. Era mi voz.",
-          "prompt": "A clear lower rung above a dark water surface, rusted iron ladder, narrow task light, photorealistic horror film still, vertical, no text",
+          "prompt": "An iron ladder ending just above dark still water, low level wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
           "location": "old masonry cistern entrance",
-          "lighting": "narrow task light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "medium",
-          "wardrobe": "caretaker in a tan utility jacket",
-          "characters": "no visible person",
-          "objects": "rusted iron ladder"
+          "framing": "low level wide",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "An iron ladder ending just above dark still water"
         },
         {
-          "action": "A caretaker climbing toward a narrowing hatch",
+          "action": "A stretching line of iron rungs below a narrow shaft of light",
           "references": [
-            "person",
+            "place",
             "object"
           ],
-          "camera": "wide",
+          "camera": "upward angle medium",
           "narration": "Subí hasta la tapa sin volver a mirar abajo.",
-          "prompt": "A caretaker climbing toward a narrowing hatch, caretaker in a tan utility jacket, rusted iron ladder, cold overhead light, photorealistic horror film still, vertical, no text",
+          "prompt": "A stretching line of iron rungs below a narrow shaft of light, upward angle medium, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
           "location": "old masonry cistern entrance",
-          "lighting": "cold overhead light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "caretaker in a tan utility jacket",
-          "characters": "caretaker in a tan utility jacket",
-          "objects": "rusted iron ladder"
+          "framing": "upward angle medium",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A stretching line of iron rungs below a narrow shaft of light"
         },
         {
-          "action": "An iron rung close below a closed cistern hatch",
+          "action": "A heavy cistern lid lifted slightly toward a tiled kitchen floor",
           "references": [
-            "object",
             "place"
           ],
-          "camera": "detail",
+          "camera": "floor level detail",
           "narration": "Empujé la tapa. Al otro lado olía a mi cocina.",
-          "prompt": "An iron rung close below a closed cistern hatch, rusted iron ladder, old masonry cistern entrance, deep directional shadows, photorealistic horror film still, vertical, no text",
+          "prompt": "A heavy cistern lid lifted slightly toward a tiled kitchen floor, floor level detail, old masonry cistern entrance, low natural light, single photographic film still",
           "location": "old masonry cistern entrance",
-          "lighting": "deep directional shadows",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "detail",
-          "wardrobe": "caretaker in a tan utility jacket",
-          "characters": "no visible person",
-          "objects": "rusted iron ladder"
+          "framing": "floor level detail",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A heavy cistern lid lifted slightly toward a tiled kitchen floor"
         },
         {
-          "action": "A black hatch opening in a shallow flooded floor",
+          "action": "A dark round cistern hatch in a shallow flooded floor",
           "references": [
             "place"
           ],
-          "camera": "medium",
+          "camera": "eye level wide",
           "narration": "Conté nueve para tranquilizarme. Debajo del suelo, alguien dijo diez.",
-          "prompt": "A black hatch opening in a shallow flooded floor, old masonry cistern entrance, faint rim light, photorealistic horror film still, vertical, no text",
+          "prompt": "A dark round cistern hatch in a shallow flooded floor, eye level wide, old masonry cistern entrance, low natural light, single photographic film still",
           "location": "old masonry cistern entrance",
-          "lighting": "faint rim light",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "medium",
-          "wardrobe": "caretaker in a tan utility jacket",
-          "characters": "no visible person",
-          "objects": "no featured prop"
+          "framing": "eye level wide",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A dark round cistern hatch in a shallow flooded floor"
         }
       ]
     },
@@ -2388,121 +2382,119 @@
     "narration": "El retrovisor de la cuneta reflejaba un coche invisible. Dos faros se acercaban en el cristal agrietado. Dejé el retrovisor en un poste. El reflejo empezó a frenar. La puerta del copiloto se abrió hacia el arcén. Entré por el lado del conductor. El asiento de al lado estaba mojado. Miré mi retrovisor. Tenía exactamente la grieta del otro.",
     "caption": "Un retrovisor tirado en la cuneta reflejaba las luces de un coche que no se veía. ¿Lo habrías recogido? Compártelo con quien vuelve solo de noche. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
     "scenes": [
-      "A broken rearview mirror on an empty shoulder, cracked rectangular rearview mirror, empty mountain road shoulder, hard sidelight, photorealistic horror film still, vertical, no text",
-      "Two headlight points inside a cracked rearview mirror, cracked rectangular rearview mirror, diffused window light, photorealistic horror film still, vertical, no text",
-      "A driver placing a mirror on a roadside post, driver in a grey quilted vest, cracked rectangular rearview mirror, empty mountain road shoulder, narrow task light, photorealistic horror film still, vertical, no text",
-      "A car with a dark open passenger door, empty mountain road shoulder, cold overhead light, photorealistic horror film still, vertical, no text",
-      "A driver peering through a wet windshield, driver in a grey quilted vest, empty mountain road shoulder, deep directional shadows, photorealistic horror film still, vertical, no text",
-      "A cracked rearview mirror mounted inside a car, cracked rectangular rearview mirror, driver in a grey quilted vest, faint rim light, photorealistic horror film still, vertical, no text"
+      "A cracked rearview mirror lying on a gravel shoulder, wide ground level, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
+      "Two headlight points inside a cracked rearview mirror at night, mirror close up, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
+      "A cracked rearview mirror resting against the top of a roadside post, near angle detail, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
+      "A still car with an open passenger door facing the empty shoulder, wide outside passenger side, deserted mountain road shoulder, low natural light, single photographic film still",
+      "A single empty passenger seat with a wet patch in the fabric, side door close up, deserted mountain road shoulder, low natural light, single photographic film still",
+      "A cracked rearview mirror mounted inside one car cabin, dashboard level detail, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "place": "empty mountain road shoulder",
-        "object": "cracked rectangular rearview mirror",
-        "person": "driver in a grey quilted vest"
+        "place": "deserted mountain road shoulder",
+        "object": "cracked rectangular rearview mirror"
       },
       "shots": [
         {
-          "action": "A broken rearview mirror on an empty shoulder",
+          "action": "A cracked rearview mirror lying on a gravel shoulder",
           "references": [
-            "object",
-            "place"
-          ],
-          "camera": "wide",
-          "narration": "El retrovisor de la cuneta reflejaba un coche invisible.",
-          "prompt": "A broken rearview mirror on an empty shoulder, cracked rectangular rearview mirror, empty mountain road shoulder, hard sidelight, photorealistic horror film still, vertical, no text",
-          "location": "empty mountain road shoulder",
-          "lighting": "hard sidelight",
-          "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "driver in a grey quilted vest",
-          "characters": "no visible person",
-          "objects": "cracked rectangular rearview mirror"
-        },
-        {
-          "action": "Two headlight points inside a cracked rearview mirror",
-          "references": [
+            "place",
             "object"
           ],
-          "camera": "detail",
+          "camera": "wide ground level",
+          "narration": "El retrovisor de la cuneta reflejaba un coche invisible.",
+          "prompt": "A cracked rearview mirror lying on a gravel shoulder, wide ground level, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
+          "location": "deserted mountain road shoulder",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "wide ground level",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A cracked rearview mirror lying on a gravel shoulder"
+        },
+        {
+          "action": "Two headlight points inside a cracked rearview mirror at night",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "mirror close up",
           "narration": "Dos faros se acercaban en el cristal agrietado.",
-          "prompt": "Two headlight points inside a cracked rearview mirror, cracked rectangular rearview mirror, diffused window light, photorealistic horror film still, vertical, no text",
-          "location": "empty mountain road shoulder",
-          "lighting": "diffused window light",
+          "prompt": "Two headlight points inside a cracked rearview mirror at night, mirror close up, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
+          "location": "deserted mountain road shoulder",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "detail",
-          "wardrobe": "driver in a grey quilted vest",
-          "characters": "no visible person",
-          "objects": "cracked rectangular rearview mirror"
+          "framing": "mirror close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "Two headlight points inside a cracked rearview mirror at night"
         },
         {
-          "action": "A driver placing a mirror on a roadside post",
+          "action": "A cracked rearview mirror resting against the top of a roadside post",
           "references": [
-            "person",
-            "object",
-            "place"
+            "place",
+            "object"
           ],
-          "camera": "medium",
+          "camera": "near angle detail",
           "narration": "Dejé el retrovisor en un poste. El reflejo empezó a frenar.",
-          "prompt": "A driver placing a mirror on a roadside post, driver in a grey quilted vest, cracked rectangular rearview mirror, empty mountain road shoulder, narrow task light, photorealistic horror film still, vertical, no text",
-          "location": "empty mountain road shoulder",
-          "lighting": "narrow task light",
+          "prompt": "A cracked rearview mirror resting against the top of a roadside post, near angle detail, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
+          "location": "deserted mountain road shoulder",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "medium",
-          "wardrobe": "driver in a grey quilted vest",
-          "characters": "driver in a grey quilted vest",
-          "objects": "cracked rectangular rearview mirror"
+          "framing": "near angle detail",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A cracked rearview mirror resting against the top of a roadside post"
         },
         {
-          "action": "A car with a dark open passenger door",
+          "action": "A still car with an open passenger door facing the empty shoulder",
           "references": [
             "place"
           ],
-          "camera": "wide",
+          "camera": "wide outside passenger side",
           "narration": "La puerta del copiloto se abrió hacia el arcén.",
-          "prompt": "A car with a dark open passenger door, empty mountain road shoulder, cold overhead light, photorealistic horror film still, vertical, no text",
-          "location": "empty mountain road shoulder",
-          "lighting": "cold overhead light",
+          "prompt": "A still car with an open passenger door facing the empty shoulder, wide outside passenger side, deserted mountain road shoulder, low natural light, single photographic film still",
+          "location": "deserted mountain road shoulder",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "driver in a grey quilted vest",
-          "characters": "no visible person",
-          "objects": "no featured prop"
+          "framing": "wide outside passenger side",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A still car with an open passenger door facing the empty shoulder"
         },
         {
-          "action": "A driver peering through a wet windshield",
+          "action": "A single empty passenger seat with a wet patch in the fabric",
           "references": [
-            "person",
             "place"
           ],
-          "camera": "detail",
+          "camera": "side door close up",
           "narration": "Entré por el lado del conductor. El asiento de al lado estaba mojado.",
-          "prompt": "A driver peering through a wet windshield, driver in a grey quilted vest, empty mountain road shoulder, deep directional shadows, photorealistic horror film still, vertical, no text",
-          "location": "empty mountain road shoulder",
-          "lighting": "deep directional shadows",
+          "prompt": "A single empty passenger seat with a wet patch in the fabric, side door close up, deserted mountain road shoulder, low natural light, single photographic film still",
+          "location": "deserted mountain road shoulder",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "detail",
-          "wardrobe": "driver in a grey quilted vest",
-          "characters": "driver in a grey quilted vest",
-          "objects": "no featured prop"
+          "framing": "side door close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A single empty passenger seat with a wet patch in the fabric"
         },
         {
-          "action": "A cracked rearview mirror mounted inside a car",
+          "action": "A cracked rearview mirror mounted inside one car cabin",
           "references": [
-            "object",
-            "person"
+            "place",
+            "object"
           ],
-          "camera": "medium",
+          "camera": "dashboard level detail",
           "narration": "Miré mi retrovisor. Tenía exactamente la grieta del otro.",
-          "prompt": "A cracked rearview mirror mounted inside a car, cracked rectangular rearview mirror, driver in a grey quilted vest, faint rim light, photorealistic horror film still, vertical, no text",
-          "location": "empty mountain road shoulder",
-          "lighting": "faint rim light",
+          "prompt": "A cracked rearview mirror mounted inside one car cabin, dashboard level detail, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
+          "location": "deserted mountain road shoulder",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "medium",
-          "wardrobe": "driver in a grey quilted vest",
-          "characters": "driver in a grey quilted vest",
-          "objects": "cracked rectangular rearview mirror"
+          "framing": "dashboard level detail",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A cracked rearview mirror mounted inside one car cabin"
         }
       ]
     },
@@ -2516,123 +2508,119 @@
     "narration": "La piedra amaneció con un número grabado. Al día siguiente tenía un dos. No parecía pintado. Esa noche oí un golpe. Le faltaba una esquina al escalón. Me la llevé arriba. Amaneció en el tercer peldaño. Cada mañana aparece otro escalón. La puerta de mi casa se aleja. Hoy la piedra no tiene número. Tiene el relieve de mi llave.",
     "caption": "Encontré una piedra que amanecía con un número distinto. ¿La habrías dejado en el mismo sitio otra noche? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
     "scenes": [
-      "A flat stone sitting on an empty first stair, flat numbered river stone, stone stairwell in an old apartment block, hard sidelight, photorealistic horror film still, vertical, no text",
-      "A river stone turning in a resident's hand, resident in a pale blue sweater, flat numbered river stone, diffused window light, photorealistic horror film still, vertical, no text",
-      "A stone beside a scar in an apartment stair, flat numbered river stone, stone stairwell in an old apartment block, narrow task light, photorealistic horror film still, vertical, no text",
-      "A resident carrying a stone up a dark stairwell, resident in a pale blue sweater, flat numbered river stone, stone stairwell in an old apartment block, cold overhead light, photorealistic horror film still, vertical, no text",
-      "A new stone stair below a locked apartment door, stone stairwell in an old apartment block, deep directional shadows, photorealistic horror film still, vertical, no text",
-      "A resident looking down at a stone on the lowest stair, resident in a pale blue sweater, flat numbered river stone, stone stairwell in an old apartment block, faint rim light, photorealistic horror film still, vertical, no text"
+      "A flat dark stone alone on the first step, stair level medium, stone stairwell in an old apartment block, flat dark river stone, low natural light, single photographic film still",
+      "A shallow carved groove on the face of a dark river stone, macro raking light, stone stairwell in an old apartment block, flat dark river stone, low natural light, single photographic film still",
+      "A chipped corner on a single stone stair with loose grit beside it, floor level detail, stone stairwell in an old apartment block, low natural light, single photographic film still",
+      "A dark river stone resting on a higher stair near the turn, mid stair close up, stone stairwell in an old apartment block, flat dark river stone, low natural light, single photographic film still",
+      "A tall staircase rising to a visibly distant closed apartment door, wide vertical from below, stone stairwell in an old apartment block, low natural light, single photographic film still",
+      "A small key shaped imprint pressed into the face of a flat stone, overhead macro, stone stairwell in an old apartment block, flat dark river stone, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "stone stairwell in an old apartment block",
-        "object": "flat numbered river stone",
-        "person": "resident in a pale blue sweater"
+        "object": "flat dark river stone"
       },
       "shots": [
         {
-          "action": "A flat stone sitting on an empty first stair",
+          "action": "A flat dark stone alone on the first step",
           "references": [
-            "object",
-            "place"
-          ],
-          "camera": "wide",
-          "narration": "La piedra amaneció con un número grabado.",
-          "prompt": "A flat stone sitting on an empty first stair, flat numbered river stone, stone stairwell in an old apartment block, hard sidelight, photorealistic horror film still, vertical, no text",
-          "location": "stone stairwell in an old apartment block",
-          "lighting": "hard sidelight",
-          "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "resident in a pale blue sweater",
-          "characters": "no visible person",
-          "objects": "flat numbered river stone"
-        },
-        {
-          "action": "A river stone turning in a resident's hand",
-          "references": [
-            "person",
+            "place",
             "object"
           ],
-          "camera": "detail",
+          "camera": "stair level medium",
+          "narration": "La piedra amaneció con un número grabado.",
+          "prompt": "A flat dark stone alone on the first step, stair level medium, stone stairwell in an old apartment block, flat dark river stone, low natural light, single photographic film still",
+          "location": "stone stairwell in an old apartment block",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "stair level medium",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A flat dark stone alone on the first step"
+        },
+        {
+          "action": "A shallow carved groove on the face of a dark river stone",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro raking light",
           "narration": "Al día siguiente tenía un dos. No parecía pintado.",
-          "prompt": "A river stone turning in a resident's hand, resident in a pale blue sweater, flat numbered river stone, diffused window light, photorealistic horror film still, vertical, no text",
+          "prompt": "A shallow carved groove on the face of a dark river stone, macro raking light, stone stairwell in an old apartment block, flat dark river stone, low natural light, single photographic film still",
           "location": "stone stairwell in an old apartment block",
-          "lighting": "diffused window light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "detail",
-          "wardrobe": "resident in a pale blue sweater",
-          "characters": "resident in a pale blue sweater",
-          "objects": "flat numbered river stone"
+          "framing": "macro raking light",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A shallow carved groove on the face of a dark river stone"
         },
         {
-          "action": "A stone beside a scar in an apartment stair",
+          "action": "A chipped corner on a single stone stair with loose grit beside it",
           "references": [
-            "object",
             "place"
           ],
-          "camera": "medium",
+          "camera": "floor level detail",
           "narration": "Esa noche oí un golpe. Le faltaba una esquina al escalón.",
-          "prompt": "A stone beside a scar in an apartment stair, flat numbered river stone, stone stairwell in an old apartment block, narrow task light, photorealistic horror film still, vertical, no text",
+          "prompt": "A chipped corner on a single stone stair with loose grit beside it, floor level detail, stone stairwell in an old apartment block, low natural light, single photographic film still",
           "location": "stone stairwell in an old apartment block",
-          "lighting": "narrow task light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "medium",
-          "wardrobe": "resident in a pale blue sweater",
-          "characters": "no visible person",
-          "objects": "flat numbered river stone"
+          "framing": "floor level detail",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A chipped corner on a single stone stair with loose grit beside it"
         },
         {
-          "action": "A resident carrying a stone up a dark stairwell",
+          "action": "A dark river stone resting on a higher stair near the turn",
           "references": [
-            "person",
-            "object",
-            "place"
+            "place",
+            "object"
           ],
-          "camera": "wide",
+          "camera": "mid stair close up",
           "narration": "Me la llevé arriba. Amaneció en el tercer peldaño.",
-          "prompt": "A resident carrying a stone up a dark stairwell, resident in a pale blue sweater, flat numbered river stone, stone stairwell in an old apartment block, cold overhead light, photorealistic horror film still, vertical, no text",
+          "prompt": "A dark river stone resting on a higher stair near the turn, mid stair close up, stone stairwell in an old apartment block, flat dark river stone, low natural light, single photographic film still",
           "location": "stone stairwell in an old apartment block",
-          "lighting": "cold overhead light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "resident in a pale blue sweater",
-          "characters": "resident in a pale blue sweater",
-          "objects": "flat numbered river stone"
+          "framing": "mid stair close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A dark river stone resting on a higher stair near the turn"
         },
         {
-          "action": "A new stone stair below a locked apartment door",
+          "action": "A tall staircase rising to a visibly distant closed apartment door",
           "references": [
             "place"
           ],
-          "camera": "detail",
+          "camera": "wide vertical from below",
           "narration": "Cada mañana aparece otro escalón. La puerta de mi casa se aleja.",
-          "prompt": "A new stone stair below a locked apartment door, stone stairwell in an old apartment block, deep directional shadows, photorealistic horror film still, vertical, no text",
+          "prompt": "A tall staircase rising to a visibly distant closed apartment door, wide vertical from below, stone stairwell in an old apartment block, low natural light, single photographic film still",
           "location": "stone stairwell in an old apartment block",
-          "lighting": "deep directional shadows",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "detail",
-          "wardrobe": "resident in a pale blue sweater",
-          "characters": "no visible person",
-          "objects": "no featured prop"
+          "framing": "wide vertical from below",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A tall staircase rising to a visibly distant closed apartment door"
         },
         {
-          "action": "A resident looking down at a stone on the lowest stair",
+          "action": "A small key shaped imprint pressed into the face of a flat stone",
           "references": [
-            "person",
-            "object",
-            "place"
+            "place",
+            "object"
           ],
-          "camera": "medium",
+          "camera": "overhead macro",
           "narration": "Hoy la piedra no tiene número. Tiene el relieve de mi llave.",
-          "prompt": "A resident looking down at a stone on the lowest stair, resident in a pale blue sweater, flat numbered river stone, stone stairwell in an old apartment block, faint rim light, photorealistic horror film still, vertical, no text",
+          "prompt": "A small key shaped imprint pressed into the face of a flat stone, overhead macro, stone stairwell in an old apartment block, flat dark river stone, low natural light, single photographic film still",
           "location": "stone stairwell in an old apartment block",
-          "lighting": "faint rim light",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "medium",
-          "wardrobe": "resident in a pale blue sweater",
-          "characters": "resident in a pale blue sweater",
-          "objects": "flat numbered river stone"
+          "framing": "overhead macro",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A small key shaped imprint pressed into the face of a flat stone"
         }
       ]
     },
@@ -2646,121 +2634,118 @@
     "narration": "El testigo rojo se encendió con el horno parado. Miré por la mirilla. Alguien había empañado el vidrio por dentro. Apagué el panel. El testigo empezó a encenderse con cada respiración. Un azulejo se deslizó hasta la mirilla, de canto. Me alejé hasta la puerta. Los rodillos dieron media vuelta. Volví al amanecer. El vidrio estaba limpio, salvo por una huella mía.",
     "caption": "En el horno apagado seguía encendida una luz roja. No avisaba de la temperatura. ¿Habrías abierto la mirilla? Compártelo con quien reconozca ese ruido. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
     "scenes": [
-      "A single red indicator above an idle ceramic kiln, quiet industrial ceramic kiln hall, hard sidelight, photorealistic horror film still, vertical, no text",
-      "Condensation on the room side of a circular kiln window, round kiln inspection window, quiet industrial ceramic kiln hall, diffused window light, photorealistic horror film still, vertical, no text",
-      "A technician facing a kiln with silent rollers, kiln technician in a dark blue work jacket, quiet industrial ceramic kiln hall, narrow task light, photorealistic horror film still, vertical, no text",
-      "A ceramic tile pressed against the inspection glass, round kiln inspection window, quiet industrial ceramic kiln hall, cold overhead light, photorealistic horror film still, vertical, no text",
-      "A technician standing at the door of a kiln hall, kiln technician in a dark blue work jacket, quiet industrial ceramic kiln hall, deep directional shadows, photorealistic horror film still, vertical, no text",
-      "A fogged kiln window reflecting a dark human outline, round kiln inspection window, quiet industrial ceramic kiln hall, faint rim light, photorealistic horror film still, vertical, no text"
+      "A small red indicator lit on an idle steel ceramic kiln, wide floor level, quiet industrial ceramic kiln hall, low natural light, single photographic film still",
+      "Faint condensation on the inner surface of a circular inspection window, glass close up, quiet industrial ceramic kiln hall, round kiln inspection window, low natural light, single photographic film still",
+      "An unlit kiln control panel beside a single red indicator, panel detail close up, quiet industrial ceramic kiln hall, low natural light, single photographic film still",
+      "A ceramic tile standing on edge behind circular inspection glass, straight-on window detail, quiet industrial ceramic kiln hall, round kiln inspection window, low natural light, single photographic film still",
+      "A row of kiln rollers seen through an open industrial doorway, wide from the threshold, quiet industrial ceramic kiln hall, low natural light, single photographic film still",
+      "A single ordinary fingerprint on clear kiln glass at dawn, macro grazing light, quiet industrial ceramic kiln hall, round kiln inspection window, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "quiet industrial ceramic kiln hall",
-        "object": "round kiln inspection window",
-        "person": "kiln technician in a dark blue work jacket"
+        "object": "round kiln inspection window"
       },
       "shots": [
         {
-          "action": "A single red indicator above an idle ceramic kiln",
+          "action": "A small red indicator lit on an idle steel ceramic kiln",
           "references": [
             "place"
           ],
-          "camera": "wide",
+          "camera": "wide floor level",
           "narration": "El testigo rojo se encendió con el horno parado.",
-          "prompt": "A single red indicator above an idle ceramic kiln, quiet industrial ceramic kiln hall, hard sidelight, photorealistic horror film still, vertical, no text",
+          "prompt": "A small red indicator lit on an idle steel ceramic kiln, wide floor level, quiet industrial ceramic kiln hall, low natural light, single photographic film still",
           "location": "quiet industrial ceramic kiln hall",
-          "lighting": "hard sidelight",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "kiln technician in a dark blue work jacket",
-          "characters": "no visible person",
-          "objects": "no featured prop"
+          "framing": "wide floor level",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A small red indicator lit on an idle steel ceramic kiln"
         },
         {
-          "action": "Condensation on the room side of a circular kiln window",
+          "action": "Faint condensation on the inner surface of a circular inspection window",
           "references": [
-            "object",
-            "place"
+            "place",
+            "object"
           ],
-          "camera": "detail",
+          "camera": "glass close up",
           "narration": "Miré por la mirilla. Alguien había empañado el vidrio por dentro.",
-          "prompt": "Condensation on the room side of a circular kiln window, round kiln inspection window, quiet industrial ceramic kiln hall, diffused window light, photorealistic horror film still, vertical, no text",
+          "prompt": "Faint condensation on the inner surface of a circular inspection window, glass close up, quiet industrial ceramic kiln hall, round kiln inspection window, low natural light, single photographic film still",
           "location": "quiet industrial ceramic kiln hall",
-          "lighting": "diffused window light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "detail",
-          "wardrobe": "kiln technician in a dark blue work jacket",
-          "characters": "no visible person",
-          "objects": "round kiln inspection window"
+          "framing": "glass close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "Faint condensation on the inner surface of a circular inspection window"
         },
         {
-          "action": "A technician facing a kiln with silent rollers",
+          "action": "An unlit kiln control panel beside a single red indicator",
           "references": [
-            "person",
             "place"
           ],
-          "camera": "medium",
+          "camera": "panel detail close up",
           "narration": "Apagué el panel. El testigo empezó a encenderse con cada respiración.",
-          "prompt": "A technician facing a kiln with silent rollers, kiln technician in a dark blue work jacket, quiet industrial ceramic kiln hall, narrow task light, photorealistic horror film still, vertical, no text",
+          "prompt": "An unlit kiln control panel beside a single red indicator, panel detail close up, quiet industrial ceramic kiln hall, low natural light, single photographic film still",
           "location": "quiet industrial ceramic kiln hall",
-          "lighting": "narrow task light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "medium",
-          "wardrobe": "kiln technician in a dark blue work jacket",
-          "characters": "kiln technician in a dark blue work jacket",
-          "objects": "no featured prop"
+          "framing": "panel detail close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "An unlit kiln control panel beside a single red indicator"
         },
         {
-          "action": "A ceramic tile pressed against the inspection glass",
+          "action": "A ceramic tile standing on edge behind circular inspection glass",
           "references": [
-            "object",
-            "place"
+            "place",
+            "object"
           ],
-          "camera": "wide",
+          "camera": "straight-on window detail",
           "narration": "Un azulejo se deslizó hasta la mirilla, de canto.",
-          "prompt": "A ceramic tile pressed against the inspection glass, round kiln inspection window, quiet industrial ceramic kiln hall, cold overhead light, photorealistic horror film still, vertical, no text",
+          "prompt": "A ceramic tile standing on edge behind circular inspection glass, straight-on window detail, quiet industrial ceramic kiln hall, round kiln inspection window, low natural light, single photographic film still",
           "location": "quiet industrial ceramic kiln hall",
-          "lighting": "cold overhead light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "kiln technician in a dark blue work jacket",
-          "characters": "no visible person",
-          "objects": "round kiln inspection window"
+          "framing": "straight-on window detail",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A ceramic tile standing on edge behind circular inspection glass"
         },
         {
-          "action": "A technician standing at the door of a kiln hall",
+          "action": "A row of kiln rollers seen through an open industrial doorway",
           "references": [
-            "person",
             "place"
           ],
-          "camera": "detail",
+          "camera": "wide from the threshold",
           "narration": "Me alejé hasta la puerta. Los rodillos dieron media vuelta.",
-          "prompt": "A technician standing at the door of a kiln hall, kiln technician in a dark blue work jacket, quiet industrial ceramic kiln hall, deep directional shadows, photorealistic horror film still, vertical, no text",
+          "prompt": "A row of kiln rollers seen through an open industrial doorway, wide from the threshold, quiet industrial ceramic kiln hall, low natural light, single photographic film still",
           "location": "quiet industrial ceramic kiln hall",
-          "lighting": "deep directional shadows",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "detail",
-          "wardrobe": "kiln technician in a dark blue work jacket",
-          "characters": "kiln technician in a dark blue work jacket",
-          "objects": "no featured prop"
+          "framing": "wide from the threshold",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A row of kiln rollers seen through an open industrial doorway"
         },
         {
-          "action": "A fogged kiln window reflecting a dark human outline",
+          "action": "A single ordinary fingerprint on clear kiln glass at dawn",
           "references": [
-            "object",
-            "place"
+            "place",
+            "object"
           ],
-          "camera": "medium",
+          "camera": "macro grazing light",
           "narration": "Volví al amanecer. El vidrio estaba limpio, salvo por una huella mía.",
-          "prompt": "A fogged kiln window reflecting a dark human outline, round kiln inspection window, quiet industrial ceramic kiln hall, faint rim light, photorealistic horror film still, vertical, no text",
+          "prompt": "A single ordinary fingerprint on clear kiln glass at dawn, macro grazing light, quiet industrial ceramic kiln hall, round kiln inspection window, low natural light, single photographic film still",
           "location": "quiet industrial ceramic kiln hall",
-          "lighting": "faint rim light",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "medium",
-          "wardrobe": "kiln technician in a dark blue work jacket",
-          "characters": "no visible person",
-          "objects": "round kiln inspection window"
+          "framing": "macro grazing light",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A single ordinary fingerprint on clear kiln glass at dawn"
         }
       ]
     },
@@ -2774,115 +2759,117 @@
     "caption": "El pluviómetro marca lluvia bajo un cielo limpio. Y cada gota estrecha el camino de vuelta. ¿En qué momento habrías dejado de mirar el dial? #UmbralTerror #RelatoDeTerror #TerrorRural",
     "narration": "El pluviómetro marcaba lluvia sin una nube. Levanté la tapa. Dentro, una gota caía hacia arriba. En el sendero, solo se mojaron mis huellas. El agua siguió el camino que yo acababa de hacer. Salté a una roca. El dial volvió a cero. Me quedé encima, sin moverme. Entonces empezó a llover debajo de mis botas.",
     "scenes": [
-      "rain gauge dial rising beside powder dry soil, brass rain gauge with a round needle dial, abandoned weather station on a dry hillside, cold dawn under a clear sky, vertical cinematic horror still",
-      "single bead rising inside the rain gauge funnel, brass rain gauge with a round needle dial, abandoned weather station on a dry hillside, cold dawn under a clear sky, vertical cinematic horror still",
-      "wet footprints crossing otherwise dusty track, field technician in a dark blue raincoat, abandoned weather station on a dry hillside, cold dawn under a clear sky, vertical cinematic horror still",
-      "water filling one bootprint beneath raised heel, field technician in a dark blue raincoat, abandoned weather station on a dry hillside, cold dawn under a clear sky, vertical cinematic horror still",
-      "technician stranded on rock above a trail of wet prints, field technician in a dark blue raincoat, abandoned weather station on a dry hillside, cold dawn under a clear sky, vertical cinematic horror still",
-      "small droplets rising from stone beneath suspended boots, field technician in a dark blue raincoat, abandoned weather station on a dry hillside, cold dawn under a clear sky, vertical cinematic horror still"
+      "A rain gauge dial registering water beside powder dry soil, macro dial, abandoned weather station on a dry hillside, brass rain gauge with a round needle dial, low natural light, single photographic film still",
+      "One clear droplet near the upper rim of a brass rain gauge funnel, macro shallow focus, abandoned weather station on a dry hillside, brass rain gauge with a round needle dial, low natural light, single photographic film still",
+      "A small trail of wet boot prints on an otherwise dry dusty track, eye level wide, abandoned weather station on a dry hillside, low natural light, single photographic film still",
+      "One boot print filling with a shallow puddle against dry ground, low angle detail, abandoned weather station on a dry hillside, low natural light, single photographic film still",
+      "A bare rock above a trail of dark wet boot prints, wide down the slope, abandoned weather station on a dry hillside, low natural light, single photographic film still",
+      "A few droplets hovering just above a rough dry rock, side macro, abandoned weather station on a dry hillside, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "person": "field technician in a dark blue raincoat",
+        "place": "abandoned weather station on a dry hillside",
         "object": "brass rain gauge with a round needle dial"
       },
       "shots": [
         {
           "narration": "El pluviómetro marcaba lluvia sin una nube.",
-          "action": "rain gauge dial rising beside powder dry soil",
-          "camera": "macro oval dial",
-          "prompt": "rain gauge dial rising beside powder dry soil, brass rain gauge with a round needle dial, abandoned weather station on a dry hillside, cold dawn under a clear sky, vertical cinematic horror still",
+          "action": "A rain gauge dial registering water beside powder dry soil",
+          "camera": "macro dial",
+          "prompt": "A rain gauge dial registering water beside powder dry soil, macro dial, abandoned weather station on a dry hillside, brass rain gauge with a round needle dial, low natural light, single photographic film still",
           "references": [
+            "place",
             "object"
           ],
           "location": "abandoned weather station on a dry hillside",
-          "lighting": "cold dawn under a clear sky",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "macro oval dial",
-          "wardrobe": "offscreen narrator",
-          "characters": "offscreen narrator",
-          "objects": "brass rain gauge with a round needle dial"
+          "framing": "macro dial",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A rain gauge dial registering water beside powder dry soil"
         },
         {
           "narration": "Levanté la tapa. Dentro, una gota caía hacia arriba.",
-          "action": "single bead rising inside the rain gauge funnel",
-          "camera": "tight top view",
-          "prompt": "single bead rising inside the rain gauge funnel, brass rain gauge with a round needle dial, abandoned weather station on a dry hillside, cold dawn under a clear sky, vertical cinematic horror still",
+          "action": "One clear droplet near the upper rim of a brass rain gauge funnel",
+          "camera": "macro shallow focus",
+          "prompt": "One clear droplet near the upper rim of a brass rain gauge funnel, macro shallow focus, abandoned weather station on a dry hillside, brass rain gauge with a round needle dial, low natural light, single photographic film still",
           "references": [
+            "place",
             "object"
           ],
           "location": "abandoned weather station on a dry hillside",
-          "lighting": "cold dawn under a clear sky",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "tight top view",
-          "wardrobe": "offscreen narrator",
-          "characters": "offscreen narrator",
-          "objects": "brass rain gauge with a round needle dial"
+          "framing": "macro shallow focus",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "One clear droplet near the upper rim of a brass rain gauge funnel"
         },
         {
           "narration": "En el sendero, solo se mojaron mis huellas.",
-          "action": "wet footprints crossing otherwise dusty track",
-          "camera": "low ground close-up",
-          "prompt": "wet footprints crossing otherwise dusty track, field technician in a dark blue raincoat, abandoned weather station on a dry hillside, cold dawn under a clear sky, vertical cinematic horror still",
+          "action": "A small trail of wet boot prints on an otherwise dry dusty track",
+          "camera": "eye level wide",
+          "prompt": "A small trail of wet boot prints on an otherwise dry dusty track, eye level wide, abandoned weather station on a dry hillside, low natural light, single photographic film still",
           "references": [
-            "person"
+            "place"
           ],
           "location": "abandoned weather station on a dry hillside",
-          "lighting": "cold dawn under a clear sky",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "low ground close-up",
-          "wardrobe": "field technician in a dark blue raincoat",
-          "characters": "field technician in a dark blue raincoat",
-          "objects": "wet footprints crossing otherwise dusty track"
+          "framing": "eye level wide",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A small trail of wet boot prints on an otherwise dry dusty track"
         },
         {
           "narration": "El agua siguió el camino que yo acababa de hacer.",
-          "action": "water filling one bootprint beneath raised heel",
-          "camera": "ankle height tracking frame",
-          "prompt": "water filling one bootprint beneath raised heel, field technician in a dark blue raincoat, abandoned weather station on a dry hillside, cold dawn under a clear sky, vertical cinematic horror still",
+          "action": "One boot print filling with a shallow puddle against dry ground",
+          "camera": "low angle detail",
+          "prompt": "One boot print filling with a shallow puddle against dry ground, low angle detail, abandoned weather station on a dry hillside, low natural light, single photographic film still",
           "references": [
-            "person"
+            "place"
           ],
           "location": "abandoned weather station on a dry hillside",
-          "lighting": "cold dawn under a clear sky",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "ankle height tracking frame",
-          "wardrobe": "field technician in a dark blue raincoat",
-          "characters": "field technician in a dark blue raincoat",
-          "objects": "water filling one bootprint beneath raised heel"
+          "framing": "low angle detail",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "One boot print filling with a shallow puddle against dry ground"
         },
         {
           "narration": "Salté a una roca. El dial volvió a cero. Me quedé encima, sin moverme.",
-          "action": "technician stranded on rock above a trail of wet prints",
-          "camera": "wide overhead frame",
-          "prompt": "technician stranded on rock above a trail of wet prints, field technician in a dark blue raincoat, abandoned weather station on a dry hillside, cold dawn under a clear sky, vertical cinematic horror still",
+          "action": "A bare rock above a trail of dark wet boot prints",
+          "camera": "wide down the slope",
+          "prompt": "A bare rock above a trail of dark wet boot prints, wide down the slope, abandoned weather station on a dry hillside, low natural light, single photographic film still",
           "references": [
-            "person"
+            "place"
           ],
           "location": "abandoned weather station on a dry hillside",
-          "lighting": "cold dawn under a clear sky",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "wide overhead frame",
-          "wardrobe": "field technician in a dark blue raincoat",
-          "characters": "field technician in a dark blue raincoat",
-          "objects": "technician stranded on rock above a trail of wet prints"
+          "framing": "wide down the slope",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A bare rock above a trail of dark wet boot prints"
         },
         {
           "narration": "Entonces empezó a llover debajo de mis botas.",
-          "action": "small droplets rising from stone beneath suspended boots",
-          "camera": "close side profile",
-          "prompt": "small droplets rising from stone beneath suspended boots, field technician in a dark blue raincoat, abandoned weather station on a dry hillside, cold dawn under a clear sky, vertical cinematic horror still",
+          "action": "A few droplets hovering just above a rough dry rock",
+          "camera": "side macro",
+          "prompt": "A few droplets hovering just above a rough dry rock, side macro, abandoned weather station on a dry hillside, low natural light, single photographic film still",
           "references": [
-            "person"
+            "place"
           ],
           "location": "abandoned weather station on a dry hillside",
-          "lighting": "cold dawn under a clear sky",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "close side profile",
-          "wardrobe": "field technician in a dark blue raincoat",
-          "characters": "field technician in a dark blue raincoat",
-          "objects": "small droplets rising from stone beneath suspended boots"
+          "framing": "side macro",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A few droplets hovering just above a rough dry rock"
         }
       ]
     },
@@ -2896,116 +2883,119 @@
     "caption": "La campana lleva años muda. Esta noche, la cuerda se tensa hacia abajo desde un piso que clausuraron. ¿Habrías soltado el nudo? #UmbralTerror #RelatoDeTerror #TerrorNocturno",
     "narration": "La cuerda tiró de mí desde abajo. Miré arriba. La campana seguía quieta y sin badajo. El nudo desapareció por el agujero del suelo. Abajo, alguien alumbraba el techo con mi misma linterna. Rodeé la cuerda con los dedos. Alguien me agarró. Yo seguía agarrando el cabo. Sonó la campana. Yo miraba el suelo desde abajo.",
     "scenes": [
-      "taut rope cutting down through stone floor, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
-      "silent bronze bell above tense motionless upper rope, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
-      "rope disappearing through narrow hole in flagstones, caretaker in a brown wool coat, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
-      "matching sleeve and flashlight seen through floor hole, caretaker in a brown wool coat, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
-      "matching scarred hands meet beside frayed rope, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
-      "view up from dark lower chamber at vanishing flashlight, caretaker in a brown wool coat, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still"
+      "A taut hemp rope descending through a rough stone floor, medium floor angle, old stone bell tower above a bricked-up floor, frayed hemp bell rope with a red knot, low natural light, single photographic film still",
+      "The empty interior of a bronze bell with rope beside it, looking up, old stone bell tower above a bricked-up floor, frayed hemp bell rope with a red knot, low natural light, single photographic film still",
+      "A red rope knot disappearing into a narrow hole between flagstones, ground level macro, old stone bell tower above a bricked-up floor, frayed hemp bell rope with a red knot, low natural light, single photographic film still",
+      "A single flashlight beam coming up through a small hole in flagstones, downward close up, old stone bell tower above a bricked-up floor, low natural light, single photographic film still",
+      "A taut frayed rope shifting at the edge of a narrow stone opening, side detail, old stone bell tower above a bricked-up floor, frayed hemp bell rope with a red knot, low natural light, single photographic film still",
+      "A stone floor seen from below through a dark cramped chamber, wide upward angle, old stone bell tower above a bricked-up floor, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "person": "caretaker in a brown wool coat",
+        "place": "old stone bell tower above a bricked-up floor",
         "object": "frayed hemp bell rope with a red knot"
       },
       "shots": [
         {
           "narration": "La cuerda tiró de mí desde abajo.",
-          "action": "taut rope cutting down through stone floor",
-          "camera": "low diagonal close-up",
-          "prompt": "taut rope cutting down through stone floor, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+          "action": "A taut hemp rope descending through a rough stone floor",
+          "camera": "medium floor angle",
+          "prompt": "A taut hemp rope descending through a rough stone floor, medium floor angle, old stone bell tower above a bricked-up floor, frayed hemp bell rope with a red knot, low natural light, single photographic film still",
           "references": [
+            "place",
             "object"
           ],
-          "location": "stone bell tower above a bricked-up lower floor",
-          "lighting": "muted amber flashlight against gray stone",
+          "location": "old stone bell tower above a bricked-up floor",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "low diagonal close-up",
-          "wardrobe": "offscreen narrator",
-          "characters": "offscreen narrator",
-          "objects": "frayed hemp bell rope with a red knot"
+          "framing": "medium floor angle",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A taut hemp rope descending through a rough stone floor"
         },
         {
           "narration": "Miré arriba. La campana seguía quieta y sin badajo.",
-          "action": "silent bronze bell above tense motionless upper rope",
-          "camera": "upward wide frame",
-          "prompt": "silent bronze bell above tense motionless upper rope, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+          "action": "The empty interior of a bronze bell with rope beside it",
+          "camera": "looking up",
+          "prompt": "The empty interior of a bronze bell with rope beside it, looking up, old stone bell tower above a bricked-up floor, frayed hemp bell rope with a red knot, low natural light, single photographic film still",
           "references": [
+            "place",
             "object"
           ],
-          "location": "stone bell tower above a bricked-up lower floor",
-          "lighting": "muted amber flashlight against gray stone",
+          "location": "old stone bell tower above a bricked-up floor",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "upward wide frame",
-          "wardrobe": "offscreen narrator",
-          "characters": "offscreen narrator",
-          "objects": "frayed hemp bell rope with a red knot"
+          "framing": "looking up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "The empty interior of a bronze bell with rope beside it"
         },
         {
           "narration": "El nudo desapareció por el agujero del suelo.",
-          "action": "rope disappearing through narrow hole in flagstones",
-          "camera": "over-shoulder downward view",
-          "prompt": "rope disappearing through narrow hole in flagstones, caretaker in a brown wool coat, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+          "action": "A red rope knot disappearing into a narrow hole between flagstones",
+          "camera": "ground level macro",
+          "prompt": "A red rope knot disappearing into a narrow hole between flagstones, ground level macro, old stone bell tower above a bricked-up floor, frayed hemp bell rope with a red knot, low natural light, single photographic film still",
           "references": [
-            "person",
+            "place",
             "object"
           ],
-          "location": "stone bell tower above a bricked-up lower floor",
-          "lighting": "muted amber flashlight against gray stone",
+          "location": "old stone bell tower above a bricked-up floor",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "over-shoulder downward view",
-          "wardrobe": "caretaker in a brown wool coat",
-          "characters": "caretaker in a brown wool coat",
-          "objects": "frayed hemp bell rope with a red knot"
+          "framing": "ground level macro",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A red rope knot disappearing into a narrow hole between flagstones"
         },
         {
           "narration": "Abajo, alguien alumbraba el techo con mi misma linterna.",
-          "action": "matching sleeve and flashlight seen through floor hole",
-          "camera": "narrow downward close-up",
-          "prompt": "matching sleeve and flashlight seen through floor hole, caretaker in a brown wool coat, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+          "action": "A single flashlight beam coming up through a small hole in flagstones",
+          "camera": "downward close up",
+          "prompt": "A single flashlight beam coming up through a small hole in flagstones, downward close up, old stone bell tower above a bricked-up floor, low natural light, single photographic film still",
           "references": [
-            "person"
+            "place"
           ],
-          "location": "stone bell tower above a bricked-up lower floor",
-          "lighting": "muted amber flashlight against gray stone",
+          "location": "old stone bell tower above a bricked-up floor",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "narrow downward close-up",
-          "wardrobe": "caretaker in a brown wool coat",
-          "characters": "caretaker in a brown wool coat",
-          "objects": "matching sleeve and flashlight seen through floor hole"
+          "framing": "downward close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A single flashlight beam coming up through a small hole in flagstones"
         },
         {
           "narration": "Rodeé la cuerda con los dedos. Alguien me agarró. Yo seguía agarrando el cabo.",
-          "action": "matching scarred hands meet beside frayed rope",
-          "camera": "tight floor-level frame",
-          "prompt": "matching scarred hands meet beside frayed rope, frayed hemp bell rope with a red knot, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+          "action": "A taut frayed rope shifting at the edge of a narrow stone opening",
+          "camera": "side detail",
+          "prompt": "A taut frayed rope shifting at the edge of a narrow stone opening, side detail, old stone bell tower above a bricked-up floor, frayed hemp bell rope with a red knot, low natural light, single photographic film still",
           "references": [
+            "place",
             "object"
           ],
-          "location": "stone bell tower above a bricked-up lower floor",
-          "lighting": "muted amber flashlight against gray stone",
+          "location": "old stone bell tower above a bricked-up floor",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "tight floor-level frame",
-          "wardrobe": "offscreen narrator",
-          "characters": "offscreen narrator",
-          "objects": "frayed hemp bell rope with a red knot"
+          "framing": "side detail",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A taut frayed rope shifting at the edge of a narrow stone opening"
         },
         {
           "narration": "Sonó la campana. Yo miraba el suelo desde abajo.",
-          "action": "view up from dark lower chamber at vanishing flashlight",
-          "camera": "upward point of view",
-          "prompt": "view up from dark lower chamber at vanishing flashlight, caretaker in a brown wool coat, stone bell tower above a bricked-up lower floor, muted amber flashlight against gray stone, vertical cinematic horror still",
+          "action": "A stone floor seen from below through a dark cramped chamber",
+          "camera": "wide upward angle",
+          "prompt": "A stone floor seen from below through a dark cramped chamber, wide upward angle, old stone bell tower above a bricked-up floor, low natural light, single photographic film still",
           "references": [
-            "person"
+            "place"
           ],
-          "location": "stone bell tower above a bricked-up lower floor",
-          "lighting": "muted amber flashlight against gray stone",
+          "location": "old stone bell tower above a bricked-up floor",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "upward point of view",
-          "wardrobe": "caretaker in a brown wool coat",
-          "characters": "caretaker in a brown wool coat",
-          "objects": "view up from dark lower chamber at vanishing flashlight"
+          "framing": "wide upward angle",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A stone floor seen from below through a dark cramped chamber"
         }
       ]
     },
@@ -3019,117 +3009,121 @@
     "caption": "El molde solo debía sacar una huella. La segunda tiene un surco que todavía no existe. ¿En qué momento habrías dejado de hacer copias? #UmbralTerror #RelatoDeTerror #HorrorPsicologico",
     "narration": "La cera copió una cicatriz que aún no tenía. Bajo la lámpara, mi pulgar seguía intacto. Tapé la bandeja. Al destaparla había otra huella. Me aparté. La bandeja se movió detrás de mí. Se arrastró despacio por la madera. De la cera asomó un pulgar liso. Me tocó el pulgar. La cicatriz apareció en el mío.",
     "scenes": [
-      "two thumb impressions in wax with a diagonal mark, shallow tray of red modeling wax, empty restoration workshop with a worn wooden bench, cold morning light and one warm desk lamp, vertical cinematic horror still",
-      "restorer comparing unmarked thumb to wax impression, restorer wearing a charcoal canvas apron, shallow tray of red modeling wax, empty restoration workshop with a worn wooden bench, cold morning light and one warm desk lamp, vertical cinematic horror still",
-      "third thumb impression crossing wax into wood grain, shallow tray of red modeling wax, empty restoration workshop with a worn wooden bench, cold morning light and one warm desk lamp, vertical cinematic horror still",
-      "wax tray shifting along bench behind restorer, restorer wearing a charcoal canvas apron, shallow tray of red modeling wax, empty restoration workshop with a worn wooden bench, cold morning light and one warm desk lamp, vertical cinematic horror still",
-      "wax thumb rising beside a blue ink smudge, shallow tray of red modeling wax, empty restoration workshop with a worn wooden bench, cold morning light and one warm desk lamp, vertical cinematic horror still",
-      "restorer pushing scarred thumb into apron pocket, restorer wearing a charcoal canvas apron, empty restoration workshop with a worn wooden bench, cold morning light and one warm desk lamp, vertical cinematic horror still"
+      "Two thumb impressions in red wax with one shallow diagonal mark, bench level close up, empty restoration workshop with a worn wooden bench, shallow tray of red modeling wax, low natural light, single photographic film still",
+      "A shallow scar-like diagonal groove in a wax thumbprint under a desk lamp, macro side light, empty restoration workshop with a worn wooden bench, shallow tray of red modeling wax, low natural light, single photographic film still",
+      "A third thumbprint at the lip of a red wax tray, overhead detail, empty restoration workshop with a worn wooden bench, shallow tray of red modeling wax, low natural light, single photographic film still",
+      "A wax tray slightly out of line with its clean outline in bench dust, low bench level, empty restoration workshop with a worn wooden bench, shallow tray of red modeling wax, low natural light, single photographic film still",
+      "A small thumb-shaped wax form rising from the tray, side close up, empty restoration workshop with a worn wooden bench, shallow tray of red modeling wax, low natural light, single photographic film still",
+      "A relaxed hand resting beside a red wax tray, small diagonal scar visible on thumb, hand level close up, empty restoration workshop with a worn wooden bench, shallow tray of red modeling wax, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "person": "restorer wearing a charcoal canvas apron",
+        "place": "empty restoration workshop with a worn wooden bench",
         "object": "shallow tray of red modeling wax"
       },
       "shots": [
         {
           "narration": "La cera copió una cicatriz que aún no tenía.",
-          "action": "two thumb impressions in wax with a diagonal mark",
-          "camera": "macro workbench view",
-          "prompt": "two thumb impressions in wax with a diagonal mark, shallow tray of red modeling wax, empty restoration workshop with a worn wooden bench, cold morning light and one warm desk lamp, vertical cinematic horror still",
+          "action": "Two thumb impressions in red wax with one shallow diagonal mark",
+          "camera": "bench level close up",
+          "prompt": "Two thumb impressions in red wax with one shallow diagonal mark, bench level close up, empty restoration workshop with a worn wooden bench, shallow tray of red modeling wax, low natural light, single photographic film still",
           "references": [
+            "place",
             "object"
           ],
           "location": "empty restoration workshop with a worn wooden bench",
-          "lighting": "cold morning light and one warm desk lamp",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "macro workbench view",
-          "wardrobe": "offscreen narrator",
-          "characters": "offscreen narrator",
-          "objects": "shallow tray of red modeling wax"
+          "framing": "bench level close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "Two thumb impressions in red wax with one shallow diagonal mark"
         },
         {
           "narration": "Bajo la lámpara, mi pulgar seguía intacto.",
-          "action": "restorer comparing unmarked thumb to wax impression",
-          "camera": "side lit hand close-up",
-          "prompt": "restorer comparing unmarked thumb to wax impression, restorer wearing a charcoal canvas apron, shallow tray of red modeling wax, empty restoration workshop with a worn wooden bench, cold morning light and one warm desk lamp, vertical cinematic horror still",
+          "action": "A shallow scar-like diagonal groove in a wax thumbprint under a desk lamp",
+          "camera": "macro side light",
+          "prompt": "A shallow scar-like diagonal groove in a wax thumbprint under a desk lamp, macro side light, empty restoration workshop with a worn wooden bench, shallow tray of red modeling wax, low natural light, single photographic film still",
           "references": [
-            "person",
+            "place",
             "object"
           ],
           "location": "empty restoration workshop with a worn wooden bench",
-          "lighting": "cold morning light and one warm desk lamp",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "side lit hand close-up",
-          "wardrobe": "restorer wearing a charcoal canvas apron",
-          "characters": "restorer wearing a charcoal canvas apron",
-          "objects": "shallow tray of red modeling wax"
+          "framing": "macro side light",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A shallow scar-like diagonal groove in a wax thumbprint under a desk lamp"
         },
         {
           "narration": "Tapé la bandeja. Al destaparla había otra huella.",
-          "action": "third thumb impression crossing wax into wood grain",
-          "camera": "overhead close-up",
-          "prompt": "third thumb impression crossing wax into wood grain, shallow tray of red modeling wax, empty restoration workshop with a worn wooden bench, cold morning light and one warm desk lamp, vertical cinematic horror still",
+          "action": "A third thumbprint at the lip of a red wax tray",
+          "camera": "overhead detail",
+          "prompt": "A third thumbprint at the lip of a red wax tray, overhead detail, empty restoration workshop with a worn wooden bench, shallow tray of red modeling wax, low natural light, single photographic film still",
           "references": [
+            "place",
             "object"
           ],
           "location": "empty restoration workshop with a worn wooden bench",
-          "lighting": "cold morning light and one warm desk lamp",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "overhead close-up",
-          "wardrobe": "offscreen narrator",
-          "characters": "offscreen narrator",
-          "objects": "shallow tray of red modeling wax"
+          "framing": "overhead detail",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A third thumbprint at the lip of a red wax tray"
         },
         {
           "narration": "Me aparté. La bandeja se movió detrás de mí. Se arrastró despacio por la madera.",
-          "action": "wax tray shifting along bench behind restorer",
-          "camera": "low tabletop angle",
-          "prompt": "wax tray shifting along bench behind restorer, restorer wearing a charcoal canvas apron, shallow tray of red modeling wax, empty restoration workshop with a worn wooden bench, cold morning light and one warm desk lamp, vertical cinematic horror still",
+          "action": "A wax tray slightly out of line with its clean outline in bench dust",
+          "camera": "low bench level",
+          "prompt": "A wax tray slightly out of line with its clean outline in bench dust, low bench level, empty restoration workshop with a worn wooden bench, shallow tray of red modeling wax, low natural light, single photographic film still",
           "references": [
-            "person",
+            "place",
             "object"
           ],
           "location": "empty restoration workshop with a worn wooden bench",
-          "lighting": "cold morning light and one warm desk lamp",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "low tabletop angle",
-          "wardrobe": "restorer wearing a charcoal canvas apron",
-          "characters": "restorer wearing a charcoal canvas apron",
-          "objects": "shallow tray of red modeling wax"
+          "framing": "low bench level",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A wax tray slightly out of line with its clean outline in bench dust"
         },
         {
           "narration": "De la cera asomó un pulgar liso.",
-          "action": "wax thumb rising beside a blue ink smudge",
-          "camera": "extreme wax detail",
-          "prompt": "wax thumb rising beside a blue ink smudge, shallow tray of red modeling wax, empty restoration workshop with a worn wooden bench, cold morning light and one warm desk lamp, vertical cinematic horror still",
+          "action": "A small thumb-shaped wax form rising from the tray",
+          "camera": "side close up",
+          "prompt": "A small thumb-shaped wax form rising from the tray, side close up, empty restoration workshop with a worn wooden bench, shallow tray of red modeling wax, low natural light, single photographic film still",
           "references": [
+            "place",
             "object"
           ],
           "location": "empty restoration workshop with a worn wooden bench",
-          "lighting": "cold morning light and one warm desk lamp",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "extreme wax detail",
-          "wardrobe": "offscreen narrator",
-          "characters": "offscreen narrator",
-          "objects": "shallow tray of red modeling wax"
+          "framing": "side close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A small thumb-shaped wax form rising from the tray"
         },
         {
           "narration": "Me tocó el pulgar. La cicatriz apareció en el mío.",
-          "action": "wax thumb touching a human thumb with a fresh diagonal scar",
-          "camera": "tight hand level frame",
-          "prompt": "macro of a wax thumb touching a human thumb with a fresh diagonal scar, restorer wearing a charcoal canvas apron, empty restoration workshop with a worn wooden bench, cold morning light and one warm desk lamp, vertical cinematic horror still",
+          "action": "A relaxed hand resting beside a red wax tray, small diagonal scar visible on thumb",
+          "camera": "hand level close up",
+          "prompt": "A relaxed hand resting beside a red wax tray, small diagonal scar visible on thumb, hand level close up, empty restoration workshop with a worn wooden bench, shallow tray of red modeling wax, low natural light, single photographic film still",
           "references": [
-            "person"
+            "place",
+            "object"
           ],
           "location": "empty restoration workshop with a worn wooden bench",
-          "lighting": "cold morning light and one warm desk lamp",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "tight hand level frame",
-          "wardrobe": "restorer wearing a charcoal canvas apron",
-          "characters": "restorer wearing a charcoal canvas apron",
-          "objects": "two touching thumbs and a diagonal scar"
+          "framing": "hand level close up",
+          "wardrobe": "not visible",
+          "characters": "one relaxed hand, thumb naturally connected",
+          "objects": "A relaxed hand resting beside a red wax tray, small diagonal scar visible on thumb"
         }
       ]
     },
@@ -3143,116 +3137,120 @@
     "caption": "La postal enseña una playa vacía en invierno. Cada vez que la doblan, el agua queda más cerca del borde. ¿La abrirías una vez más? #UmbralTerror #RelatoDeTerror #TerrorCostero",
     "narration": "La postal mojaba la mesa por dentro. La doblé. Al abrirla, la espuma estaba más cerca. La volví del revés. Oí romper una ola. Salieron tres granos de arena. Me lavé las manos. El agua del grifo sabía a sal. La playa ya no cabía en la foto. Al otro lado de la puerta, vi la marea subir.",
     "scenes": [
-      "postcard above a spreading dark stain in wood, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
-      "foam line close to fresh crease under a fingernail, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
-      "visitor lifting a corner as three grains spill, visitor in a dark green knitted jumper, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
-      "thin water trail leads from desk to closed room door, visitor in a dark green knitted jumper, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
-      "postcard almost filled with sea beside real desk foam, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
-      "small cold wave carrying the postcard under a doorway, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still"
+      "A dry postcard above a dark spreading stain in wood, tabletop close up, coastal boarding house room with a wooden desk, creased postcard of an empty winter beach, low natural light, single photographic film still",
+      "A shore foam line inside a postcard beside a fresh paper crease, overhead macro, coastal boarding house room with a wooden desk, creased postcard of an empty winter beach, low natural light, single photographic film still",
+      "Three grains of sand falling from the corner of a creased postcard, side macro, coastal boarding house room with a wooden desk, creased postcard of an empty winter beach, low natural light, single photographic film still",
+      "Tap water pouring into a small enamel sink, water level close up, coastal boarding house room with a wooden desk, low natural light, single photographic film still",
+      "A postcard filled with sea beside foam on the edge of a desk, three quarter detail, coastal boarding house room with a wooden desk, creased postcard of an empty winter beach, low natural light, single photographic film still",
+      "A shallow wave carrying a postcard under a doorway, floor level medium, coastal boarding house room with a wooden desk, creased postcard of an empty winter beach, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "person": "visitor in a dark green knitted jumper",
-        "object": "creased vintage postcard of an empty winter beach"
+        "place": "coastal boarding house room with a wooden desk",
+        "object": "creased postcard of an empty winter beach"
       },
       "shots": [
         {
           "narration": "La postal mojaba la mesa por dentro.",
-          "action": "postcard above a spreading dark stain in wood",
-          "camera": "macro corner frame",
-          "prompt": "postcard above a spreading dark stain in wood, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+          "action": "A dry postcard above a dark spreading stain in wood",
+          "camera": "tabletop close up",
+          "prompt": "A dry postcard above a dark spreading stain in wood, tabletop close up, coastal boarding house room with a wooden desk, creased postcard of an empty winter beach, low natural light, single photographic film still",
           "references": [
+            "place",
             "object"
           ],
-          "location": "narrow coastal boarding house room with a wooden desk",
-          "lighting": "flat winter dusk and soft desk light",
+          "location": "coastal boarding house room with a wooden desk",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "macro corner frame",
-          "wardrobe": "offscreen narrator",
-          "characters": "offscreen narrator",
-          "objects": "creased vintage postcard of an empty winter beach"
+          "framing": "tabletop close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A dry postcard above a dark spreading stain in wood"
         },
         {
           "narration": "La doblé. Al abrirla, la espuma estaba más cerca.",
-          "action": "foam line close to fresh crease under a fingernail",
-          "camera": "tight overhead frame",
-          "prompt": "foam line close to fresh crease under a fingernail, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+          "action": "A shore foam line inside a postcard beside a fresh paper crease",
+          "camera": "overhead macro",
+          "prompt": "A shore foam line inside a postcard beside a fresh paper crease, overhead macro, coastal boarding house room with a wooden desk, creased postcard of an empty winter beach, low natural light, single photographic film still",
           "references": [
+            "place",
             "object"
           ],
-          "location": "narrow coastal boarding house room with a wooden desk",
-          "lighting": "flat winter dusk and soft desk light",
+          "location": "coastal boarding house room with a wooden desk",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "tight overhead frame",
-          "wardrobe": "offscreen narrator",
-          "characters": "offscreen narrator",
-          "objects": "creased vintage postcard of an empty winter beach"
+          "framing": "overhead macro",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A shore foam line inside a postcard beside a fresh paper crease"
         },
         {
           "narration": "La volví del revés. Oí romper una ola. Salieron tres granos de arena.",
-          "action": "visitor lifting a corner as three grains spill",
-          "camera": "ear-level side view",
-          "prompt": "visitor lifting a corner as three grains spill, visitor in a dark green knitted jumper, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+          "action": "Three grains of sand falling from the corner of a creased postcard",
+          "camera": "side macro",
+          "prompt": "Three grains of sand falling from the corner of a creased postcard, side macro, coastal boarding house room with a wooden desk, creased postcard of an empty winter beach, low natural light, single photographic film still",
           "references": [
-            "person",
+            "place",
             "object"
           ],
-          "location": "narrow coastal boarding house room with a wooden desk",
-          "lighting": "flat winter dusk and soft desk light",
+          "location": "coastal boarding house room with a wooden desk",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "ear-level side view",
-          "wardrobe": "visitor in a dark green knitted jumper",
-          "characters": "visitor in a dark green knitted jumper",
-          "objects": "creased vintage postcard of an empty winter beach"
+          "framing": "side macro",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "Three grains of sand falling from the corner of a creased postcard"
         },
         {
           "narration": "Me lavé las manos. El agua del grifo sabía a sal.",
-          "action": "tap water streaming over the visitor's hands at a small enamel sink",
-          "camera": "close-up at sink level",
-          "prompt": "macro of tap water streaming over a visitor's hands at a small enamel sink, visitor in a dark green knitted jumper, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+          "action": "Tap water pouring into a small enamel sink",
+          "camera": "water level close up",
+          "prompt": "Tap water pouring into a small enamel sink, water level close up, coastal boarding house room with a wooden desk, low natural light, single photographic film still",
           "references": [
-            "person"
+            "place"
           ],
-          "location": "narrow coastal boarding house room with a wooden desk",
-          "lighting": "flat winter dusk and soft desk light",
+          "location": "coastal boarding house room with a wooden desk",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "close-up at sink level",
-          "wardrobe": "visitor in a dark green knitted jumper",
-          "characters": "visitor in a dark green knitted jumper",
-          "objects": "small enamel sink, running tap water"
+          "framing": "water level close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "Tap water pouring into a small enamel sink"
         },
         {
           "narration": "La playa ya no cabía en la foto.",
-          "action": "postcard almost filled with sea beside real desk foam",
-          "camera": "close raking angle",
-          "prompt": "postcard almost filled with sea beside real desk foam, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+          "action": "A postcard filled with sea beside foam on the edge of a desk",
+          "camera": "three quarter detail",
+          "prompt": "A postcard filled with sea beside foam on the edge of a desk, three quarter detail, coastal boarding house room with a wooden desk, creased postcard of an empty winter beach, low natural light, single photographic film still",
           "references": [
+            "place",
             "object"
           ],
-          "location": "narrow coastal boarding house room with a wooden desk",
-          "lighting": "flat winter dusk and soft desk light",
+          "location": "coastal boarding house room with a wooden desk",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "close raking angle",
-          "wardrobe": "offscreen narrator",
-          "characters": "offscreen narrator",
-          "objects": "creased vintage postcard of an empty winter beach"
+          "framing": "three quarter detail",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A postcard filled with sea beside foam on the edge of a desk"
         },
         {
           "narration": "Al otro lado de la puerta, vi la marea subir.",
-          "action": "small cold wave carrying the postcard under a doorway",
-          "camera": "ground-level doorway close-up",
-          "prompt": "small cold wave carrying the postcard under a doorway, creased vintage postcard of an empty winter beach, narrow coastal boarding house room with a wooden desk, flat winter dusk and soft desk light, vertical cinematic horror still",
+          "action": "A shallow wave carrying a postcard under a doorway",
+          "camera": "floor level medium",
+          "prompt": "A shallow wave carrying a postcard under a doorway, floor level medium, coastal boarding house room with a wooden desk, creased postcard of an empty winter beach, low natural light, single photographic film still",
           "references": [
+            "place",
             "object"
           ],
-          "location": "narrow coastal boarding house room with a wooden desk",
-          "lighting": "flat winter dusk and soft desk light",
+          "location": "coastal boarding house room with a wooden desk",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "ground-level doorway close-up",
-          "wardrobe": "offscreen narrator",
-          "characters": "offscreen narrator",
-          "objects": "creased vintage postcard of an empty winter beach"
+          "framing": "floor level medium",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A shallow wave carrying a postcard under a doorway"
         }
       ]
     },
@@ -3266,121 +3264,118 @@
     "narration": "Los copos subían desde el suelo hacia mi ventana. Debajo del tendedero se abrió un paraguas de niño. Llamé a mi hijo. Me contestó dormido desde su cuarto. El paraguas empezó a subir pegado a la fachada. Cerré las contraventanas. La nieve no volvió a caer. El paraguas sigue en el patio. Cada mañana está un piso más arriba.",
     "caption": "En el patio nevaba hacia arriba. Entre los copos subió algo que llevaba meses buscando. ¿Habrías salido a cogerlo? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
     "scenes": [
-      "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text",
-      "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text",
-      "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text",
-      "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text",
-      "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text",
-      "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text"
+      "Snowflakes suspended just above the paving of an empty courtyard, wide courtyard angle, enclosed apartment courtyard at dawn, low natural light, single photographic film still",
+      "One small blue umbrella open on wet paving below a clothesline, low outdoor close up, enclosed apartment courtyard at dawn, child sized blue umbrella, low natural light, single photographic film still",
+      "A courtyard window with pale morning light seen through empty interior space, wide from the bedroom doorway, enclosed apartment courtyard at dawn, low natural light, single photographic film still",
+      "A small blue umbrella pressed against the courtyard facade below a window, upward medium, enclosed apartment courtyard at dawn, child sized blue umbrella, low natural light, single photographic film still",
+      "Closed wood shutters with a small band of snow on the sill, window detail, enclosed apartment courtyard at dawn, low natural light, single photographic film still",
+      "A wet blue umbrella visible one floor up through a glass patio door, wide courtyard angle, enclosed apartment courtyard at dawn, child sized blue umbrella, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "enclosed apartment courtyard at dawn",
-        "object": "child sized blue umbrella",
-        "person": "neighbor in a rust colored robe"
+        "object": "child sized blue umbrella"
       },
       "shots": [
         {
-          "action": "Snowflakes rising above a concrete courtyard",
+          "action": "Snowflakes suspended just above the paving of an empty courtyard",
           "references": [
             "place"
           ],
-          "camera": "wide",
+          "camera": "wide courtyard angle",
           "narration": "Los copos subían desde el suelo hacia mi ventana.",
-          "prompt": "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text",
+          "prompt": "Snowflakes suspended just above the paving of an empty courtyard, wide courtyard angle, enclosed apartment courtyard at dawn, low natural light, single photographic film still",
           "location": "enclosed apartment courtyard at dawn",
-          "lighting": "hard sidelight",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "neighbor in a rust colored robe",
-          "characters": "no visible person",
-          "objects": "no featured prop"
+          "framing": "wide courtyard angle",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "Snowflakes suspended just above the paving of an empty courtyard"
         },
         {
-          "action": "An upturned blue umbrella on wet paving",
+          "action": "One small blue umbrella open on wet paving below a clothesline",
           "references": [
-            "object",
-            "place"
+            "place",
+            "object"
           ],
-          "camera": "detail",
+          "camera": "low outdoor close up",
           "narration": "Debajo del tendedero se abrió un paraguas de niño.",
-          "prompt": "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text",
+          "prompt": "One small blue umbrella open on wet paving below a clothesline, low outdoor close up, enclosed apartment courtyard at dawn, child sized blue umbrella, low natural light, single photographic film still",
           "location": "enclosed apartment courtyard at dawn",
-          "lighting": "diffused window light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "detail",
-          "wardrobe": "neighbor in a rust colored robe",
-          "characters": "no visible person",
-          "objects": "child sized blue umbrella"
+          "framing": "low outdoor close up",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "One small blue umbrella open on wet paving below a clothesline"
         },
         {
-          "action": "A neighbor at an open courtyard window",
+          "action": "A courtyard window with pale morning light seen through empty interior space",
           "references": [
-            "person",
             "place"
           ],
-          "camera": "medium",
+          "camera": "wide from the bedroom doorway",
           "narration": "Llamé a mi hijo. Me contestó dormido desde su cuarto.",
-          "prompt": "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text",
+          "prompt": "A courtyard window with pale morning light seen through empty interior space, wide from the bedroom doorway, enclosed apartment courtyard at dawn, low natural light, single photographic film still",
           "location": "enclosed apartment courtyard at dawn",
-          "lighting": "narrow task light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "medium",
-          "wardrobe": "neighbor in a rust colored robe",
-          "characters": "neighbor in a rust colored robe",
-          "objects": "no featured prop"
+          "framing": "wide from the bedroom doorway",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A courtyard window with pale morning light seen through empty interior space"
         },
         {
-          "action": "An umbrella moving uphill against a concrete wall",
+          "action": "A small blue umbrella pressed against the courtyard facade below a window",
           "references": [
-            "object",
-            "place"
+            "place",
+            "object"
           ],
-          "camera": "wide",
+          "camera": "upward medium",
           "narration": "El paraguas empezó a subir pegado a la fachada.",
-          "prompt": "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text",
+          "prompt": "A small blue umbrella pressed against the courtyard facade below a window, upward medium, enclosed apartment courtyard at dawn, child sized blue umbrella, low natural light, single photographic film still",
           "location": "enclosed apartment courtyard at dawn",
-          "lighting": "cold overhead light",
+          "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "neighbor in a rust colored robe",
-          "characters": "no visible person",
-          "objects": "child sized blue umbrella"
+          "framing": "upward medium",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A small blue umbrella pressed against the courtyard facade below a window"
         },
         {
-          "action": "A neighbor closing window shutters with snow outside",
+          "action": "Closed wood shutters with a small band of snow on the sill",
           "references": [
-            "person",
             "place"
           ],
-          "camera": "detail",
+          "camera": "window detail",
           "narration": "Cerré las contraventanas. La nieve no volvió a caer.",
-          "prompt": "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text",
+          "prompt": "Closed wood shutters with a small band of snow on the sill, window detail, enclosed apartment courtyard at dawn, low natural light, single photographic film still",
           "location": "enclosed apartment courtyard at dawn",
-          "lighting": "deep directional shadows",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "detail",
-          "wardrobe": "neighbor in a rust colored robe",
-          "characters": "neighbor in a rust colored robe",
-          "objects": "no featured prop"
+          "framing": "window detail",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "Closed wood shutters with a small band of snow on the sill"
         },
         {
-          "action": "A wet blue umbrella standing behind a patio door",
+          "action": "A wet blue umbrella visible one floor up through a glass patio door",
           "references": [
-            "object",
-            "place"
+            "place",
+            "object"
           ],
-          "camera": "medium",
+          "camera": "wide courtyard angle",
           "narration": "El paraguas sigue en el patio. Cada mañana está un piso más arriba.",
-          "prompt": "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text",
+          "prompt": "A wet blue umbrella visible one floor up through a glass patio door, wide courtyard angle, enclosed apartment courtyard at dawn, child sized blue umbrella, low natural light, single photographic film still",
           "location": "enclosed apartment courtyard at dawn",
-          "lighting": "faint rim light",
+          "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "medium",
-          "wardrobe": "neighbor in a rust colored robe",
-          "characters": "no visible person",
-          "objects": "child sized blue umbrella"
+          "framing": "wide courtyard angle",
+          "wardrobe": "not visible",
+          "characters": "unoccupied scene",
+          "objects": "A wet blue umbrella visible one floor up through a glass patio door"
         }
       ]
     },

@@ -220,6 +220,12 @@ def generate_images(story, out, *, model_revision=None):
     semantic = os.getenv('UMBRAL_SEMANTIC_RANKING', '0')
     if semantic not in ('0', '1'):
         raise ValueError('Invalid semantic ranking mode')
+    from scripts.visual_feedback import load_prior, semantic_targets, targeted_prompt
+    authored = None
+    if 'storyboard' in story:
+        from scripts.storyboard import validate_storyboard
+        authored = validate_storyboard(story)
+    prior = load_prior() if authored else {}
     ranker = None
     if semantic == '1':
         if 'storyboard' not in story:
@@ -229,7 +235,7 @@ def generate_images(story, out, *, model_revision=None):
         revision = os.getenv('UMBRAL_CLIP_REVISION') or model_info(MODEL, timeout=30).sha
         if not revision or len(revision) != 40:
             raise RuntimeError('Cannot pin semantic model')
-        ranker = SceneRanker(visual_shots(story), revision)
+        ranker = SceneRanker(semantic_targets(authored), revision)
     paths, report = [], []
     total_start = time.monotonic()
     max_attempts = int(os.getenv('UMBRAL_IMAGE_ATTEMPTS', '3'))
@@ -245,6 +251,9 @@ def generate_images(story, out, *, model_revision=None):
             tokens = pipe.tokenizer(prompt, truncation=False).input_ids
             if len(tokens) > pipe.tokenizer.model_max_length:
                 raise ValueError(f'Shot {i + 1}: prompt exceeds model token limit')
+            prompt = targeted_prompt(authored[i], prior, fits=lambda value: (
+                len(pipe.tokenizer(value, truncation=False).input_ids)
+                <= pipe.tokenizer.model_max_length))
         best_image, best_score, best_reasons = None, float('-inf'), []
         attempts, candidates = [], []
         for attempt in range(max_attempts):
@@ -289,6 +298,7 @@ def generate_images(story, out, *, model_revision=None):
                                'failure': 'no_acceptable_semantic_candidate'})
                 (out / 'image_quality_report.json').write_text(
                     json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
+                print(f'Plano {i + 1}: sin candidato visual que supere la comparación semántica', flush=True)
                 raise
             best_image = candidates[selected]
             best_score, best_reasons = attempts[selected]['score'], []
@@ -300,6 +310,7 @@ def generate_images(story, out, *, model_revision=None):
         best_image.save(path)
         report.append({'scene': i + 1, 'attempts': attempts,
                        'accepted_score': best_score,
+                       'prompt_profile': ('review-informed' if authored and prompt != scene else 'original'),
                        **({'selected_candidate': selected, 'semantic_revision': revision,
                            'visual_approved': False} if ranker is not None else {})})
         print(f'Imagen: {i + 1}/{len(story["scenes"])} '

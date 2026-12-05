@@ -1,4 +1,4 @@
-"""Use pinned illustrations only in the exact Archivo they were authored for."""
+"""Use pinned illustrations only in the exact episode and series they belong to."""
 import hashlib
 import io
 import json
@@ -11,23 +11,28 @@ PACKS = {
     "three-sounds": ("forest", "red-fox", "dune", "sand-grains", "hydrophone", "iceberg"),
     "cave-lights": ("cavern", "ceiling", "larva", "silk-lines", "trapped-gnat", "trap-reveal"),
 }
+HISTORIA_PACKS = {
+    "butaca-diecisiete": ("seat", "cushion", "screen", "projection", "switch", "impressions"),
+}
 
 
 def load_pinned_images(story, out):
     pack = story.get("visual_pack")
     if pack is None:
         return None
-    if not is_archive(story) or not isinstance(pack, str) or pack not in PACKS:
-        raise ValueError("Invalid Archivo visual pack")
+    archive = is_archive(story)
+    approved = PACKS if archive else HISTORIA_PACKS
+    if not isinstance(pack, str) or pack not in approved:
+        raise ValueError("Invalid visual pack for the episode series")
     from PIL import Image
     out = Path(out)
-    root = ROOT / "archive/assets" / pack
+    root = ROOT / ("archive/assets" if archive else "cinematic5/assets") / pack
     manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
     if (manifest.get("version") != 1 or manifest.get("title") != story.get("title")
             or manifest.get("scenes") != story.get("scenes")):
         raise ValueError("Archivo illustrations are not bound to this exact title and shot list")
     files = manifest["assets"]
-    if tuple(item.get("file") for item in files) != tuple(n + ".jpg" for n in PACKS[pack]):
+    if tuple(item.get("file") for item in files) != tuple(n + ".jpg" for n in approved[pack]):
         raise ValueError("Archivo illustrations out of sequence")
     verified = []
     for item in files:

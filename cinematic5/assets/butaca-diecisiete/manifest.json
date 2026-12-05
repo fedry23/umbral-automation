@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "title": "La butaca diecisiete",
+  "scenes": [
+    "A single red velvet seat lowered between upright seats, wide from aisle, empty single-screen cinema, red velvet cinema seat with dark oak armrests, low natural light, single photographic film still",
+    "A shallow depression in an unoccupied red velvet seat cushion, close up from front, empty single-screen cinema, red velvet cinema seat with dark oak armrests, low natural light, single photographic film still",
+    "A cinema screen showing a photograph of an empty theatre aisle, wide from rear seats, empty single-screen cinema, low natural light, single photographic film still",
+    "A single small figure in natural proportions walking away inside the projected aisle, medium on projection screen, empty single-screen cinema, low natural light, single photographic film still",
+    "An industrial toggle switch on a projection booth wall beside a dark doorway, close up eye level, empty single-screen cinema, low natural light, single photographic film still",
+    "Two shallow dents one behind the other in the same velvet seat, low angle close up, empty single-screen cinema, red velvet cinema seat with dark oak armrests, low natural light, single photographic film still"
+  ],
+  "assets": [
+    {
+      "file": "seat.jpg",
+      "sha256": "b945f2de86f162fd4eb1c5b39fa6075775676aaae678801c1d707a4a5e31d4da"
+    },
+    {
+      "file": "cushion.jpg",
+      "sha256": "dcc6e9d8606b71444e57e4ccd68d23efd3038a60521c3c1119b4f09fd7d0d3d7"
+    },
+    {
+      "file": "screen.jpg",
+      "sha256": "eb2a22f01ff8e03652f0ce0eda88b4146f4cfb6a15a5686569a805bbc0da50c7"
+    },
+    {
+      "file": "projection.jpg",
+      "sha256": "7752a646a343224c5a6af30172482ff49d258afd6caa31944b9dd339cadf26bb"
+    },
+    {
+      "file": "switch.jpg",
+      "sha256": "4621bd5ff40d8f5303b7f9b31c4e294103b8a12946a375719a8c22b9b51b5025"
+    },
+    {
+      "file": "impressions.jpg",
+      "sha256": "dd4e963d97fd27daaab8be419a5e4d08474cfdc411a84a249e436242c688771b"
+    }
+  ]
+}

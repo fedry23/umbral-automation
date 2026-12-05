@@ -1,0 +1,501 @@
+{
+  "version": 1,
+  "method": "Contact sheets from official stored MP4s matched to Instagram receipt, including historical tests; judged against visible subtitles. A missing label is not artistic approval.",
+  "reviewed_at": "2026-12-05",
+  "reviews": [
+    {
+      "title": "La costura",
+      "instagram_media_id": "18096307043444916",
+      "receipt": "2026-11-16",
+      "status": "reviewed",
+      "labels": [
+        "abstract",
+        "mismatch"
+      ],
+      "notes": "Window and thread web overwhelm the sewing action.",
+      "sampled_frames": 6
+    },
+    {
+      "title": "El contador inverso",
+      "instagram_media_id": "17946123696091057",
+      "permalink": "https://www.instagram.com/reel/Df2xBkKh7Te/",
+      "receipt": "2026-11-17",
+      "status": "reviewed",
+      "labels": [
+        "abstract",
+        "mismatch"
+      ],
+      "notes": "Fractured wall and banks of dials replace the single counter.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El turno que faltaba",
+      "instagram_media_id": "18151164376483761",
+      "permalink": "https://www.instagram.com/reel/Df5CwxsoySH/",
+      "receipt": "2026-11-18",
+      "status": "reviewed",
+      "labels": [
+        "continuity",
+        "mismatch"
+      ],
+      "notes": "Machines and room change between shots; isolated locker is clearer.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "La voz del ascensor",
+      "instagram_media_id": "17945943738096746",
+      "permalink": "https://www.instagram.com/reel/Df3wTC_h1m8/",
+      "receipt": "2026-11-18_09",
+      "status": "reviewed",
+      "labels": [
+        "anatomy",
+        "continuity"
+      ],
+      "notes": "Elevator inserts duplicate faces and visible bodies.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "La habitación prestada",
+      "instagram_media_id": "18137136952678552",
+      "permalink": "https://www.instagram.com/reel/Df77O5buLOr/",
+      "receipt": "2026-11-19",
+      "status": "reviewed",
+      "labels": [
+        "anatomy",
+        "continuity"
+      ],
+      "notes": "Repeated and elongated limbs at the wall and door.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El peso del barro",
+      "instagram_media_id": "18143809846624577",
+      "permalink": "https://www.instagram.com/reel/Df6WPlXqpsH/",
+      "receipt": "2026-11-19_09",
+      "status": "reviewed",
+      "labels": [
+        "anatomy",
+        "continuity"
+      ],
+      "notes": "Duplicated adults and hands take over the clay sequence.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "La cuerda de regreso",
+      "instagram_media_id": "18124716275471761",
+      "permalink": "https://www.instagram.com/reel/Df-iX8FvhzX/",
+      "receipt": "2026-11-20",
+      "status": "reviewed",
+      "labels": [
+        "anatomy"
+      ],
+      "notes": "Rope coil and stone hold up better than the foreground limb.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "La cámara de frío",
+      "instagram_media_id": "18652431493057985",
+      "permalink": "https://www.instagram.com/reel/Df93LHFMV_S/",
+      "receipt": "2026-11-20_09",
+      "status": "reviewed",
+      "labels": [
+        "anatomy",
+        "mismatch"
+      ],
+      "notes": "Extra kitchen workers and distorted foreground limb distract from the ice.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El último doblaje",
+      "instagram_media_id": "18652447309010993",
+      "permalink": "https://www.instagram.com/reel/DgAwMT3pMFP/",
+      "receipt": "2026-11-21",
+      "status": "reviewed",
+      "labels": [
+        "anatomy",
+        "continuity"
+      ],
+      "notes": "Two copies of the speaker and a detached hand appear near tape decks.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "La pintura fresca",
+      "instagram_media_id": "18137894143763489",
+      "permalink": "https://www.instagram.com/reel/Df_tRtoh_kN/",
+      "receipt": "2026-11-21_09",
+      "status": "reviewed",
+      "labels": [
+        "anatomy",
+        "abstract"
+      ],
+      "notes": "People and arms merge with paint and ceiling.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El banco de la parada",
+      "instagram_media_id": "17997162303074751",
+      "permalink": "https://www.instagram.com/reel/DgD5Ij8S-iI/",
+      "receipt": "2026-11-22",
+      "status": "reviewed",
+      "labels": [
+        "continuity"
+      ],
+      "notes": "Strong stop location; the face insert changes the framing and visual character.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El ascensor de servicio",
+      "instagram_media_id": "18495586189128697",
+      "permalink": "https://www.instagram.com/reel/DgC2MncBXJp/",
+      "receipt": "2026-11-22_09",
+      "status": "reviewed",
+      "labels": [
+        "continuity",
+        "abstract"
+      ],
+      "notes": "The elevator becomes a cutaway collage and changes layout.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El paquete sin remitente",
+      "instagram_media_id": "17997375906063444",
+      "permalink": "https://www.instagram.com/reel/DgHSFEMztTZ/",
+      "receipt": "2026-11-23",
+      "status": "reviewed",
+      "labels": [
+        "abstract",
+        "mismatch"
+      ],
+      "notes": "Abstract blue strip and plain texture replace subject late in the story.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El carrete sin revelar",
+      "instagram_media_id": "17889220713502716",
+      "permalink": "https://www.instagram.com/reel/DgE6bnrToCG/",
+      "receipt": "2026-11-23_09",
+      "status": "reviewed",
+      "labels": [
+        "continuity"
+      ],
+      "notes": "The room reads, but the person and camera appearance drift.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "La última página",
+      "instagram_media_id": "17995590252114502",
+      "permalink": "https://www.instagram.com/reel/DgIfKbtzaVr/",
+      "receipt": "2026-11-24",
+      "status": "reviewed",
+      "labels": [
+        "continuity"
+      ],
+      "notes": "Museum doors are legible; portrait and guard change visual emphasis.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El taxi de la otra acera",
+      "instagram_media_id": "18120283175033257",
+      "permalink": "https://www.instagram.com/reel/DgLEdHQzZJP/",
+      "receipt": "2026-11-25",
+      "status": "reviewed",
+      "labels": [
+        "continuity"
+      ],
+      "notes": "Passenger and car are not consistently represented between interior and exterior.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El plano del desván",
+      "instagram_media_id": "18122431381964925",
+      "permalink": "https://www.instagram.com/reel/DgJ_mXysgsz/",
+      "receipt": "2026-11-25_09",
+      "status": "reviewed",
+      "labels": [
+        "continuity",
+        "abstract"
+      ],
+      "notes": "First frame duplicates the room layout as two stacked shots.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "La radio del sótano",
+      "instagram_media_id": "18255444040312990",
+      "permalink": "https://www.instagram.com/reel/DgNocx6vVHN/",
+      "receipt": "2026-11-26",
+      "status": "reviewed",
+      "labels": [
+        "continuity"
+      ],
+      "notes": "The radio changes design and appears as multiple radios or a household appliance.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El botón verde",
+      "instagram_media_id": "17943385599400173",
+      "permalink": "https://www.instagram.com/reel/DgMWGcNByba/",
+      "receipt": "2026-11-26_09",
+      "status": "reviewed",
+      "labels": [
+        "continuity",
+        "mismatch"
+      ],
+      "notes": "Uniform color and control hardware change; some images look like product cutouts.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El abrigo de la consigna",
+      "instagram_media_id": "18132882616695364",
+      "permalink": "https://www.instagram.com/reel/DgQOHaSpHBN/",
+      "receipt": "2026-11-27",
+      "status": "reviewed",
+      "labels": [
+        "continuity",
+        "mismatch"
+      ],
+      "notes": "Different subjects, clothing and invented printed detail replace the same clue.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "Las huellas de sal",
+      "instagram_media_id": "18118872398013862",
+      "permalink": "https://www.instagram.com/reel/DgPItn1M5Xv/",
+      "receipt": "2026-11-27_09",
+      "status": "reviewed",
+      "labels": [
+        "mismatch"
+      ],
+      "notes": "The salt sometimes reads as foam; consistent location keeps the sequence understandable.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El cristal empañado",
+      "instagram_media_id": "17940993324410325",
+      "permalink": "https://www.instagram.com/reel/DgTIUYbz_Zq/",
+      "receipt": "2026-11-28",
+      "status": "reviewed",
+      "labels": [
+        "abstract",
+        "mismatch"
+      ],
+      "notes": "Red decorative handprints and altered appliance surfaces overwhelm condensation.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "La cinta amarilla",
+      "instagram_media_id": "17958136206035993",
+      "permalink": "https://www.instagram.com/reel/DgRu6m5vt8x/",
+      "receipt": "2026-11-28_09",
+      "status": "reviewed",
+      "labels": [
+        "continuity"
+      ],
+      "notes": "Floor motif is consistent; several shots are hard to distinguish by action.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "La puerta del andén",
+      "instagram_media_id": "18128104315718514",
+      "permalink": "https://www.instagram.com/reel/DgVXDsDo-Qr/",
+      "receipt": "2026-11-29",
+      "status": "reviewed",
+      "labels": [
+        "continuity",
+        "abstract"
+      ],
+      "notes": "Door and bucket geometry shift; a grit texture obscures the clue.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "La llave gemela",
+      "instagram_media_id": "18100853033466496",
+      "permalink": "https://www.instagram.com/reel/DgUTbtNTQBF/",
+      "receipt": "2026-11-29_09",
+      "status": "reviewed",
+      "labels": [
+        "continuity"
+      ],
+      "notes": "Key and lock change shape between angles.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El asiento vacío",
+      "instagram_media_id": "18144500359533048",
+      "permalink": "https://www.instagram.com/reel/DgYJj4NRg3M/",
+      "receipt": "2026-11-30",
+      "status": "reviewed",
+      "labels": [
+        "abstract",
+        "mismatch"
+      ],
+      "notes": "Wet upholstery turns into abstract blue shards; the mirror multiplies.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El timbre del taller",
+      "instagram_media_id": "17999189462842855",
+      "permalink": "https://www.instagram.com/reel/DgXCg1shZyx/",
+      "receipt": "2026-11-30_09",
+      "status": "reviewed",
+      "labels": [
+        "continuity",
+        "abstract"
+      ],
+      "notes": "Close textures obscure the latch, toolbox and workbench continuity.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El diente de yeso",
+      "instagram_media_id": "18223888090356902",
+      "permalink": "https://www.instagram.com/reel/DgaidBsCfLY/",
+      "receipt": "2026-12-01",
+      "status": "reviewed",
+      "labels": [
+        "anatomy",
+        "abstract"
+      ],
+      "notes": "Mouth and teeth repeat unnaturally; dental-mold shots lose physical scale.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "La cera negra",
+      "instagram_media_id": "18116718233625474",
+      "permalink": "https://www.instagram.com/reel/DgZfTayg1qu/",
+      "receipt": "2026-12-01_09",
+      "status": "reviewed",
+      "labels": [
+        "mismatch"
+      ],
+      "notes": "Candle and chapel match but a blank wall loses the narrated silhouette.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "La casilla del muerto",
+      "instagram_media_id": "18185557045439562",
+      "permalink": "https://www.instagram.com/reel/DgdWehfu3c-/",
+      "receipt": "2026-12-02",
+      "status": "reviewed",
+      "labels": [
+        "anatomy",
+        "continuity"
+      ],
+      "notes": "Lockers and cases drift; the final subject has a distorted hand and torso.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "3 sonidos que parecen de terror",
+      "instagram_media_id": "18132025286514444",
+      "permalink": "https://www.instagram.com/reel/Dgfp4TTveZn/",
+      "receipt": "2026-12-03",
+      "status": "reviewed",
+      "labels": [],
+      "notes": "Pinned illustrations keep each fact visible: forest, fox, sand, recorder, ice.",
+      "sampled_frames": 6
+    },
+    {
+      "title": "El sello de goma",
+      "instagram_media_id": "18204663892379254",
+      "permalink": "https://www.instagram.com/reel/DgeYQz1JKK8/",
+      "receipt": "2026-12-03_09",
+      "status": "reviewed",
+      "labels": [
+        "continuity",
+        "mismatch"
+      ],
+      "notes": "Invented lettering and an abrupt oversized face interrupt the coherent stamp closeups.",
+      "sampled_frames": 5
+    },
+    {
+      "title": "La caseta de peaje",
+      "instagram_media_id": "18657823000057280",
+      "permalink": "https://www.instagram.com/reel/DgiPOwZh5NC/",
+      "receipt": "2026-12-04",
+      "status": "reviewed",
+      "labels": [
+        "anatomy",
+        "abstract"
+      ],
+      "notes": "Part of an arm emerges from the booth and paperwork dominates.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El hilo de cobre",
+      "instagram_media_id": "18023408501970974",
+      "permalink": "https://www.instagram.com/reel/Dgg_Fk1iuc6/",
+      "receipt": "2026-12-04_09",
+      "status": "reviewed",
+      "labels": [
+        "anatomy",
+        "abstract"
+      ],
+      "notes": "Duplicated body near the clock and decorative copper coils change the clue.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El plano de evacuación",
+      "instagram_media_id": "18123944711321071",
+      "permalink": "https://www.instagram.com/reel/DglIkMvJlyy/",
+      "receipt": "2026-12-05",
+      "status": "reviewed",
+      "labels": [
+        "anatomy",
+        "abstract",
+        "mismatch"
+      ],
+      "notes": "A figure seems embedded in the wall; map patterns spill across its surface.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El corcho de la cocina",
+      "instagram_media_id": "18495911866105954",
+      "permalink": "https://www.instagram.com/reel/Dgj1StfgAvU/",
+      "receipt": "2026-12-05_09",
+      "status": "reviewed",
+      "labels": [
+        "anatomy",
+        "abstract",
+        "mismatch"
+      ],
+      "notes": "Elongated stacked torsos and disconnected views replace the cork and sink.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "La pecera",
+      "instagram_media_id": "18120436877062076",
+      "receipt": "test-2026-11-16-episode-4",
+      "status": "reviewed",
+      "labels": [
+        "abstract",
+        "continuity"
+      ],
+      "notes": "Bubble textures obscure the fish tank and room landmarks.",
+      "sampled_frames": 6
+    },
+    {
+      "title": "La luz del rellano",
+      "instagram_media_id": "18113016677238522",
+      "permalink": "https://www.instagram.com/reel/Df1Ntb8AK3K/",
+      "receipt": "test-cinematic-episode-6",
+      "status": "reviewed",
+      "labels": [
+        "continuity",
+        "mismatch"
+      ],
+      "notes": "Plain wall and shifting stair geometry interrupt otherwise concrete stairs.",
+      "sampled_frames": 8
+    },
+    {
+      "title": "El maniquí del escaparate",
+      "instagram_media_id": "18497985145109554",
+      "permalink": "https://www.instagram.com/reel/Df1YN8loaf8/",
+      "receipt": "test-cinematic-episode-7",
+      "status": "reviewed",
+      "labels": [
+        "anatomy",
+        "continuity"
+      ],
+      "notes": "Extra arms around the locker; coat and mannequin readable in simpler frames.",
+      "sampled_frames": 8
+    }
+  ]
+}
