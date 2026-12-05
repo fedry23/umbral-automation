@@ -1537,17 +1537,18 @@
     "caption": "La escalera del aljibe ganaba peldaños cada vez que miraba. ¿Habrías bajado uno más? Compártelo con quien nunca se saltaría un escalón. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
     "scenes": [
       "A rung of an iron ladder extending through a round masonry hatch, high angle wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
-      "Two rusted ladder rungs bearing chalk marks at different depths, slanted close up, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
+      "An adult marks an iron ladder rung with white chalk, three quarter full shot, old masonry cistern entrance, rusted iron ladder, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
       "An iron ladder ending just above dark still water, low level wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
-      "A stretching line of iron rungs below a narrow shaft of light, upward angle medium, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
-      "A heavy cistern lid lifted slightly toward a tiled kitchen floor, floor level detail, old masonry cistern entrance, low natural light, single photographic film still",
+      "One adult climbs the iron ladder toward the hatch above, wide shot from directly below, old masonry cistern entrance, rusted iron ladder, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
+      "An adult pushes the round iron hatch open from below, floor-level medium shot, old masonry cistern entrance, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
       "A dark round cistern hatch in a shallow flooded floor, eye level wide, old masonry cistern entrance, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "old masonry cistern entrance",
-        "object": "rusted iron ladder"
+        "object": "rusted iron ladder",
+        "caretaker": "curly dark-haired man with short stubble in an ochre jacket"
       },
       "shots": [
         {
@@ -1558,17 +1559,23 @@
           ],
           "camera": "high angle wide",
           "narration": "La escalera tenía un peldaño más cada vez que contaba. Abrí el aljibe porque el agua de la casa olía a metal. Mi padre siempre juró que la escalera tenía nueve.",
-          "prompt": "A rung of an iron ladder extending through a round masonry hatch, high angle wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still"
+          "prompt": "A rung of an iron ladder extending through a round masonry hatch, high angle wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
+          "visible_cast": []
         },
         {
-          "action": "Two rusted ladder rungs bearing chalk marks at different depths",
+          "action": "An adult marks an iron ladder rung with white chalk",
           "references": [
             "place",
-            "object"
+            "object",
+            "caretaker"
           ],
-          "camera": "slanted close up",
+          "camera": "three quarter full shot",
           "narration": "Marqué el noveno con tiza. Al bajar encontré el décimo. Llevaba una marca de tiza igual que la mía. Sonó un roce arriba, donde la tapa empezaba a cerrarse sola.",
-          "prompt": "Two rusted ladder rungs bearing chalk marks at different depths, slanted close up, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still"
+          "prompt": "An adult marks an iron ladder rung with white chalk, three quarter full shot, old masonry cistern entrance, rusted iron ladder, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
+          "visible_cast": [
+            "caretaker"
+          ],
+          "character_framing": "full"
         },
         {
           "action": "An iron ladder ending just above dark still water",
@@ -1578,26 +1585,37 @@
           ],
           "camera": "low level wide",
           "narration": "Abajo alguien contó once en voz alta. Era mi voz. Miré hacia el agua y no vi ni siquiera mi reflejo. En cambio, al mover la linterna se encendió otra luz debajo.",
-          "prompt": "An iron ladder ending just above dark still water, low level wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still"
+          "prompt": "An iron ladder ending just above dark still water, low level wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
+          "visible_cast": []
         },
         {
-          "action": "A stretching line of iron rungs below a narrow shaft of light",
+          "action": "One adult climbs the iron ladder toward the hatch above",
           "references": [
             "place",
-            "object"
+            "object",
+            "caretaker"
           ],
-          "camera": "upward angle medium",
+          "camera": "wide shot from directly below",
           "narration": "Subí hasta la tapa sin volver a mirar abajo. Cada vez que estiraba el brazo aparecía otro tramo de hierro. Me deshice de la linterna para poder agarrarme mejor.",
-          "prompt": "A stretching line of iron rungs below a narrow shaft of light, upward angle medium, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still"
+          "prompt": "One adult climbs the iron ladder toward the hatch above, wide shot from directly below, old masonry cistern entrance, rusted iron ladder, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
+          "visible_cast": [
+            "caretaker"
+          ],
+          "character_framing": "full"
         },
         {
-          "action": "A heavy cistern lid lifted slightly toward a tiled kitchen floor",
+          "action": "An adult pushes the round iron hatch open from below",
           "references": [
-            "place"
+            "place",
+            "caretaker"
           ],
-          "camera": "floor level detail",
+          "camera": "floor-level medium shot",
           "narration": "Empujé la tapa. Al otro lado olía a mi cocina. Me arrastré fuera y encontré el suelo cubierto por unos centímetros de agua. La puerta de la calle no se abría.",
-          "prompt": "A heavy cistern lid lifted slightly toward a tiled kitchen floor, floor level detail, old masonry cistern entrance, low natural light, single photographic film still"
+          "prompt": "An adult pushes the round iron hatch open from below, floor-level medium shot, old masonry cistern entrance, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
+          "visible_cast": [
+            "caretaker"
+          ],
+          "character_framing": "occluded"
         },
         {
           "action": "A dark round cistern hatch in a shallow flooded floor",
@@ -1606,12 +1624,17 @@
           ],
           "camera": "eye level wide",
           "narration": "Conté nueve para tranquilizarme. Debajo del suelo, alguien dijo diez. Esa noche la casa quedó seca.",
-          "prompt": "A dark round cistern hatch in a shallow flooded floor, eye level wide, old masonry cistern entrance, low natural light, single photographic film still"
+          "prompt": "A dark round cistern hatch in a shallow flooded floor, eye level wide, old masonry cistern entrance, low natural light, single photographic film still",
+          "visible_cast": []
         }
+      ],
+      "cast": [
+        "caretaker"
       ]
     },
     "publish_date": "2026-12-07",
-    "editorial_protocol": "fixed-v1"
+    "editorial_protocol": "fixed-v1",
+    "visual_pack": "escalera-aljibe"
   },
   {
     "title": "El espejo del arcén",

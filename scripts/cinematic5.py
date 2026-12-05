@@ -7,7 +7,7 @@ import subprocess
 from pathlib import Path
 
 from scripts.series_identity import caption_heading, is_archive, series_of
-from scripts.storyboard import validate_storyboard, shot_boundaries
+from scripts.storyboard import validate_storyboard, shot_boundaries, cast_identity
 from scripts.cinematic5_policy import enabled, indexed_cut
 
 MIN_WORDS, MAX_WORDS = 55, 85
@@ -164,6 +164,8 @@ def scheduled_variant(story, day, slot):
     if variant is None or variant.get("title") != story.get("title") or series_of(variant) != series_of(story):
         return None
     validate(variant)
+    if cast_identity(variant) != cast_identity(story):
+        raise ValueError("Scheduled cut and original have different cast identities")
     return variant
 
 

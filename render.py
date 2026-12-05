@@ -235,7 +235,7 @@ def generate_images(story, out, *, model_revision=None):
         revision = os.getenv('UMBRAL_CLIP_REVISION') or model_info(MODEL, timeout=30).sha
         if not revision or len(revision) != 40:
             raise RuntimeError('Cannot pin semantic model')
-        ranker = SceneRanker(semantic_targets(authored), revision)
+        ranker = SceneRanker(semantic_targets(authored, story["storyboard"]["continuity"]), revision)
     paths, report = [], []
     total_start = time.monotonic()
     max_attempts = int(os.getenv('UMBRAL_IMAGE_ATTEMPTS', '3'))

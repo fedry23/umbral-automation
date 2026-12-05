@@ -13,6 +13,7 @@ PACKS = {
 }
 HISTORIA_PACKS = {
     "butaca-diecisiete": ("seat", "cushion", "screen", "projection", "switch", "impressions"),
+    "escalera-aljibe": ("hatch", "chalk", "water", "climb", "push", "kitchen"),
 }
 
 

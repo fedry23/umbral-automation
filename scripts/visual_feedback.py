@@ -58,9 +58,11 @@ def targeted_prompt(shot, prior, *, fits=lambda prompt: True):
             result, included = next_prompt, included + 1
     return result
 
-def semantic_targets(shots):
+def semantic_targets(shots, continuity=None):
     """Judge each picture against what changes in the shot, not the shared mood."""
-    actions = [shot["action"] for shot in shots]
+    continuity = continuity or {}
+    actions = [", ".join([shot["action"], *(continuity[role] for role in shot.get("visible_cast", []))])
+               for shot in shots]
     if len(set(x.casefold() for x in actions)) != len(shots):
         # Older board entries may differ in framing only.
         return [shot["prompt"] for shot in shots]

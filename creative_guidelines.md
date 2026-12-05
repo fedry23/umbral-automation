@@ -77,3 +77,17 @@ semántica se centra en la acción del storyboard, no en la estética que
 se repite entre planos. No presentar esa comparación como verificación
 anatómica. Mantener el respaldo y la duración, y revisar resultados reales
 antes de afirmar una mejora.
+
+### Cuando la persona importa
+
+No eliminar al protagonista para evitar que el modelo falle. Si la voz cuenta
+una acción humana que debe verse, declarar `storyboard.cast` y marcar a la
+persona en `visible_cast`. Dejar la misma referencia concreta de aspecto y
+ropa en cada plano donde aparece; no mencionar al personaje en un plano vacío.
+Usar un cuerpo completo con aire alrededor, un plano medio intencionado,
+una oclusión por un objeto real o un detalle anatómico conectado. Indicar ese
+encuadre en `character_framing`. Separar una acción compleja por plano. El
+control de estructura comprueba que las referencias no desaparezcan del
+guion visual; solo la revisión del fotograma comprueba la anatomía, la
+identidad y la posición reales. Si un plano falla visualmente, regenerar el
+plano con la misma referencia y pose más sencilla antes de fijar sus imágenes.

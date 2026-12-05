@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 from scripts.cinematic5 import validate as validate_cut
 from scripts.cinematic5_policy import enabled
 from scripts.series_identity import series_of
+from scripts.storyboard import cast_identity
 from scripts.umbral3_reserve import story_key
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,6 +66,8 @@ def inspect(start, days, slots=("09", "21"), root=ROOT, *,
                     validate_cut(cut)
                     if series_of(cut) != series_of(story):
                         raise ValueError("Serie distinta entre corte y respaldo")
+                    if cast_identity(cut) != cast_identity(story):
+                        raise ValueError("Personajes distintos entre corte y respaldo")
                     if any(cut.get(field) != story.get(field) for field in ("title", "caption", "visual_pack", "recreated_sounds")):
                         raise ValueError("El corte y el respaldo no tienen los mismos metadatos editoriales")
             except (ValueError, KeyError, TypeError, AttributeError) as error:

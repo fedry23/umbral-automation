@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "title": "La escalera del aljibe",
+  "scenes": [
+    "A rung of an iron ladder extending through a round masonry hatch, high angle wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
+    "An adult marks an iron ladder rung with white chalk, three quarter full shot, old masonry cistern entrance, rusted iron ladder, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
+    "An iron ladder ending just above dark still water, low level wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
+    "One adult climbs the iron ladder toward the hatch above, wide shot from directly below, old masonry cistern entrance, rusted iron ladder, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
+    "An adult pushes the round iron hatch open from below, floor-level medium shot, old masonry cistern entrance, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
+    "A dark round cistern hatch in a shallow flooded floor, eye level wide, old masonry cistern entrance, low natural light, single photographic film still"
+  ],
+  "assets": [
+    {
+      "file": "hatch.jpg",
+      "sha256": "451a19d5d6a072a108b6e216ed67fbe86e6f69136fe98392d2b278d90892e0fa"
+    },
+    {
+      "file": "chalk.jpg",
+      "sha256": "7c7aa7a9d0b9268d0ff59860e615d45e5678e794e47b1708b2a6bf228dc93885"
+    },
+    {
+      "file": "water.jpg",
+      "sha256": "7936f443b2590475de2385a458802888348428d080fdbf2e94d6bc2df3b9aed5"
+    },
+    {
+      "file": "climb.jpg",
+      "sha256": "1de737241945c7a0d8b8d9b3e53ca01ec3ba86a8aa3ff90a71068597e8cf55a9"
+    },
+    {
+      "file": "push.jpg",
+      "sha256": "e0cda38b2c15362b6efb61d1296d13aba4c03aa889730d495d6249248d214deb"
+    },
+    {
+      "file": "kitchen.jpg",
+      "sha256": "635bff155e7c11bd11d6f6389315bb36182764beb0f49b26a32a289b1e3bff06"
+    }
+  ]
+}

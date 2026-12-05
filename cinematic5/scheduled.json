@@ -2128,17 +2128,18 @@
     "caption": "La escalera del aljibe ganaba peldaños cada vez que miraba. ¿Habrías bajado uno más? Compártelo con quien nunca se saltaría un escalón. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
     "scenes": [
       "A rung of an iron ladder extending through a round masonry hatch, high angle wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
-      "Two rusted ladder rungs bearing chalk marks at different depths, slanted close up, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
+      "An adult marks an iron ladder rung with white chalk, three quarter full shot, old masonry cistern entrance, rusted iron ladder, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
       "An iron ladder ending just above dark still water, low level wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
-      "A stretching line of iron rungs below a narrow shaft of light, upward angle medium, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
-      "A heavy cistern lid lifted slightly toward a tiled kitchen floor, floor level detail, old masonry cistern entrance, low natural light, single photographic film still",
+      "One adult climbs the iron ladder toward the hatch above, wide shot from directly below, old masonry cistern entrance, rusted iron ladder, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
+      "An adult pushes the round iron hatch open from below, floor-level medium shot, old masonry cistern entrance, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
       "A dark round cistern hatch in a shallow flooded floor, eye level wide, old masonry cistern entrance, low natural light, single photographic film still"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "old masonry cistern entrance",
-        "object": "rusted iron ladder"
+        "object": "rusted iron ladder",
+        "caretaker": "curly dark-haired man with short stubble in an ochre jacket"
       },
       "shots": [
         {
@@ -2156,24 +2157,30 @@
           "framing": "high angle wide",
           "wardrobe": "not visible",
           "characters": "unoccupied scene",
-          "objects": "A rung of an iron ladder extending through a round masonry hatch"
+          "objects": "A rung of an iron ladder extending through a round masonry hatch",
+          "visible_cast": []
         },
         {
-          "action": "Two rusted ladder rungs bearing chalk marks at different depths",
+          "action": "An adult marks an iron ladder rung with white chalk",
           "references": [
             "place",
-            "object"
+            "object",
+            "caretaker"
           ],
-          "camera": "slanted close up",
+          "camera": "three quarter full shot",
           "narration": "Marqué el noveno con tiza. Al bajar encontré el décimo.",
-          "prompt": "Two rusted ladder rungs bearing chalk marks at different depths, slanted close up, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
-          "location": "old masonry cistern entrance",
+          "prompt": "An adult marks an iron ladder rung with white chalk, three quarter full shot, old masonry cistern entrance, rusted iron ladder, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
+          "location": "old masonry cistern with a round iron hatch",
           "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "slanted close up",
-          "wardrobe": "not visible",
-          "characters": "unoccupied scene",
-          "objects": "Two rusted ladder rungs bearing chalk marks at different depths"
+          "framing": "three quarter full shot",
+          "wardrobe": "ochre canvas jacket and dark trousers",
+          "characters": "curly dark-haired man with short stubble in an ochre jacket",
+          "objects": "rusted iron ladder",
+          "visible_cast": [
+            "caretaker"
+          ],
+          "character_framing": "full"
         },
         {
           "action": "An iron ladder ending just above dark still water",
@@ -2190,40 +2197,51 @@
           "framing": "low level wide",
           "wardrobe": "not visible",
           "characters": "unoccupied scene",
-          "objects": "An iron ladder ending just above dark still water"
+          "objects": "An iron ladder ending just above dark still water",
+          "visible_cast": []
         },
         {
-          "action": "A stretching line of iron rungs below a narrow shaft of light",
+          "action": "One adult climbs the iron ladder toward the hatch above",
           "references": [
             "place",
-            "object"
+            "object",
+            "caretaker"
           ],
-          "camera": "upward angle medium",
+          "camera": "wide shot from directly below",
           "narration": "Subí hasta la tapa sin volver a mirar abajo.",
-          "prompt": "A stretching line of iron rungs below a narrow shaft of light, upward angle medium, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
-          "location": "old masonry cistern entrance",
+          "prompt": "One adult climbs the iron ladder toward the hatch above, wide shot from directly below, old masonry cistern entrance, rusted iron ladder, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
+          "location": "old masonry cistern with a round iron hatch",
           "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "upward angle medium",
-          "wardrobe": "not visible",
-          "characters": "unoccupied scene",
-          "objects": "A stretching line of iron rungs below a narrow shaft of light"
+          "framing": "wide shot from directly below",
+          "wardrobe": "ochre canvas jacket and dark trousers",
+          "characters": "curly dark-haired man with short stubble in an ochre jacket",
+          "objects": "rusted iron ladder",
+          "visible_cast": [
+            "caretaker"
+          ],
+          "character_framing": "full"
         },
         {
-          "action": "A heavy cistern lid lifted slightly toward a tiled kitchen floor",
+          "action": "An adult pushes the round iron hatch open from below",
           "references": [
-            "place"
+            "place",
+            "caretaker"
           ],
-          "camera": "floor level detail",
+          "camera": "floor-level medium shot",
           "narration": "Empujé la tapa. Al otro lado olía a mi cocina.",
-          "prompt": "A heavy cistern lid lifted slightly toward a tiled kitchen floor, floor level detail, old masonry cistern entrance, low natural light, single photographic film still",
-          "location": "old masonry cistern entrance",
+          "prompt": "An adult pushes the round iron hatch open from below, floor-level medium shot, old masonry cistern entrance, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
+          "location": "old masonry cistern with a round iron hatch",
           "lighting": "low natural light",
           "emotion": "dread",
-          "framing": "floor level detail",
-          "wardrobe": "not visible",
-          "characters": "unoccupied scene",
-          "objects": "A heavy cistern lid lifted slightly toward a tiled kitchen floor"
+          "framing": "floor-level medium shot",
+          "wardrobe": "ochre canvas jacket and dark trousers",
+          "characters": "curly dark-haired man with short stubble in an ochre jacket",
+          "objects": "round iron hatch and kitchen tiles",
+          "visible_cast": [
+            "caretaker"
+          ],
+          "character_framing": "occluded"
         },
         {
           "action": "A dark round cistern hatch in a shallow flooded floor",
@@ -2239,13 +2257,18 @@
           "framing": "eye level wide",
           "wardrobe": "not visible",
           "characters": "unoccupied scene",
-          "objects": "A dark round cistern hatch in a shallow flooded floor"
+          "objects": "A dark round cistern hatch in a shallow flooded floor",
+          "visible_cast": []
         }
+      ],
+      "cast": [
+        "caretaker"
       ]
     },
     "format": "cinematic-5",
     "episode_number": 0,
-    "image_seed_base": 62221
+    "image_seed_base": 62221,
+    "visual_pack": "escalera-aljibe"
   },
   "2026-12-08_09": {
     "title": "Las piedras que dejan rastro",

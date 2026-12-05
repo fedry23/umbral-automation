@@ -23,6 +23,12 @@ def validate_storyboard(story):
         raise ValueError('Expected three to eight shots')
     if len(shots) != len(story.get('scenes', [])):
         raise ValueError('Scene/shot count mismatch')
+    cast = board.get('cast', [])
+    if (not isinstance(cast, list)
+            or any(not isinstance(role, str) or role not in canon for role in cast)
+            or len(cast) != len(set(cast))):
+        raise ValueError('Invalid storyboard cast')
+    seen_cast = set()
     used, prompts = set(), set()
     for shot in shots:
         if not isinstance(shot, dict):
@@ -44,12 +50,31 @@ def validate_storyboard(story):
         for ref in refs:
             if canon[ref].casefold() not in prompt.casefold():
                 raise ValueError(f'Prompt omits continuity anchor: {ref}')
+        if cast or any(k in shot for k in ('visible_cast', 'character_framing')):
+            visible = shot.get('visible_cast')
+            if (not isinstance(visible, list)
+                    or any(not isinstance(role, str) or role not in cast or role not in refs for role in visible)
+                    or len(visible) != len(set(visible))
+                    or set(cast).intersection(refs) != set(visible)):
+                raise ValueError('Visible cast and continuity references disagree')
+            framing = shot.get('character_framing')
+            if (visible and framing not in ('full', 'medium', 'occluded', 'detail')) or (not visible and framing is not None):
+                raise ValueError('Visible cast needs intentional character framing')
+            seen_cast.update(visible)
         used.update(refs)
+    if set(cast) != seen_cast:
+        raise ValueError('Declared cast never appears')
     if set(canon) != used:
         raise ValueError('Unused continuity reference')
     if ' '.join(shot['narration'] for shot in shots) != story.get('narration'):
         raise ValueError('Shot narration must partition the original text exactly')
     return shots
+
+def cast_identity(story):
+    """Match the same declared character anchors between cuts, not shot counts."""
+    board = story.get('storyboard', {})
+    return {role: board['continuity'][role] for role in board.get('cast', [])}
+
 
 def shot_boundaries(shots, cues, branding):
     """Map a shot to real speech cue boundaries, never interpolate word counts.
