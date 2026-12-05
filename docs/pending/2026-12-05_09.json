@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-05",
+  "container": "17942095266185965",
+  "status": "publish_intent",
+  "episode_number": 41,
+  "slot": "09",
+  "title": "El corcho de la cocina",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "music-minus-1.4db",
+    "music_gain": 0.85
+  },
+  "duration_seconds": 71.05775,
+  "editorial_protocol": "fixed-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-05_09.jpg"
+}
