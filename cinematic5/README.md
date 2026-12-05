@@ -35,3 +35,17 @@ mismo pack se usa para corte y respaldo cuando ambos describen el mismo
 plano. El render no sustituye un pack por imágenes al azar. Las imágenes
 pueden tener procedencia generativa, pero se revisan una por una antes de
 fijarlas. La primera Historia cubierta es «La butaca diecisiete».
+
+### Voz es-ES y ambiente de suspense
+
+El render intenta primero la voz local `es_ES-davefx-medium` (Piper 1.4.2,
+[modelo y procedencia fijados](https://huggingface.co/rhasspy/piper-voices/blob/375a0fe641dea077c2a47b4e9a056d6da521eed3/es/es_ES/davefx/medium/MODEL_CARD)).
+No requiere secreto ni servicio de TTS. Los dos archivos de voz se verifican
+por SHA-256. Si no está disponible o falla, se vuelve a sintetizar la pieza
+completa con Kokoro, sin mezclar voces ni detener una publicación válida.
+`UMBRAL_VOICE_PROFILE=kokoro` conserva la voz anterior para diagnósticos.
+El MP4 conserva los tiempos de la voz real en los subtítulos. La pista
+`umbral-dread-v1` es original y sintetizada: capas graves desafinadas,
+disonancias lentas y texturas metálicas. Baja aproximadamente 6 dB bajo
+la locución y sube con suavidad en pausas. Los perfiles de audio quedan
+registrados en el artefacto de generación.

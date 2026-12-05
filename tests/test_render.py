@@ -133,7 +133,7 @@ class RenderTests(unittest.TestCase):
             out = Path(tmp)
             with patch.dict(sys.modules, {'kokoro': types.SimpleNamespace(KPipeline=Pipeline),
                                          'torch': types.SimpleNamespace(set_num_threads=lambda _: None)}):
-                with patch.dict('os.environ', {'UMBRAL_SPEED': '1.08'}):
+                with patch.dict('os.environ', {'UMBRAL_SPEED': '1.08', 'UMBRAL_VOICE_PROFILE': 'kokoro'}):
                     cues, duration = render.generate_voice(text, out)
             audio, rate = sf.read(out / 'voice.wav')
             self.assertEqual(rate, 24000)

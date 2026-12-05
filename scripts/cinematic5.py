@@ -56,20 +56,20 @@ def render_preview(story, out, *, episode_number=0, music_gain=1.0):
     import shutil
     import soundfile as sf
     from PIL import Image, ImageOps
-    from audio_engine import generate_narration
+    from audio_engine import generate_cinematic_narration, voice_filter
     from music_engine import generate_ambient_score
     from render import phrases, write_subtitles, generate_images
 
     shots = validate(story)
     out = Path(out).resolve()
     out.mkdir(parents=True, exist_ok=False)
-    cues, duration = generate_narration(story["narration"], out, phrases)
+    cues, duration = generate_cinematic_narration(story["narration"], out, phrases)
     if not cues or not math.isfinite(duration) or duration <= 0:
         raise ValueError("Invalid voice")
     # Preserve the established deeper storytelling voice, without spoken branding.
     lower = out / "lower.wav"
     subprocess.run(["ffmpeg","-v","error","-y","-i",str(out/"voice.wav"),
-                    "-af","asetrate=20000,aresample=24000,atempo=1.2",
+                    "-af",voice_filter(out),
                     "-ar","24000","-ac","1",str(lower)], check=True)
     audio, rate = sf.read(lower, dtype="float32")
     if rate != 24000 or audio.ndim != 1 or not audio.size:
@@ -205,6 +205,9 @@ def render_scheduled(story, variant, out, date, filename, music_gain=1.0):
         (folder/"timings.json").write_text(json.dumps({"total_seconds":monotonic()-start,"format":"cinematic-5"}))
         for name in ("story_used.json","caption.txt","branding_timing.json","timings.json","music.wav","cover.jpg","intro_card.png","outro_card.png","scene_contact_sheet.jpg","image_quality_report.json"):
             shutil.copy2(folder/name,out/name)
+        for name in ("voice_profile.json","music_profile.json"):
+            if (folder/name).is_file():
+                shutil.copy2(folder/name,out/name)
         shutil.copy2(target,out/filename)
     return out/filename
 

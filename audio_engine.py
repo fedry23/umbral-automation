@@ -8,6 +8,48 @@ import numpy as np
 import soundfile as sf
 
 RATE = 24000
+LEGACY_FILTER = "asetrate=20000,aresample=24000,atempo=1.2"
+PENINSULAR_FILTER = "asetrate=22900,aresample=24000,atempo=1.048034934,highpass=f=65"
+
+
+def _kokoro_pipeline():
+    import torch
+    torch.set_num_threads(min(4, os.cpu_count() or 1))
+    from kokoro import KPipeline
+    return KPipeline(lang_code='e', repo_id='hexgrad/Kokoro-82M', device='cpu')
+
+
+def _preferred_voice():
+    if os.getenv("UMBRAL_VOICE_PROFILE") == "kokoro":
+        return _kokoro_pipeline()
+    from scripts.peninsular_voice import init_voice
+    try:
+        return init_voice()
+    except Exception as exc:
+        print(f"Voz peninsular no disponible; respaldo Kokoro ({type(exc).__name__})", flush=True)
+        return _kokoro_pipeline()
+
+
+def _is_peninsular(pipeline):
+    from scripts.peninsular_voice import LocalVoice
+    return isinstance(pipeline, LocalVoice)
+
+
+def _voice_metadata(out, pipeline):
+    from scripts.peninsular_voice import PROFILE
+    (Path(out) / "voice_profile.json").write_text(json.dumps({
+        "engine": PROFILE if _is_peninsular(pipeline) else "kokoro-em_alex",
+        "sample_rate": RATE,
+    }), encoding="utf-8")
+
+
+def voice_filter(out):
+    """Use only a slight tonal adjustment with the native Spain voice."""
+    from scripts.peninsular_voice import PROFILE
+    p = Path(out) / 'voice_profile.json'
+    if p.is_file() and json.loads(p.read_text(encoding="utf-8")).get("engine") == PROFILE:
+        return PENINSULAR_FILTER
+    return LEGACY_FILTER
 
 
 def speech_units(text):
@@ -62,22 +104,60 @@ def text_cues(unit, audio, start_s, split_phrases):
 
 def generate_narration(text, out, split_phrases, pipeline=None, speed_override=None):
     """Synthesise one whole sentence per TTS request and retain short natural pauses."""
-    import torch
-    torch.set_num_threads(min(4, os.cpu_count() or 1))
-    if pipeline is None:
-        from kokoro import KPipeline
-        pipeline = KPipeline(lang_code='e', repo_id='hexgrad/Kokoro-82M', device='cpu')
+    from scripts.peninsular_voice import VoiceUnavailable
+    owns_voice = pipeline is None
+    if owns_voice:
+        pipeline = _preferred_voice()
+    try:
+        return _generate_narration(text, out, split_phrases, pipeline, speed_override)
+    except VoiceUnavailable:
+        if not owns_voice:
+            raise
+        print("Voz peninsular incompleta; se repite el relato entero con Kokoro", flush=True)
+        return _generate_narration(text, out, split_phrases, _kokoro_pipeline(), speed_override)
+
+
+def generate_cinematic_narration(text, out, split_phrases):
+    """Give the shorter edits breathing room using native, not stretched, speech."""
+    from scripts.peninsular_voice import VoiceUnavailable
+    pipeline = _preferred_voice()
+    if not _is_peninsular(pipeline):
+        return _generate_narration(text, out, split_phrases, pipeline, None)
+    try:
+        cues, duration = _generate_narration(text, out, split_phrases, pipeline, .96)
+        if duration < 24.7:
+            # Remove estimated silence from the ratio. Leave any final small
+            # adjustment to the existing, bounded FFmpeg tempo guard.
+            pauses = .25 * max(0, len(speech_units(text)) - 1) + .35
+            speed = max(.78, .96 * max(.1, duration-pauses) / max(.1,24.7-pauses))
+            cues, duration = _generate_narration(text, out, split_phrases, pipeline, speed)
+            if duration < 22.3:
+                gaps = max(1,len(speech_units(text))-1)
+                pause_add = min(.40, max(0.,(22.6-duration)/gaps))
+                cues, duration = _generate_narration(text, out, split_phrases, pipeline, speed, pause_add)
+        if duration < 21.75 or duration > 40.2:
+            raise VoiceUnavailable("Voice duration outside short-cut bounds")
+        return cues, duration
+    except VoiceUnavailable:
+        print("Voz peninsular del corte corto no válida; se repite entera con Kokoro", flush=True)
+        return _generate_narration(text, out, split_phrases, _kokoro_pipeline(), None)
+
+
+def _generate_narration(text, out, split_phrases, pipeline, speed_override, pause_add=0.0):
     speed = float(os.getenv('UMBRAL_SPEED', '1.08')) if speed_override is None else speed_override
     if not 0.75 <= speed <= 1.25:
         raise ValueError('Velocidad de voz fuera del rango permitido')
     parts, cues, cursor = [], [], 0
     units = speech_units(text)
     for i, unit in enumerate(units):
-        generated = [sample.cpu().numpy() for _, _, sample in pipeline(
-            unit, voice='em_alex', speed=speed) if sample is not None]
-        if not generated:
-            raise RuntimeError('Kokoro no ha generado audio para una frase')
-        audio = np.concatenate(generated).astype(np.float32)
+        if _is_peninsular(pipeline):
+            audio = pipeline.sentence(unit, speed, RATE)
+        else:
+            generated = [sample.cpu().numpy() for _, _, sample in pipeline(
+                unit, voice='em_alex', speed=speed) if sample is not None]
+            if not generated:
+                raise RuntimeError('Kokoro no ha generado audio para una frase')
+            audio = np.concatenate(generated).astype(np.float32)
         cues.extend(text_cues(unit, audio, cursor / RATE, split_phrases))
         parts.append(audio)
         cursor += audio.size
@@ -85,6 +165,8 @@ def generate_narration(text, out, split_phrases, pipeline=None, speed_override=N
         pause_s = 0.25 if unit.rstrip('»”"').endswith(('.', '!', '?', '…')) else 0.09
         if i == len(units) - 1:
             pause_s = 0.35
+        else:
+            pause_s += pause_add
         silence = np.zeros(round(RATE * pause_s), dtype=np.float32)
         parts.append(silence)
         cursor += silence.size
@@ -92,6 +174,7 @@ def generate_narration(text, out, split_phrases, pipeline=None, speed_override=N
     if not parts:
         raise ValueError('Texto narrado vacío')
     sf.write(Path(out) / 'voice.wav', np.concatenate(parts), RATE)
+    _voice_metadata(out, pipeline)
     return cues, cursor / RATE
 
 
@@ -136,18 +219,24 @@ def generate_branded_narration(intro, story, outro, out, split_phrases, pipeline
     Only the central story is pitch-shifted by ~3 semitones using FFmpeg.
     Each section keeps correctly scaled cue offsets and audio boundaries.
     """
+    from scripts.peninsular_voice import VoiceUnavailable
+    owns_voice = pipeline is None
+    if owns_voice:
+        pipeline = _preferred_voice()
+    try:
+        return _generate_branded_narration(intro, story, outro, out, split_phrases, pipeline, story_speed)
+    except VoiceUnavailable:
+        if not owns_voice:
+            raise
+        print("Voz peninsular incompleta; se repiten las tres secciones con Kokoro", flush=True)
+        return _generate_branded_narration(intro, story, outro, out, split_phrases,
+                                           _kokoro_pipeline(), story_speed)
+
+
+def _generate_branded_narration(intro, story, outro, out, split_phrases, pipeline, story_speed):
     import subprocess
     import tempfile
-
-    if pipeline is None:
-        import torch
-        torch.set_num_threads(min(4, os.cpu_count() or 1))
-        from kokoro import KPipeline
-        pipeline = KPipeline(lang_code='e', repo_id='hexgrad/Kokoro-82M', device='cpu')
-
-    # 20000/24000 = 0.8333, equivalent to approximately -3.2 semitones.
-    # atempo counters the speed change so the central narration keeps its pace.
-    deep_filter = "asetrate=20000,aresample=24000,atempo=1.2"
+    deep_filter = PENINSULAR_FILTER if _is_peninsular(pipeline) else LEGACY_FILTER
     blocks, cues, cursor = [], [], 0
     timing = {}
     with tempfile.TemporaryDirectory(prefix="umbral-voice-") as tmp:
@@ -190,6 +279,7 @@ def generate_branded_narration(intro, story, outro, out, split_phrases, pipeline
                            'end': cursor / RATE}
     Path(out).mkdir(parents=True, exist_ok=True)
     sf.write(Path(out) / 'voice.wav', np.concatenate(blocks), RATE)
+    _voice_metadata(out, pipeline)
     boundaries = {'intro_end': timing['intro']['end'],
                   'outro_start': timing['outro']['start'],
                   'duration': cursor / RATE,
