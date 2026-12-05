@@ -20,7 +20,7 @@ def _kokoro_pipeline():
 
 
 def _preferred_voice():
-    if os.getenv("UMBRAL_VOICE_PROFILE") == "kokoro":
+    if os.getenv("UMBRAL_VOICE_PROFILE") != "piper":
         return _kokoro_pipeline()
     from scripts.peninsular_voice import init_voice
     try:

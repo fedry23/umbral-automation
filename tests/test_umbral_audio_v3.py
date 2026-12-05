@@ -13,6 +13,24 @@ from scripts.peninsular_voice import LocalVoice, PROFILE, VoiceUnavailable
 
 
 class AudioV3Tests(unittest.TestCase):
+    def test_scheduled_render_defaults_to_original_voice_without_preparing_piper(self):
+        from audio_engine import _preferred_voice
+        original = object()
+        with patch.dict('os.environ', {}, clear=True), \
+             patch('audio_engine._kokoro_pipeline', return_value=original) as kokoro, \
+             patch('scripts.peninsular_voice.init_voice') as piper:
+            self.assertIs(_preferred_voice(), original)
+            kokoro.assert_called_once_with()
+            piper.assert_not_called()
+
+    def test_peninsular_voice_requires_explicit_opt_in(self):
+        from audio_engine import _preferred_voice
+        local = LocalVoice(object())
+        with patch.dict('os.environ', {'UMBRAL_VOICE_PROFILE': 'piper'}), \
+             patch('scripts.peninsular_voice.init_voice', return_value=local) as piper:
+            self.assertIs(_preferred_voice(), local)
+            piper.assert_called_once_with()
+
     def test_native_voice_preserves_original_subtitle_text_and_finite_samples(self):
         voice=LocalVoice(object())
         src='Llegué temprano. La cerradura estaba helada.'

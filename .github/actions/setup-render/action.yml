@@ -45,14 +45,3 @@ runs:
         else
           python -m pip install -r requirements-test.txt
         fi
-    - name: Preparar voz peninsular local con respaldo
-      if: inputs.models == 'true'
-      shell: bash
-      env:
-        HF_HUB_DOWNLOAD_TIMEOUT: '45'
-      run: |
-        if python -m pip install --retries 1 --timeout 15 piper-tts==1.4.2 && python -m scripts.peninsular_voice; then
-          echo "UMBRAL: voz castellana preparada"
-        else
-          echo "::warning::Voz castellana no disponible; se conserva Kokoro para no bloquear el Reel"
-        fi
