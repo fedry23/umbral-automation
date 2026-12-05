@@ -1,0 +1,216 @@
+{
+  "reason": "Archivo trial substitution. This Historia was moved intact to 2026-12-12_09.",
+  "long": {
+    "title": "Los restos de la nevada",
+    "hook": "Los copos subían desde el suelo hacia mi ventana.",
+    "narration": "Los copos subían desde el suelo hacia mi ventana. No había nevado en toda la noche. Miré las antenas de los edificios de enfrente. Estaban limpias y secas. Debajo del tendedero se abrió un paraguas de niño. Mi hijo lo había perdido en septiembre. Reconocí la varilla doblada por una caída y el mango atado con cinta. Llamé a mi hijo. Me contestó dormido desde su cuarto. En el patio, algo que no alcancé a ver tosió justo después. El paraguas se cerró con un golpe seco. El paraguas empezó a subir pegado a la fachada. Al pasar frente a mi ventana pude ver que tenía el interior cubierto de vaho, excepto por dos círculos limpios. Cerré las contraventanas. La nieve no volvió a caer. En el pasillo encontré todos los zapatos de mi hijo colocados delante de la puerta, con las suelas hacia arriba. El paraguas sigue en el patio. Cada mañana está un piso más arriba. Ayer apareció junto al segundo tendedero.",
+    "caption": "En el patio nevaba hacia arriba. Entre los copos subió algo que llevaba meses buscando. ¿Habrías salido a cogerlo? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text",
+      "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text",
+      "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text",
+      "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text",
+      "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "enclosed apartment courtyard at dawn",
+        "object": "child sized blue umbrella",
+        "person": "neighbor in a rust colored robe"
+      },
+      "shots": [
+        {
+          "action": "Snowflakes rising above a concrete courtyard",
+          "references": [
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "Los copos subían desde el suelo hacia mi ventana. No había nevado en toda la noche. Miré las antenas de los edificios de enfrente. Estaban limpias y secas.",
+          "prompt": "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "An upturned blue umbrella on wet paving",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Debajo del tendedero se abrió un paraguas de niño. Mi hijo lo había perdido en septiembre. Reconocí la varilla doblada por una caída y el mango atado con cinta.",
+          "prompt": "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A neighbor at an open courtyard window",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Llamé a mi hijo. Me contestó dormido desde su cuarto. En el patio, algo que no alcancé a ver tosió justo después. El paraguas se cerró con un golpe seco.",
+          "prompt": "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "An umbrella moving uphill against a concrete wall",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "El paraguas empezó a subir pegado a la fachada. Al pasar frente a mi ventana pude ver que tenía el interior cubierto de vaho, excepto por dos círculos limpios.",
+          "prompt": "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A neighbor closing window shutters with snow outside",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Cerré las contraventanas. La nieve no volvió a caer. En el pasillo encontré todos los zapatos de mi hijo colocados delante de la puerta, con las suelas hacia arriba.",
+          "prompt": "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A wet blue umbrella standing behind a patio door",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "El paraguas sigue en el patio. Cada mañana está un piso más arriba. Ayer apareció junto al segundo tendedero.",
+          "prompt": "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text"
+        }
+      ]
+    },
+    "publish_date": "2026-12-08",
+    "editorial_protocol": "fixed-v1"
+  },
+  "cinematic": {
+    "title": "Los restos de la nevada",
+    "hook": "Los copos subían desde el suelo hacia mi ventana.",
+    "narration": "Los copos subían desde el suelo hacia mi ventana. Debajo del tendedero se abrió un paraguas de niño. Llamé a mi hijo. Me contestó dormido desde su cuarto. El paraguas empezó a subir pegado a la fachada. Cerré las contraventanas. La nieve no volvió a caer. El paraguas sigue en el patio. Cada mañana está un piso más arriba.",
+    "caption": "En el patio nevaba hacia arriba. Entre los copos subió algo que llevaba meses buscando. ¿Habrías salido a cogerlo? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text",
+      "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text",
+      "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text",
+      "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text",
+      "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "enclosed apartment courtyard at dawn",
+        "object": "child sized blue umbrella",
+        "person": "neighbor in a rust colored robe"
+      },
+      "shots": [
+        {
+          "action": "Snowflakes rising above a concrete courtyard",
+          "references": [
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "Los copos subían desde el suelo hacia mi ventana.",
+          "prompt": "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text",
+          "location": "enclosed apartment courtyard at dawn",
+          "lighting": "hard sidelight",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "neighbor in a rust colored robe",
+          "characters": "no visible person",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "An upturned blue umbrella on wet paving",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Debajo del tendedero se abrió un paraguas de niño.",
+          "prompt": "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text",
+          "location": "enclosed apartment courtyard at dawn",
+          "lighting": "diffused window light",
+          "emotion": "unease",
+          "framing": "detail",
+          "wardrobe": "neighbor in a rust colored robe",
+          "characters": "no visible person",
+          "objects": "child sized blue umbrella"
+        },
+        {
+          "action": "A neighbor at an open courtyard window",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Llamé a mi hijo. Me contestó dormido desde su cuarto.",
+          "prompt": "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text",
+          "location": "enclosed apartment courtyard at dawn",
+          "lighting": "narrow task light",
+          "emotion": "unease",
+          "framing": "medium",
+          "wardrobe": "neighbor in a rust colored robe",
+          "characters": "neighbor in a rust colored robe",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "An umbrella moving uphill against a concrete wall",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "El paraguas empezó a subir pegado a la fachada.",
+          "prompt": "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text",
+          "location": "enclosed apartment courtyard at dawn",
+          "lighting": "cold overhead light",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "neighbor in a rust colored robe",
+          "characters": "no visible person",
+          "objects": "child sized blue umbrella"
+        },
+        {
+          "action": "A neighbor closing window shutters with snow outside",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Cerré las contraventanas. La nieve no volvió a caer.",
+          "prompt": "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text",
+          "location": "enclosed apartment courtyard at dawn",
+          "lighting": "deep directional shadows",
+          "emotion": "dread",
+          "framing": "detail",
+          "wardrobe": "neighbor in a rust colored robe",
+          "characters": "neighbor in a rust colored robe",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "A wet blue umbrella standing behind a patio door",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "El paraguas sigue en el patio. Cada mañana está un piso más arriba.",
+          "prompt": "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text",
+          "location": "enclosed apartment courtyard at dawn",
+          "lighting": "faint rim light",
+          "emotion": "dread",
+          "framing": "medium",
+          "wardrobe": "neighbor in a rust colored robe",
+          "characters": "no visible person",
+          "objects": "child sized blue umbrella"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 62309
+  }
+}

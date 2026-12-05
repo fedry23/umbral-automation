@@ -2254,132 +2254,133 @@
     "image_seed_base": 62221
   },
   "2026-12-08_09": {
-    "title": "Los restos de la nevada",
-    "hook": "Los copos subían desde el suelo hacia mi ventana.",
-    "narration": "Los copos subían desde el suelo hacia mi ventana. Debajo del tendedero se abrió un paraguas de niño. Llamé a mi hijo. Me contestó dormido desde su cuarto. El paraguas empezó a subir pegado a la fachada. Cerré las contraventanas. La nieve no volvió a caer. El paraguas sigue en el patio. Cada mañana está un piso más arriba.",
-    "caption": "En el patio nevaba hacia arriba. Entre los copos subió algo que llevaba meses buscando. ¿Habrías salido a cogerlo? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "title": "Las piedras que dejan rastro",
+    "hook": "Esta piedra dejó un surco en el desierto.",
+    "narration": "Esta piedra dejó un surco en el desierto. En el Valle de la Muerte, hay rocas que cambian de sitio. Todo empieza cuando el agua cubre el barro. Por la noche se forma una lámina fina de hielo. Al romperse, el viento empuja el hielo contra las piedras. Cuando el agua se retira, solo queda el rastro.",
+    "caption": "Algunas piedras del Valle de la Muerte dejan surcos como si alguien las arrastrara. ¿Qué pensarías al ver uno? Recreación visual. Fuente: National Park Service. #ArchivoUmbral #MisteriosReales #ValleDeLaMuerte",
     "scenes": [
-      "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text",
-      "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text",
-      "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text",
-      "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text",
-      "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text",
-      "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text"
+      "Overhead view of a single deep trail ending at a rock, angular black stone with a flat top, Racetrack Playa in Death Valley, cold dawn light, photorealistic documentary horror still, portrait composition, no lettering",
+      "Several separate trails across a cracked lakebed, angular black stone with a flat top, Racetrack Playa in Death Valley, cloudy daylight, photorealistic documentary horror still, portrait composition, no lettering",
+      "Shallow still water covering mud around an exposed rock, angular black stone with a flat top, Racetrack Playa in Death Valley, flat winter light, photorealistic documentary horror still, portrait composition, no lettering",
+      "A thin pane of ice forming around an exposed rock, angular black stone with a flat top, Racetrack Playa in Death Valley, blue moonlight, photorealistic documentary horror still, portrait composition, no lettering",
+      "A thin floating ice plate pressing a stone along the muddy lakebed, angular black stone with a flat top, Racetrack Playa in Death Valley, pale morning light, photorealistic documentary horror still, portrait composition, no lettering",
+      "Dry cracked lakebed with a long trail behind a stationary rock, angular black stone with a flat top, Racetrack Playa in Death Valley, cold daylight, photorealistic documentary horror still, portrait composition, no lettering"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "place": "enclosed apartment courtyard at dawn",
-        "object": "child sized blue umbrella",
-        "person": "neighbor in a rust colored robe"
+        "rock": "angular black stone with a flat top",
+        "playa": "Racetrack Playa in Death Valley"
       },
       "shots": [
         {
-          "action": "Snowflakes rising above a concrete courtyard",
+          "narration": "Esta piedra dejó un surco en el desierto.",
+          "action": "Overhead view of a single deep trail ending at a rock",
+          "camera": "overhead wide",
+          "prompt": "Overhead view of a single deep trail ending at a rock, angular black stone with a flat top, Racetrack Playa in Death Valley, cold dawn light, photorealistic documentary horror still, portrait composition, no lettering",
           "references": [
-            "place"
+            "rock",
+            "playa"
           ],
-          "camera": "wide",
-          "narration": "Los copos subían desde el suelo hacia mi ventana.",
-          "prompt": "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text",
-          "location": "enclosed apartment courtyard at dawn",
-          "lighting": "hard sidelight",
-          "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "neighbor in a rust colored robe",
-          "characters": "no visible person",
-          "objects": "no featured prop"
+          "location": "Racetrack Playa in Death Valley",
+          "lighting": "cold dawn light",
+          "emotion": "unsettling curiosity",
+          "framing": "overhead wide",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "angular black stone with a flat top, Racetrack Playa in Death Valley"
         },
         {
-          "action": "An upturned blue umbrella on wet paving",
+          "narration": "En el Valle de la Muerte, hay rocas que cambian de sitio.",
+          "action": "Several separate trails across a cracked lakebed",
+          "camera": "ground level wide",
+          "prompt": "Several separate trails across a cracked lakebed, angular black stone with a flat top, Racetrack Playa in Death Valley, cloudy daylight, photorealistic documentary horror still, portrait composition, no lettering",
           "references": [
-            "object",
-            "place"
+            "rock",
+            "playa"
           ],
-          "camera": "detail",
-          "narration": "Debajo del tendedero se abrió un paraguas de niño.",
-          "prompt": "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text",
-          "location": "enclosed apartment courtyard at dawn",
-          "lighting": "diffused window light",
-          "emotion": "unease",
-          "framing": "detail",
-          "wardrobe": "neighbor in a rust colored robe",
-          "characters": "no visible person",
-          "objects": "child sized blue umbrella"
+          "location": "Racetrack Playa in Death Valley",
+          "lighting": "cloudy daylight",
+          "emotion": "unsettling curiosity",
+          "framing": "ground level wide",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "angular black stone with a flat top, Racetrack Playa in Death Valley"
         },
         {
-          "action": "A neighbor at an open courtyard window",
+          "narration": "Todo empieza cuando el agua cubre el barro.",
+          "action": "Shallow still water covering mud around an exposed rock",
+          "camera": "low close-up",
+          "prompt": "Shallow still water covering mud around an exposed rock, angular black stone with a flat top, Racetrack Playa in Death Valley, flat winter light, photorealistic documentary horror still, portrait composition, no lettering",
           "references": [
-            "person",
-            "place"
+            "rock",
+            "playa"
           ],
-          "camera": "medium",
-          "narration": "Llamé a mi hijo. Me contestó dormido desde su cuarto.",
-          "prompt": "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text",
-          "location": "enclosed apartment courtyard at dawn",
-          "lighting": "narrow task light",
-          "emotion": "unease",
-          "framing": "medium",
-          "wardrobe": "neighbor in a rust colored robe",
-          "characters": "neighbor in a rust colored robe",
-          "objects": "no featured prop"
+          "location": "Racetrack Playa in Death Valley",
+          "lighting": "flat winter light",
+          "emotion": "unsettling curiosity",
+          "framing": "low close-up",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "angular black stone with a flat top, Racetrack Playa in Death Valley"
         },
         {
-          "action": "An umbrella moving uphill against a concrete wall",
+          "narration": "Por la noche se forma una lámina fina de hielo.",
+          "action": "A thin pane of ice forming around an exposed rock",
+          "camera": "low macro",
+          "prompt": "A thin pane of ice forming around an exposed rock, angular black stone with a flat top, Racetrack Playa in Death Valley, blue moonlight, photorealistic documentary horror still, portrait composition, no lettering",
           "references": [
-            "object",
-            "place"
+            "rock",
+            "playa"
           ],
-          "camera": "wide",
-          "narration": "El paraguas empezó a subir pegado a la fachada.",
-          "prompt": "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text",
-          "location": "enclosed apartment courtyard at dawn",
-          "lighting": "cold overhead light",
-          "emotion": "unease",
-          "framing": "wide",
-          "wardrobe": "neighbor in a rust colored robe",
-          "characters": "no visible person",
-          "objects": "child sized blue umbrella"
+          "location": "Racetrack Playa in Death Valley",
+          "lighting": "blue moonlight",
+          "emotion": "unsettling curiosity",
+          "framing": "low macro",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "angular black stone with a flat top, Racetrack Playa in Death Valley"
         },
         {
-          "action": "A neighbor closing window shutters with snow outside",
+          "narration": "Al romperse, el viento empuja el hielo contra las piedras.",
+          "action": "A thin floating ice plate pressing a stone along the muddy lakebed",
+          "camera": "waterline close-up",
+          "prompt": "A thin floating ice plate pressing a stone along the muddy lakebed, angular black stone with a flat top, Racetrack Playa in Death Valley, pale morning light, photorealistic documentary horror still, portrait composition, no lettering",
           "references": [
-            "person",
-            "place"
+            "rock",
+            "playa"
           ],
-          "camera": "detail",
-          "narration": "Cerré las contraventanas. La nieve no volvió a caer.",
-          "prompt": "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text",
-          "location": "enclosed apartment courtyard at dawn",
-          "lighting": "deep directional shadows",
-          "emotion": "dread",
-          "framing": "detail",
-          "wardrobe": "neighbor in a rust colored robe",
-          "characters": "neighbor in a rust colored robe",
-          "objects": "no featured prop"
+          "location": "Racetrack Playa in Death Valley",
+          "lighting": "pale morning light",
+          "emotion": "unsettling curiosity",
+          "framing": "waterline close-up",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "angular black stone with a flat top, Racetrack Playa in Death Valley"
         },
         {
-          "action": "A wet blue umbrella standing behind a patio door",
+          "narration": "Cuando el agua se retira, solo queda el rastro.",
+          "action": "Dry cracked lakebed with a long trail behind a stationary rock",
+          "camera": "overhead wide",
+          "prompt": "Dry cracked lakebed with a long trail behind a stationary rock, angular black stone with a flat top, Racetrack Playa in Death Valley, cold daylight, photorealistic documentary horror still, portrait composition, no lettering",
           "references": [
-            "object",
-            "place"
+            "rock",
+            "playa"
           ],
-          "camera": "medium",
-          "narration": "El paraguas sigue en el patio. Cada mañana está un piso más arriba.",
-          "prompt": "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text",
-          "location": "enclosed apartment courtyard at dawn",
-          "lighting": "faint rim light",
-          "emotion": "dread",
-          "framing": "medium",
-          "wardrobe": "neighbor in a rust colored robe",
-          "characters": "no visible person",
-          "objects": "child sized blue umbrella"
+          "location": "Racetrack Playa in Death Valley",
+          "lighting": "cold daylight",
+          "emotion": "unsettling curiosity",
+          "framing": "overhead wide",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "angular black stone with a flat top, Racetrack Playa in Death Valley"
         }
       ]
     },
+    "series": "archive",
     "format": "cinematic-5",
     "episode_number": 0,
-    "image_seed_base": 62309
+    "image_seed_base": 261208909
   },
   "2026-12-08_21": {
     "title": "El espejo del arcén",
@@ -3258,5 +3259,260 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 202612103
+  },
+  "2026-12-12_09": {
+    "title": "Los restos de la nevada",
+    "hook": "Los copos subían desde el suelo hacia mi ventana.",
+    "narration": "Los copos subían desde el suelo hacia mi ventana. Debajo del tendedero se abrió un paraguas de niño. Llamé a mi hijo. Me contestó dormido desde su cuarto. El paraguas empezó a subir pegado a la fachada. Cerré las contraventanas. La nieve no volvió a caer. El paraguas sigue en el patio. Cada mañana está un piso más arriba.",
+    "caption": "En el patio nevaba hacia arriba. Entre los copos subió algo que llevaba meses buscando. ¿Habrías salido a cogerlo? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text",
+      "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text",
+      "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text",
+      "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text",
+      "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "enclosed apartment courtyard at dawn",
+        "object": "child sized blue umbrella",
+        "person": "neighbor in a rust colored robe"
+      },
+      "shots": [
+        {
+          "action": "Snowflakes rising above a concrete courtyard",
+          "references": [
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "Los copos subían desde el suelo hacia mi ventana.",
+          "prompt": "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text",
+          "location": "enclosed apartment courtyard at dawn",
+          "lighting": "hard sidelight",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "neighbor in a rust colored robe",
+          "characters": "no visible person",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "An upturned blue umbrella on wet paving",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Debajo del tendedero se abrió un paraguas de niño.",
+          "prompt": "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text",
+          "location": "enclosed apartment courtyard at dawn",
+          "lighting": "diffused window light",
+          "emotion": "unease",
+          "framing": "detail",
+          "wardrobe": "neighbor in a rust colored robe",
+          "characters": "no visible person",
+          "objects": "child sized blue umbrella"
+        },
+        {
+          "action": "A neighbor at an open courtyard window",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Llamé a mi hijo. Me contestó dormido desde su cuarto.",
+          "prompt": "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text",
+          "location": "enclosed apartment courtyard at dawn",
+          "lighting": "narrow task light",
+          "emotion": "unease",
+          "framing": "medium",
+          "wardrobe": "neighbor in a rust colored robe",
+          "characters": "neighbor in a rust colored robe",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "An umbrella moving uphill against a concrete wall",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "El paraguas empezó a subir pegado a la fachada.",
+          "prompt": "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text",
+          "location": "enclosed apartment courtyard at dawn",
+          "lighting": "cold overhead light",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "neighbor in a rust colored robe",
+          "characters": "no visible person",
+          "objects": "child sized blue umbrella"
+        },
+        {
+          "action": "A neighbor closing window shutters with snow outside",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Cerré las contraventanas. La nieve no volvió a caer.",
+          "prompt": "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text",
+          "location": "enclosed apartment courtyard at dawn",
+          "lighting": "deep directional shadows",
+          "emotion": "dread",
+          "framing": "detail",
+          "wardrobe": "neighbor in a rust colored robe",
+          "characters": "neighbor in a rust colored robe",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "A wet blue umbrella standing behind a patio door",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "El paraguas sigue en el patio. Cada mañana está un piso más arriba.",
+          "prompt": "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text",
+          "location": "enclosed apartment courtyard at dawn",
+          "lighting": "faint rim light",
+          "emotion": "dread",
+          "framing": "medium",
+          "wardrobe": "neighbor in a rust colored robe",
+          "characters": "no visible person",
+          "objects": "child sized blue umbrella"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 62309
+  },
+  "2026-12-12_21": {
+    "title": "El día que se quedó sin luz",
+    "hook": "Era de día.",
+    "narration": "Era de día. Tuvieron que encender velas. El diecinueve de mayo de mil setecientos ochenta, el cielo se oscureció sobre Nueva Inglaterra. En algunas casas, ni siquiera se podía leer junto a una ventana. Mucho después, la pista apareció en bosques lejos de allí. Los árboles guardaban cicatrices de incendios. El humo de grandes fuegos es la explicación más probable.",
+    "caption": "En Nueva Inglaterra encendieron velas en pleno día. Mucho después, unas cicatrices en la madera dieron una pista. ¿Qué habrías pensado al ver apagarse el cielo? Recreación visual. Fuentes: American Academy of Arts and Sciences y USDA Forest Service. #ArchivoUmbral #MisteriosReales #Historia",
+    "scenes": [
+      "Candle flame lighting a closed book amid dark daytime haze, small beeswax candle, timber New England farmhouse, warm flame against dark daylight, photorealistic documentary horror still, portrait composition, no lettering",
+      "Colonial farmhouse beneath a sky darkened by dense haze, timber New England farmhouse, dim gray daylight, photorealistic documentary horror still, portrait composition, no lettering",
+      "A book with indistinct pages beside a window barely letting in light, timber New England farmhouse, faint window light, photorealistic documentary horror still, portrait composition, no lettering",
+      "Pine forest away from town, with haze between trunks, tall weathered pine trunks, cold diffuse light, photorealistic documentary horror still, portrait composition, no lettering",
+      "Visible healed fire scar across growth rings on a stump section, weathered cross section of a pine trunk, raking neutral light, photorealistic documentary horror still, portrait composition, no lettering",
+      "Gray smoke haze veiling farmhouse windows with candlelight inside, timber New England farmhouse, small beeswax candle, flat gray daylight, photorealistic documentary horror still, portrait composition, no lettering"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "house": "timber New England farmhouse",
+        "candle": "small beeswax candle",
+        "woods": "tall weathered pine trunks",
+        "wood": "weathered cross section of a pine trunk"
+      },
+      "shots": [
+        {
+          "narration": "Era de día. Tuvieron que encender velas.",
+          "action": "Candle flame lighting a closed book amid dark daytime haze",
+          "camera": "table level close-up",
+          "prompt": "Candle flame lighting a closed book amid dark daytime haze, small beeswax candle, timber New England farmhouse, warm flame against dark daylight, photorealistic documentary horror still, portrait composition, no lettering",
+          "references": [
+            "candle",
+            "house"
+          ],
+          "location": "wooded New England landscape",
+          "lighting": "warm flame against dark daylight",
+          "emotion": "unsettling curiosity",
+          "framing": "table level close-up",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "small beeswax candle, timber New England farmhouse"
+        },
+        {
+          "narration": "El diecinueve de mayo de mil setecientos ochenta, el cielo se oscureció sobre Nueva Inglaterra.",
+          "action": "Colonial farmhouse beneath a sky darkened by dense haze",
+          "camera": "exterior wide",
+          "prompt": "Colonial farmhouse beneath a sky darkened by dense haze, timber New England farmhouse, dim gray daylight, photorealistic documentary horror still, portrait composition, no lettering",
+          "references": [
+            "house"
+          ],
+          "location": "wooded New England landscape",
+          "lighting": "dim gray daylight",
+          "emotion": "unsettling curiosity",
+          "framing": "exterior wide",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "timber New England farmhouse"
+        },
+        {
+          "narration": "En algunas casas, ni siquiera se podía leer junto a una ventana.",
+          "action": "A book with indistinct pages beside a window barely letting in light",
+          "camera": "interior close-up",
+          "prompt": "A book with indistinct pages beside a window barely letting in light, timber New England farmhouse, faint window light, photorealistic documentary horror still, portrait composition, no lettering",
+          "references": [
+            "house"
+          ],
+          "location": "wooded New England landscape",
+          "lighting": "faint window light",
+          "emotion": "unsettling curiosity",
+          "framing": "interior close-up",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "timber New England farmhouse"
+        },
+        {
+          "narration": "Mucho después, la pista apareció en bosques lejos de allí.",
+          "action": "Pine forest away from town, with haze between trunks",
+          "camera": "eye level wide",
+          "prompt": "Pine forest away from town, with haze between trunks, tall weathered pine trunks, cold diffuse light, photorealistic documentary horror still, portrait composition, no lettering",
+          "references": [
+            "woods"
+          ],
+          "location": "wooded New England landscape",
+          "lighting": "cold diffuse light",
+          "emotion": "unsettling curiosity",
+          "framing": "eye level wide",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "tall weathered pine trunks"
+        },
+        {
+          "narration": "Los árboles guardaban cicatrices de incendios.",
+          "action": "Visible healed fire scar across growth rings on a stump section",
+          "camera": "macro cross section",
+          "prompt": "Visible healed fire scar across growth rings on a stump section, weathered cross section of a pine trunk, raking neutral light, photorealistic documentary horror still, portrait composition, no lettering",
+          "references": [
+            "wood"
+          ],
+          "location": "wooded New England landscape",
+          "lighting": "raking neutral light",
+          "emotion": "unsettling curiosity",
+          "framing": "macro cross section",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "weathered cross section of a pine trunk"
+        },
+        {
+          "narration": "El humo de grandes fuegos es la explicación más probable.",
+          "action": "Gray smoke haze veiling farmhouse windows with candlelight inside",
+          "camera": "wide exterior",
+          "prompt": "Gray smoke haze veiling farmhouse windows with candlelight inside, timber New England farmhouse, small beeswax candle, flat gray daylight, photorealistic documentary horror still, portrait composition, no lettering",
+          "references": [
+            "house",
+            "candle"
+          ],
+          "location": "wooded New England landscape",
+          "lighting": "flat gray daylight",
+          "emotion": "unsettling curiosity",
+          "framing": "wide exterior",
+          "wardrobe": "no people",
+          "characters": "no people",
+          "objects": "timber New England farmhouse, small beeswax candle"
+        }
+      ]
+    },
+    "series": "archive",
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 261212921
   }
 }

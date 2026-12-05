@@ -1945,5 +1945,88 @@
     },
     "publish_date": "2026-12-11",
     "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "El día que se quedó sin luz",
+    "hook": "Era de día.",
+    "narration": "Era de día. Tuvieron que encender velas. En una casa de Nueva Inglaterra, aquella llama podía ser la única forma de distinguir las letras de una página. El 19 de mayo de 1780, el cielo se oscureció sobre la región. Quienes lo contaron dejaron por escrito algo que parecía imposible: el día se había apagado. Algunas personas no podían leer la letra impresa ni distinguir la hora del reloj. Encendieron velas para hacer en casa lo que cualquier otro día hacían con la luz de la ventana. Mucho más tarde, unos investigadores compararon esos testimonios con lo que encontraron en bosques lejos de allí. La pista podía verse en la madera. El fuego había dejado cicatrices en los árboles. Al estudiar los anillos de crecimiento, el equipo pudo situar incendios en 1780 y relacionarlos con lo que describían los testigos. Su conclusión fue que el humo de grandes incendios era la explicación más probable. Las velas de aquella mañana dejaron un relato. Los árboles, otro.",
+    "caption": "En Nueva Inglaterra encendieron velas en pleno día. Mucho después, unas cicatrices en la madera dieron una pista. ¿Qué habrías pensado al ver apagarse el cielo? Recreación visual. Fuentes: American Academy of Arts and Sciences y USDA Forest Service. #ArchivoUmbral #MisteriosReales #Historia",
+    "scenes": [
+      "Candle flame lighting a closed book amid dark daytime haze, small beeswax candle, timber New England farmhouse, warm flame against dark daylight, photorealistic documentary horror still, portrait composition, no lettering",
+      "Colonial farmhouse beneath a sky darkened by dense haze, timber New England farmhouse, dim gray daylight, photorealistic documentary horror still, portrait composition, no lettering",
+      "A book with indistinct pages beside a window barely letting in light, timber New England farmhouse, faint window light, photorealistic documentary horror still, portrait composition, no lettering",
+      "Pine forest away from town, with haze between trunks, tall weathered pine trunks, cold diffuse light, photorealistic documentary horror still, portrait composition, no lettering",
+      "Visible healed fire scar across growth rings on a stump section, weathered cross section of a pine trunk, raking neutral light, photorealistic documentary horror still, portrait composition, no lettering",
+      "Gray smoke haze veiling farmhouse windows with candlelight inside, timber New England farmhouse, small beeswax candle, flat gray daylight, photorealistic documentary horror still, portrait composition, no lettering"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "house": "timber New England farmhouse",
+        "candle": "small beeswax candle",
+        "woods": "tall weathered pine trunks",
+        "wood": "weathered cross section of a pine trunk"
+      },
+      "shots": [
+        {
+          "narration": "Era de día. Tuvieron que encender velas. En una casa de Nueva Inglaterra, aquella llama podía ser la única forma de distinguir las letras de una página.",
+          "action": "Candle flame lighting a closed book amid dark daytime haze",
+          "camera": "table level close-up",
+          "prompt": "Candle flame lighting a closed book amid dark daytime haze, small beeswax candle, timber New England farmhouse, warm flame against dark daylight, photorealistic documentary horror still, portrait composition, no lettering",
+          "references": [
+            "candle",
+            "house"
+          ]
+        },
+        {
+          "narration": "El 19 de mayo de 1780, el cielo se oscureció sobre la región. Quienes lo contaron dejaron por escrito algo que parecía imposible: el día se había apagado.",
+          "action": "Colonial farmhouse beneath a sky darkened by dense haze",
+          "camera": "exterior wide",
+          "prompt": "Colonial farmhouse beneath a sky darkened by dense haze, timber New England farmhouse, dim gray daylight, photorealistic documentary horror still, portrait composition, no lettering",
+          "references": [
+            "house"
+          ]
+        },
+        {
+          "narration": "Algunas personas no podían leer la letra impresa ni distinguir la hora del reloj. Encendieron velas para hacer en casa lo que cualquier otro día hacían con la luz de la ventana.",
+          "action": "A book with indistinct pages beside a window barely letting in light",
+          "camera": "interior close-up",
+          "prompt": "A book with indistinct pages beside a window barely letting in light, timber New England farmhouse, faint window light, photorealistic documentary horror still, portrait composition, no lettering",
+          "references": [
+            "house"
+          ]
+        },
+        {
+          "narration": "Mucho más tarde, unos investigadores compararon esos testimonios con lo que encontraron en bosques lejos de allí. La pista podía verse en la madera.",
+          "action": "Pine forest away from town, with haze between trunks",
+          "camera": "eye level wide",
+          "prompt": "Pine forest away from town, with haze between trunks, tall weathered pine trunks, cold diffuse light, photorealistic documentary horror still, portrait composition, no lettering",
+          "references": [
+            "woods"
+          ]
+        },
+        {
+          "narration": "El fuego había dejado cicatrices en los árboles. Al estudiar los anillos de crecimiento, el equipo pudo situar incendios en 1780 y relacionarlos con lo que describían los testigos.",
+          "action": "Visible healed fire scar across growth rings on a stump section",
+          "camera": "macro cross section",
+          "prompt": "Visible healed fire scar across growth rings on a stump section, weathered cross section of a pine trunk, raking neutral light, photorealistic documentary horror still, portrait composition, no lettering",
+          "references": [
+            "wood"
+          ]
+        },
+        {
+          "narration": "Su conclusión fue que el humo de grandes incendios era la explicación más probable. Las velas de aquella mañana dejaron un relato. Los árboles, otro.",
+          "action": "Gray smoke haze veiling farmhouse windows with candlelight inside",
+          "camera": "wide exterior",
+          "prompt": "Gray smoke haze veiling farmhouse windows with candlelight inside, timber New England farmhouse, small beeswax candle, flat gray daylight, photorealistic documentary horror still, portrait composition, no lettering",
+          "references": [
+            "house",
+            "candle"
+          ]
+        }
+      ]
+    },
+    "series": "archive",
+    "publish_date": "2026-12-12"
   }
 ]

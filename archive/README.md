@@ -12,3 +12,10 @@ No field recordings are embedded. The foley is original, illustrative and labell
 - [Department of Conservation NZ: Clifden Caves](https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/clifden-area/things-to-do/caving-at-clifden-caves/). Glowworm larvae attract prey to sticky silk lines using their light.
 
 The four-week trial slots are listed in trial-slots.json. They alternate between morning and evening without adding posts. The editorial task fills them with verified material. If a candidate cannot be verified before scheduling, keep the dated story. Once scheduled, the long version of the same Archivo is the audiovisual fallback. Log any difference between the plan and actual publication.
+
+## 8 de diciembre (mañana): Las piedras que dejan rastro
+- [National Park Service: Racetrack Playa](https://www.nps.gov/deva/learn/news/racetrack.htm). Los investigadores observaron láminas delgadas flotando y empujando las rocas, dejando surcos en barro blando. Las imágenes son recreaciones.
+
+## 12 de diciembre (noche): El día que se quedó sin luz
+- [American Academy of Arts and Sciences: New England’s Uncommon Day of Darkness](https://www.amacad.org/news/new-englands-uncommon-day-darkness). El relato de Samuel Williams documenta la oscuridad del 19 de mayo de 1780 y el uso de velas.
+- [USDA Forest Service: Fire scars reveal source of New England’s 1780 Dark Day](https://research.fs.usda.gov/treesearch/41025). El estudio combina testimonios y cicatrices de incendios; identifica humo de grandes incendios como causa probable, no certeza. Las imágenes son recreaciones.

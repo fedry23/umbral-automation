@@ -1377,89 +1377,89 @@
     "editorial_protocol": "fixed-v1"
   },
   {
-    "title": "Los restos de la nevada",
-    "hook": "Los copos subían desde el suelo hacia mi ventana.",
-    "narration": "Los copos subían desde el suelo hacia mi ventana. No había nevado en toda la noche. Miré las antenas de los edificios de enfrente. Estaban limpias y secas. Debajo del tendedero se abrió un paraguas de niño. Mi hijo lo había perdido en septiembre. Reconocí la varilla doblada por una caída y el mango atado con cinta. Llamé a mi hijo. Me contestó dormido desde su cuarto. En el patio, algo que no alcancé a ver tosió justo después. El paraguas se cerró con un golpe seco. El paraguas empezó a subir pegado a la fachada. Al pasar frente a mi ventana pude ver que tenía el interior cubierto de vaho, excepto por dos círculos limpios. Cerré las contraventanas. La nieve no volvió a caer. En el pasillo encontré todos los zapatos de mi hijo colocados delante de la puerta, con las suelas hacia arriba. El paraguas sigue en el patio. Cada mañana está un piso más arriba. Ayer apareció junto al segundo tendedero.",
-    "caption": "En el patio nevaba hacia arriba. Entre los copos subió algo que llevaba meses buscando. ¿Habrías salido a cogerlo? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "title": "Las piedras que dejan rastro",
+    "hook": "Esta piedra dejó un surco en el desierto.",
+    "narration": "Esta piedra dejó un surco en el desierto. Desde arriba parece que alguien la arrastró. El trazo se acaba justo donde descansa la roca. En Racetrack Playa, en el Valle de la Muerte, las marcas aparecen en un antiguo lecho de lago. Durante años se vieron las huellas sin ver cómo se movían las piedras. Todo empieza cuando llega suficiente agua para cubrir el barro con una capa poco profunda. Las piedras todavía asoman y el fondo se reblandece. Por la noche, el frío congela la superficie. Se forma una lámina tan fina que los investigadores la compararon con el cristal de una ventana. Cuando el sol empieza a romper el hielo, una brisa mueve las placas flotantes. Una de esas placas puede empujar una roca que sigue en contacto con el barro. La piedra avanza despacio, casi sin que se note. Después baja el agua y el hielo desaparece. El surco sigue ahí.",
+    "caption": "Algunas piedras del Valle de la Muerte dejan surcos como si alguien las arrastrara. ¿Qué pensarías al ver uno? Recreación visual. Fuente: National Park Service. #ArchivoUmbral #MisteriosReales #ValleDeLaMuerte",
     "scenes": [
-      "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text",
-      "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text",
-      "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text",
-      "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text",
-      "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text",
-      "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text"
+      "Overhead view of a single deep trail ending at a rock, angular black stone with a flat top, Racetrack Playa in Death Valley, cold dawn light, photorealistic documentary horror still, portrait composition, no lettering",
+      "Several separate trails across a cracked lakebed, angular black stone with a flat top, Racetrack Playa in Death Valley, cloudy daylight, photorealistic documentary horror still, portrait composition, no lettering",
+      "Shallow still water covering mud around an exposed rock, angular black stone with a flat top, Racetrack Playa in Death Valley, flat winter light, photorealistic documentary horror still, portrait composition, no lettering",
+      "A thin pane of ice forming around an exposed rock, angular black stone with a flat top, Racetrack Playa in Death Valley, blue moonlight, photorealistic documentary horror still, portrait composition, no lettering",
+      "A thin floating ice plate pressing a stone along the muddy lakebed, angular black stone with a flat top, Racetrack Playa in Death Valley, pale morning light, photorealistic documentary horror still, portrait composition, no lettering",
+      "Dry cracked lakebed with a long trail behind a stationary rock, angular black stone with a flat top, Racetrack Playa in Death Valley, cold daylight, photorealistic documentary horror still, portrait composition, no lettering"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "place": "enclosed apartment courtyard at dawn",
-        "object": "child sized blue umbrella",
-        "person": "neighbor in a rust colored robe"
+        "rock": "angular black stone with a flat top",
+        "playa": "Racetrack Playa in Death Valley"
       },
       "shots": [
         {
-          "action": "Snowflakes rising above a concrete courtyard",
+          "narration": "Esta piedra dejó un surco en el desierto. Desde arriba parece que alguien la arrastró. El trazo se acaba justo donde descansa la roca.",
+          "action": "Overhead view of a single deep trail ending at a rock",
+          "camera": "overhead wide",
+          "prompt": "Overhead view of a single deep trail ending at a rock, angular black stone with a flat top, Racetrack Playa in Death Valley, cold dawn light, photorealistic documentary horror still, portrait composition, no lettering",
           "references": [
-            "place"
-          ],
-          "camera": "wide",
-          "narration": "Los copos subían desde el suelo hacia mi ventana. No había nevado en toda la noche. Miré las antenas de los edificios de enfrente. Estaban limpias y secas.",
-          "prompt": "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text"
+            "rock",
+            "playa"
+          ]
         },
         {
-          "action": "An upturned blue umbrella on wet paving",
+          "narration": "En Racetrack Playa, en el Valle de la Muerte, las marcas aparecen en un antiguo lecho de lago. Durante años se vieron las huellas sin ver cómo se movían las piedras.",
+          "action": "Several separate trails across a cracked lakebed",
+          "camera": "ground level wide",
+          "prompt": "Several separate trails across a cracked lakebed, angular black stone with a flat top, Racetrack Playa in Death Valley, cloudy daylight, photorealistic documentary horror still, portrait composition, no lettering",
           "references": [
-            "object",
-            "place"
-          ],
-          "camera": "detail",
-          "narration": "Debajo del tendedero se abrió un paraguas de niño. Mi hijo lo había perdido en septiembre. Reconocí la varilla doblada por una caída y el mango atado con cinta.",
-          "prompt": "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text"
+            "rock",
+            "playa"
+          ]
         },
         {
-          "action": "A neighbor at an open courtyard window",
+          "narration": "Todo empieza cuando llega suficiente agua para cubrir el barro con una capa poco profunda. Las piedras todavía asoman y el fondo se reblandece.",
+          "action": "Shallow still water covering mud around an exposed rock",
+          "camera": "low close-up",
+          "prompt": "Shallow still water covering mud around an exposed rock, angular black stone with a flat top, Racetrack Playa in Death Valley, flat winter light, photorealistic documentary horror still, portrait composition, no lettering",
           "references": [
-            "person",
-            "place"
-          ],
-          "camera": "medium",
-          "narration": "Llamé a mi hijo. Me contestó dormido desde su cuarto. En el patio, algo que no alcancé a ver tosió justo después. El paraguas se cerró con un golpe seco.",
-          "prompt": "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text"
+            "rock",
+            "playa"
+          ]
         },
         {
-          "action": "An umbrella moving uphill against a concrete wall",
+          "narration": "Por la noche, el frío congela la superficie. Se forma una lámina tan fina que los investigadores la compararon con el cristal de una ventana.",
+          "action": "A thin pane of ice forming around an exposed rock",
+          "camera": "low macro",
+          "prompt": "A thin pane of ice forming around an exposed rock, angular black stone with a flat top, Racetrack Playa in Death Valley, blue moonlight, photorealistic documentary horror still, portrait composition, no lettering",
           "references": [
-            "object",
-            "place"
-          ],
-          "camera": "wide",
-          "narration": "El paraguas empezó a subir pegado a la fachada. Al pasar frente a mi ventana pude ver que tenía el interior cubierto de vaho, excepto por dos círculos limpios.",
-          "prompt": "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text"
+            "rock",
+            "playa"
+          ]
         },
         {
-          "action": "A neighbor closing window shutters with snow outside",
+          "narration": "Cuando el sol empieza a romper el hielo, una brisa mueve las placas flotantes. Una de esas placas puede empujar una roca que sigue en contacto con el barro.",
+          "action": "A thin floating ice plate pressing a stone along the muddy lakebed",
+          "camera": "waterline close-up",
+          "prompt": "A thin floating ice plate pressing a stone along the muddy lakebed, angular black stone with a flat top, Racetrack Playa in Death Valley, pale morning light, photorealistic documentary horror still, portrait composition, no lettering",
           "references": [
-            "person",
-            "place"
-          ],
-          "camera": "detail",
-          "narration": "Cerré las contraventanas. La nieve no volvió a caer. En el pasillo encontré todos los zapatos de mi hijo colocados delante de la puerta, con las suelas hacia arriba.",
-          "prompt": "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text"
+            "rock",
+            "playa"
+          ]
         },
         {
-          "action": "A wet blue umbrella standing behind a patio door",
+          "narration": "La piedra avanza despacio, casi sin que se note. Después baja el agua y el hielo desaparece. El surco sigue ahí.",
+          "action": "Dry cracked lakebed with a long trail behind a stationary rock",
+          "camera": "overhead wide",
+          "prompt": "Dry cracked lakebed with a long trail behind a stationary rock, angular black stone with a flat top, Racetrack Playa in Death Valley, cold daylight, photorealistic documentary horror still, portrait composition, no lettering",
           "references": [
-            "object",
-            "place"
-          ],
-          "camera": "medium",
-          "narration": "El paraguas sigue en el patio. Cada mañana está un piso más arriba. Ayer apareció junto al segundo tendedero.",
-          "prompt": "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text"
+            "rock",
+            "playa"
+          ]
         }
       ]
     },
-    "publish_date": "2026-12-08",
-    "editorial_protocol": "fixed-v1"
+    "series": "archive",
+    "publish_date": "2026-12-08"
   },
   {
     "title": "La piedra numerada",
@@ -1706,6 +1706,91 @@
       ]
     },
     "publish_date": "2026-12-11",
+    "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "Los restos de la nevada",
+    "hook": "Los copos subían desde el suelo hacia mi ventana.",
+    "narration": "Los copos subían desde el suelo hacia mi ventana. No había nevado en toda la noche. Miré las antenas de los edificios de enfrente. Estaban limpias y secas. Debajo del tendedero se abrió un paraguas de niño. Mi hijo lo había perdido en septiembre. Reconocí la varilla doblada por una caída y el mango atado con cinta. Llamé a mi hijo. Me contestó dormido desde su cuarto. En el patio, algo que no alcancé a ver tosió justo después. El paraguas se cerró con un golpe seco. El paraguas empezó a subir pegado a la fachada. Al pasar frente a mi ventana pude ver que tenía el interior cubierto de vaho, excepto por dos círculos limpios. Cerré las contraventanas. La nieve no volvió a caer. En el pasillo encontré todos los zapatos de mi hijo colocados delante de la puerta, con las suelas hacia arriba. El paraguas sigue en el patio. Cada mañana está un piso más arriba. Ayer apareció junto al segundo tendedero.",
+    "caption": "En el patio nevaba hacia arriba. Entre los copos subió algo que llevaba meses buscando. ¿Habrías salido a cogerlo? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text",
+      "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text",
+      "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text",
+      "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text",
+      "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "enclosed apartment courtyard at dawn",
+        "object": "child sized blue umbrella",
+        "person": "neighbor in a rust colored robe"
+      },
+      "shots": [
+        {
+          "action": "Snowflakes rising above a concrete courtyard",
+          "references": [
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "Los copos subían desde el suelo hacia mi ventana. No había nevado en toda la noche. Miré las antenas de los edificios de enfrente. Estaban limpias y secas.",
+          "prompt": "Snowflakes rising above a concrete courtyard, enclosed apartment courtyard at dawn, hard sidelight, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "An upturned blue umbrella on wet paving",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Debajo del tendedero se abrió un paraguas de niño. Mi hijo lo había perdido en septiembre. Reconocí la varilla doblada por una caída y el mango atado con cinta.",
+          "prompt": "An upturned blue umbrella on wet paving, child sized blue umbrella, enclosed apartment courtyard at dawn, diffused window light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A neighbor at an open courtyard window",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Llamé a mi hijo. Me contestó dormido desde su cuarto. En el patio, algo que no alcancé a ver tosió justo después. El paraguas se cerró con un golpe seco.",
+          "prompt": "A neighbor at an open courtyard window, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, narrow task light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "An umbrella moving uphill against a concrete wall",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "El paraguas empezó a subir pegado a la fachada. Al pasar frente a mi ventana pude ver que tenía el interior cubierto de vaho, excepto por dos círculos limpios.",
+          "prompt": "An umbrella moving uphill against a concrete wall, child sized blue umbrella, enclosed apartment courtyard at dawn, cold overhead light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A neighbor closing window shutters with snow outside",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Cerré las contraventanas. La nieve no volvió a caer. En el pasillo encontré todos los zapatos de mi hijo colocados delante de la puerta, con las suelas hacia arriba.",
+          "prompt": "A neighbor closing window shutters with snow outside, neighbor in a rust colored robe, enclosed apartment courtyard at dawn, deep directional shadows, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A wet blue umbrella standing behind a patio door",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "El paraguas sigue en el patio. Cada mañana está un piso más arriba. Ayer apareció junto al segundo tendedero.",
+          "prompt": "A wet blue umbrella standing behind a patio door, child sized blue umbrella, enclosed apartment courtyard at dawn, faint rim light, photorealistic horror film still, vertical, no text"
+        }
+      ]
+    },
+    "publish_date": "2026-12-12",
     "editorial_protocol": "fixed-v1"
   }
 ]
