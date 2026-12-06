@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-06",
+  "container": "17942302143185965",
+  "status": "publish_intent",
+  "episode_number": 2,
+  "slot": "09",
+  "title": "El falso cielo de la cueva",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 25.474916666666665,
+  "editorial_protocol": null,
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-06_09.jpg",
+  "series": "archive",
+  "render_format": "cinematic-5"
+}
