@@ -1,0 +1,22 @@
+{
+  "source": "Windsor.ai Instagram",
+  "account": "17841465578937909",
+  "retrieved_at": "2026-12-06T20:23:35.992Z",
+  "measurement_time_verified": false,
+  "rows": [
+    {
+      "media_id": "18128104315718514",
+      "media_reach": 103,
+      "media_reel_skip_rate": 0.76,
+      "media_reel_avg_watch_time": 4144,
+      "media_permalink": "https://www.instagram.com/reel/DgVXDsDo-Qr/"
+    },
+    {
+      "media_id": "18100853033466496",
+      "media_reach": 30,
+      "media_reel_skip_rate": 0.667,
+      "media_reel_avg_watch_time": 4871,
+      "media_permalink": "https://www.instagram.com/reel/DgUTbtNTQBF/"
+    }
+  ]
+}
