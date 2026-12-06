@@ -19,6 +19,14 @@ except ImportError:
     except ModuleNotFoundError:
         from series_identity import caption_heading, series_of
 
+try:
+    from .story_format import full_story_required, validate_full_story
+except ImportError:
+    try:
+        from scripts.story_format import full_story_required, validate_full_story
+    except ModuleNotFoundError:
+        from story_format import full_story_required, validate_full_story
+
 REPO = "fedry23/umbral-automation"
 WORKFLOW = "UMBRAL - Generación 09:00"
 OUT = Path("staged")
@@ -169,6 +177,11 @@ def extract_run_zip(raw, date):
         else:
             comparison_keys = ("title", "episode_number", "narration")
         variant = story.get("cinematic_render")
+        if full_story_required(story, date):
+            if variant is not None:
+                raise ValueError("Historia abreviada obsoleta; regenerar el relato completo")
+            if "storyboard" not in comparison_keys:
+                comparison_keys += ("storyboard",)
         if variant is not None:
             try:
                 from .cinematic5_policy import enabled, indexed_cut
@@ -205,6 +218,7 @@ def extract_run_zip(raw, date):
             < marks.get("duration", 0)):
         raise ValueError('Marcas temporales intro/outro incompatibles')
     duration = validate_mp4(OUT / expected, cinematic=cinematic) if cinematic else validate_mp4(OUT / expected)
+    validate_full_story(story, date, marks, duration)
     if cinematic and abs(duration-marks["duration"]) > .3:
         raise ValueError("Cinematic timing mismatch")
     return {"title": story["title"], "duration": round(duration, 2),

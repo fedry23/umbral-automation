@@ -33,6 +33,10 @@ Los Reels anteriores han acumulado elementos extraños sin justificar y giros qu
 - Evitar clichés vagos como «una voz susurró mi nombre», «mi reflejo se movió solo» o «una nota con mi letra» si no aportan a la causalidad.
 - Revisar de verdad el borrador: detectar un salto lógico, corregirlo y volver a comprobar todo el texto antes de actualizar stories.json.
 
+### Segunda lectura obligatoria para las Historias completas
+
+Resume en una frase quién está allí, qué quiere, qué regla rompe la normalidad y qué precio paga. Después enlaza los seis planos con «por eso»; si entre dos solo cabe «y entonces», reescribe el enlace. El final debe pagar una pista visible de los primeros planos y no añadir otra regla. Elige para cada plano una acción o consecuencia concreta que encaje con su fragmento. Usa la versión de 140–170 palabras como guion oficial; el corte breve de Historia es solo material interno. No rellenes con pausas ni alargues las cortinillas para alcanzar duración.
+
 ### Introducción y cierre de marca
 El motor audiovisual agrega automáticamente **«Historia número N: Título»** con voz grave y un cierre grave propio. Son piezas de marca, NO forman parte de narration y no deben repetirse ni aparecer como un giro adicional. La voz del relato no se altera. Asignar episode_number único, creciente e inmutable, incluso en episodios de prueba públicos. El episodio 6 «La luz del rellano» está reservado para la prueba cinematográfica. Calcular siempre el siguiente número como máximo existente + 1; no renumerar el episodio 5 ya programado.
 

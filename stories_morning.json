@@ -1296,7 +1296,7 @@
   {
     "title": "El hilo de coser",
     "hook": "La máquina cosía sin tela debajo de la aguja.",
-    "narration": "La máquina cosía sin tela debajo de la aguja. Era la primera vez que trabajaba a solas en el local. Pensé que había dejado el pedal enganchado con la silla. El carrete giraba, pero el hilo cruzaba toda la mesa. Llegaba hasta mi abrigo, que colgaba del respaldo. Una puntada nueva cerró el desgarrón de la manga delante de mí. Retrocedí. El hilo salió tirante de mi propio puño. No me había pinchado. Aun así cada vuelta del carrete recogía un trozo de la sombra que hacía mi brazo. Lo corté con unas tijeras. El extremo suelto cayó hacia arriba. Se quedó prendido en una esquina del techo. Apagué el interruptor, pero el pedal dio dos golpes contra el suelo. Mi abrigo se levantó de la silla y me ofreció la manga. Pesaba como si llevara algo puesto por dentro. Lo doblé sin mirar más y lo saqué al rellano. Ahora siempre dejo la máquina vacía. A veces amanece con mi talla. En el cajón aparecen recortes del mismo forro.",
+    "narration": "La máquina empezó a coser con el pedal levantado. Acababa de cerrar el taller y volví a la mesa para desenchufarla. Vi que el hilo blanco cruzaba la mesa hasta mi abrigo. La manga llevaba días descosida. Ante mis ojos, las puntadas cerraron el desgarrón. Me acerqué para cogerlo. El hilo salió por el puño y se tensó hacia mi muñeca. Al tirar de él, la manga se dobló sola, como si dentro hubiera un codo. Lo corté con las tijeras. La aguja se paró. Puse las tijeras junto a la máquina y esperé a que la manga volviera a caer. No cayó. Al quitar el abrigo de la silla noté que alguien, desde dentro, intentaba meter el brazo. Tiré hasta que la manga cedió. Dejé el abrigo en el rellano y cerré con llave. Al día siguiente había recortes del mismo forro en el cajón. Ahora sé qué estaba cosiendo aquella noche. No era el abrigo. Era lo que iba a llevarlo.",
     "caption": "La máquina cosió una manga que no tocaba. ¿Qué habrías hecho al ver moverse el hilo? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
     "scenes": [
       "A sewing machine needle above its bare steel plate, needle level macro, small tailoring workshop, low natural light, single photographic film still",
@@ -1319,7 +1319,7 @@
             "place"
           ],
           "camera": "needle level macro",
-          "narration": "La máquina cosía sin tela debajo de la aguja. Era la primera vez que trabajaba a solas en el local. Pensé que había dejado el pedal enganchado con la silla.",
+          "narration": "La máquina empezó a coser con el pedal levantado. Acababa de cerrar el taller y volví a la mesa para desenchufarla.",
           "prompt": "A sewing machine needle above its bare steel plate, needle level macro, small tailoring workshop, low natural light, single photographic film still"
         },
         {
@@ -1329,7 +1329,7 @@
             "object"
           ],
           "camera": "bench level close up",
-          "narration": "El carrete giraba, pero el hilo cruzaba toda la mesa. Llegaba hasta mi abrigo, que colgaba del respaldo. Una puntada nueva cerró el desgarrón de la manga delante de mí.",
+          "narration": "Vi que el hilo blanco cruzaba la mesa hasta mi abrigo. La manga llevaba días descosida. Ante mis ojos, las puntadas cerraron el desgarrón.",
           "prompt": "White sewing thread stretched from a spool across a wooden bench, bench level close up, small tailoring workshop, spool of white thread, low natural light, single photographic film still"
         },
         {
@@ -1338,7 +1338,7 @@
             "place"
           ],
           "camera": "side close up",
-          "narration": "Retrocedí. El hilo salió tirante de mi propio puño. No me había pinchado. Aun así cada vuelta del carrete recogía un trozo de la sombra que hacía mi brazo.",
+          "narration": "Me acerqué para cogerlo. El hilo salió por el puño y se tensó hacia mi muñeca. Al tirar de él, la manga se dobló sola, como si dentro hubiera un codo.",
           "prompt": "Taut white thread caught in an empty coat cuff hanging over a chair, side close up, small tailoring workshop, low natural light, single photographic film still"
         },
         {
@@ -1347,7 +1347,7 @@
             "place"
           ],
           "camera": "overhead detail",
-          "narration": "Lo corté con unas tijeras. El extremo suelto cayó hacia arriba. Se quedó prendido en una esquina del techo. Apagué el interruptor, pero el pedal dio dos golpes contra el suelo.",
+          "narration": "Lo corté con las tijeras. La aguja se paró. Puse las tijeras junto a la máquina y esperé a que la manga volviera a caer.",
           "prompt": "Open dressmaking scissors beside a cut thread on the workbench, overhead detail, small tailoring workshop, low natural light, single photographic film still"
         },
         {
@@ -1356,7 +1356,7 @@
             "place"
           ],
           "camera": "chair level medium",
-          "narration": "Mi abrigo se levantó de la silla y me ofreció la manga. Pesaba como si llevara algo puesto por dentro. Lo doblé sin mirar más y lo saqué al rellano.",
+          "narration": "No cayó. Al quitar el abrigo de la silla noté que alguien, desde dentro, intentaba meter el brazo. Tiré hasta que la manga cedió. Dejé el abrigo en el rellano y cerré con llave.",
           "prompt": "A suspended coat sleeve above the chair back, chair level medium, small tailoring workshop, low natural light, single photographic film still"
         },
         {
@@ -1365,7 +1365,7 @@
             "place"
           ],
           "camera": "wide from table edge",
-          "narration": "Ahora siempre dejo la máquina vacía. A veces amanece con mi talla. En el cajón aparecen recortes del mismo forro.",
+          "narration": "Al día siguiente había recortes del mismo forro en el cajón. Ahora sé qué estaba cosiendo aquella noche. No era el abrigo. Era lo que iba a llevarlo.",
           "prompt": "A quiet sewing machine with matching coat lining scraps in an open drawer, wide from table edge, small tailoring workshop, low natural light, single photographic film still"
         }
       ]
@@ -1461,7 +1461,7 @@
   {
     "title": "La piedra numerada",
     "hook": "La piedra amaneció con un número grabado.",
-    "narration": "La piedra amaneció con un número grabado. Estaba en el primer peldaño del edificio. Creí que la había dejado un niño, así que la aparté al descansillo. Al día siguiente tenía un dos. No parecía pintado. Pasé la uña por la hendidura. Había empezado a llenarse de polvo blanco, todavía húmedo en los bordes. Esa noche oí un golpe. Le faltaba una esquina al escalón. En el agujero reconocí la forma de la piedra. La encajé un momento y el número desapareció bajo mis dedos. Me la llevé arriba. Amaneció en el tercer peldaño. La portera me dijo que aquel tramo siempre había tenido solo dos. Los contamos juntos y nos salieron tres. Cada mañana aparece otro escalón. La puerta de mi casa se aleja. Ya no alcanzo el timbre desde el último rellano. He dejado de subir en cuanto apagan las luces de la escalera. Hoy la piedra no tiene número. Tiene el relieve de mi llave. La he dejado abajo.",
+    "narration": "Encontré una piedra con un uno grabado en el primer peldaño. Pensé que era de algún niño del edificio. Para que nadie tropezara, la dejé en el descansillo. Al día siguiente estaba en el segundo peldaño y tenía un dos. Pasé la uña por el surco. Todavía se desprendía polvo blanco de los bordes. Esa noche oí un golpe. Le faltaba una esquina al segundo escalón. La piedra encajaba justo en el hueco. Al meterla, el dos se borró. A la mañana siguiente tenía un tres. Llamé a la portera; aquel tramo solo tenía dos peldaños desde que lo arreglaron. Los contamos juntos y nos salieron tres. Se repitió varios días. Cada mañana aparecía otro escalón y mi puerta se alejaba un poco más del descansillo. Anoche dejé de subir cuando perdí de vista el timbre. Esta mañana la piedra no tenía número. En el polvo fresco reconocí el dibujo de los dientes de mi llave. Estaba justo donde debía empezar el siguiente peldaño. Hoy no he subido.",
     "caption": "Encontré una piedra que amanecía con un número distinto. ¿La habrías dejado en el mismo sitio otra noche? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
     "scenes": [
       "A flat dark stone alone on the first step, stair level medium, stone stairwell in an old apartment block, flat dark river stone, low natural light, single photographic film still",
@@ -1485,7 +1485,7 @@
             "object"
           ],
           "camera": "stair level medium",
-          "narration": "La piedra amaneció con un número grabado. Estaba en el primer peldaño del edificio. Creí que la había dejado un niño, así que la aparté al descansillo.",
+          "narration": "Encontré una piedra con un uno grabado en el primer peldaño. Pensé que era de algún niño del edificio. Para que nadie tropezara, la dejé en el descansillo.",
           "prompt": "A flat dark stone alone on the first step, stair level medium, stone stairwell in an old apartment block, flat dark river stone, low natural light, single photographic film still"
         },
         {
@@ -1495,7 +1495,7 @@
             "object"
           ],
           "camera": "macro raking light",
-          "narration": "Al día siguiente tenía un dos. No parecía pintado. Pasé la uña por la hendidura. Había empezado a llenarse de polvo blanco, todavía húmedo en los bordes.",
+          "narration": "Al día siguiente estaba en el segundo peldaño y tenía un dos. Pasé la uña por el surco. Todavía se desprendía polvo blanco de los bordes.",
           "prompt": "A shallow carved groove on the face of a dark river stone, macro raking light, stone stairwell in an old apartment block, flat dark river stone, low natural light, single photographic film still"
         },
         {
@@ -1504,7 +1504,7 @@
             "place"
           ],
           "camera": "floor level detail",
-          "narration": "Esa noche oí un golpe. Le faltaba una esquina al escalón. En el agujero reconocí la forma de la piedra. La encajé un momento y el número desapareció bajo mis dedos.",
+          "narration": "Esa noche oí un golpe. Le faltaba una esquina al segundo escalón. La piedra encajaba justo en el hueco. Al meterla, el dos se borró.",
           "prompt": "A chipped corner on a single stone stair with loose grit beside it, floor level detail, stone stairwell in an old apartment block, low natural light, single photographic film still"
         },
         {
@@ -1514,7 +1514,7 @@
             "object"
           ],
           "camera": "mid stair close up",
-          "narration": "Me la llevé arriba. Amaneció en el tercer peldaño. La portera me dijo que aquel tramo siempre había tenido solo dos. Los contamos juntos y nos salieron tres.",
+          "narration": "A la mañana siguiente tenía un tres. Llamé a la portera; aquel tramo solo tenía dos peldaños desde que lo arreglaron. Los contamos juntos y nos salieron tres.",
           "prompt": "A dark river stone resting on a higher stair near the turn, mid stair close up, stone stairwell in an old apartment block, flat dark river stone, low natural light, single photographic film still"
         },
         {
@@ -1523,7 +1523,7 @@
             "place"
           ],
           "camera": "wide vertical from below",
-          "narration": "Cada mañana aparece otro escalón. La puerta de mi casa se aleja. Ya no alcanzo el timbre desde el último rellano. He dejado de subir en cuanto apagan las luces de la escalera.",
+          "narration": "Se repitió varios días. Cada mañana aparecía otro escalón y mi puerta se alejaba un poco más del descansillo. Anoche dejé de subir cuando perdí de vista el timbre.",
           "prompt": "A tall staircase rising to a visibly distant closed apartment door, wide vertical from below, stone stairwell in an old apartment block, low natural light, single photographic film still"
         },
         {
@@ -1533,7 +1533,7 @@
             "object"
           ],
           "camera": "overhead macro",
-          "narration": "Hoy la piedra no tiene número. Tiene el relieve de mi llave. La he dejado abajo.",
+          "narration": "Esta mañana la piedra no tenía número. En el polvo fresco reconocí el dibujo de los dientes de mi llave. Estaba justo donde debía empezar el siguiente peldaño. Hoy no he subido.",
           "prompt": "A small key shaped imprint pressed into the face of a flat stone, overhead macro, stone stairwell in an old apartment block, flat dark river stone, low natural light, single photographic film still"
         }
       ]

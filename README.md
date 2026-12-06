@@ -1,6 +1,10 @@
 # UMBRAL
 
-## Cinematic 5.0 — política editorial vigente desde el 28/11/2026
+## Política editorial desde el 07/12/2026
+
+Las **Historias** oficiales usan el guion completo de 140–170 palabras, al menos 35 segundos de narración y secciones separadas de intro y cierre, con voz e imagen de marca. El corte de 25–35 segundos solo se publica en **Archivo UMBRAL**. Se conservan las imágenes aprobadas, el storyboard, la voz habitual, la música, los horarios y la numeración. Un render viejo de una Historia corta se descarta antes de publicar y el publicador puede regenerar la versión completa por la ruta existente.
+
+## Cinematic 5.0 — política de base del 28/11/2026
 
 El propietario autorizó evaluar el formato con publicaciones reales, sin renderizar los tres pilotos por separado. Mantener los controles técnicos automáticos, las horas 09:00 y 21:00 Europe/Madrid, la numeración, las credenciales y la deduplicación. No publicar material que falle las comprobaciones técnicas.
 

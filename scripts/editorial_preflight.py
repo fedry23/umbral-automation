@@ -11,7 +11,8 @@ from zoneinfo import ZoneInfo
 from scripts.cinematic5 import validate as validate_cut
 from scripts.cinematic5_policy import enabled
 from scripts.series_identity import series_of
-from scripts.storyboard import cast_identity
+from scripts.storyboard import cast_identity, validate_storyboard
+from scripts.story_format import full_story_required, validate_story_length
 from scripts.umbral3_reserve import story_key
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -54,6 +55,9 @@ def inspect(start, days, slots=("09", "21"), root=ROOT, *,
                 story = matches[0]
                 story_key(story)
                 series_of(story)
+                if full_story_required(story, day):
+                    validate_story_length(story)
+                    validate_storyboard(story)
                 if len(story["scenes"]) != 6 or "episode_number" in story:
                     raise ValueError("El respaldo necesita seis escenas y numeración dinámica")
                 if any(frequencies[field][_identity(story[field])] != 1 for field in frequencies):

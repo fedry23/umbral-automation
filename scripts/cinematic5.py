@@ -7,6 +7,7 @@ import subprocess
 from pathlib import Path
 
 from scripts.series_identity import caption_heading, is_archive, series_of
+from scripts.story_format import full_story_required
 from scripts.storyboard import validate_storyboard, shot_boundaries, cast_identity
 from scripts.cinematic5_policy import enabled, indexed_cut
 
@@ -158,7 +159,7 @@ def render_preview(story, out, *, episode_number=0, music_gain=1.0):
 
 def scheduled_variant(story, day, slot):
     """Only explicitly authored dated cuts are eligible; originals remain intact."""
-    if not enabled():
+    if full_story_required(story, day) or not enabled():
         return None
     variant = indexed_cut(day,slot)
     if variant is None or variant.get("title") != story.get("title") or series_of(variant) != series_of(story):

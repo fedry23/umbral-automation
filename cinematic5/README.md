@@ -1,3 +1,5 @@
+> **Producción desde el 07/12/2026:** el corte corto oficial queda reservado a Archivo UMBRAL. Las Historias usan su versión completa con intro y cierre; los cortes breves de Historias se conservan para revisión interna.
+
 # Cinematic 5.0 — operación y mantenimiento
 
 ## Estructura

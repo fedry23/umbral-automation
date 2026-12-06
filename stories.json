@@ -1533,7 +1533,7 @@
   {
     "title": "La escalera del aljibe",
     "hook": "La escalera tenía un peldaño más cada vez que contaba.",
-    "narration": "La escalera tenía un peldaño más cada vez que contaba. Abrí el aljibe porque el agua de la casa olía a metal. Mi padre siempre juró que la escalera tenía nueve. Marqué el noveno con tiza. Al bajar encontré el décimo. Llevaba una marca de tiza igual que la mía. Sonó un roce arriba, donde la tapa empezaba a cerrarse sola. Abajo alguien contó once en voz alta. Era mi voz. Miré hacia el agua y no vi ni siquiera mi reflejo. En cambio, al mover la linterna se encendió otra luz debajo. Subí hasta la tapa sin volver a mirar abajo. Cada vez que estiraba el brazo aparecía otro tramo de hierro. Me deshice de la linterna para poder agarrarme mejor. Empujé la tapa. Al otro lado olía a mi cocina. Me arrastré fuera y encontré el suelo cubierto por unos centímetros de agua. La puerta de la calle no se abría. Conté nueve para tranquilizarme. Debajo del suelo, alguien dijo diez. Esa noche la casa quedó seca.",
+    "narration": "Mi padre decía que el aljibe tenía nueve peldaños. Abrí la tapa porque el agua de casa olía a metal. Quería ver si se había soltado algún trozo de la escalera. Marqué el noveno peldaño con tiza para saber hasta dónde había bajado. Al apoyar el pie debajo encontré otro. Tenía la misma marca, con el mismo trazo torcido. Aún no había tocado el agua. Desde abajo sonó mi voz diciendo «once». Alcé la linterna y otra luz, bajo la superficie, se alzó a la vez. Subí sin mirar abajo. Cada vez que estiraba el brazo hacia la tapa aparecía otro tramo de hierro. Solté la linterna para agarrarme con las dos manos. Empujé la tapa y salí al pasillo de mi casa. El suelo estaba inundado. Lo extraño era que el agua no salía del aljibe: se escurría hacia dentro. Cerré la tapa y conté los pasos hasta la puerta. Al noveno llegué al pomo. Detrás de mí, bajo el suelo, mi voz dijo «diez».",
     "caption": "La escalera del aljibe ganaba peldaños cada vez que miraba. ¿Habrías bajado uno más? Compártelo con quien nunca se saltaría un escalón. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
     "scenes": [
       "A rung of an iron ladder extending through a round masonry hatch, high angle wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
@@ -1558,7 +1558,7 @@
             "object"
           ],
           "camera": "high angle wide",
-          "narration": "La escalera tenía un peldaño más cada vez que contaba. Abrí el aljibe porque el agua de la casa olía a metal. Mi padre siempre juró que la escalera tenía nueve.",
+          "narration": "Mi padre decía que el aljibe tenía nueve peldaños. Abrí la tapa porque el agua de casa olía a metal. Quería ver si se había soltado algún trozo de la escalera.",
           "prompt": "A rung of an iron ladder extending through a round masonry hatch, high angle wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
           "visible_cast": []
         },
@@ -1570,7 +1570,7 @@
             "caretaker"
           ],
           "camera": "three quarter full shot",
-          "narration": "Marqué el noveno con tiza. Al bajar encontré el décimo. Llevaba una marca de tiza igual que la mía. Sonó un roce arriba, donde la tapa empezaba a cerrarse sola.",
+          "narration": "Marqué el noveno peldaño con tiza para saber hasta dónde había bajado. Al apoyar el pie debajo encontré otro. Tenía la misma marca, con el mismo trazo torcido.",
           "prompt": "An adult marks an iron ladder rung with white chalk, three quarter full shot, old masonry cistern entrance, rusted iron ladder, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
           "visible_cast": [
             "caretaker"
@@ -1584,7 +1584,7 @@
             "object"
           ],
           "camera": "low level wide",
-          "narration": "Abajo alguien contó once en voz alta. Era mi voz. Miré hacia el agua y no vi ni siquiera mi reflejo. En cambio, al mover la linterna se encendió otra luz debajo.",
+          "narration": "Aún no había tocado el agua. Desde abajo sonó mi voz diciendo «once». Alcé la linterna y otra luz, bajo la superficie, se alzó a la vez.",
           "prompt": "An iron ladder ending just above dark still water, low level wide, old masonry cistern entrance, rusted iron ladder, low natural light, single photographic film still",
           "visible_cast": []
         },
@@ -1596,7 +1596,7 @@
             "caretaker"
           ],
           "camera": "wide shot from directly below",
-          "narration": "Subí hasta la tapa sin volver a mirar abajo. Cada vez que estiraba el brazo aparecía otro tramo de hierro. Me deshice de la linterna para poder agarrarme mejor.",
+          "narration": "Subí sin mirar abajo. Cada vez que estiraba el brazo hacia la tapa aparecía otro tramo de hierro. Solté la linterna para agarrarme con las dos manos.",
           "prompt": "One adult climbs the iron ladder toward the hatch above, wide shot from directly below, old masonry cistern entrance, rusted iron ladder, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
           "visible_cast": [
             "caretaker"
@@ -1610,7 +1610,7 @@
             "caretaker"
           ],
           "camera": "floor-level medium shot",
-          "narration": "Empujé la tapa. Al otro lado olía a mi cocina. Me arrastré fuera y encontré el suelo cubierto por unos centímetros de agua. La puerta de la calle no se abría.",
+          "narration": "Empujé la tapa y salí al pasillo de mi casa. El suelo estaba inundado. Lo extraño era que el agua no salía del aljibe: se escurría hacia dentro.",
           "prompt": "An adult pushes the round iron hatch open from below, floor-level medium shot, old masonry cistern entrance, curly dark-haired man with short stubble in an ochre jacket, single photographic film still",
           "visible_cast": [
             "caretaker"
@@ -1623,7 +1623,7 @@
             "place"
           ],
           "camera": "eye level wide",
-          "narration": "Conté nueve para tranquilizarme. Debajo del suelo, alguien dijo diez. Esa noche la casa quedó seca.",
+          "narration": "Cerré la tapa y conté los pasos hasta la puerta. Al noveno llegué al pomo. Detrás de mí, bajo el suelo, mi voz dijo «diez».",
           "prompt": "A dark round cistern hatch in a shallow flooded floor, eye level wide, old masonry cistern entrance, low natural light, single photographic film still",
           "visible_cast": []
         }
@@ -1639,7 +1639,7 @@
   {
     "title": "El espejo del arcén",
     "hook": "El retrovisor de la cuneta reflejaba un coche invisible.",
-    "narration": "El retrovisor de la cuneta reflejaba un coche invisible. Me había parado a descansar después de la curva. Llovía a intervalos y en la carretera no se veía ninguna luz. Dos faros se acercaban en el cristal agrietado. Lo levanté para ver si venían de detrás de mí. A mi espalda solo estaba mi coche, con todas las luces apagadas. Dejé el retrovisor en un poste. El reflejo empezó a frenar. Me quedé tan quieto que oí caer gotas de mi ropa. De pronto se encendieron las luces de freno de mi coche. La puerta del copiloto se abrió hacia el arcén. En el cristal agrietado se veía cerrar otra puerta. Las dos hicieron el mismo ruido aunque solo una llegó a moverse. Entré por el lado del conductor. El asiento de al lado estaba mojado. Apreté el cinturón y arranqué sin mirar más. Miré mi retrovisor. Tenía exactamente la grieta del otro. En la carretera quedaron dos faros apagándose lentamente.",
+    "narration": "Encontré un retrovisor roto en la cuneta. Había parado a descansar después de la curva. Llovía a ratos y no pasaba nadie. En el cristal agrietado vi dos faros acercarse. Lo levanté, pensando que venían de detrás. Fuera del reflejo solo estaba mi coche, aparcado con las luces apagadas. Dejé el retrovisor encima de un poste. Los faros del cristal frenaron. Entonces se encendieron las luces de freno de mi coche, aunque dentro no había nadie. Se abrió la puerta del copiloto. En el retrovisor del poste vi entrar a alguien con un impermeable. En mi coche no vi a nadie, pero el asiento se hundió. Entré por el lado del conductor para salir de allí. El asiento de al lado estaba vacío y mojado. Antes de arrancar oí cerrarse el cinturón del copiloto. El retrovisor del poste ya no reflejaba ningún faro. Miré el mío: tenía exactamente la misma grieta. El asiento de al lado seguía hundido.",
     "caption": "Un retrovisor tirado en la cuneta reflejaba las luces de un coche que no se veía. ¿Lo habrías recogido? Compártelo con quien vuelve solo de noche. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
     "scenes": [
       "A cracked rearview mirror lying on a gravel shoulder, wide ground level, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
@@ -1664,7 +1664,7 @@
             "object"
           ],
           "camera": "wide ground level",
-          "narration": "El retrovisor de la cuneta reflejaba un coche invisible. Me había parado a descansar después de la curva. Llovía a intervalos y en la carretera no se veía ninguna luz.",
+          "narration": "Encontré un retrovisor roto en la cuneta. Había parado a descansar después de la curva. Llovía a ratos y no pasaba nadie.",
           "prompt": "A cracked rearview mirror lying on a gravel shoulder, wide ground level, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
           "visible_cast": []
         },
@@ -1675,7 +1675,7 @@
             "object"
           ],
           "camera": "mirror close up",
-          "narration": "Dos faros se acercaban en el cristal agrietado. Lo levanté para ver si venían de detrás de mí. A mi espalda solo estaba mi coche, con todas las luces apagadas.",
+          "narration": "En el cristal agrietado vi dos faros acercarse. Lo levanté, pensando que venían de detrás. Fuera del reflejo solo estaba mi coche, aparcado con las luces apagadas.",
           "prompt": "Two headlight points inside a cracked rearview mirror at night, mirror close up, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
           "visible_cast": []
         },
@@ -1687,7 +1687,7 @@
             "driver"
           ],
           "camera": "medium three quarter roadside view",
-          "narration": "Dejé el retrovisor en un poste. El reflejo empezó a frenar. Me quedé tan quieto que oí caer gotas de mi ropa. De pronto se encendieron las luces de freno de mi coche.",
+          "narration": "Dejé el retrovisor encima de un poste. Los faros del cristal frenaron. Entonces se encendieron las luces de freno de mi coche, aunque dentro no había nadie.",
           "prompt": "A driver sets a cracked rearview mirror on a short post, medium three quarter roadside view, deserted mountain road shoulder, cracked rectangular rearview mirror, short-haired man with a grey quilted vest and dark jeans, single photographic film still",
           "visible_cast": [
             "driver"
@@ -1700,7 +1700,7 @@
             "place"
           ],
           "camera": "wide outside passenger side",
-          "narration": "La puerta del copiloto se abrió hacia el arcén. En el cristal agrietado se veía cerrar otra puerta. Las dos hicieron el mismo ruido aunque solo una llegó a moverse.",
+          "narration": "Se abrió la puerta del copiloto. En el retrovisor del poste vi entrar a alguien con un impermeable. En mi coche no vi a nadie, pero el asiento se hundió.",
           "prompt": "A still car with an open passenger door facing the empty shoulder, wide outside passenger side, deserted mountain road shoulder, low natural light, single photographic film still",
           "visible_cast": []
         },
@@ -1711,7 +1711,7 @@
             "driver"
           ],
           "camera": "medium view from the passenger side",
-          "narration": "Entré por el lado del conductor. El asiento de al lado estaba mojado. Apreté el cinturón y arranqué sin mirar más.",
+          "narration": "Entré por el lado del conductor para salir de allí. El asiento de al lado estaba vacío y mojado. Antes de arrancar oí cerrarse el cinturón del copiloto.",
           "prompt": "A driver leans into the open driver door beside an empty wet passenger seat, medium view from the passenger side, deserted mountain road shoulder, short-haired man with a grey quilted vest and dark jeans, single photographic film still",
           "visible_cast": [
             "driver"
@@ -1725,7 +1725,7 @@
             "object"
           ],
           "camera": "dashboard level detail",
-          "narration": "Miré mi retrovisor. Tenía exactamente la grieta del otro. En la carretera quedaron dos faros apagándose lentamente.",
+          "narration": "El retrovisor del poste ya no reflejaba ningún faro. Miré el mío: tenía exactamente la misma grieta. El asiento de al lado seguía hundido.",
           "prompt": "A cracked rearview mirror mounted inside one car cabin, dashboard level detail, deserted mountain road shoulder, cracked rectangular rearview mirror, low natural light, single photographic film still",
           "visible_cast": []
         }
