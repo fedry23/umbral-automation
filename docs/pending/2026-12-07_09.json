@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "container": "17942508549185965",
+  "status": "publish_intent",
+  "episode_number": 44,
+  "slot": "09",
+  "title": "El hilo de coser",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 66.75854166666667,
+  "editorial_protocol": "fixed-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-07_09.jpg"
+}
