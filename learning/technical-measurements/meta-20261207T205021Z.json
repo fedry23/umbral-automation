@@ -1,0 +1,19 @@
+{
+  "source": "Meta Graph API",
+  "account": "17841465578937909",
+  "retrieval_mode": "live_http",
+  "retrieved_at": "2026-12-07T20:50:21.718518+00:00",
+  "measurement_time_verified": false,
+  "units": {
+    "reels_skip_rate": "percent",
+    "ig_reels_avg_watch_time": "milliseconds"
+  },
+  "provider_latency_hours_possible": 48,
+  "rows": [],
+  "errors": [
+    {
+      "media_id": "18144500359533048",
+      "reason": "metrics missing, unsupported or request rejected"
+    }
+  ]
+}
