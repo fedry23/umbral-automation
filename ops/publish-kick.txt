@@ -35,3 +35,5 @@
 2026-12-05T21:22+01:00 | rescate 21:20, slot oficial 21:00; El plano de evacuación; reconciliar, bloqueo compartido, regenerar si procede; no duplicar.
 
 2026-12-06T20:16:25+01:00 | comprobación preventiva 20:20, slot oficial 21:00; La butaca diecisiete; reconciliar, bloqueo compartido, regenerar si procede; no publicar antes de hora.
+
+2026-12-07T21:15:46+01:00 | rescate 21:20, slot oficial 21:00; La escalera del aljibe; reconciliar, bloqueo compartido, regenerar si procede; no duplicar.
