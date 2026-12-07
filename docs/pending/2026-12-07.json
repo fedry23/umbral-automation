@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "container": "17942642232185965",
+  "status": "publish_intent",
+  "episode_number": 45,
+  "slot": "21",
+  "title": "La escalera del aljibe",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 69.20954166666667,
+  "editorial_protocol": "fixed-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-07.jpg"
+}
