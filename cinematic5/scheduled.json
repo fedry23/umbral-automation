@@ -3550,5 +3550,917 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 261212921
+  },
+  "2026-12-13_09": {
+    "title": "La pinza del tendedero",
+    "hook": "Mi camisa colgaba al otro lado del patio.",
+    "caption": "La camisa del patio tenía hasta el botón que yo había cosido. Luego algo cayó en mi lado de la ventana. ¿Reconocerías tu camisa por un solo botón? Sigue a UMBRAL para más relatos. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "Mi camisa colgaba al otro lado del patio. Vi el botón blanco que le había cosido al puño. La manga se levantó sin que yo me moviera. Cerré la ventana con las dos manos. Cayó dentro una pinza marcada con un punto azul. En el cristal vi a alguien detrás de mí. Llevaba mi camisa abrochada hasta el cuello.",
+    "scenes": [
+      "One beige checked shirt hangs opposite a closed dark window, establishing shot, narrow apartment courtyard, beige checked shirt, low natural light, single photographic still",
+      "The man shows one white cuff button beside the window, natural medium shot, narrow apartment courtyard, beige checked shirt, short brown-haired man in a beige checked shirt, low natural light, single photographic still",
+      "One empty sleeve is lifted against the clothesline, three quarter eye level, narrow apartment courtyard, beige checked shirt, low natural light, single photographic still",
+      "The man closes a cream window frame with both hands, natural medium shot, narrow apartment courtyard, short brown-haired man in a beige checked shirt, low natural light, single photographic still",
+      "One wooden peg with a blue dot rests on the indoor sill, low eye level, narrow apartment courtyard, low natural light, single photographic still",
+      "One buttoned shirt collar in a human reflection fills the dark glass, natural medium shot, narrow apartment courtyard, beige checked shirt, short brown-haired man in a beige checked shirt, low natural light, single photographic still"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "narrow apartment courtyard",
+        "prop": "beige checked shirt",
+        "lead": "short brown-haired man in a beige checked shirt"
+      },
+      "cast": [
+        "lead"
+      ],
+      "shots": [
+        {
+          "narration": "Mi camisa colgaba al otro lado del patio.",
+          "action": "One beige checked shirt hangs opposite a closed dark window",
+          "camera": "establishing shot",
+          "prompt": "One beige checked shirt hangs opposite a closed dark window, establishing shot, narrow apartment courtyard, beige checked shirt, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "narrow apartment courtyard",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "establishing shot",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "One beige checked shirt hangs opposite a closed dark window"
+        },
+        {
+          "narration": "Vi el botón blanco que le había cosido al puño.",
+          "action": "The man shows one white cuff button beside the window",
+          "camera": "natural medium shot",
+          "prompt": "The man shows one white cuff button beside the window, natural medium shot, narrow apartment courtyard, beige checked shirt, short brown-haired man in a beige checked shirt, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
+          "location": "narrow apartment courtyard",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "natural medium shot",
+          "wardrobe": "short brown-haired man in a beige checked shirt",
+          "characters": "short brown-haired man in a beige checked shirt",
+          "objects": "The man shows one white cuff button beside the window"
+        },
+        {
+          "narration": "La manga se levantó sin que yo me moviera.",
+          "action": "One empty sleeve is lifted against the clothesline",
+          "camera": "three quarter eye level",
+          "prompt": "One empty sleeve is lifted against the clothesline, three quarter eye level, narrow apartment courtyard, beige checked shirt, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "narrow apartment courtyard",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "three quarter eye level",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "One empty sleeve is lifted against the clothesline"
+        },
+        {
+          "narration": "Cerré la ventana con las dos manos.",
+          "action": "The man closes a cream window frame with both hands",
+          "camera": "natural medium shot",
+          "prompt": "The man closes a cream window frame with both hands, natural medium shot, narrow apartment courtyard, short brown-haired man in a beige checked shirt, low natural light, single photographic still",
+          "references": [
+            "place",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
+          "location": "narrow apartment courtyard",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "natural medium shot",
+          "wardrobe": "short brown-haired man in a beige checked shirt",
+          "characters": "short brown-haired man in a beige checked shirt",
+          "objects": "The man closes a cream window frame with both hands"
+        },
+        {
+          "narration": "Cayó dentro una pinza marcada con un punto azul.",
+          "action": "One wooden peg with a blue dot rests on the indoor sill",
+          "camera": "low eye level",
+          "prompt": "One wooden peg with a blue dot rests on the indoor sill, low eye level, narrow apartment courtyard, low natural light, single photographic still",
+          "references": [
+            "place"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "narrow apartment courtyard",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "low eye level",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "One wooden peg with a blue dot rests on the indoor sill"
+        },
+        {
+          "narration": "En el cristal vi a alguien detrás de mí. Llevaba mi camisa abrochada hasta el cuello.",
+          "action": "One buttoned shirt collar in a human reflection fills the dark glass",
+          "camera": "natural medium shot",
+          "prompt": "One buttoned shirt collar in a human reflection fills the dark glass, natural medium shot, narrow apartment courtyard, beige checked shirt, short brown-haired man in a beige checked shirt, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
+          "location": "narrow apartment courtyard",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "natural medium shot",
+          "wardrobe": "short brown-haired man in a beige checked shirt",
+          "characters": "short brown-haired man in a beige checked shirt",
+          "objects": "One buttoned shirt collar in a human reflection fills the dark glass"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 8619
+  },
+  "2026-12-13_21": {
+    "title": "La cadena del puente grúa",
+    "hook": "El gancho bajó hasta una mano que no existía.",
+    "caption": "El guante naranja seguía agarrado al gancho. La sombra bajo la cadena tenía cuerpo entero. ¿Habrías cruzado la puerta sin mirar al suelo? Compártelo con quien no miraría atrás. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "El gancho bajó hasta una mano que no existía. Vi mi guante naranja agarrado al metal, con la costura del pulgar rota. Cuando la cadena subió, el guante se cerró como un puño. Caminé hacia la salida y el gancho quedó quieto. Su sombra mostraba a un hombre colgado de una mano. Crucé al patio. Oí sus pies caer y un paso en la grava a mi lado.",
+    "scenes": [
+      "The hook hangs from a yellow overhead crane near the entrance, establishing shot, empty industrial warehouse with an open metal door, single steel crane hook, low natural light, single photographic still",
+      "One orange work glove with a torn thumb seam grips the hook, tight close up, empty industrial warehouse with an open metal door, single steel crane hook, low natural light, single photographic still",
+      "The glove clenches around the raised hook, three quarter eye level, empty industrial warehouse with an open metal door, single steel crane hook, low natural light, single photographic still",
+      "The worker walks towards the gravel yard, wide full body shot, empty industrial warehouse with an open metal door, dark-haired worker in grey coveralls and brown boots, low natural light, single photographic still",
+      "One whole human shadow hangs from one raised arm on concrete, low eye level, empty industrial warehouse with an open metal door, low natural light, single photographic still",
+      "The worker steps onto gravel beside one fresh footprint, medium view with natural occlusion, empty industrial warehouse with an open metal door, single steel crane hook, dark-haired worker in grey coveralls and brown boots, low natural light, single photographic still"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "empty industrial warehouse with an open metal door",
+        "prop": "single steel crane hook",
+        "lead": "dark-haired worker in grey coveralls and brown boots"
+      },
+      "cast": [
+        "lead"
+      ],
+      "shots": [
+        {
+          "narration": "El gancho bajó hasta una mano que no existía.",
+          "action": "The hook hangs from a yellow overhead crane near the entrance",
+          "camera": "establishing shot",
+          "prompt": "The hook hangs from a yellow overhead crane near the entrance, establishing shot, empty industrial warehouse with an open metal door, single steel crane hook, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "empty industrial warehouse with an open metal door",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "establishing shot",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "The hook hangs from a yellow overhead crane near the entrance"
+        },
+        {
+          "narration": "Vi mi guante naranja agarrado al metal, con la costura del pulgar rota.",
+          "action": "One orange work glove with a torn thumb seam grips the hook",
+          "camera": "tight close up",
+          "prompt": "One orange work glove with a torn thumb seam grips the hook, tight close up, empty industrial warehouse with an open metal door, single steel crane hook, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "empty industrial warehouse with an open metal door",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "tight close up",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "One orange work glove with a torn thumb seam grips the hook"
+        },
+        {
+          "narration": "Cuando la cadena subió, el guante se cerró como un puño.",
+          "action": "The glove clenches around the raised hook",
+          "camera": "three quarter eye level",
+          "prompt": "The glove clenches around the raised hook, three quarter eye level, empty industrial warehouse with an open metal door, single steel crane hook, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "empty industrial warehouse with an open metal door",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "three quarter eye level",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "The glove clenches around the raised hook"
+        },
+        {
+          "narration": "Caminé hacia la salida y el gancho quedó quieto.",
+          "action": "The worker walks towards the gravel yard",
+          "camera": "wide full body shot",
+          "prompt": "The worker walks towards the gravel yard, wide full body shot, empty industrial warehouse with an open metal door, dark-haired worker in grey coveralls and brown boots, low natural light, single photographic still",
+          "references": [
+            "place",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "full",
+          "location": "empty industrial warehouse with an open metal door",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "wide full body shot",
+          "wardrobe": "dark-haired worker in grey coveralls and brown boots",
+          "characters": "dark-haired worker in grey coveralls and brown boots",
+          "objects": "The worker walks towards the gravel yard"
+        },
+        {
+          "narration": "Su sombra mostraba a un hombre colgado de una mano.",
+          "action": "One whole human shadow hangs from one raised arm on concrete",
+          "camera": "low eye level",
+          "prompt": "One whole human shadow hangs from one raised arm on concrete, low eye level, empty industrial warehouse with an open metal door, low natural light, single photographic still",
+          "references": [
+            "place"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "empty industrial warehouse with an open metal door",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "low eye level",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "One whole human shadow hangs from one raised arm on concrete"
+        },
+        {
+          "narration": "Crucé al patio. Oí sus pies caer y un paso en la grava a mi lado.",
+          "action": "The worker steps onto gravel beside one fresh footprint",
+          "camera": "medium view with natural occlusion",
+          "prompt": "The worker steps onto gravel beside one fresh footprint, medium view with natural occlusion, empty industrial warehouse with an open metal door, single steel crane hook, dark-haired worker in grey coveralls and brown boots, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "occluded",
+          "location": "empty industrial warehouse with an open metal door",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "medium view with natural occlusion",
+          "wardrobe": "dark-haired worker in grey coveralls and brown boots",
+          "characters": "dark-haired worker in grey coveralls and brown boots",
+          "objects": "The worker steps onto gravel beside one fresh footprint"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 8716
+  },
+  "2026-12-14_09": {
+    "title": "La cinta de la mercería",
+    "hook": "La cinta volvió a crecer después de cortarla.",
+    "caption": "Corté la cinta a ras del suelo. La punta quemada volvió a salir por debajo de la puerta. ¿La habrías cortado otra vez? Sigue a UMBRAL para más relatos. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "La cinta volvió a crecer después de cortarla. Era amarilla, con una quemadura junto al cero. Tiré y alguien tiró desde el almacén. Corté la punta a ras del suelo. Volvió a salir. Se cerró alrededor de mi calcetín antes de que pudiera apartarlo. Por la mañana, al bajarme el calcetín, vi la misma quemadura marcada sobre mi piel.",
+    "scenes": [
+      "The man packs one cardboard box at the counter, natural medium shot, closed haberdashery with an oak counter, yellow measuring tape with a burnt tip, brown-haired man in a dark green cardigan and grey socks, low natural light, single photographic still",
+      "The man holds one scorched end of the measuring tape, close detail with joint attached, closed haberdashery with an oak counter, yellow measuring tape with a burnt tip, brown-haired man in a dark green cardigan and grey socks, low natural light, single photographic still",
+      "The tape extends under one warehouse door beside a tied box, three quarter eye level, closed haberdashery with an oak counter, yellow measuring tape with a burnt tip, low natural light, single photographic still",
+      "The man crouches to cut the single tape below the locked door, natural medium shot, closed haberdashery with an oak counter, brown-haired man in a dark green cardigan and grey socks, low natural light, single photographic still",
+      "The tape loops around the man's grey sock at the counter, medium view with natural occlusion, closed haberdashery with an oak counter, brown-haired man in a dark green cardigan and grey socks, low natural light, single photographic still",
+      "The same man pulls down his sock enough to reveal a small round burn, close detail with joint attached, closed haberdashery with an oak counter, yellow measuring tape with a burnt tip, brown-haired man in a dark green cardigan and grey socks, low natural light, single photographic still"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "closed haberdashery with an oak counter",
+        "prop": "yellow measuring tape with a burnt tip",
+        "lead": "brown-haired man in a dark green cardigan and grey socks"
+      },
+      "cast": [
+        "lead"
+      ],
+      "shots": [
+        {
+          "narration": "La cinta volvió a crecer después de cortarla.",
+          "action": "The man packs one cardboard box at the counter",
+          "camera": "natural medium shot",
+          "prompt": "The man packs one cardboard box at the counter, natural medium shot, closed haberdashery with an oak counter, yellow measuring tape with a burnt tip, brown-haired man in a dark green cardigan and grey socks, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
+          "location": "closed haberdashery with an oak counter",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "natural medium shot",
+          "wardrobe": "brown-haired man in a dark green cardigan and grey socks",
+          "characters": "brown-haired man in a dark green cardigan and grey socks",
+          "objects": "The man packs one cardboard box at the counter"
+        },
+        {
+          "narration": "Era amarilla, con una quemadura junto al cero.",
+          "action": "The man holds one scorched end of the measuring tape",
+          "camera": "close detail with joint attached",
+          "prompt": "The man holds one scorched end of the measuring tape, close detail with joint attached, closed haberdashery with an oak counter, yellow measuring tape with a burnt tip, brown-haired man in a dark green cardigan and grey socks, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "detail",
+          "location": "closed haberdashery with an oak counter",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "close detail with joint attached",
+          "wardrobe": "brown-haired man in a dark green cardigan and grey socks",
+          "characters": "brown-haired man in a dark green cardigan and grey socks",
+          "objects": "The man holds one scorched end of the measuring tape"
+        },
+        {
+          "narration": "Tiré y alguien tiró desde el almacén.",
+          "action": "The tape extends under one warehouse door beside a tied box",
+          "camera": "three quarter eye level",
+          "prompt": "The tape extends under one warehouse door beside a tied box, three quarter eye level, closed haberdashery with an oak counter, yellow measuring tape with a burnt tip, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "closed haberdashery with an oak counter",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "three quarter eye level",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "The tape extends under one warehouse door beside a tied box"
+        },
+        {
+          "narration": "Corté la punta a ras del suelo. Volvió a salir.",
+          "action": "The man crouches to cut the single tape below the locked door",
+          "camera": "natural medium shot",
+          "prompt": "The man crouches to cut the single tape below the locked door, natural medium shot, closed haberdashery with an oak counter, brown-haired man in a dark green cardigan and grey socks, low natural light, single photographic still",
+          "references": [
+            "place",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
+          "location": "closed haberdashery with an oak counter",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "natural medium shot",
+          "wardrobe": "brown-haired man in a dark green cardigan and grey socks",
+          "characters": "brown-haired man in a dark green cardigan and grey socks",
+          "objects": "The man crouches to cut the single tape below the locked door"
+        },
+        {
+          "narration": "Se cerró alrededor de mi calcetín antes de que pudiera apartarlo.",
+          "action": "The tape loops around the man's grey sock at the counter",
+          "camera": "medium view with natural occlusion",
+          "prompt": "The tape loops around the man's grey sock at the counter, medium view with natural occlusion, closed haberdashery with an oak counter, brown-haired man in a dark green cardigan and grey socks, low natural light, single photographic still",
+          "references": [
+            "place",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "occluded",
+          "location": "closed haberdashery with an oak counter",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "medium view with natural occlusion",
+          "wardrobe": "brown-haired man in a dark green cardigan and grey socks",
+          "characters": "brown-haired man in a dark green cardigan and grey socks",
+          "objects": "The tape loops around the man's grey sock at the counter"
+        },
+        {
+          "narration": "Por la mañana, al bajarme el calcetín, vi la misma quemadura marcada sobre mi piel.",
+          "action": "The same man pulls down his sock enough to reveal a small round burn",
+          "camera": "close detail with joint attached",
+          "prompt": "The same man pulls down his sock enough to reveal a small round burn, close detail with joint attached, closed haberdashery with an oak counter, yellow measuring tape with a burnt tip, brown-haired man in a dark green cardigan and grey socks, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "detail",
+          "location": "closed haberdashery with an oak counter",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "close detail with joint attached",
+          "wardrobe": "brown-haired man in a dark green cardigan and grey socks",
+          "characters": "brown-haired man in a dark green cardigan and grey socks",
+          "objects": "The same man pulls down his sock enough to reveal a small round burn"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 8813
+  },
+  "2026-12-14_21": {
+    "title": "Las medias lunas del billete",
+    "hook": "El billete de vuelta tenía mis dos muescas.",
+    "caption": "El billete de vuelta salió de debajo del banco. Al dar un paso, la perforadora sonó una vez más. ¿Tocarías el billete de vuelta? Compártelo con quien no miraría atrás. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "El billete de vuelta tenía mis dos muescas. Marqué el de ida con una perforadora y lo tiré. El mismo cartón volvió al banco con mi nombre a lápiz. Oí pasar un tren. La vía estaba vacía. Algo recogió el billete entre dos tablas y devolvió el de vuelta. Al dar un paso atrás sonó la perforadora. Las dos medias lunas estaban ahora en mi suela.",
+    "scenes": [
+      "The cleaner leans beside an empty green station bench, natural medium shot, empty station platform with a green slatted bench, buff card ticket with two crescent notches, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
+      "The cleaner uses a brass punch on one ticket, close detail with joint attached, empty station platform with a green slatted bench, buff card ticket with two crescent notches, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
+      "The ticket lies flat on the green bench with one pencil mark, three quarter eye level, empty station platform with a green slatted bench, buff card ticket with two crescent notches, low natural light, single photographic still",
+      "The cleaner looks down an empty rail line beneath a lamp, natural medium shot, empty station platform with a green slatted bench, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
+      "The cleaner reaches towards a warm slit between two wooden slats, natural medium shot, empty station platform with a green slatted bench, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
+      "The cleaner raises one boot with two crescent cuts in its sole, close detail with joint attached, empty station platform with a green slatted bench, buff card ticket with two crescent notches, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "empty station platform with a green slatted bench",
+        "prop": "buff card ticket with two crescent notches",
+        "lead": "short-haired cleaner in a navy jacket and black-soled boots"
+      },
+      "cast": [
+        "lead"
+      ],
+      "shots": [
+        {
+          "narration": "El billete de vuelta tenía mis dos muescas.",
+          "action": "The cleaner leans beside an empty green station bench",
+          "camera": "natural medium shot",
+          "prompt": "The cleaner leans beside an empty green station bench, natural medium shot, empty station platform with a green slatted bench, buff card ticket with two crescent notches, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
+          "location": "empty station platform with a green slatted bench",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "natural medium shot",
+          "wardrobe": "short-haired cleaner in a navy jacket and black-soled boots",
+          "characters": "short-haired cleaner in a navy jacket and black-soled boots",
+          "objects": "The cleaner leans beside an empty green station bench"
+        },
+        {
+          "narration": "Marqué el de ida con una perforadora y lo tiré.",
+          "action": "The cleaner uses a brass punch on one ticket",
+          "camera": "close detail with joint attached",
+          "prompt": "The cleaner uses a brass punch on one ticket, close detail with joint attached, empty station platform with a green slatted bench, buff card ticket with two crescent notches, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "detail",
+          "location": "empty station platform with a green slatted bench",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "close detail with joint attached",
+          "wardrobe": "short-haired cleaner in a navy jacket and black-soled boots",
+          "characters": "short-haired cleaner in a navy jacket and black-soled boots",
+          "objects": "The cleaner uses a brass punch on one ticket"
+        },
+        {
+          "narration": "El mismo cartón volvió al banco con mi nombre a lápiz.",
+          "action": "The ticket lies flat on the green bench with one pencil mark",
+          "camera": "three quarter eye level",
+          "prompt": "The ticket lies flat on the green bench with one pencil mark, three quarter eye level, empty station platform with a green slatted bench, buff card ticket with two crescent notches, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "empty station platform with a green slatted bench",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "three quarter eye level",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "The ticket lies flat on the green bench with one pencil mark"
+        },
+        {
+          "narration": "Oí pasar un tren. La vía estaba vacía.",
+          "action": "The cleaner looks down an empty rail line beneath a lamp",
+          "camera": "natural medium shot",
+          "prompt": "The cleaner looks down an empty rail line beneath a lamp, natural medium shot, empty station platform with a green slatted bench, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
+          "references": [
+            "place",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
+          "location": "empty station platform with a green slatted bench",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "natural medium shot",
+          "wardrobe": "short-haired cleaner in a navy jacket and black-soled boots",
+          "characters": "short-haired cleaner in a navy jacket and black-soled boots",
+          "objects": "The cleaner looks down an empty rail line beneath a lamp"
+        },
+        {
+          "narration": "Algo recogió el billete entre dos tablas y devolvió el de vuelta.",
+          "action": "The cleaner reaches towards a warm slit between two wooden slats",
+          "camera": "natural medium shot",
+          "prompt": "The cleaner reaches towards a warm slit between two wooden slats, natural medium shot, empty station platform with a green slatted bench, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
+          "references": [
+            "place",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
+          "location": "empty station platform with a green slatted bench",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "natural medium shot",
+          "wardrobe": "short-haired cleaner in a navy jacket and black-soled boots",
+          "characters": "short-haired cleaner in a navy jacket and black-soled boots",
+          "objects": "The cleaner reaches towards a warm slit between two wooden slats"
+        },
+        {
+          "narration": "Al dar un paso atrás sonó la perforadora. Las dos medias lunas estaban ahora en mi suela.",
+          "action": "The cleaner raises one boot with two crescent cuts in its sole",
+          "camera": "close detail with joint attached",
+          "prompt": "The cleaner raises one boot with two crescent cuts in its sole, close detail with joint attached, empty station platform with a green slatted bench, buff card ticket with two crescent notches, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "detail",
+          "location": "empty station platform with a green slatted bench",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "close detail with joint attached",
+          "wardrobe": "short-haired cleaner in a navy jacket and black-soled boots",
+          "characters": "short-haired cleaner in a navy jacket and black-soled boots",
+          "objects": "The cleaner raises one boot with two crescent cuts in its sole"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 8910
+  },
+  "2026-12-15_09": {
+    "title": "El resguardo perforado",
+    "hook": "La tintorería me devolvió dos veces el mismo abrigo.",
+    "caption": "El abrigo volvió a pasar por delante de mí. Esta vez ya no colgaba igual. ¿Tirarías de la funda? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "La tintorería me devolvió dos veces el mismo abrigo. Mi resguardo tenía dos agujeros redondos. El abrigo salió mojado solo en los hombros. La barra trajo el mismo abrigo, mojado hasta los codos. Marta buscó el resguardo para parar la máquina. Lo vi bajo la funda. Los dos agujeros se empañaban desde dentro, al ritmo de una respiración.",
+    "scenes": [
+      "One receipt lies on the white counter, establishing shot, small dry cleaner with a white counter, cream receipt with two round holes, low natural light, single photographic still",
+      "The woman lifts a half lowered metal shutter, natural medium shot, small dry cleaner with a white counter, cream receipt with two round holes, short grey-haired woman in a green checked shirt, low natural light, single photographic still",
+      "One mustard coat hangs in clear film with wet shoulders, three quarter eye level, small dry cleaner with a white counter, cream receipt with two round holes, low natural light, single photographic still",
+      "The same mustard coat returns on the rail with wet sleeves, stable medium shot, small dry cleaner with a white counter, low natural light, single photographic still",
+      "The woman looks at one empty spot on the white counter, natural medium shot, small dry cleaner with a white counter, short grey-haired woman in a green checked shirt, low natural light, single photographic still",
+      "One receipt pinned to a mustard lapel shows two small halos of condensation, close story reveal, small dry cleaner with a white counter, cream receipt with two round holes, low natural light, single photographic still"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "small dry cleaner with a white counter",
+        "prop": "cream receipt with two round holes",
+        "lead": "short grey-haired woman in a green checked shirt"
+      },
+      "cast": [
+        "lead"
+      ],
+      "shots": [
+        {
+          "narration": "La tintorería me devolvió dos veces el mismo abrigo.",
+          "action": "One receipt lies on the white counter",
+          "camera": "establishing shot",
+          "prompt": "One receipt lies on the white counter, establishing shot, small dry cleaner with a white counter, cream receipt with two round holes, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "small dry cleaner with a white counter",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "establishing shot",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "One receipt lies on the white counter"
+        },
+        {
+          "narration": "Mi resguardo tenía dos agujeros redondos.",
+          "action": "The woman lifts a half lowered metal shutter",
+          "camera": "natural medium shot",
+          "prompt": "The woman lifts a half lowered metal shutter, natural medium shot, small dry cleaner with a white counter, cream receipt with two round holes, short grey-haired woman in a green checked shirt, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
+          "location": "small dry cleaner with a white counter",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "natural medium shot",
+          "wardrobe": "short grey-haired woman in a green checked shirt",
+          "characters": "short grey-haired woman in a green checked shirt",
+          "objects": "The woman lifts a half lowered metal shutter"
+        },
+        {
+          "narration": "El abrigo salió mojado solo en los hombros.",
+          "action": "One mustard coat hangs in clear film with wet shoulders",
+          "camera": "three quarter eye level",
+          "prompt": "One mustard coat hangs in clear film with wet shoulders, three quarter eye level, small dry cleaner with a white counter, cream receipt with two round holes, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "small dry cleaner with a white counter",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "three quarter eye level",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "One mustard coat hangs in clear film with wet shoulders"
+        },
+        {
+          "narration": "La barra trajo el mismo abrigo, mojado hasta los codos.",
+          "action": "The same mustard coat returns on the rail with wet sleeves",
+          "camera": "stable medium shot",
+          "prompt": "The same mustard coat returns on the rail with wet sleeves, stable medium shot, small dry cleaner with a white counter, low natural light, single photographic still",
+          "references": [
+            "place"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "small dry cleaner with a white counter",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "stable medium shot",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "The same mustard coat returns on the rail with wet sleeves"
+        },
+        {
+          "narration": "Marta buscó el resguardo para parar la máquina.",
+          "action": "The woman looks at one empty spot on the white counter",
+          "camera": "natural medium shot",
+          "prompt": "The woman looks at one empty spot on the white counter, natural medium shot, small dry cleaner with a white counter, short grey-haired woman in a green checked shirt, low natural light, single photographic still",
+          "references": [
+            "place",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
+          "location": "small dry cleaner with a white counter",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "natural medium shot",
+          "wardrobe": "short grey-haired woman in a green checked shirt",
+          "characters": "short grey-haired woman in a green checked shirt",
+          "objects": "The woman looks at one empty spot on the white counter"
+        },
+        {
+          "narration": "Lo vi bajo la funda. Los dos agujeros se empañaban desde dentro, al ritmo de una respiración.",
+          "action": "One receipt pinned to a mustard lapel shows two small halos of condensation",
+          "camera": "close story reveal",
+          "prompt": "One receipt pinned to a mustard lapel shows two small halos of condensation, close story reveal, small dry cleaner with a white counter, cream receipt with two round holes, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "small dry cleaner with a white counter",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "close story reveal",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "One receipt pinned to a mustard lapel shows two small halos of condensation"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 9007
+  },
+  "2026-12-15_21": {
+    "title": "La báscula de la rampa",
+    "hook": "La báscula pesaba cajas que aún no habían llegado.",
+    "caption": "La báscula marcaba peso sin nada encima. La desenchufamos. No sirvió de nada. ¿Mirarías quién viene por la rampa? Compártelo con quien no miraría atrás. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "La báscula pesaba cajas que aún no habían llegado. La primera cayó en el plato y el número no cambió. La desenchufamos. Marcaba setenta y ocho kilos. Inés dejó su bolsa en el suelo y bajó un kilo. Nos alejamos. El peso no cambió. Asomó una mano con su pulsera verde. Oí caer la misma bolsa y la báscula bajó otro kilo.",
+    "scenes": [
+      "One empty scale pan sits below a mouth of the return chute, establishing shot, warehouse return chute beside a low bench, rectangular steel scale pan, low natural light, single photographic still",
+      "One brown box lands on the same pan, tight close up, warehouse return chute beside a low bench, rectangular steel scale pan, low natural light, single photographic still",
+      "The worker holds the unplugged connector near the lit display, natural medium shot, warehouse return chute beside a low bench, rectangular steel scale pan, dark-braided worker in a navy jacket with a green bracelet, low natural light, single photographic still",
+      "The worker sets a canvas bag on the floor, natural medium shot, warehouse return chute beside a low bench, dark-braided worker in a navy jacket with a green bracelet, low natural light, single photographic still",
+      "The worker is framed waist-up walking into the adjoining corridor, natural medium shot, warehouse return chute beside a low bench, dark-braided worker in a navy jacket with a green bracelet, low natural light, single photographic still",
+      "A hand with a green bracelet grips the chute lip, wrist and forearm visible and body hidden behind metal, close story reveal, warehouse return chute beside a low bench, rectangular steel scale pan, low natural light, single photographic still"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "warehouse return chute beside a low bench",
+        "prop": "rectangular steel scale pan",
+        "lead": "dark-braided worker in a navy jacket with a green bracelet"
+      },
+      "cast": [
+        "lead"
+      ],
+      "shots": [
+        {
+          "narration": "La báscula pesaba cajas que aún no habían llegado.",
+          "action": "One empty scale pan sits below a mouth of the return chute",
+          "camera": "establishing shot",
+          "prompt": "One empty scale pan sits below a mouth of the return chute, establishing shot, warehouse return chute beside a low bench, rectangular steel scale pan, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "warehouse return chute beside a low bench",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "establishing shot",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "One empty scale pan sits below a mouth of the return chute"
+        },
+        {
+          "narration": "La primera cayó en el plato y el número no cambió.",
+          "action": "One brown box lands on the same pan",
+          "camera": "tight close up",
+          "prompt": "One brown box lands on the same pan, tight close up, warehouse return chute beside a low bench, rectangular steel scale pan, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "warehouse return chute beside a low bench",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "tight close up",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "One brown box lands on the same pan"
+        },
+        {
+          "narration": "La desenchufamos. Marcaba setenta y ocho kilos.",
+          "action": "The worker holds the unplugged connector near the lit display",
+          "camera": "natural medium shot",
+          "prompt": "The worker holds the unplugged connector near the lit display, natural medium shot, warehouse return chute beside a low bench, rectangular steel scale pan, dark-braided worker in a navy jacket with a green bracelet, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
+          "location": "warehouse return chute beside a low bench",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "natural medium shot",
+          "wardrobe": "dark-braided worker in a navy jacket with a green bracelet",
+          "characters": "dark-braided worker in a navy jacket with a green bracelet",
+          "objects": "The worker holds the unplugged connector near the lit display"
+        },
+        {
+          "narration": "Inés dejó su bolsa en el suelo y bajó un kilo.",
+          "action": "The worker sets a canvas bag on the floor",
+          "camera": "natural medium shot",
+          "prompt": "The worker sets a canvas bag on the floor, natural medium shot, warehouse return chute beside a low bench, dark-braided worker in a navy jacket with a green bracelet, low natural light, single photographic still",
+          "references": [
+            "place",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
+          "location": "warehouse return chute beside a low bench",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "natural medium shot",
+          "wardrobe": "dark-braided worker in a navy jacket with a green bracelet",
+          "characters": "dark-braided worker in a navy jacket with a green bracelet",
+          "objects": "The worker sets a canvas bag on the floor"
+        },
+        {
+          "narration": "Nos alejamos. El peso no cambió.",
+          "action": "The worker is framed waist-up walking into the adjoining corridor",
+          "camera": "natural medium shot",
+          "prompt": "The worker is framed waist-up walking into the adjoining corridor, natural medium shot, warehouse return chute beside a low bench, dark-braided worker in a navy jacket with a green bracelet, low natural light, single photographic still",
+          "references": [
+            "place",
+            "lead"
+          ],
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
+          "location": "warehouse return chute beside a low bench",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "natural medium shot",
+          "wardrobe": "dark-braided worker in a navy jacket with a green bracelet",
+          "characters": "dark-braided worker in a navy jacket with a green bracelet",
+          "objects": "The worker is framed waist-up walking into the adjoining corridor"
+        },
+        {
+          "narration": "Asomó una mano con su pulsera verde. Oí caer la misma bolsa y la báscula bajó otro kilo.",
+          "action": "A hand with a green bracelet grips the chute lip, wrist and forearm visible and body hidden behind metal",
+          "camera": "close story reveal",
+          "prompt": "A hand with a green bracelet grips the chute lip, wrist and forearm visible and body hidden behind metal, close story reveal, warehouse return chute beside a low bench, rectangular steel scale pan, low natural light, single photographic still",
+          "references": [
+            "place",
+            "prop"
+          ],
+          "visible_cast": [],
+          "character_framing": null,
+          "location": "warehouse return chute beside a low bench",
+          "lighting": "low natural light",
+          "emotion": "unease",
+          "framing": "close story reveal",
+          "wardrobe": "not visible",
+          "characters": "no defined cast",
+          "objects": "A hand with a green bracelet grips the chute lip, wrist and forearm visible and body hidden behind metal"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 9104
   }
 }
