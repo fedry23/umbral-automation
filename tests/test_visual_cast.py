@@ -87,27 +87,57 @@ class VisualCastTests(unittest.TestCase):
         class Seed:
             def __init__(self,*args):pass
             def manual_seed(self,seed):self.seed=seed;return self
+        prompts=[]
         class Pipe:
             def __init__(self):
                 self.tokenizer=lambda *a,**k:SimpleNamespace(input_ids=[0,1])
                 self.tokenizer.model_max_length=77
             def __call__(self,*,generator,**kwargs):
+                prompts.append(kwargs['prompt'])
                 return SimpleNamespace(images=[Image.new('RGB',(16,16),(generator.seed%255,20,30))])
         class Ranker:
+            mode = "normal"
             def __init__(self,*args):pass
             def measure(self,image,i):
                 attempt=(image.getpixel((0,0))[0]-(7300+i))%255
-                if i==2:return 21,2.0,[1,0] if not attempt else [0,1]
+                if i==2:
+                    if self.mode == "rescued":
+                        return 21, 2.0 if attempt == (2*1009)%255 else -1, [1,0]
+                    if self.mode == "all_mismatch":
+                        return 21, -1, [1,0]
+                    return 21,2.0,[1,0] if not attempt else [0,1]
                 if not attempt:return 21,1.9,[0,1]
                 return 21,1.7,[1,0]
         fake=dict(torch=SimpleNamespace(set_num_threads=lambda *a:None,float32=None,Generator=Seed),
                   diffusers=SimpleNamespace(AutoPipelineForText2Image=SimpleNamespace(from_pretrained=lambda *a,**k:Pipe())),
                   huggingface_hub=SimpleNamespace(model_info=lambda *a,**k:SimpleNamespace(sha='e'*40)))
-        with tempfile.TemporaryDirectory() as d,patch.dict(sys.modules,fake),patch.dict(os.environ,{'UMBRAL_SEMANTIC_RANKING':'0','UMBRAL_IMAGE_ATTEMPTS':'3'}),patch('image_quality.assess_image',return_value=(50,[])),patch('scripts.umbral3_semantic.SceneRanker',Ranker):
-            self.assertEqual(len(generate_images(story,Path(d))),6)
-            report=json.loads((Path(d)/'image_quality_report.json').read_text())
-            self.assertEqual(report[2]['selected_candidate'],0)
-            self.assertEqual(report[4]['selected_candidate'],1)
-            self.assertEqual(len(report[4]['attempts']),2)
-            self.assertTrue(report[4]['semantic_match'])
-            self.assertNotIn('selected_candidate',report[0])
+        for mode,limit,count,match,next_selection in (
+            ("normal",3,2,True,1),
+            ("rescued",3,3,True,1),
+            ("all_mismatch",3,3,False,0),
+            ("rescued",2,2,False,0),
+        ):
+            with self.subTest(mode=mode, limit=limit), tempfile.TemporaryDirectory() as d, \
+                    patch.dict(sys.modules, fake), \
+                    patch.dict(os.environ, {'UMBRAL_SEMANTIC_RANKING':'0','UMBRAL_IMAGE_ATTEMPTS':str(limit)}), \
+                    patch('image_quality.assess_image',return_value=(50,[])), \
+                    patch('scripts.umbral3_semantic.SceneRanker',Ranker):
+                Ranker.mode=mode
+                prompts.clear()
+                self.assertEqual(len(generate_images(story,Path(d))),6)
+                report=json.loads((Path(d)/'image_quality_report.json').read_text())
+                self.assertEqual(len(report[2]['attempts']),count)
+                self.assertEqual(report[2]['attempts'][-1].get('action_retry',False),count==3)
+                if count==3:
+                    board=story['storyboard']
+                    shot=board['shots'][2]
+                    self.assertTrue(prompts[4].startswith(shot['action']))
+                    self.assertIn(board['continuity']['driver'],prompts[4])
+                    self.assertNotEqual(prompts[4],prompts[3])
+                self.assertEqual(report[2]['semantic_match'],match)
+                self.assertEqual(report[2].get('visual_review_required',False),not match)
+                self.assertEqual(report[2]['selected_candidate'],2 if match and count==3 else 0)
+                self.assertEqual(report[4]['selected_candidate'],next_selection)
+                self.assertEqual(len(report[4]['attempts']),2)
+                self.assertTrue(report[4]['semantic_match'])
+                self.assertNotIn('selected_candidate',report[0])

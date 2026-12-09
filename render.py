@@ -248,6 +248,7 @@ def generate_images(story, out, *, model_revision=None):
     max_attempts = int(os.getenv('UMBRAL_IMAGE_ATTEMPTS', '3'))
     if not 1 <= max_attempts <= 5:
         raise ValueError('Número de intentos de imagen fuera de rango')
+    recovery_budget = 2  # Bound extra SD-Turbo work across the long cut.
     for i, scene in enumerate(visual_shots(story)):
         scene_start = time.monotonic()
         prompt = scene_image_prompt(scene)
@@ -268,9 +269,31 @@ def generate_images(story, out, *, model_revision=None):
         role = cast[0] if len(cast) == 1 else None
         rank_shot = ranker is not None and (strict_semantic or role is not None)
         attempt_limit = min(max_attempts, 2) if rank_shot and not strict_semantic else max_attempts
-        for attempt in range(attempt_limit):
+        for attempt in range(attempt_limit + int(rank_shot and not strict_semantic
+                                                  and max_attempts > attempt_limit)):
+            attempt_prompt = prompt
+            action_retry = attempt == attempt_limit
+            if action_retry:
+                from scripts.umbral3_semantic import choose_candidate
+                # A model outage is not evidence that a different seed will help.
+                if recovery_budget == 0 or not any(a['semantic_margin'] is not None for a in attempts):
+                    break
+                try:
+                    choose_candidate(attempts)
+                except (RuntimeError, ValueError):
+                    recovery_budget -= 1
+                else:
+                    break
+                shot = authored[i]
+                continuity = story['storyboard']['continuity']
+                action_first = ', '.join([
+                    shot['action'], *(continuity[key] for key in shot['references']),
+                    shot['camera'], 'single cinematic photograph',
+                ])
+                if len(pipe.tokenizer(action_first, truncation=False).input_ids) <= pipe.tokenizer.model_max_length:
+                    attempt_prompt = action_first
             seed = int(story.get('image_seed_base', 7300)) + i + attempt * 1009
-            image = pipe(prompt=prompt, num_inference_steps=steps, guidance_scale=guidance,
+            image = pipe(prompt=attempt_prompt, num_inference_steps=steps, guidance_scale=guidance,
                          height=height, width=width,
                          generator=torch.Generator('cpu').manual_seed(seed)).images[0]
             image = apply_visual_tone(image, tone)
@@ -304,7 +327,8 @@ def generate_images(story, out, *, model_revision=None):
                     similarity, appearance = None, None
                 attempts.append({'seed': seed, 'score': score, 'reasons': reasons,
                                  'semantic_score': target, 'semantic_margin': margin,
-                                 'reference_similarity': similarity})
+                                 'reference_similarity': similarity,
+                                 **({'action_retry': True} if action_retry else {})})
                 candidates.append(image if not reasons else None)
                 appearances.append(appearance)
                 continue
@@ -344,9 +368,13 @@ def generate_images(story, out, *, model_revision=None):
                                f'{max_attempts} intentos: {best_reasons}')
         path = out / f'scene_{i:02}.png'
         best_image.save(path)
+        review_required = role is not None and (not rank_shot or not semantic_match)
+        if review_required:
+            print(f'Plano {i + 1}: revisar acción y personaje; respaldo solo técnico', flush=True)
         report.append({'scene': i + 1, 'attempts': attempts,
                        'accepted_score': best_score,
                        'prompt_profile': ('review-informed' if authored and prompt != scene else 'original'),
+                       **({'visual_review_required': True} if review_required else {}),
                        **({'selected_candidate': selected, 'semantic_revision': revision,
                            'semantic_match': semantic_match, 'visual_approved': False} if rank_shot else {})})
         print(f'Imagen: {i + 1}/{len(story["scenes"])} '
