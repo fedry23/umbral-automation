@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Contact sheets from official stored MP4s matched to Instagram receipt, including historical tests; judged against visible subtitles. A missing label is not artistic approval.",
-  "reviewed_at": "2026-12-05",
+  "reviewed_at": "2026-12-09",
   "reviews": [
     {
       "title": "La costura",
@@ -508,6 +508,19 @@
         "continuity"
       ],
       "notes": "Planos 4–6 (aprox. 32–60 s): varias tijeras superpuestas en vez del corte del hilo; el abrigo sobre la silla se convierte en tela colgada de un soporte; al final no se distingue el cajón ni los recortes del mismo forro. Intro y cierre visibles. Se revisó el MP4 oficial, no solo la portada.",
+      "sampled_frames": 17
+    },
+    {
+      "title": "El espejo del arcén",
+      "instagram_media_id": "18121942816814184",
+      "permalink": "https://www.instagram.com/reel/DgsiDUJwFyj/",
+      "receipt": "2026-12-08",
+      "status": "reviewed",
+      "labels": [
+        "mismatch",
+        "continuity"
+      ],
+      "notes": "El plano 3 no muestra al conductor colocando el retrovisor. En el plano 5 no se distingue el mismo conductor ni el asiento mojado y hundido; el plano final no conserva la grieta del espejo. Intro y cierre visibles. El SHA-256 del MP4 oficial servido por Pages coincide con el render revisado.",
       "sampled_frames": 17
     }
   ]
