@@ -77,23 +77,53 @@ def event_push_slot():
     result = gh_json(f"repos/{repo}/compare/{before}...{after}")
     return push_slot(f["filename"] for f in result["files"])
 
-def active_publisher(repo, slot, day):
+def _actions_time(value):
+    if not isinstance(value, str):
+        return None
+    try:
+        clock = dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return local(clock) if clock.tzinfo is not None else None
+    except ValueError:
+        return None
+
+
+def active_publisher(repo, slot, day, now=None):
+    """Treat an active publishing *job*, not just a router, as a running publisher."""
+    clock = local(now)
     workflow = WORKFLOWS[slot]
+    backup = {"09": "publish_morning_backup.yml", "21": "publish_backup.yml"}[slot]
+    legacy = {".github/workflows/" + name for name in (workflow, backup)}
+    mixed = ".github/workflows/umbral3_hf_storage.yml"
     prefix = f"repos/{repo}/actions"
     rows = gh_json(f"{prefix}/runs?branch=main&per_page=100")["workflow_runs"]
     for run in rows:
-        if run.get("status") not in ACTIVE:
+        path = run.get("path", "").split("@")[0]
+        if run.get("status") not in ACTIVE or path not in legacy | {mixed}:
             continue
-        if local(dt.datetime.fromisoformat(run["created_at"].replace("Z","+00:00"))).date().isoformat() != day:
+        created = _actions_time(run.get("created_at"))
+        if created is None or created.date().isoformat() != day:
             continue
-        path = run.get("path","").split("@")[0]
-        if path == ".github/workflows/"+workflow:
-            return True
-        if path == ".github/workflows/umbral3_hf_storage.yml":
-            jobs = gh_json(f"{prefix}/runs/{run['id']}/jobs")["jobs"]
-            if any(j.get("name") in ("live-routing","live-owner-approved-release") and j.get("status") in ACTIVE for j in jobs):
+        jobs = gh_json(f"{prefix}/runs/{run['id']}/jobs?filter=latest&per_page=100")["jobs"]
+        for job in jobs:
+            name = job.get("name", "").split(" / ")[-1]
+            if job.get("status") not in ACTIVE:
+                continue
+            if path in legacy and name == "publicar":
                 return True
+            if path == mixed and name in ("live-owner-approved-release", "live-fallback"):
+                # The shared workflow handles both slots. An active old morning
+                # job must not blind the night watchdog (or the other way round).
+                effective = _actions_time(job.get("started_at")) or created
+                if in_window(day, slot, effective):
+                    return True
+        # A newly queued run may not have populated jobs yet. Let a matching
+        # legacy router resolve briefly, but don't wait on it indefinitely.
+        if (path in legacy and dt.timedelta(0) <= clock - created < dt.timedelta(minutes=8)
+                and (not jobs or any(j.get("name", "").split(" / ")[-1] == "rollout"
+                                    and j.get("status") in ACTIVE for j in jobs))):
+            return True
     return False
+
 
 def watchdog(now=None, root=Path(".")):
     now = local(now)
@@ -113,7 +143,7 @@ def watchdog(now=None, root=Path(".")):
     if pending.exists():
         raise RuntimeError(f"AMBIGUOUS {key}; durable intent requires Meta readback")
     repo = os.environ["GITHUB_REPOSITORY"]
-    if active_publisher(repo, slot, day):
+    if active_publisher(repo, slot, day, now):
         print(f"UNCONFIRMED {key}: existing publisher active")
     else:
         subprocess.run(["gh","workflow","run",WORKFLOWS[slot],"--repo",repo,

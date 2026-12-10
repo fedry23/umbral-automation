@@ -22,8 +22,10 @@ SOURCE = "docs/umbral3-owner-visual-signoff-2026-11-21.json"
 AUTO_CONFIG = "docs/umbral3-automatic-qa.json"
 CONFIG = "docs/umbral3-production-rollout.json"
 BACKUPS = {
-    "09": ("0 7 * * *", "0 8 * * *"),
-    "21": ("0 19 * * *", "0 20 * * *"),
+    # Includes the independent wrappers, whose caller cron reaches the reusable
+    # workflow unchanged, as well as the later in-workflow fallback.
+    "09": ("35 5 * * *", "5 6 * * *", "0 7 * * *", "0 8 * * *"),
+    "21": ("35 17 * * *", "5 18 * * *", "0 19 * * *", "0 20 * * *"),
 }
 
 

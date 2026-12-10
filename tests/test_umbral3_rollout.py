@@ -76,6 +76,18 @@ class RolloutTests(unittest.TestCase):
                     self.assertTrue(route_legacy(day,"09","schedule","17 5 * * *",ROOT,self.now(day),override=""))
         self.assertTrue(route_legacy("2026-11-21","09","schedule","17 5 * * *",ROOT,self.now("2026-11-21"),override=""))
 
+    def test_real_independent_wrapper_crons_are_never_filtered_out(self):
+        import yaml
+        day = "2026-12-10"
+        for slot,name in (("09","publish_morning_backup.yml"),("21","publish_backup.yml")):
+            flow = yaml.load((ROOT/".github/workflows"/name).read_text(), Loader=yaml.BaseLoader)
+            for entry in flow["on"]["schedule"]:
+                with self.subTest(slot=slot, entry=entry), \
+                     patch("scripts.umbral3_rollout.cinematic_selected",return_value=False), \
+                     patch("scripts.umbral3_rollout.scheduled_series",return_value="history"):
+                    self.assertTrue(route_legacy(day,slot,"schedule",entry["cron"],
+                                                 ROOT,self.now(day),override=""))
+
     def test_legacy_skips_approved_primary_but_keeps_both_backups(self):
         for slot, primary, backup in (
             ("09", "17 5 * * *",("0 7 * * *","0 8 * * *")),

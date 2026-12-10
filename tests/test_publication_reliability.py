@@ -4,7 +4,7 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
-from scripts.publication_reliability import in_window, due_slot, verified, watchdog, MADRID, push_slot
+from scripts.publication_reliability import in_window, due_slot, verified, watchdog, MADRID, push_slot, active_publisher
 
 class PublicationReliabilityTests(unittest.TestCase):
     def time(self, date, hour, minute=0):
@@ -65,6 +65,42 @@ class PublicationReliabilityTests(unittest.TestCase):
                 with self.assertRaisesRegex(RuntimeError,"OVERDUE"):
                     watchdog(self.time("2026-11-24",10,13),Path(folder))
                 run.assert_not_called()
+
+    def test_finished_or_hung_router_is_not_a_publisher_but_wrapper_job_is(self):
+        day = "2026-12-10"
+        root = {"id": 99, "status": "in_progress", "created_at": day + "T18:00:00Z",
+                "path": ".github/workflows/publish_backup.yml"}
+        cases = [
+            ([{"name":"respaldo / rollout","status":"in_progress"}], False),
+            ([{"name":"respaldo / rollout","status":"completed"},
+              {"name":"respaldo / publicar","status":"completed","conclusion":"skipped"}], False),
+            ([{"name":"respaldo / publicar","status":"queued"}], True),
+            ([{"name":"respaldo / publicar","status":"in_progress"}], True),
+        ]
+        for jobs, result in cases:
+            with self.subTest(jobs=jobs), patch("scripts.publication_reliability.gh_json",
+                            side_effect=[{"workflow_runs":[root]}, {"jobs":jobs}]):
+                self.assertEqual(active_publisher("o/r","21",day,self.time(day,21,13)),result)
+
+    def test_other_slot_of_shared_workflow_does_not_block_recovery(self):
+        day = "2026-12-10"
+        row = {"id": 42, "status":"in_progress", "created_at":day+"T06:00:00Z",
+               "path":".github/workflows/umbral3_hf_storage.yml"}
+        job = {"name":"live-owner-approved-release", "status":"in_progress",
+               "started_at":day+"T07:00:00Z"}
+        for slot,hour,want in (("09",9,True),("21",21,False)):
+            with self.subTest(slot=slot), patch("scripts.publication_reliability.gh_json",
+                            side_effect=[{"workflow_runs":[row]},{"jobs":[job]}]):
+                self.assertEqual(active_publisher("o/r",slot,day,self.time(day,hour,13)),want)
+
+    def test_github_can_defer_materializing_jobs_briefly(self):
+        day = "2026-12-10"
+        row = {"id":51,"status":"queued","created_at":day+"T20:10:00Z",
+               "path":".github/workflows/publish_daily.yml"}
+        for minute,expected in ((13,True),(21,False)):
+            with self.subTest(minute=minute), patch("scripts.publication_reliability.gh_json",
+                            side_effect=[{"workflow_runs":[row]},{"jobs":[]}]):
+                self.assertEqual(active_publisher("o/r","21",day,self.time(day,21,minute)),expected)
 
     def test_workflow_fallback_and_watchdog_keep_one_real_publisher(self):
         import yaml

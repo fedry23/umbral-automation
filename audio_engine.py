@@ -117,12 +117,32 @@ def generate_narration(text, out, split_phrases, pipeline=None, speed_override=N
         return _generate_narration(text, out, split_phrases, _kokoro_pipeline(), speed_override)
 
 
+def _cinematic_kokoro(text, out, split_phrases, pipeline):
+    """Retry an out-of-range short cut natively, keeping the approved voice."""
+    speed = float(os.getenv("UMBRAL_SPEED", "1.08"))
+    cues, duration = _generate_narration(text, out, split_phrases, pipeline, speed)
+    # The following FFmpeg pass already allows a bounded correction. Do not
+    # regenerate cuts that fit it; correct only foreseeable tempo rejection.
+    if .85 * 25.5 <= duration <= 1.18 * 34.5:
+        return cues, duration
+    if not np.isfinite(duration) or duration <= 0:
+        return cues, duration
+    target = 25.0 if duration < .85 * 25.5 else 34.5
+    pauses = .25 * max(0, len(speech_units(text)) - 1) + .35
+    adjusted = max(.80, min(1.20, speed * max(.1, duration - pauses)
+                            / max(.1, target - pauses)))
+    if abs(adjusted - speed) < .02:
+        return cues, duration
+    print(f"CINEMATIC_KOKORO_NATIVE_RETRY={adjusted:.3f}", flush=True)
+    return _generate_narration(text, out, split_phrases, pipeline, adjusted)
+
+
 def generate_cinematic_narration(text, out, split_phrases):
     """Give the shorter edits breathing room using native, not stretched, speech."""
     from scripts.peninsular_voice import VoiceUnavailable
     pipeline = _preferred_voice()
     if not _is_peninsular(pipeline):
-        return _generate_narration(text, out, split_phrases, pipeline, None)
+        return _cinematic_kokoro(text, out, split_phrases, pipeline)
     try:
         cues, duration = _generate_narration(text, out, split_phrases, pipeline, .96)
         if duration < 24.7:
@@ -140,7 +160,7 @@ def generate_cinematic_narration(text, out, split_phrases):
         return cues, duration
     except VoiceUnavailable:
         print("Voz peninsular del corte corto no válida; se repite entera con Kokoro", flush=True)
-        return _generate_narration(text, out, split_phrases, _kokoro_pipeline(), None)
+        return _cinematic_kokoro(text, out, split_phrases, _kokoro_pipeline())
 
 
 def _generate_narration(text, out, split_phrases, pipeline, speed_override, pause_add=0.0):
