@@ -11,7 +11,7 @@ from functools import lru_cache
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 from scripts.series_identity import is_archive
-from scripts.brand_cards import font, fit_title
+from scripts.brand_cards import font, fit_title, draw_opening_hook
 
 W, H, FPS = 720, 1280, 24
 
@@ -157,7 +157,10 @@ def frame(story, kind, t, duration):
     fade = min(1,t/.35)
     if closing:
         fade *= min(1,max(0,(duration-t)/.75))
-    return Image.fromarray(np.uint8(np.asarray(image).astype(float)*fade))
+    faded = Image.fromarray(np.uint8(np.asarray(image).astype(float)*fade))
+    if not closing:
+        draw_opening_hook(faded, story, 448)
+    return faded
 
 
 def render_brand(story, kind, duration, out):

@@ -7,18 +7,19 @@ story illustration for these segments. Deterministic, offline, free.
 from functools import lru_cache
 from pathlib import Path
 import math
+import json
 import random
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 try:
-    from .series_identity import badge
+    from .series_identity import badge, is_archive
 except ImportError:
     try:
-        from scripts.series_identity import badge
+        from scripts.series_identity import badge, is_archive
     except ModuleNotFoundError:
-        from series_identity import badge
+        from series_identity import badge, is_archive
 
 SIZE = (512, 896)
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
@@ -59,9 +60,9 @@ def centered(draw, text, y, style, color, outline=0):
               stroke_width=outline, stroke_fill=(5, 5, 11))
 
 
-def fit_title(draw, text, max_width=442, max_lines=3):
+def fit_title(draw, text, max_width=442, max_lines=3, max_font_size=58):
     words = text.upper().split()
-    for size in range(58, 27, -2):
+    for size in range(max_font_size, 27, -2):
         style = font(size)
         lines, current = [], ''
         for word in words:
@@ -79,6 +80,42 @@ def fit_title(draw, text, max_width=442, max_lines=3):
                 for z in lines)):
             return style, lines
     raise ValueError('Título demasiado largo para intro de UMBRAL')
+
+
+@lru_cache(maxsize=1)
+def opening_hooks():
+    try:
+        table = json.loads((Path(__file__).resolve().parents[1]
+                            / 'learning' / 'opening-hooks.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+    return table if isinstance(table, dict) else {}
+
+
+def draw_opening_hook(image, story, y):
+    """Show an authored anomaly immediately, without replacing the branded intro."""
+    if is_archive(story):
+        return
+    key = f'{story.get("publish_date")}|{story.get("title")}'
+    hook = opening_hooks().get(key)
+    if not isinstance(hook, str) or not hook.strip() or len(hook) > 85:
+        return
+    w, _ = image.size
+    draw = ImageDraw.Draw(image)
+    try:
+        style, lines = fit_title(draw, hook, max_width=round(w * .77),
+                                 max_font_size=40 if w < 600 else 58)
+    except ValueError:
+        return  # The legacy brand assembly must remain publishable.
+    step = style.size + 10
+    x = round(w * .07)
+    bottom = y + len(lines) * step + 18
+    draw.rounded_rectangle((x, y - 10, w - x, bottom), radius=13,
+                           fill=(19, 9, 15), outline=(169, 54, 64), width=2)
+    for i, line in enumerate(lines):
+        length = draw.textbbox((0, 0), line, font=style)[2]
+        draw.text(((w - length) / 2, y + 2 + i * step), line,
+                  font=style, fill=(249, 235, 230))
 
 
 def make_brand_cards(story, out):
@@ -113,6 +150,7 @@ def make_brand_cards(story, out):
     d.line((172, 720, 340, 720), fill=red, width=4)
     centered(d, 'UN RELATO DE TERROR', 741, font(21, False), (195, 165, 169))
     intro_path = out / 'intro_card.png'
+    draw_opening_hook(intro, story, 255)
     intro.save(intro_path)
 
     outro = background('outro', episode)

@@ -103,3 +103,20 @@ visual ordena candidatos próximos; no certifica que sea la misma cara. En el
 respaldo prueba como máximo dos candidatos en esos planos y mantiene la vía
 normal si el modelo de comparación no está disponible. Este ajuste no usa
 reconocimiento facial ni reemplaza la revisión del resultado.
+
+## Prueba de gancho visible desde el primer fotograma (diciembre de 2026)
+
+Mostrar un hecho imposible concreto del propio relato, legible sin sonido,
+sobre la intro existente. No alterar voz, cierre, narración, imágenes del
+relato, duración, portada ni horas por esta prueba. Archivo UMBRAL no entra.
+La lista fija de Historias de prueba está en `learning/opening-hooks.json`;
+fuera de esa lista se mantiene la intro habitual.
+
+Controles: 11/12 y 13/12 a las 09:00; 13/12 y 15/12 a las 21:00.
+Variantes: 12/12 y 15/12 a las 09:00; 11/12 y 14/12 a las 21:00.
+Comparar métricas por Reel a 24 h, con tolerancia de 3 h, y por franja.
+La primera lectura es el abandono antes de los tres segundos; comprobar después
+tiempo visto, alcance y compartidos. Verificar el primer fotograma del MP4
+oficial antes de clasificar una variante. Mantener nulos como no disponibles.
+Este tamaño de muestra sirve para orientar una segunda prueba, no para
+atribuir el crecimiento al gancho. No publique métricas privadas en este repo.
