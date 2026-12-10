@@ -215,7 +215,7 @@ def render_scheduled(story, variant, out, date, filename, music_gain=1.0):
         (folder/"caption.txt").write_text(f"{caption_heading(story)}\n{variant['caption']}\n",encoding="utf-8")
         (folder/"branding_timing.json").write_text(json.dumps({"format":"cinematic-5","intro_end":0,"outro_start":duration-1.5,"duration":duration}))
         (folder/"timings.json").write_text(json.dumps({"total_seconds":monotonic()-start,"format":"cinematic-5"}))
-        for name in ("story_used.json","caption.txt","branding_timing.json","timings.json","music.wav","cover.jpg","intro_card.png","outro_card.png","scene_contact_sheet.jpg","image_quality_report.json"):
+        for name in ("story_used.json","caption.txt","branding_timing.json","timings.json","music.wav","cover.jpg","intro_card.png","outro_card.png","scene_contact_sheet.jpg","image_quality_report.json","subtitles.ass"):
             shutil.copy2(folder/name,out/name)
         for name in ("voice_profile.json","music_profile.json"):
             if (folder/name).is_file():

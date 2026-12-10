@@ -50,3 +50,20 @@ El MP4 conserva los tiempos de la voz real en los subtítulos. La pista
 disonancias lentas y texturas metálicas. Baja aproximadamente 6 dB bajo
 la locución y sube con suavidad en pausas. Los perfiles de audio quedan
 registrados en el artefacto de generación.
+
+### Reserva de Reels terminados
+
+`scripts.finished_reserve` cuenta únicamente paquetes con vídeo, portada,
+subtítulos, descripción, marcas y revisión automática de planos. Los ZIP
+privados se verifican byte a byte; los guiones y los candidatos solo visuales
+no cuentan. El mismo workflow de almacenamiento repone hasta una pieza por
+franja cada día. Un arranque explícito puede preparar los siete días, sin
+publicar anticipadamente ni entregar material a un artefacto público.
+
+El número de reserva es una previsión por serie. Al llegar la hora, el flujo
+oficial vuelve a comprobar recibos, fecha, número, guion, corte y perfil
+audiovisual. Un paquete distinto no se reutiliza; quedan disponibles los
+publicadores de respaldo y sus protecciones. Un plano no semánticamente
+válido no entra en esta reserva: solo se intenta corregir ese plano, con
+un límite de dos intentos extra por vídeo. Una criba automática no es una
+certificación humana de anatomía o continuidad.

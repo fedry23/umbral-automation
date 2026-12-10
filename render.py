@@ -227,6 +227,9 @@ def generate_images(story, out, *, model_revision=None):
         authored = validate_storyboard(story)
     prior = load_prior() if authored else {}
     strict_semantic = semantic == '1'
+    reserve_qa = os.getenv('UMBRAL_FINISHED_RESERVE_QA') == '1'
+    if reserve_qa:
+        strict_semantic = True
     has_cast = authored and any(len(shot.get("visible_cast", [])) == 1 for shot in authored)
     ranker, role_references = None, {}
     if strict_semantic or has_cast:
@@ -268,9 +271,9 @@ def generate_images(story, out, *, model_revision=None):
         # An image embedding of a group cannot tell which person belongs to a role.
         role = cast[0] if len(cast) == 1 else None
         rank_shot = ranker is not None and (strict_semantic or role is not None)
-        attempt_limit = min(max_attempts, 2) if rank_shot and not strict_semantic else max_attempts
-        for attempt in range(attempt_limit + int(rank_shot and not strict_semantic
-                                                  and max_attempts > attempt_limit)):
+        allow_action_retry = rank_shot and (reserve_qa or not strict_semantic)
+        attempt_limit = min(max_attempts, 2) if allow_action_retry else max_attempts
+        for attempt in range(attempt_limit + int(allow_action_retry and max_attempts > attempt_limit)):
             attempt_prompt = prompt
             action_retry = attempt == attempt_limit
             if action_retry:

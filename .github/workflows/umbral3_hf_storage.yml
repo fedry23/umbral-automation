@@ -643,6 +643,7 @@ jobs:
       eligible: ${{ steps.route.outputs.eligible }}
       slot: ${{ steps.route.outputs.slot }}
       date: ${{ steps.route.outputs.date }}
+      finished: ${{ steps.route.outputs.finished }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -661,6 +662,7 @@ jobs:
         env:
           UMBRAL3_ROLLOUT_OVERRIDE: ${{ vars.UMBRAL3_LIVE_ENABLED }}
           UMBRAL3_AUTO_QA_ENABLED: ${{ vars.UMBRAL3_AUTO_QA_ENABLED }}
+          UMBRAL_FINISHED_RESERVE: ${{ vars.UMBRAL3_RESERVE_ENABLED }}
           HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -706,7 +708,12 @@ jobs:
           fi
           echo "slot=$slot" >> "$GITHUB_OUTPUT"
           echo "date=$DAY" >> "$GITHUB_OUTPUT"
-          /tmp/umbral3-hf-storage/bin/python -m scripts.umbral3_rollout --mode v31 --slot "$slot"
+          if [ "$UMBRAL_FINISHED_RESERVE" != false ] && /tmp/umbral3-hf-storage/bin/python -m scripts.finished_reserve --mode eligible --date "$DAY" --slot "$slot"; then
+            echo "finished=true" >> "$GITHUB_OUTPUT"
+            echo "eligible=true" >> "$GITHUB_OUTPUT"
+          else
+            /tmp/umbral3-hf-storage/bin/python -m scripts.umbral3_rollout --mode v31 --slot "$slot"
+          fi
   live-owner-approved-release:
     needs: live-routing
     # Active only for exact reviewed dates/scene hashes in the owner-authorized rollout.
@@ -775,14 +782,17 @@ jobs:
       - uses: ./.github/actions/setup-render
         if: env.UMBRAL_SKIP == 'false'
         with:
-          models: 'true'
+          models: ${{ needs.live-routing.outputs.finished != 'true' && 'true' || 'false' }}
       - name: Isolate trusted main bucket reader from the image/model environment
         if: env.UMBRAL_SKIP == 'false'
         run: |
           python -m venv /tmp/umbral3-hf-storage
           /tmp/umbral3-hf-storage/bin/python -m pip install --disable-pip-version-check 'huggingface_hub==1.19.0' 'Pillow==11.3.0'
+      - name: Restore finished candidate with current receipts, profile and exact date
+        if: env.UMBRAL_SKIP == 'false' && needs.live-routing.outputs.finished == 'true'
+        run: /tmp/umbral3-hf-storage/bin/python -u -m scripts.finished_reserve --mode restore --date "$UMBRAL_DAY" --slot "$UMBRAL_SLOT" --directory staged
       - name: Restore exact owner-approved images and late-bind final episode number
-        if: env.UMBRAL_SKIP == 'false'
+        if: env.UMBRAL_SKIP == 'false' && needs.live-routing.outputs.finished != 'true'
         run: python -u -m scripts.umbral3_live_stage --date "$UMBRAL_DAY" --slot "$UMBRAL_SLOT"
       - name: Verify conservative Meta-compatible MP4 before public hosting
         if: env.UMBRAL_SKIP == 'false'
@@ -806,7 +816,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add "docs/reels/$key.mp4" "docs/reels/$key.jpg"
           if ! git diff --cached --quiet; then
-            git commit -m "UMBRAL3: prepare owner-approved official Reel $key"
+            git commit -m "UMBRAL3: prepare validated official Reel $key"
             git pull --rebase origin main
             git push origin HEAD:main
           fi
@@ -1148,6 +1158,64 @@ jobs:
         if: always()
         run: rm -rf -- "$RUNNER_TEMP/umbral3-rescue"
 
+  finished-reserve:
+    # Same private bucket and cadence; this job has no permission to publish.
+    if: github.repository == 'fedry23/umbral-automation' && github.ref == 'refs/heads/main' && vars.UMBRAL3_RESERVE_ENABLED != 'false' && ((github.event_name == 'schedule' && github.event.schedule == '42 20 * * *') || (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'UMBRAL finished reserve bootstrap')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    concurrency:
+      group: umbral-finished-reserve-${{ matrix.slot }}-${{ matrix.offset }}
+      cancel-in-progress: false
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        slot: ['09', '21']
+        offset: ${{ fromJSON(github.event_name == 'push' && '[0,1,2,3,4,5,6]' || '[0]') }}
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+      UMBRAL_FINISHED_RESERVE_QA: '1'
+      UMBRAL_SPEED: '1.08'
+      OMP_NUM_THREADS: '4'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Contar solo paquetes privados íntegros y elegir una franja
+        id: reserve
+        env:
+          BOOTSTRAP: ${{ github.event_name == 'push' }}
+          OFFSET: ${{ matrix.offset }}
+          SLOT: ${{ matrix.slot }}
+          PUSHED_AT: ${{ github.event.head_commit.timestamp }}
+        run: |
+          set -euo pipefail
+          python -m venv "$RUNNER_TEMP/reserve-store"
+          "$RUNNER_TEMP/reserve-store/bin/python" -m pip install --disable-pip-version-check 'huggingface_hub==1.19.0'
+          args=()
+          if [ "$BOOTSTRAP" = true ]; then
+            day="$(TZ=Europe/Madrid date -d "$PUSHED_AT" +%F)"
+            args=(--date "$(TZ=Europe/Madrid date -d "$day + $((OFFSET + 1)) days" +%F)")
+          fi
+          "$RUNNER_TEMP/reserve-store/bin/python" -m scripts.finished_reserve --mode plan --slot "$SLOT" "${args[@]}" --plan-file "$RUNNER_TEMP/reserve-plan.json"
+      - uses: ./.github/actions/setup-render
+        if: steps.reserve.outputs.render == 'true'
+        with:
+          models: 'true'
+      - name: Crear el paquete oficial con comprobación visual por plano
+        if: steps.reserve.outputs.render == 'true'
+        run: python -u -m scripts.finished_reserve --mode render --plan-file "$RUNNER_TEMP/reserve-plan.json" --directory "$RUNNER_TEMP/finished-media"
+      - name: Guardar solo en privado y comprobar lectura íntegra
+        if: steps.reserve.outputs.render == 'true'
+        run: |
+          "$RUNNER_TEMP/reserve-store/bin/python" -u -m scripts.finished_reserve --mode store --plan-file "$RUNNER_TEMP/reserve-plan.json" --directory "$RUNNER_TEMP/finished-media"
   daily-refill:
     if: github.repository == 'fedry23/umbral-automation' && github.ref == 'refs/heads/main' && github.event_name == 'schedule' && vars.UMBRAL3_RESERVE_ENABLED != 'false' && github.event.schedule == '42 20 * * *'
     runs-on: ubuntu-latest

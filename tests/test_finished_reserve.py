@@ -1,0 +1,75 @@
+import datetime as dt
+import io
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+import zipfile
+
+from scripts import finished_reserve as reserve
+from scripts.editorial_preflight import MADRID
+
+
+class FinishedReserveTests(unittest.TestCase):
+    def setUp(self):
+        self.plan = dict(version=1, date="2026-12-11", slot="09", number=51,
+                         profile={"id": "standard"}, story={"title": "Original"}, cut=None)
+
+    def test_forecast_does_not_consume_official_numbers_and_keeps_series_separate(self):
+        start = dt.datetime(2026, 12, 10, 23, tzinfo=MADRID)
+        given = {"2026-12-11_09":"history", "2026-12-11_21":"archive",
+                 "2026-12-12_09":"history", "2026-12-12_21":"archive"}
+        with patch.object(reserve, "inventory", return_value=(50, {"previous":
+                    {"series":"archive","episode_number":3}})), \
+             patch.object(reserve, "dated_story", side_effect=lambda r,d,s: {"series":given[f"{d}_{s}"]}), \
+             patch.object(reserve.editorial, "inspect", return_value=[]), \
+             patch.object(reserve, "spec", side_effect=lambda r,d,s,n,story: (d,s,n)):
+            got=list(reserve.forecast(Path("."), start, days=2))
+        self.assertEqual(got, [("2026-12-11","09",51),("2026-12-11","21",4),
+                               ("2026-12-12","09",52),("2026-12-12","21",5)])
+
+    def test_unknown_slot_does_not_guess_subsequent_number(self):
+        start = dt.datetime(2026, 12, 10, 23, tzinfo=MADRID)
+        with patch.object(reserve, "inventory", return_value=(50, {})), \
+             patch.object(reserve, "dated_story", side_effect=ValueError("no catalog")):
+            got=list(reserve.forecast(Path("."), start))
+        self.assertEqual(len(got), 1)
+        self.assertIn("error", got[0])
+
+    def test_key_changes_on_new_profile_number_or_series(self):
+        for changed in ({"number":52}, {"profile":{}}, {"slot":"21"}, {"story":{}}, {"cut":{}}):
+            self.assertNotEqual(reserve.key(self.plan), reserve.key({**self.plan, **changed}))
+
+    def test_requires_matching_action_or_verified_pinned_source(self):
+        reserve.visual_gate([{"scene":1,"semantic_match":True},
+                             {"scene":2,"source":"pinned_original_illustration"}], 2)
+        for row in ({"scene":1}, {"scene":1,"semantic_match":False},
+                    {"scene":1,"semantic_match":True,"visual_review_required":True},
+                    {"scene":2,"semantic_match":True}):
+            with self.assertRaises(ValueError):
+                reserve.visual_gate([row], 1)
+
+    def test_media_package_rejects_stale_number_and_bad_or_duplicate_members(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp)
+            for name in (*reserve.FILES,reserve.video_name(self.plan)):
+                (folder/name).write_bytes(name.encode())
+            with patch.object(reserve, "validate_media", return_value=66.3):
+                raw=reserve.pack(folder,self.plan)
+                dest=folder/"restored"
+                self.assertEqual(reserve.unpack(raw,self.plan,dest)["duration"],66.3)
+                self.assertEqual((dest/"cover.jpg").read_bytes(),b"cover.jpg")
+            with self.assertRaisesRegex(ValueError, "otra fecha"):
+                reserve.unpack(raw,{**self.plan,"number":53})
+            changed=io.BytesIO()
+            with zipfile.ZipFile(io.BytesIO(raw)) as z, zipfile.ZipFile(changed,"w") as out:
+                for name in z.namelist():
+                    out.writestr(name,b"changed" if name=="cover.jpg" else z.read(name))
+            with self.assertRaisesRegex(ValueError,"Hash"):
+                reserve.unpack(changed.getvalue(),self.plan)
+            with self.assertRaises(FileExistsError):
+                reserve.unpack(raw,self.plan,dest)
+
+
+if __name__ == "__main__":
+    unittest.main()

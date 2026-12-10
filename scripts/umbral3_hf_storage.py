@@ -85,6 +85,9 @@ class HfBucketStore:
             raise ValueError("Remote object size outside bounds")
         return name, size
 
+    def exists(self, key):
+        return self._find(key) is not None
+
     def get(self, key):
         item = self._find(key)
         if item is None:
