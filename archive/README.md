@@ -19,3 +19,6 @@ The four-week trial slots are listed in trial-slots.json. They alternate between
 ## 12 de diciembre (noche): El día que se quedó sin luz
 - [American Academy of Arts and Sciences: New England’s Uncommon Day of Darkness](https://www.amacad.org/news/new-englands-uncommon-day-darkness). El relato de Samuel Williams documenta la oscuridad del 19 de mayo de 1780 y el uso de velas.
 - [USDA Forest Service: Fire scars reveal source of New England’s 1780 Dark Day](https://research.fs.usda.gov/treesearch/41025). El estudio combina testimonios y cicatrices de incendios; identifica humo de grandes incendios como causa probable, no certeza. Las imágenes son recreaciones.
+
+## 16 de diciembre (noche): El hielo que crece hacia el fondo
+- [Estudio experimental de brinículas en The Cryosphere](https://doi.org/10.5194/tc-18-2195-2024). Una salmuera fría y densa desciende bajo el hielo marino; el agua circundante se congela alrededor del flujo y forma un tubo hueco. Los planos son recreaciones, no una filmación científica.

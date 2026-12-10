@@ -34,6 +34,19 @@ class StoryFormatTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "cierre comprobables"):
             validate_full_story(self.story, "2026-12-07", self.marks, 58.04)
 
+    def test_expected_trial_opening_rejects_stale_cached_media(self):
+        story = {**self.story, "title": "El pliegue de la postal",
+                 "publish_date": "2026-12-11"}
+        from scripts.opening_hook import hook_marker
+        with self.assertRaisesRegex(ValueError, "Apertura obsoleta"):
+            validate_full_story(story, "2026-12-11", self.marks, 58.04)
+        self.marks["opening_hook"] = hook_marker(story)
+        self.assertIsNotNone(self.marks["opening_hook"])
+        validate_full_story(story, "2026-12-11", self.marks, 58.04)
+        with self.assertRaisesRegex(ValueError, "Apertura obsoleta"):
+            validate_full_story({**story, "title": "Otra Historia"},
+                                "2026-12-11", self.marks, 58.04)
+
     def test_fiction_cannot_choose_short_variant_but_archive_keeps_it(self):
         self.assertIsNone(cinematic5.scheduled_variant(
             {"title": "La escalera del aljibe"}, "2026-12-07", "21"))

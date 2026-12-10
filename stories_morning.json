@@ -2241,5 +2241,173 @@
     },
     "publish_date": "2026-12-15",
     "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "La cabina de secado",
+    "hook": "La secadora devolvió el guante que llevaba puesto.",
+    "caption": "La secadora devolvió un guante que todavía llevaba puesto. Al parar el tambor, algo dentro siguió golpeando el cristal. ¿Habrías abierto la tapa? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "La secadora devolvió el guante que llevaba puesto. Estaba cerrando la lavandería. Había dejado el tambor vacío y apagado. Vi un guante rojo golpeando el cristal desde dentro. Miré mis manos. Yo llevaba los dos. El de dentro tenía el mismo remiendo en el pulgar. Paré la máquina con el interruptor de la pared. El guante se quedó pegado al cristal. Sus dedos se cerraron de uno en uno. Mi mano izquierda repitió el movimiento. Tiré de la tapa con la derecha para quitarme el guante de encima. La puerta cedió y el guante rojo cayó al suelo. El tambor olía a lana mojada. Me incliné a recogerlo. Mi guante izquierdo ya no estaba. Al extender las manos vi que los dos pulgares quedaban en el mismo lado. Intenté girar la muñeca, pero no cambió nada. Desde dentro de la secadora llegó un roce. Cinco dedos desnudos fueron apareciendo en el borde, uno detrás de otro. El puño de mi manga izquierda también empezaba a salir del tambor.",
+    "scenes": [
+      "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Medium shot of a woman in a blue work apron recoiling with her hands raised in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "anchor0": "woman in a blue work apron",
+        "anchor1": "red wool glove",
+        "anchor2": "empty laundromat"
+      },
+      "shots": [
+        {
+          "narration": "La secadora devolvió el guante que llevaba puesto. Estaba cerrando la lavandería. Había dejado el tambor vacío y apagado.",
+          "action": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat",
+          "camera": "detail",
+          "references": [
+            "anchor1",
+            "anchor2"
+          ],
+          "prompt": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Vi un guante rojo golpeando el cristal desde dentro. Miré mis manos. Yo llevaba los dos. El de dentro tenía el mismo remiendo en el pulgar.",
+          "action": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat",
+          "camera": "medium",
+          "references": [
+            "anchor0",
+            "anchor2"
+          ],
+          "prompt": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Paré la máquina con el interruptor de la pared. El guante se quedó pegado al cristal. Sus dedos se cerraron de uno en uno. Mi mano izquierda repitió el movimiento.",
+          "action": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer",
+          "camera": "detail",
+          "references": [
+            "anchor1"
+          ],
+          "prompt": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Tiré de la tapa con la derecha para quitarme el guante de encima. La puerta cedió y el guante rojo cayó al suelo. El tambor olía a lana mojada.",
+          "action": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat",
+          "camera": "detail",
+          "references": [
+            "anchor1",
+            "anchor2"
+          ],
+          "prompt": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Me incliné a recogerlo. Mi guante izquierdo ya no estaba. Al extender las manos vi que los dos pulgares quedaban en el mismo lado. Intenté girar la muñeca, pero no cambió nada.",
+          "action": "Medium shot of a woman in a blue work apron recoiling with her hands raised in an empty laundromat",
+          "camera": "medium",
+          "references": [
+            "anchor0",
+            "anchor2"
+          ],
+          "prompt": "Medium shot of a woman in a blue work apron recoiling with her hands raised in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        },
+        {
+          "narration": "Desde dentro de la secadora llegó un roce. Cinco dedos desnudos fueron apareciendo en el borde, uno detrás de otro. El puño de mi manga izquierda también empezaba a salir del tambor.",
+          "action": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove",
+          "camera": "detail",
+          "references": [
+            "anchor1"
+          ],
+          "prompt": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+        }
+      ]
+    },
+    "publish_date": "2026-12-16",
+    "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "La tecla de borrar",
+    "hook": "Cada vez que pulsaba borrar, desaparecía un objeto.",
+    "narration": "Cada vez que pulsaba borrar, desaparecía un objeto. En el almacén usábamos un ordenador viejo para dar de baja el material. La tecla estaba hundida y tenía una muesca blanca. Escribí TAZA en la ficha. Pulsé la tecla para corregirlo. Dejé de oír las gotas del techo. Miré a mi lado. La taza que las recogía ya no estaba. Probé con el llavero. Lo puse junto al teclado. Borré la palabra. En la mesa quedaron el polvo y una marca limpia con la forma de dos llaves. Quise recuperar las llaves para poder salir. Tecleé LLAVERO otra vez. No volvió. Solo cambió una cosa: abajo, el programa pidió mi nombre para cerrar la sesión. Pulsé escape. La tecla hundida hizo clic sola. En la pantalla apareció mi nombre y empezó a borrarse por el final. Empujé la silla hacia la puerta. Desde el pasillo vi un hueco limpio en el polvo, junto a la silla. Tenía la forma de mis botas.",
+    "caption": "Una tecla quitó del mundo una palabra que acababa de borrar de la pantalla. Cuando la probó otra vez, no se borró solo una palabra. ¿Qué habrías hecho con el teclado? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "Close view of the chipped key on an old computer, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, tight detail, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Empty clean circle where a cup caught a leaking drip, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, medium tabletop view, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Clean outline of two flat keys in dusty laminate, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, overhead detail, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Old monitor casting cold light on the empty key outline, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, side angle on monitor and desk, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Highlighted row fading one segment at a time on the old monitor, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, angled view without legible letters, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Two clean boot outlines in dust beside the pulled back chair, dusty warehouse night shift desk, low floor level view, realistic cinematic lighting, single vertical documentary illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "dusty warehouse night shift desk",
+        "keyboard": "old beige keyboard with a chipped delete key"
+      },
+      "shots": [
+        {
+          "action": "Close view of the chipped key on an old computer",
+          "references": [
+            "place",
+            "keyboard"
+          ],
+          "camera": "tight detail",
+          "narration": "Cada vez que pulsaba borrar, desaparecía un objeto. En el almacén usábamos un ordenador viejo para dar de baja el material. La tecla estaba hundida y tenía una muesca blanca.",
+          "prompt": "Close view of the chipped key on an old computer, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, tight detail, realistic cinematic lighting, single vertical documentary illustration, no text"
+        },
+        {
+          "action": "Empty clean circle where a cup caught a leaking drip",
+          "references": [
+            "place",
+            "keyboard"
+          ],
+          "camera": "medium tabletop view",
+          "narration": "Escribí TAZA en la ficha. Pulsé la tecla para corregirlo. Dejé de oír las gotas del techo. Miré a mi lado. La taza que las recogía ya no estaba.",
+          "prompt": "Empty clean circle where a cup caught a leaking drip, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, medium tabletop view, realistic cinematic lighting, single vertical documentary illustration, no text"
+        },
+        {
+          "action": "Clean outline of two flat keys in dusty laminate",
+          "references": [
+            "place",
+            "keyboard"
+          ],
+          "camera": "overhead detail",
+          "narration": "Probé con el llavero. Lo puse junto al teclado. Borré la palabra. En la mesa quedaron el polvo y una marca limpia con la forma de dos llaves.",
+          "prompt": "Clean outline of two flat keys in dusty laminate, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, overhead detail, realistic cinematic lighting, single vertical documentary illustration, no text"
+        },
+        {
+          "action": "Old monitor casting cold light on the empty key outline",
+          "references": [
+            "place",
+            "keyboard"
+          ],
+          "camera": "side angle on monitor and desk",
+          "narration": "Quise recuperar las llaves para poder salir. Tecleé LLAVERO otra vez. No volvió. Solo cambió una cosa: abajo, el programa pidió mi nombre para cerrar la sesión.",
+          "prompt": "Old monitor casting cold light on the empty key outline, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, side angle on monitor and desk, realistic cinematic lighting, single vertical documentary illustration, no text"
+        },
+        {
+          "action": "Highlighted row fading one segment at a time on the old monitor",
+          "references": [
+            "place",
+            "keyboard"
+          ],
+          "camera": "angled view without legible letters",
+          "narration": "Pulsé escape. La tecla hundida hizo clic sola. En la pantalla apareció mi nombre y empezó a borrarse por el final. Empujé la silla hacia la puerta.",
+          "prompt": "Highlighted row fading one segment at a time on the old monitor, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, angled view without legible letters, realistic cinematic lighting, single vertical documentary illustration, no text"
+        },
+        {
+          "action": "Two clean boot outlines in dust beside the pulled back chair",
+          "references": [
+            "place"
+          ],
+          "camera": "low floor level view",
+          "narration": "Desde el pasillo vi un hueco limpio en el polvo, junto a la silla. Tenía la forma de mis botas.",
+          "prompt": "Two clean boot outlines in dust beside the pulled back chair, dusty warehouse night shift desk, low floor level view, realistic cinematic lighting, single vertical documentary illustration, no text"
+        }
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-17"
   }
 ]

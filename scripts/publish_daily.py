@@ -342,7 +342,13 @@ def render_metadata(day, story):
     _, caption = read_story(day)
     if not caption.startswith(caption_heading(story) + "\n"):
         raise ValueError("Stale caption number")
-    duration = json.loads((OUT / "branding_timing.json").read_text())["duration"]
+    marks = json.loads((OUT / "branding_timing.json").read_text())
+    duration = marks["duration"]
+    try:
+        from .opening_hook import validate_opening_hook
+    except ImportError:
+        from opening_hook import validate_opening_hook
+    marker = validate_opening_hook(story, marks)
     import math
     if type(duration) not in (int, float) or not math.isfinite(duration) or duration <= 0:
         raise ValueError("Invalid render duration")
@@ -351,6 +357,8 @@ def render_metadata(day, story):
         raise ValueError("Unknown editorial protocol")
     metadata = {"slot": SLOT, "technical_profile": profile, "duration_seconds": duration,
                 "editorial_protocol": editorial}
+    if marker:
+        metadata["opening_hook_version"] = marker["version"]
     if is_archive(story):
         metadata["series"] = series_of(story)
     if story.get("cinematic_render") is not None:
@@ -398,7 +406,7 @@ def persist_intent(day, data):
                                "duration_seconds": data.get("duration_seconds"), "editorial_protocol": data.get("editorial_protocol"),
                                "cover_url": data.get("cover_url")}, indent=2))
     record = json.loads(path.read_text())
-    record.update({key:data[key] for key in ("series","render_format") if key in data})
+    record.update({key:data[key] for key in ("series","render_format","opening_hook_version") if key in data})
     path.write_text(json.dumps(record,indent=2))
     for args in (["git","add",str(path)],
                  ["git","commit","-m","UMBRAL: registrar intento antes de publicar " + day],
@@ -412,7 +420,7 @@ def record_verified(day, media_id, data):
               "episode_number":data.get("episode_number"),
               "instagram_media_id":media_id,"published_at":now_local().isoformat(),
               "verification":"pending","cover_url_sent":data.get("cover_url")}
-    for key in ("slot", "technical_profile", "duration_seconds", "editorial_protocol", "render_format", "series"):
+    for key in ("slot", "technical_profile", "duration_seconds", "editorial_protocol", "render_format", "series", "opening_hook_version"):
         if key in data:
             output[key] = data[key]
     path = OUT / "published.json"

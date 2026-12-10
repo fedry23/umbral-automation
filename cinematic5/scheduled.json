@@ -4462,5 +4462,496 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 9104
+  },
+  "2026-12-16_09": {
+    "title": "La cabina de secado",
+    "hook": "La secadora devolvió el guante que llevaba puesto.",
+    "caption": "La secadora devolvió un guante que todavía llevaba puesto. Al parar el tambor, algo dentro siguió golpeando el cristal. ¿Habrías abierto la tapa? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "La secadora devolvió el guante que llevaba puesto. Cerraba la lavandería y el tambor estaba vacío. Aun así, el guante golpeaba el cristal. Paré la máquina. Mi mano izquierda siguió el movimiento de la de dentro. Abrí la tapa con la derecha. Cayó al suelo un guante rojo. Quise recogerlo. Tenía dos manos derechas. Desde el tambor, cinco dedos desnudos empezaron a tantear el borde.",
+    "scenes": [
+      "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+      "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "anchor0": "woman in a blue work apron",
+        "anchor1": "red wool glove",
+        "anchor2": "empty laundromat"
+      },
+      "shots": [
+        {
+          "narration": "La secadora devolvió el guante que llevaba puesto.",
+          "action": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat",
+          "camera": "detail",
+          "references": [
+            "anchor1",
+            "anchor2"
+          ],
+          "prompt": "Close-up of a red wool glove pressed against a round dryer window in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "suspense",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "red wool glove, empty laundromat"
+        },
+        {
+          "narration": "Cerraba la lavandería y el tambor estaba vacío. Aun así, el guante golpeaba el cristal.",
+          "action": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat",
+          "camera": "medium",
+          "references": [
+            "anchor0",
+            "anchor2"
+          ],
+          "prompt": "Medium shot of a woman in a blue work apron holding her gloved hands near a running dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "suspense",
+          "framing": "medium",
+          "characters": "woman in a blue work apron",
+          "objects": "woman in a blue work apron, empty laundromat"
+        },
+        {
+          "narration": "Paré la máquina. Mi mano izquierda siguió el movimiento de la de dentro.",
+          "action": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer",
+          "camera": "detail",
+          "references": [
+            "anchor1"
+          ],
+          "prompt": "Detail of a red wool glove curling its fingers against the glass of a stopped dryer, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "suspense",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "red wool glove"
+        },
+        {
+          "narration": "Abrí la tapa con la derecha. Cayó al suelo un guante rojo.",
+          "action": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat",
+          "camera": "detail",
+          "references": [
+            "anchor1",
+            "anchor2"
+          ],
+          "prompt": "Low angle on a red wool glove fallen onto the tile below an open dryer in an empty laundromat, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "suspense",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "red wool glove, empty laundromat"
+        },
+        {
+          "narration": "Quise recogerlo. Tenía dos manos derechas. Desde el tambor, cinco dedos desnudos empezaron a tantear el borde.",
+          "action": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove",
+          "camera": "detail",
+          "references": [
+            "anchor1"
+          ],
+          "prompt": "Close-up of bare fingertips emerging at the rim of an open dryer above a red wool glove, cool fluorescent light, realistic horror film still, visible subject, natural shadows, no text",
+          "location": "empty laundromat",
+          "lighting": "cool fluorescent light",
+          "wardrobe": "woman in a blue work apron",
+          "emotion": "dread",
+          "framing": "detail",
+          "characters": "offscreen narrator",
+          "objects": "red wool glove"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 59200
+  },
+  "2026-12-17_21": {
+    "title": "Los cristales de la pecera",
+    "hook": "La pecera vacía tenía una marea propia.",
+    "narration": "La pecera vacía tenía una marea propia. A los tres días vi dedos detrás del cristal. Levanté la tapa y oí una ola romper bajo el mostrador. La siguiente marca de mano era del tamaño de la mía. Solté el cristal. Mi manga salió chorreando. Esta mañana el agua ha bajado. En el fondo había unas llaves.",
+    "caption": "En la pecera vacía había una marca de agua que subía sola. ¿Habrías mirado desde el otro lado? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "A rising water line on empty aquarium glass, empty glass fish tank, closed aquarium shop, hard sidelight, photorealistic horror film still, vertical, no text",
+      "Fingerprints appearing on the inside glass, empty glass fish tank, closed aquarium shop, diffused window light, photorealistic horror film still, vertical, no text",
+      "A shopkeeper lifting the open tank lid, shopkeeper in a dark denim shirt, empty glass fish tank, narrow task light, photorealistic horror film still, vertical, no text",
+      "A handprint high above black gravel, empty glass fish tank, closed aquarium shop, cold overhead light, photorealistic horror film still, vertical, no text",
+      "A shopkeeper pulling back from aquarium glass, shopkeeper in a dark denim shirt, closed aquarium shop, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A glass tank beside a shuttered shop window, empty glass fish tank, closed aquarium shop, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "closed aquarium shop",
+        "object": "empty glass fish tank",
+        "person": "shopkeeper in a dark denim shirt"
+      },
+      "shots": [
+        {
+          "action": "A rising water line on empty aquarium glass",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "La pecera vacía tenía una marea propia.",
+          "prompt": "A rising water line on empty aquarium glass, empty glass fish tank, closed aquarium shop, hard sidelight, photorealistic horror film still, vertical, no text",
+          "location": "closed aquarium shop",
+          "lighting": "hard sidelight",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "shopkeeper in a dark denim shirt",
+          "characters": "no visible person",
+          "objects": "empty glass fish tank"
+        },
+        {
+          "action": "Fingerprints appearing on the inside glass",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "A los tres días vi dedos detrás del cristal.",
+          "prompt": "Fingerprints appearing on the inside glass, empty glass fish tank, closed aquarium shop, diffused window light, photorealistic horror film still, vertical, no text",
+          "location": "closed aquarium shop",
+          "lighting": "diffused window light",
+          "emotion": "unease",
+          "framing": "detail",
+          "wardrobe": "shopkeeper in a dark denim shirt",
+          "characters": "no visible person",
+          "objects": "empty glass fish tank"
+        },
+        {
+          "action": "A shopkeeper lifting the open tank lid",
+          "references": [
+            "person",
+            "object"
+          ],
+          "camera": "medium",
+          "narration": "Levanté la tapa y oí una ola romper bajo el mostrador.",
+          "prompt": "A shopkeeper lifting the open tank lid, shopkeeper in a dark denim shirt, empty glass fish tank, narrow task light, photorealistic horror film still, vertical, no text",
+          "location": "closed aquarium shop",
+          "lighting": "narrow task light",
+          "emotion": "unease",
+          "framing": "medium",
+          "wardrobe": "shopkeeper in a dark denim shirt",
+          "characters": "shopkeeper in a dark denim shirt",
+          "objects": "empty glass fish tank"
+        },
+        {
+          "action": "A handprint high above black gravel",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "La siguiente marca de mano era del tamaño de la mía.",
+          "prompt": "A handprint high above black gravel, empty glass fish tank, closed aquarium shop, cold overhead light, photorealistic horror film still, vertical, no text",
+          "location": "closed aquarium shop",
+          "lighting": "cold overhead light",
+          "emotion": "unease",
+          "framing": "wide",
+          "wardrobe": "shopkeeper in a dark denim shirt",
+          "characters": "no visible person",
+          "objects": "empty glass fish tank"
+        },
+        {
+          "action": "A shopkeeper pulling back from aquarium glass",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Solté el cristal. Mi manga salió chorreando.",
+          "prompt": "A shopkeeper pulling back from aquarium glass, shopkeeper in a dark denim shirt, closed aquarium shop, deep directional shadows, photorealistic horror film still, vertical, no text",
+          "location": "closed aquarium shop",
+          "lighting": "deep directional shadows",
+          "emotion": "dread",
+          "framing": "detail",
+          "wardrobe": "shopkeeper in a dark denim shirt",
+          "characters": "shopkeeper in a dark denim shirt",
+          "objects": "no featured prop"
+        },
+        {
+          "action": "A glass tank beside a shuttered shop window",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Esta mañana el agua ha bajado. En el fondo había unas llaves.",
+          "prompt": "A glass tank beside a shuttered shop window, empty glass fish tank, closed aquarium shop, faint rim light, photorealistic horror film still, vertical, no text",
+          "location": "closed aquarium shop",
+          "lighting": "faint rim light",
+          "emotion": "dread",
+          "framing": "medium",
+          "wardrobe": "shopkeeper in a dark denim shirt",
+          "characters": "no visible person",
+          "objects": "empty glass fish tank"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 62109
+  },
+  "2026-12-16_21": {
+    "title": "El hielo que crece hacia el fondo",
+    "hook": "Hay un carámbano que crece hacia el fondo del mar.",
+    "narration": "Hay un carámbano que crece hacia el fondo del mar. Cuando se forma el hielo marino, parte de la sal queda en salmuera muy fría. Esa salmuera es más densa que el agua del mar y se hunde. Al tocarla, congela el agua que rodea el chorro. La pared de hielo se alarga hacia el fondo. Lo que parece un dedo es un tubo hueco.",
+    "caption": "Bajo la banquisa hay carámbanos huecos que crecen hacia abajo. No es magia: el agua muy salada y fría puede congelar el agua que toca. ¿Lo habías visto alguna vez? Recreación visual. #ArchivoUmbral #TerrorReal #HieloMarino",
+    "scenes": [
+      "Ice ceiling seen from below, under a flat polar sea ice ceiling, wide upward angle, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Small brine pocket in a cross section of sea ice, under a flat polar sea ice ceiling, tight macro side view, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Single stream of cold brine descending from a narrow opening, under a flat polar sea ice ceiling, medium side view, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "A thin ice wall freezing around the descending stream, under a flat polar sea ice ceiling, one slender translucent blue ice tube, close side view, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Ice tube extending downward with an unbroken outline, under a flat polar sea ice ceiling, one slender translucent blue ice tube, wide vertical frame, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Cutaway revealing one hollow channel inside the same tube, under a flat polar sea ice ceiling, one slender translucent blue ice tube, tight side cutaway, realistic cinematic lighting, single vertical documentary illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "under a flat polar sea ice ceiling",
+        "tube": "one slender translucent blue ice tube"
+      },
+      "shots": [
+        {
+          "action": "Ice ceiling seen from below",
+          "references": [
+            "place"
+          ],
+          "camera": "wide upward angle",
+          "narration": "Hay un carámbano que crece hacia el fondo del mar.",
+          "prompt": "Ice ceiling seen from below, under a flat polar sea ice ceiling, wide upward angle, realistic cinematic lighting, single vertical documentary illustration, no text",
+          "location": "under a flat polar sea ice ceiling",
+          "lighting": "cold practical light",
+          "emotion": "growing unease",
+          "framing": "wide upward angle",
+          "wardrobe": "no people visible",
+          "characters": "none visible",
+          "objects": "under a flat polar sea ice ceiling"
+        },
+        {
+          "action": "Small brine pocket in a cross section of sea ice",
+          "references": [
+            "place"
+          ],
+          "camera": "tight macro side view",
+          "narration": "Cuando se forma el hielo marino, parte de la sal queda en salmuera muy fría.",
+          "prompt": "Small brine pocket in a cross section of sea ice, under a flat polar sea ice ceiling, tight macro side view, realistic cinematic lighting, single vertical documentary illustration, no text",
+          "location": "under a flat polar sea ice ceiling",
+          "lighting": "cold practical light",
+          "emotion": "growing unease",
+          "framing": "tight macro side view",
+          "wardrobe": "no people visible",
+          "characters": "none visible",
+          "objects": "under a flat polar sea ice ceiling"
+        },
+        {
+          "action": "Single stream of cold brine descending from a narrow opening",
+          "references": [
+            "place"
+          ],
+          "camera": "medium side view",
+          "narration": "Esa salmuera es más densa que el agua del mar y se hunde.",
+          "prompt": "Single stream of cold brine descending from a narrow opening, under a flat polar sea ice ceiling, medium side view, realistic cinematic lighting, single vertical documentary illustration, no text",
+          "location": "under a flat polar sea ice ceiling",
+          "lighting": "cold practical light",
+          "emotion": "growing unease",
+          "framing": "medium side view",
+          "wardrobe": "no people visible",
+          "characters": "none visible",
+          "objects": "under a flat polar sea ice ceiling"
+        },
+        {
+          "action": "A thin ice wall freezing around the descending stream",
+          "references": [
+            "place",
+            "tube"
+          ],
+          "camera": "close side view",
+          "narration": "Al tocarla, congela el agua que rodea el chorro.",
+          "prompt": "A thin ice wall freezing around the descending stream, under a flat polar sea ice ceiling, one slender translucent blue ice tube, close side view, realistic cinematic lighting, single vertical documentary illustration, no text",
+          "location": "under a flat polar sea ice ceiling",
+          "lighting": "cold practical light",
+          "emotion": "growing unease",
+          "framing": "close side view",
+          "wardrobe": "no people visible",
+          "characters": "none visible",
+          "objects": "under a flat polar sea ice ceiling, one slender translucent blue ice tube"
+        },
+        {
+          "action": "Ice tube extending downward with an unbroken outline",
+          "references": [
+            "place",
+            "tube"
+          ],
+          "camera": "wide vertical frame",
+          "narration": "La pared de hielo se alarga hacia el fondo.",
+          "prompt": "Ice tube extending downward with an unbroken outline, under a flat polar sea ice ceiling, one slender translucent blue ice tube, wide vertical frame, realistic cinematic lighting, single vertical documentary illustration, no text",
+          "location": "under a flat polar sea ice ceiling",
+          "lighting": "cold practical light",
+          "emotion": "growing unease",
+          "framing": "wide vertical frame",
+          "wardrobe": "no people visible",
+          "characters": "none visible",
+          "objects": "under a flat polar sea ice ceiling, one slender translucent blue ice tube"
+        },
+        {
+          "action": "Cutaway revealing one hollow channel inside the same tube",
+          "references": [
+            "place",
+            "tube"
+          ],
+          "camera": "tight side cutaway",
+          "narration": "Lo que parece un dedo es un tubo hueco.",
+          "prompt": "Cutaway revealing one hollow channel inside the same tube, under a flat polar sea ice ceiling, one slender translucent blue ice tube, tight side cutaway, realistic cinematic lighting, single vertical documentary illustration, no text",
+          "location": "under a flat polar sea ice ceiling",
+          "lighting": "cold practical light",
+          "emotion": "growing unease",
+          "framing": "tight side cutaway",
+          "wardrobe": "no people visible",
+          "characters": "none visible",
+          "objects": "under a flat polar sea ice ceiling, one slender translucent blue ice tube"
+        }
+      ]
+    },
+    "series": "archive",
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 95216
+  },
+  "2026-12-17_09": {
+    "title": "La tecla de borrar",
+    "hook": "Cada vez que pulsaba borrar, desaparecía un objeto.",
+    "narration": "Cada vez que pulsaba borrar, desaparecía un objeto. Borré la palabra taza. La mesa se quedó vacía. Lo probé con las llaves. Solo quedó su huella en el polvo. Escribí llavero otra vez, pero no volvió. Entonces la tecla hizo clic sola. Mi nombre se borraba en la pantalla. Junto a la silla quedaron dos huecos limpios con la forma de mis botas.",
+    "caption": "Una tecla quitó del mundo una palabra que acababa de borrar de la pantalla. Cuando la probó otra vez, no se borró solo una palabra. ¿Qué habrías hecho con el teclado? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "Close view of the chipped key on an old computer, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, tight detail, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Empty clean circle where a cup caught a leaking drip, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, medium tabletop view, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Clean outline of two flat keys in dusty laminate, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, overhead detail, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Old monitor casting cold light on the empty key outline, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, side angle on monitor and desk, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Highlighted row fading one segment at a time on the old monitor, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, angled view without legible letters, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Two clean boot outlines in dust beside the pulled back chair, dusty warehouse night shift desk, low floor level view, realistic cinematic lighting, single vertical documentary illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "dusty warehouse night shift desk",
+        "keyboard": "old beige keyboard with a chipped delete key"
+      },
+      "shots": [
+        {
+          "action": "Close view of the chipped key on an old computer",
+          "references": [
+            "place",
+            "keyboard"
+          ],
+          "camera": "tight detail",
+          "narration": "Cada vez que pulsaba borrar, desaparecía un objeto.",
+          "prompt": "Close view of the chipped key on an old computer, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, tight detail, realistic cinematic lighting, single vertical documentary illustration, no text",
+          "location": "dusty warehouse night shift desk",
+          "lighting": "cold practical light",
+          "emotion": "growing unease",
+          "framing": "tight detail",
+          "wardrobe": "no people visible",
+          "characters": "none visible",
+          "objects": "dusty warehouse night shift desk, old beige keyboard with a chipped delete key"
+        },
+        {
+          "action": "Empty clean circle where a cup caught a leaking drip",
+          "references": [
+            "place",
+            "keyboard"
+          ],
+          "camera": "medium tabletop view",
+          "narration": "Borré la palabra taza. La mesa se quedó vacía.",
+          "prompt": "Empty clean circle where a cup caught a leaking drip, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, medium tabletop view, realistic cinematic lighting, single vertical documentary illustration, no text",
+          "location": "dusty warehouse night shift desk",
+          "lighting": "cold practical light",
+          "emotion": "growing unease",
+          "framing": "medium tabletop view",
+          "wardrobe": "no people visible",
+          "characters": "none visible",
+          "objects": "dusty warehouse night shift desk, old beige keyboard with a chipped delete key"
+        },
+        {
+          "action": "Clean outline of two flat keys in dusty laminate",
+          "references": [
+            "place",
+            "keyboard"
+          ],
+          "camera": "overhead detail",
+          "narration": "Lo probé con las llaves. Solo quedó su huella en el polvo.",
+          "prompt": "Clean outline of two flat keys in dusty laminate, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, overhead detail, realistic cinematic lighting, single vertical documentary illustration, no text",
+          "location": "dusty warehouse night shift desk",
+          "lighting": "cold practical light",
+          "emotion": "growing unease",
+          "framing": "overhead detail",
+          "wardrobe": "no people visible",
+          "characters": "none visible",
+          "objects": "dusty warehouse night shift desk, old beige keyboard with a chipped delete key"
+        },
+        {
+          "action": "Old monitor casting cold light on the empty key outline",
+          "references": [
+            "place",
+            "keyboard"
+          ],
+          "camera": "side angle on monitor and desk",
+          "narration": "Escribí llavero otra vez, pero no volvió.",
+          "prompt": "Old monitor casting cold light on the empty key outline, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, side angle on monitor and desk, realistic cinematic lighting, single vertical documentary illustration, no text",
+          "location": "dusty warehouse night shift desk",
+          "lighting": "cold practical light",
+          "emotion": "growing unease",
+          "framing": "side angle on monitor and desk",
+          "wardrobe": "no people visible",
+          "characters": "none visible",
+          "objects": "dusty warehouse night shift desk, old beige keyboard with a chipped delete key"
+        },
+        {
+          "action": "Highlighted row fading one segment at a time on the old monitor",
+          "references": [
+            "place",
+            "keyboard"
+          ],
+          "camera": "angled view without legible letters",
+          "narration": "Entonces la tecla hizo clic sola. Mi nombre se borraba en la pantalla.",
+          "prompt": "Highlighted row fading one segment at a time on the old monitor, dusty warehouse night shift desk, old beige keyboard with a chipped delete key, angled view without legible letters, realistic cinematic lighting, single vertical documentary illustration, no text",
+          "location": "dusty warehouse night shift desk",
+          "lighting": "cold practical light",
+          "emotion": "growing unease",
+          "framing": "angled view without legible letters",
+          "wardrobe": "no people visible",
+          "characters": "none visible",
+          "objects": "dusty warehouse night shift desk, old beige keyboard with a chipped delete key"
+        },
+        {
+          "action": "Two clean boot outlines in dust beside the pulled back chair",
+          "references": [
+            "place"
+          ],
+          "camera": "low floor level view",
+          "narration": "Junto a la silla quedaron dos huecos limpios con la forma de mis botas.",
+          "prompt": "Two clean boot outlines in dust beside the pulled back chair, dusty warehouse night shift desk, low floor level view, realistic cinematic lighting, single vertical documentary illustration, no text",
+          "location": "dusty warehouse night shift desk",
+          "lighting": "cold practical light",
+          "emotion": "growing unease",
+          "framing": "low floor level view",
+          "wardrobe": "no people visible",
+          "characters": "none visible",
+          "objects": "dusty warehouse night shift desk"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 95217
   }
 }

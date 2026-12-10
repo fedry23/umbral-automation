@@ -3,8 +3,10 @@ import math
 
 try:
     from .series_identity import is_archive
+    from .opening_hook import validate_opening_hook
 except ImportError:
     from series_identity import is_archive
+    from opening_hook import validate_opening_hook
 
 START = "2026-12-07"
 MIN_STORY_SECONDS = 35
@@ -28,6 +30,7 @@ def validate_full_story(story, day, marks, video_duration):
     if story.get("cinematic_render") is not None:
         raise ValueError("Historia abreviada obsoleta; regenerar el relato completo")
     validate_story_length(story)
+    validate_opening_hook(story, marks)
     try:
         sections = marks["sections"]
         intro, narrative, outro = (sections[key] for key in ("intro", "story", "outro"))

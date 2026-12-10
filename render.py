@@ -620,9 +620,16 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
     out.mkdir(parents=True, exist_ok=True)
     started = time.monotonic()
     cues, duration = generate_branded_voice(story, out)
+    marks_path = out / 'branding_timing.json'
+    timing = json.loads(marks_path.read_text(encoding='utf-8'))
+    from scripts.opening_hook import hook_marker
+    marker = hook_marker(story)
+    if marker:
+        timing['opening_hook'] = marker
+        marks_path.write_text(json.dumps(timing, ensure_ascii=False), encoding='utf-8')
     from scripts.story_format import validate_full_story
     if story.get('publish_date') == str(date):
-        validate_full_story(story, date, json.loads((out / 'branding_timing.json').read_text(encoding='utf-8')), duration)
+        validate_full_story(story, date, timing, duration)
     from music_engine import generate_ambient_score
     generate_ambient_score(duration, cues, out, seed=7300 + date.toordinal() % 10000)
     voiced = time.monotonic()
@@ -631,8 +638,7 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
     write_subtitles(cues, out / 'subtitles.ass', outline=params['subtitle_outline'])
     if storyboard is not None:
         from scripts.storyboard import shot_boundaries
-        branding = json.loads((out / 'branding_timing.json').read_text(encoding='utf-8'))
-        bounds = shot_boundaries(storyboard, cues, branding)
+        bounds = shot_boundaries(storyboard, cues, timing)
         from scripts.archive_sound import add_archive_foley
         add_archive_foley(story, bounds, out)
         (out / 'shot_timeline.json').write_text(json.dumps([
@@ -684,7 +690,6 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
     make_thumbnail(story, images, out / 'cover.jpg')
     make_brand_cards(story, out)
     (out / 'brand_story.json').write_text(json.dumps(story, ensure_ascii=False))
-    timing = json.loads((out / 'branding_timing.json').read_text(encoding='utf-8'))
     illustrated = time.monotonic()
     outfile = out / filename
     shot_options = {'storyboard': storyboard} if storyboard is not None else {}

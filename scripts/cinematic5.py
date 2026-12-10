@@ -78,10 +78,12 @@ def render_preview(story, out, *, episode_number=0, music_gain=1.0):
     ratio = (len(audio)/rate)/duration
     cues = [(a*ratio,b*ratio,t) for a,b,t in cues]
     duration = len(audio)/rate
+    print(f"CINEMATIC_AUDIO_RAW_SECONDS={duration:.3f}", flush=True)
     # Modest tempo correction only; reject rather than distort a weak script.
     if not 25 <= duration <= 35:
         factor = duration / min(34.5,max(25.5,duration))
         if not .85 <= factor <= 1.18:
+            print("CINEMATIC_FALLBACK_PHASE=tempo_out_of_range", flush=True)
             raise ValueError("Voice outside natural adjustment range")
         adjusted = out/"adjusted.wav"
         subprocess.run(["ffmpeg","-v","error","-y","-i",str(lower),"-af",f"atempo={factor:.6f}",str(adjusted)],check=True)
@@ -90,9 +92,18 @@ def render_preview(story, out, *, episode_number=0, music_gain=1.0):
         cues = [(a*new_duration/duration,b*new_duration/duration,t) for a,b,t in cues]
         duration = new_duration
         shutil.move(adjusted,lower)
-    validate_timing(cues, duration)
+    try:
+        validate_timing(cues, duration)
+    except ValueError:
+        print("CINEMATIC_FALLBACK_PHASE=voice_timing", flush=True)
+        raise
     shutil.move(lower, out/"voice.wav")
-    bounds = shot_boundaries(shots, cues, {"intro_end":0,"outro_start":duration})
+    try:
+        bounds = shot_boundaries(shots, cues, {"intro_end":0,"outro_start":duration})
+    except ValueError:
+        print("CINEMATIC_FALLBACK_PHASE=shot_boundaries", flush=True)
+        raise
+    print(f"CINEMATIC_AUDIO_VALIDATED_SECONDS={duration:.3f}", flush=True)
     write_subtitles(cues, out/"subtitles.ass")
     generate_ambient_score(duration, cues, out, seed=story["image_seed_base"])
     from scripts.archive_sound import add_archive_foley

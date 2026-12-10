@@ -2521,5 +2521,173 @@
     },
     "publish_date": "2026-12-15",
     "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "Los cristales de la pecera",
+    "hook": "La pecera vacía tenía una marea propia.",
+    "narration": "La pecera vacía tenía una marea propia. Cada mañana subía una marca de humedad por el cristal. Dentro no había agua, ni peces, solo grava. A los tres días vi dedos detrás del cristal. Eran marcas pequeñas y estaban por dentro. Las limpié por fuera y dejaron de moverse hasta que aparté el trapo. Levanté la tapa y oí una ola romper bajo el mostrador. Me agaché. El suelo seguía seco. El ruido volvió con una fuerza que hizo vibrar las monedas de la caja. La siguiente marca de mano era del tamaño de la mía. Puse la palma al otro lado por curiosidad. Los dedos impresos se cerraron alrededor de la sombra de mi mano. Solté el cristal. Mi manga salió chorreando. La dejé colgada hasta el cierre. Cuando me la puse, encontré un puñado de grava dentro del puño de la camisa. Esta mañana el agua ha bajado. En el fondo había unas llaves. Son las de mi casa.",
+    "caption": "En la pecera vacía había una marca de agua que subía sola. ¿Habrías mirado desde el otro lado? Sigue a UMBRAL para más relatos originales. #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "scenes": [
+      "A rising water line on empty aquarium glass, empty glass fish tank, closed aquarium shop, hard sidelight, photorealistic horror film still, vertical, no text",
+      "Fingerprints appearing on the inside glass, empty glass fish tank, closed aquarium shop, diffused window light, photorealistic horror film still, vertical, no text",
+      "A shopkeeper lifting the open tank lid, shopkeeper in a dark denim shirt, empty glass fish tank, narrow task light, photorealistic horror film still, vertical, no text",
+      "A handprint high above black gravel, empty glass fish tank, closed aquarium shop, cold overhead light, photorealistic horror film still, vertical, no text",
+      "A shopkeeper pulling back from aquarium glass, shopkeeper in a dark denim shirt, closed aquarium shop, deep directional shadows, photorealistic horror film still, vertical, no text",
+      "A glass tank beside a shuttered shop window, empty glass fish tank, closed aquarium shop, faint rim light, photorealistic horror film still, vertical, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "closed aquarium shop",
+        "object": "empty glass fish tank",
+        "person": "shopkeeper in a dark denim shirt"
+      },
+      "shots": [
+        {
+          "action": "A rising water line on empty aquarium glass",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "La pecera vacía tenía una marea propia. Cada mañana subía una marca de humedad por el cristal. Dentro no había agua, ni peces, solo grava.",
+          "prompt": "A rising water line on empty aquarium glass, empty glass fish tank, closed aquarium shop, hard sidelight, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "Fingerprints appearing on the inside glass",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "A los tres días vi dedos detrás del cristal. Eran marcas pequeñas y estaban por dentro. Las limpié por fuera y dejaron de moverse hasta que aparté el trapo.",
+          "prompt": "Fingerprints appearing on the inside glass, empty glass fish tank, closed aquarium shop, diffused window light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A shopkeeper lifting the open tank lid",
+          "references": [
+            "person",
+            "object"
+          ],
+          "camera": "medium",
+          "narration": "Levanté la tapa y oí una ola romper bajo el mostrador. Me agaché. El suelo seguía seco. El ruido volvió con una fuerza que hizo vibrar las monedas de la caja.",
+          "prompt": "A shopkeeper lifting the open tank lid, shopkeeper in a dark denim shirt, empty glass fish tank, narrow task light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A handprint high above black gravel",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "wide",
+          "narration": "La siguiente marca de mano era del tamaño de la mía. Puse la palma al otro lado por curiosidad. Los dedos impresos se cerraron alrededor de la sombra de mi mano.",
+          "prompt": "A handprint high above black gravel, empty glass fish tank, closed aquarium shop, cold overhead light, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A shopkeeper pulling back from aquarium glass",
+          "references": [
+            "person",
+            "place"
+          ],
+          "camera": "detail",
+          "narration": "Solté el cristal. Mi manga salió chorreando. La dejé colgada hasta el cierre. Cuando me la puse, encontré un puñado de grava dentro del puño de la camisa.",
+          "prompt": "A shopkeeper pulling back from aquarium glass, shopkeeper in a dark denim shirt, closed aquarium shop, deep directional shadows, photorealistic horror film still, vertical, no text"
+        },
+        {
+          "action": "A glass tank beside a shuttered shop window",
+          "references": [
+            "object",
+            "place"
+          ],
+          "camera": "medium",
+          "narration": "Esta mañana el agua ha bajado. En el fondo había unas llaves. Son las de mi casa.",
+          "prompt": "A glass tank beside a shuttered shop window, empty glass fish tank, closed aquarium shop, faint rim light, photorealistic horror film still, vertical, no text"
+        }
+      ]
+    },
+    "publish_date": "2026-12-17",
+    "editorial_protocol": "fixed-v1"
+  },
+  {
+    "title": "El hielo que crece hacia el fondo",
+    "hook": "Hay un carámbano que crece hacia el fondo del mar.",
+    "narration": "Hay un carámbano que crece hacia el fondo del mar. Empieza en el techo de hielo que flota sobre el océano. Desde abajo, la superficie parece una cueva blanca. Al formarse ese hielo, parte de la sal queda en bolsas de agua muy salada. Ese líquido sigue siendo fluido a una temperatura que congelaría agua menos salada. Cuando la salmuera encuentra una salida por debajo del hielo, cae. Es más densa que el agua que la rodea y se hunde como un pequeño chorro. Al tocar el agua del mar, la enfría. El agua de alrededor se congela primero en los bordes del chorro y le forma una pared. La salmuera sigue pasando por dentro. Esa pared helada se alarga con el chorro y puede terminar varios metros por debajo de la superficie. Lo que parece un dedo apuntando al fondo es un tubo de hielo que sigue llevando líquido por dentro.",
+    "caption": "Bajo la banquisa hay carámbanos huecos que crecen hacia abajo. No es magia: el agua muy salada y fría puede congelar el agua que toca. ¿Lo habías visto alguna vez? Recreación visual. #ArchivoUmbral #TerrorReal #HieloMarino",
+    "scenes": [
+      "Ice ceiling seen from below, under a flat polar sea ice ceiling, wide upward angle, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Small brine pocket in a cross section of sea ice, under a flat polar sea ice ceiling, tight macro side view, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Single stream of cold brine descending from a narrow opening, under a flat polar sea ice ceiling, medium side view, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "A thin ice wall freezing around the descending stream, under a flat polar sea ice ceiling, one slender translucent blue ice tube, close side view, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Ice tube extending downward with an unbroken outline, under a flat polar sea ice ceiling, one slender translucent blue ice tube, wide vertical frame, realistic cinematic lighting, single vertical documentary illustration, no text",
+      "Cutaway revealing one hollow channel inside the same tube, under a flat polar sea ice ceiling, one slender translucent blue ice tube, tight side cutaway, realistic cinematic lighting, single vertical documentary illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "under a flat polar sea ice ceiling",
+        "tube": "one slender translucent blue ice tube"
+      },
+      "shots": [
+        {
+          "action": "Ice ceiling seen from below",
+          "references": [
+            "place"
+          ],
+          "camera": "wide upward angle",
+          "narration": "Hay un carámbano que crece hacia el fondo del mar. Empieza en el techo de hielo que flota sobre el océano. Desde abajo, la superficie parece una cueva blanca.",
+          "prompt": "Ice ceiling seen from below, under a flat polar sea ice ceiling, wide upward angle, realistic cinematic lighting, single vertical documentary illustration, no text"
+        },
+        {
+          "action": "Small brine pocket in a cross section of sea ice",
+          "references": [
+            "place"
+          ],
+          "camera": "tight macro side view",
+          "narration": "Al formarse ese hielo, parte de la sal queda en bolsas de agua muy salada. Ese líquido sigue siendo fluido a una temperatura que congelaría agua menos salada.",
+          "prompt": "Small brine pocket in a cross section of sea ice, under a flat polar sea ice ceiling, tight macro side view, realistic cinematic lighting, single vertical documentary illustration, no text"
+        },
+        {
+          "action": "Single stream of cold brine descending from a narrow opening",
+          "references": [
+            "place"
+          ],
+          "camera": "medium side view",
+          "narration": "Cuando la salmuera encuentra una salida por debajo del hielo, cae. Es más densa que el agua que la rodea y se hunde como un pequeño chorro.",
+          "prompt": "Single stream of cold brine descending from a narrow opening, under a flat polar sea ice ceiling, medium side view, realistic cinematic lighting, single vertical documentary illustration, no text"
+        },
+        {
+          "action": "A thin ice wall freezing around the descending stream",
+          "references": [
+            "place",
+            "tube"
+          ],
+          "camera": "close side view",
+          "narration": "Al tocar el agua del mar, la enfría. El agua de alrededor se congela primero en los bordes del chorro y le forma una pared.",
+          "prompt": "A thin ice wall freezing around the descending stream, under a flat polar sea ice ceiling, one slender translucent blue ice tube, close side view, realistic cinematic lighting, single vertical documentary illustration, no text"
+        },
+        {
+          "action": "Ice tube extending downward with an unbroken outline",
+          "references": [
+            "place",
+            "tube"
+          ],
+          "camera": "wide vertical frame",
+          "narration": "La salmuera sigue pasando por dentro. Esa pared helada se alarga con el chorro y puede terminar varios metros por debajo de la superficie.",
+          "prompt": "Ice tube extending downward with an unbroken outline, under a flat polar sea ice ceiling, one slender translucent blue ice tube, wide vertical frame, realistic cinematic lighting, single vertical documentary illustration, no text"
+        },
+        {
+          "action": "Cutaway revealing one hollow channel inside the same tube",
+          "references": [
+            "place",
+            "tube"
+          ],
+          "camera": "tight side cutaway",
+          "narration": "Lo que parece un dedo apuntando al fondo es un tubo de hielo que sigue llevando líquido por dentro.",
+          "prompt": "Cutaway revealing one hollow channel inside the same tube, under a flat polar sea ice ceiling, one slender translucent blue ice tube, tight side cutaway, realistic cinematic lighting, single vertical documentary illustration, no text"
+        }
+      ]
+    },
+    "series": "archive",
+    "publish_date": "2026-12-16"
   }
 ]

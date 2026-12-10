@@ -157,7 +157,8 @@ def frame(story, kind, t, duration):
     fade = min(1,t/.35)
     if closing:
         fade *= min(1,max(0,(duration-t)/.75))
-    faded = Image.fromarray(np.uint8(np.asarray(image).astype(float)*fade))
+    # A channel LUT gives identical truncation without allocating a float image.
+    faded = image if fade == 1 else image.point([int(value * fade) for value in range(256)] * 3)
     if not closing:
         draw_opening_hook(faded, story, 448)
     return faded
