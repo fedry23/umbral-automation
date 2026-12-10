@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-10",
+  "container": "17943169272185965",
+  "status": "publish_intent",
+  "episode_number": 49,
+  "slot": "09",
+  "title": "La aguja del pluvi\u00f3metro",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "music-minus-1.4db",
+    "music_gain": 0.85
+  },
+  "duration_seconds": 66.98533333333333,
+  "editorial_protocol": "fixed-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-10_09.jpg"
+}
