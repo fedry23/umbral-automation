@@ -41,3 +41,5 @@
 2026-12-08T18:20+01:00 | comprobación preventiva 18:20, slot oficial 21:00; El espejo del arcén; reconciliar, bloqueo compartido, regenerar si procede; no publicar antes de hora.
 
 2026-12-09 | comprobación preventiva 18:20, slot oficial 21:00; El testigo del horno; reconciliar, bloqueo compartido, regenerar si procede; no publicar antes de hora.
+
+2026-12-11 | comprobación preventiva 18:20, slot oficial 21:00; El pliegue de la postal; reconciliar, bloqueo compartido, regenerar si procede; no publicar antes de hora.
