@@ -1,1 +1,1 @@
-2026-11-21 04:25 Europe/Madrid | render anticipado noche 21 sin publicación anticipada | respaldo generación ante cron tardío
+2026-12-11 15:08 Europe/Madrid | generar solamente el Reel de las 21:00; cron sin artefacto del día; conservar apertura de la prueba
