@@ -1800,7 +1800,7 @@
       "One empty sleeve is lifted against the clothesline, three quarter eye level, narrow apartment courtyard, beige checked shirt, low natural light, single photographic still",
       "The man closes a cream window frame with both hands, natural medium shot, narrow apartment courtyard, short brown-haired man in a beige checked shirt, low natural light, single photographic still",
       "One wooden peg with a blue dot rests on the indoor sill, low eye level, narrow apartment courtyard, low natural light, single photographic still",
-      "One buttoned shirt collar in a human reflection fills the dark glass, natural medium shot, narrow apartment courtyard, beige checked shirt, short brown-haired man in a beige checked shirt, low natural light, single photographic still"
+      "A white cuff button touches the inside of a dark window beside one reflected torso, medium three-quarter close shot, short brown-haired man in a beige checked shirt, narrow apartment courtyard beyond the pane, low natural light"
     ],
     "storyboard": {
       "version": 1,
@@ -1914,9 +1914,9 @@
         },
         {
           "narration": "Volví a mirar. En el tendedero de enfrente quedaba una manga colgando del alambre. En el reflejo de mi ventana vi al dueño de la otra manga detrás de mí. Llevaba la camisa abrochada hasta arriba. El botón blanco del puño golpeó el cristal por dentro, a un palmo de mi mano.",
-          "action": "One buttoned shirt collar in a human reflection fills the dark glass",
-          "camera": "natural medium shot",
-          "prompt": "One buttoned shirt collar in a human reflection fills the dark glass, natural medium shot, narrow apartment courtyard, beige checked shirt, short brown-haired man in a beige checked shirt, low natural light, single photographic still",
+          "action": "A white cuff button touches the inside of a dark window beside one reflected torso",
+          "camera": "medium three-quarter close shot",
+          "prompt": "A white cuff button touches the inside of a dark window beside one reflected torso, medium three-quarter close shot, short brown-haired man in a beige checked shirt, narrow apartment courtyard beyond the pane, low natural light",
           "references": [
             "place",
             "prop",
@@ -1929,10 +1929,10 @@
           "location": "narrow apartment courtyard",
           "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "natural medium shot",
+          "framing": "medium three-quarter close shot",
           "wardrobe": "short brown-haired man in a beige checked shirt",
           "characters": "short brown-haired man in a beige checked shirt",
-          "objects": "One buttoned shirt collar in a human reflection fills the dark glass"
+          "objects": "A white cuff button touches the inside of a dark window beside one reflected torso"
         }
       ]
     },
