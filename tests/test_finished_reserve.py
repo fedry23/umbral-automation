@@ -16,7 +16,7 @@ class FinishedReserveTests(unittest.TestCase):
                          profile={"id": "standard"}, story={"title": "Original"}, cut=None)
 
     def test_forecast_does_not_consume_official_numbers_and_keeps_series_separate(self):
-        start = dt.datetime(2026, 12, 10, 23, tzinfo=MADRID)
+        start = dt.datetime(2026, 12, 11, 7, tzinfo=MADRID)
         given = {"2026-12-11_09":"history", "2026-12-11_21":"archive",
                  "2026-12-12_09":"history", "2026-12-12_21":"archive"}
         with patch.object(reserve, "inventory", return_value=(50, {"previous":
@@ -28,8 +28,19 @@ class FinishedReserveTests(unittest.TestCase):
         self.assertEqual(got, [("2026-12-11","09",51),("2026-12-11","21",4),
                                ("2026-12-12","09",52),("2026-12-12","21",5)])
 
+    def test_late_morning_can_still_consume_number_without_replanning_that_slot(self):
+        def project(hour):
+            now = dt.datetime(2026, 12, 11, hour, 10, tzinfo=MADRID)
+            with patch.object(reserve, "inventory", return_value=(50, {})), \
+                 patch.object(reserve, "dated_story", return_value={"series":"history"}), \
+                 patch.object(reserve.editorial, "inspect", return_value=[]), \
+                 patch.object(reserve, "spec", side_effect=lambda r,d,s,n,story: (d,s,n)):
+                return list(reserve.forecast(Path("."), now, days=1))
+        self.assertEqual(project(10)[0], ("2026-12-11","21",52))
+        self.assertEqual(project(15)[0], ("2026-12-11","21",51))
+
     def test_unknown_slot_does_not_guess_subsequent_number(self):
-        start = dt.datetime(2026, 12, 10, 23, tzinfo=MADRID)
+        start = dt.datetime(2026, 12, 11, 7, tzinfo=MADRID)
         with patch.object(reserve, "inventory", return_value=(50, {})), \
              patch.object(reserve, "dated_story", side_effect=ValueError("no catalog")):
             got=list(reserve.forecast(Path("."), start))

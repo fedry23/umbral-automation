@@ -39,7 +39,22 @@ def forecast(root, now, days=7):
     last, receipts = inventory(root)
     numbers = Counter({STORY: last, ARCHIVE: max((r["episode_number"]
         for r in receipts.values() if series_of(r) == ARCHIVE), default=0)})
-    for row in slots(now, days):
+    future = slots(now, days)  # Reject a timezone-naive clock before projecting.
+    local = now.astimezone(editorial.MADRID)
+    local_day = local.date().isoformat()
+    # Do not plan/render the overdue slot again, but an official recovery can
+    # still consume a number. The live publisher always checks settled receipts.
+    for slot, starts, ends in (("09", 9, 15), ("21", 21, 24)):
+        if not starts <= local.hour < ends or receipt_key(local_day, slot) in receipts:
+            continue
+        if slot == "09" and receipt_key(local_day, "21") in receipts:
+            continue
+        try:
+            numbers[series_of(dated_story(root, local_day, slot))] += 1
+        except (ValueError, KeyError) as error:
+            yield {"date": local_day, "slot": slot, "error": str(error)}
+            return
+    for row in future:
         day, slot = row["date"], row["slot"]
         if receipt_key(day, slot) in receipts:
             continue
