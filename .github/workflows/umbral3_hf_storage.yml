@@ -1170,8 +1170,8 @@ jobs:
       fail-fast: false
       max-parallel: 2
       matrix:
-        slot: ['09', '21']
         offset: ${{ fromJSON(github.event_name == 'push' && '[0,1,2,3,4,5,6]' || '[0]') }}
+        slot: ['09', '21']
     permissions:
       contents: read
       id-token: write
@@ -1202,7 +1202,10 @@ jobs:
           args=()
           if [ "$BOOTSTRAP" = true ]; then
             day="$(TZ=Europe/Madrid date -d "$PUSHED_AT" +%F)"
-            args=(--date "$(TZ=Europe/Madrid date -d "$day + $((OFFSET + 1)) days" +%F)")
+            push_hour="$(TZ=Europe/Madrid date -d "$PUSHED_AT" +%H)"
+            base=0
+            if ((10#$push_hour >= 21)); then base=1; fi
+            args=(--date "$(TZ=Europe/Madrid date -d "$day + $((OFFSET + base)) days" +%F)")
           fi
           "$RUNNER_TEMP/reserve-store/bin/python" -m scripts.finished_reserve --mode plan --slot "$SLOT" "${args[@]}" --plan-file "$RUNNER_TEMP/reserve-plan.json"
       - uses: ./.github/actions/setup-render

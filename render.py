@@ -251,7 +251,11 @@ def generate_images(story, out, *, model_revision=None):
     max_attempts = int(os.getenv('UMBRAL_IMAGE_ATTEMPTS', '3'))
     if not 1 <= max_attempts <= 5:
         raise ValueError('Número de intentos de imagen fuera de rango')
-    recovery_budget = 2  # Bound extra SD-Turbo work across the long cut.
+    recovery_budget = 2  # Keep the existing official/legacy limit.
+    if reserve_qa:
+        from scripts.reserve_shot_retry import MAX_EXTRA_PER_VIDEO, MAX_EXTRA_PER_SHOT
+        from scripts.reserve_shot_retry import prompts as recovery_prompts, needs_retry, failure_summary
+        recovery_budget = MAX_EXTRA_PER_VIDEO
     for i, scene in enumerate(visual_shots(story)):
         scene_start = time.monotonic()
         prompt = scene_image_prompt(scene)
@@ -271,12 +275,26 @@ def generate_images(story, out, *, model_revision=None):
         # An image embedding of a group cannot tell which person belongs to a role.
         role = cast[0] if len(cast) == 1 else None
         rank_shot = ranker is not None and (strict_semantic or role is not None)
-        allow_action_retry = rank_shot and (reserve_qa or not strict_semantic)
-        attempt_limit = min(max_attempts, 2) if allow_action_retry else max_attempts
-        for attempt in range(attempt_limit + int(allow_action_retry and max_attempts > attempt_limit)):
+        allow_action_retry = rank_shot and not strict_semantic
+        attempt_limit = min(max_attempts, 2) if allow_action_retry or reserve_qa else max_attempts
+        max_extra = (MAX_EXTRA_PER_SHOT if reserve_qa else
+                     int(allow_action_retry and max_attempts > attempt_limit))
+        if reserve_qa:
+            alternatives = recovery_prompts(authored[i], story['storyboard']['continuity'], prompt,
+                fits=lambda value: len(pipe.tokenizer(value, truncation=False).input_ids)
+                                   <= pipe.tokenizer.model_max_length)
+        for attempt in range(attempt_limit + max_extra):
             attempt_prompt = prompt
-            action_retry = attempt == attempt_limit
-            if action_retry:
+            action_retry = attempt >= attempt_limit
+            if reserve_qa:
+                if action_retry:
+                    if not recovery_budget or not needs_retry(attempts):
+                        break
+                    recovery_budget -= 1
+                # Alternate framing only for this shot; previously selected shots stay fixed.
+                if alternatives:
+                    attempt_prompt = alternatives[attempt % len(alternatives)]
+            elif action_retry:
                 from scripts.umbral3_semantic import choose_candidate
                 # A model outage is not evidence that a different seed will help.
                 if recovery_budget == 0 or not any(a['semantic_margin'] is not None for a in attempts):
@@ -359,6 +377,10 @@ def generate_images(story, out, *, model_revision=None):
                     (out / 'image_quality_report.json').write_text(
                         json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
                     print(f'Plano {i + 1}: sin candidato visual que supere la comparación semántica', flush=True)
+                    if reserve_qa:
+                        print('UMBRAL_RESERVE_SHOT_REJECTED=' + json.dumps(
+                            {'scene': i + 1, 'attempts': failure_summary(attempts)},
+                            ensure_ascii=False), flush=True)
                     raise
             best_image = candidates[selected]
             best_score, best_reasons = attempts[selected]['score'], []
@@ -614,6 +636,10 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
                 return render_scheduled(story, variant, out, date, filename,
                                         music_gain=parameters_for(active_profile)['music_gain'])
         except Exception as exc:
+            # The reserve requires the exact short; rendering a long backup here
+            # wastes CPU and will never satisfy its short-format manifest.
+            if os.getenv('UMBRAL_FINISHED_RESERVE_QA') == '1':
+                raise
             # No partial experimental artifact is published. Preserve the existing daily route.
             print(f'::warning::Cinematic 5 fallback to original format ({type(exc).__name__})', flush=True)
     storyboard = None

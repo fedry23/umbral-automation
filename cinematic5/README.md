@@ -65,5 +65,5 @@ oficial vuelve a comprobar recibos, fecha, número, guion, corte y perfil
 audiovisual. Un paquete distinto no se reutiliza; quedan disponibles los
 publicadores de respaldo y sus protecciones. Un plano no semánticamente
 válido no entra en esta reserva: solo se intenta corregir ese plano, con
-un límite de dos intentos extra por vídeo. Una criba automática no es una
+hasta dos intentos extra por plano rechazado y ocho por vídeo. Una criba automática no es una
 certificación humana de anatomía o continuidad.
