@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-12",
+  "container": "17943671013185965",
+  "status": "publish_intent",
+  "episode_number": 53,
+  "slot": "09",
+  "title": "Los restos de la nevada",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 71.11054166666666,
+  "editorial_protocol": "fixed-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-12_09.jpg",
+  "opening_hook_version": "opening-hook-v1"
+}
