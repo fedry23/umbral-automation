@@ -2077,7 +2077,7 @@
     "scenes": [
       "The hook hangs from a yellow overhead crane near the entrance, establishing shot, empty industrial warehouse with an open metal door, single steel crane hook, low natural light, single photographic still",
       "One orange work glove with a torn thumb seam grips the hook, tight close up, empty industrial warehouse with an open metal door, single steel crane hook, low natural light, single photographic still",
-      "The glove clenches around the raised hook, three quarter eye level, empty industrial warehouse with an open metal door, single steel crane hook, low natural light, single photographic still",
+      "An orange canvas work glove grips a raised single steel crane hook, fingers folded tight, torn thumb seam and empty cuff visible, straight taut chain rising above, medium profile, empty industrial warehouse with an open metal door, low natural light, photographic still",
       "The worker walks towards the gravel yard, wide full body shot, empty industrial warehouse with an open metal door, dark-haired worker in grey coveralls and brown boots, low natural light, single photographic still",
       "One whole human shadow hangs from one raised arm on concrete, low eye level, empty industrial warehouse with an open metal door, low natural light, single photographic still",
       "The worker steps onto gravel beside one fresh footprint, medium view with natural occlusion, empty industrial warehouse with an open metal door, single steel crane hook, dark-haired worker in grey coveralls and brown boots, low natural light, single photographic still"
@@ -2133,9 +2133,9 @@
         },
         {
           "narration": "La cadena volvió a subir y el guante se cerró como un puño.",
-          "action": "The glove clenches around the raised hook",
+          "action": "An empty orange canvas work glove clenches around the raised hook beneath a taut chain",
           "camera": "three quarter eye level",
-          "prompt": "The glove clenches around the raised hook, three quarter eye level, empty industrial warehouse with an open metal door, single steel crane hook, low natural light, single photographic still",
+          "prompt": "An orange canvas work glove grips a raised single steel crane hook, fingers folded tight, torn thumb seam and empty cuff visible, straight taut chain rising above, medium profile, empty industrial warehouse with an open metal door, low natural light, photographic still",
           "references": [
             "place",
             "prop"
@@ -2148,7 +2148,7 @@
           "framing": "three quarter eye level",
           "wardrobe": "not visible",
           "characters": "no defined cast",
-          "objects": "The glove clenches around the raised hook"
+          "objects": "An empty orange canvas work glove clenches around the raised hook beneath a taut chain"
         },
         {
           "narration": "En la nave solo se oía el golpecito del gancho contra el último eslabón. Caminé hacia la salida. El guante se movió al ritmo de mis pasos, aunque la cadena seguía vertical.",
