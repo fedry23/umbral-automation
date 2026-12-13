@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-13",
+  "container": "17943998739185965",
+  "status": "publish_intent",
+  "episode_number": 55,
+  "slot": "21",
+  "title": "La cadena del puente gr\u00faa",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "music-minus-1.4db",
+    "music_gain": 0.85
+  },
+  "duration_seconds": 58.35675,
+  "editorial_protocol": "fixed-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-13.jpg"
+}
