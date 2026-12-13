@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Contact sheets from official stored MP4s matched to Instagram receipt, including historical tests; judged against visible subtitles. A missing label is not artistic approval.",
-  "reviewed_at": "2026-12-09",
+  "reviewed_at": "2026-12-13",
   "reviews": [
     {
       "title": "La costura",
@@ -522,6 +522,19 @@
       ],
       "notes": "El plano 3 no muestra al conductor colocando el retrovisor. En el plano 5 no se distingue el mismo conductor ni el asiento mojado y hundido; el plano final no conserva la grieta del espejo. Intro y cierre visibles. El SHA-256 del MP4 oficial servido por Pages coincide con el render revisado.",
       "sampled_frames": 17
+    },
+    {
+      "title": "La pinza del tendedero",
+      "instagram_media_id": "17873367369658016",
+      "permalink": "https://www.instagram.com/reel/Dg4lBsphV9u/",
+      "receipt": "2026-12-13_09",
+      "status": "reviewed",
+      "labels": [
+        "mismatch",
+        "continuity"
+      ],
+      "notes": "En el tendedero aparecen telas sin la forma clara de la camisa. En el plano final se ve a un hombre de perfil, pero no se distingue el botón blanco del puño contra el cristal ni se lee claramente la figura como reflejo. No se atribuye este montaje a la reserva privada ni a un reintento concreto. Intro y cierre visibles.",
+      "sampled_frames": 13
     }
   ]
 }
