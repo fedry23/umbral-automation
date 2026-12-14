@@ -5137,5 +5137,97 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026121801
+  },
+  "2026-12-19_09": {
+    "title": "El papel de lija",
+    "hook": "La lija trasladaba las marcas.",
+    "caption": "Una raya desapareció de una cómoda y volvió en un lugar imposible. ¿Cuándo habrías dejado de lijar? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "La lija trasladaba las marcas. Quité una raya curva de una cómoda. La marca apareció en la mesa. Cuando la lijé, volvió en la pared que tocaba el banco. Resbalé y apoyé la palma sobre la pared. El papel de lija rozó la raya. La pared quedó lisa. La misma luna apareció en mi palma. Solté el papel antes de tocar nada más.",
+    "scenes": [
+      "Crescent scratch on wooden panel, dim furniture restoration workshop, old wooden workbench, detail, cold directional light, realistic cinematic vertical illustration, no text",
+      "Crescent scratch on plaster beside workbench, dim furniture restoration workshop, old wooden workbench, medium view, cold directional light, realistic cinematic vertical illustration, no text",
+      "Sanding paper against scratched plaster, dim furniture restoration workshop, old wooden workbench, close view, cold directional light, realistic cinematic vertical illustration, no text",
+      "Crescent mark across an open palm, dim furniture restoration workshop, old wooden workbench, tight detail, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "dim furniture restoration workshop",
+        "object": "old wooden workbench"
+      },
+      "shots": [
+        {
+          "action": "Crescent scratch on wooden panel",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "detail",
+          "narration": "La lija trasladaba las marcas. Quité una raya curva de una cómoda.",
+          "prompt": "Crescent scratch on wooden panel, dim furniture restoration workshop, old wooden workbench, detail, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "dim furniture restoration workshop",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "detail",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "old wooden workbench"
+        },
+        {
+          "action": "Crescent scratch on plaster beside workbench",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium view",
+          "narration": "La marca apareció en la mesa. Cuando la lijé, volvió en la pared que tocaba el banco.",
+          "prompt": "Crescent scratch on plaster beside workbench, dim furniture restoration workshop, old wooden workbench, medium view, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "dim furniture restoration workshop",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "medium view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "old wooden workbench"
+        },
+        {
+          "action": "Sanding paper against scratched plaster",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close view",
+          "narration": "Resbalé y apoyé la palma sobre la pared. El papel de lija rozó la raya.",
+          "prompt": "Sanding paper against scratched plaster, dim furniture restoration workshop, old wooden workbench, close view, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "dim furniture restoration workshop",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "old wooden workbench"
+        },
+        {
+          "action": "Crescent mark across an open palm",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight detail",
+          "narration": "La pared quedó lisa. La misma luna apareció en mi palma. Solté el papel antes de tocar nada más.",
+          "prompt": "Crescent mark across an open palm, dim furniture restoration workshop, old wooden workbench, tight detail, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "dim furniture restoration workshop",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "tight detail",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "old wooden workbench"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026121900
   }
 }

@@ -2497,5 +2497,90 @@
     },
     "editorial_protocol": "fixed-v1",
     "publish_date": "2026-12-18"
+  },
+  {
+    "title": "El papel de lija",
+    "hook": "La lija trasladaba las marcas.",
+    "caption": "Una raya desapareció de una cómoda y volvió en un lugar imposible. ¿Cuándo habrías dejado de lijar? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "La lija trasladaba las marcas. Restauraba una cómoda en el taller de mi padre. En uno de sus laterales había una raya curva, como una luna pequeña. Pasé la lija sobre la raya hasta quitarla. Al limpiar el polvo descubrí la misma curva en la superficie de la mesa donde descansaba la cómoda. Pensé que era una coincidencia. Lijé la marca de la mesa. La madera quedó lisa, pero la curva apareció en la pared que tocaba el banco. Comprendí que la lija trasladaba el daño a lo siguiente que tocaba la superficie. Aparté la mesa y dejé el papel de lija sobre el suelo. Me agaché para recogerlo. Resbalé y apoyé la palma sobre la pared, junto a la curva. El papel cayó contra aquella marca y la rozó. La pared quedó limpia. En mi palma apareció una raya curva. La cómoda tenía muchas más marcas. Tiré la lija al suelo antes de tocar nada más.",
+    "scenes": [
+      "Crescent scratch in faded wooden finish, dim furniture restoration workshop, old wooden workbench, close side angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Identical crescent scratch in the workbench surface, dim furniture restoration workshop, old wooden workbench, overhead detail, cold directional light, realistic cinematic vertical illustration, no text",
+      "Crescent scratch on plaster just above the workbench, dim furniture restoration workshop, old wooden workbench, medium side angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Sanding paper lying alone on bare concrete, dim furniture restoration workshop, old wooden workbench, low floor angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Sanding paper resting against the scratched plaster, dim furniture restoration workshop, old wooden workbench, tight low angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Crescent scratch across an open palm above the workbench, dim furniture restoration workshop, old wooden workbench, close detail, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "dim furniture restoration workshop",
+        "object": "old wooden workbench"
+      },
+      "shots": [
+        {
+          "action": "Crescent scratch in faded wooden finish",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close side angle",
+          "narration": "La lija trasladaba las marcas. Restauraba una cómoda en el taller de mi padre. En uno de sus laterales había una raya curva, como una luna pequeña.",
+          "prompt": "Crescent scratch in faded wooden finish, dim furniture restoration workshop, old wooden workbench, close side angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Identical crescent scratch in the workbench surface",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "overhead detail",
+          "narration": "Pasé la lija sobre la raya hasta quitarla. Al limpiar el polvo descubrí la misma curva en la superficie de la mesa donde descansaba la cómoda.",
+          "prompt": "Identical crescent scratch in the workbench surface, dim furniture restoration workshop, old wooden workbench, overhead detail, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Crescent scratch on plaster just above the workbench",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium side angle",
+          "narration": "Pensé que era una coincidencia. Lijé la marca de la mesa. La madera quedó lisa, pero la curva apareció en la pared que tocaba el banco.",
+          "prompt": "Crescent scratch on plaster just above the workbench, dim furniture restoration workshop, old wooden workbench, medium side angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Sanding paper lying alone on bare concrete",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low floor angle",
+          "narration": "Comprendí que la lija trasladaba el daño a lo siguiente que tocaba la superficie. Aparté la mesa y dejé el papel de lija sobre el suelo.",
+          "prompt": "Sanding paper lying alone on bare concrete, dim furniture restoration workshop, old wooden workbench, low floor angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Sanding paper resting against the scratched plaster",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight low angle",
+          "narration": "Me agaché para recogerlo. Resbalé y apoyé la palma sobre la pared, junto a la curva. El papel cayó contra aquella marca y la rozó.",
+          "prompt": "Sanding paper resting against the scratched plaster, dim furniture restoration workshop, old wooden workbench, tight low angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Crescent scratch across an open palm above the workbench",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close detail",
+          "narration": "La pared quedó limpia. En mi palma apareció una raya curva. La cómoda tenía muchas más marcas. Tiré la lija al suelo antes de tocar nada más.",
+          "prompt": "Crescent scratch across an open palm above the workbench, dim furniture restoration workshop, old wooden workbench, close detail, cold directional light, realistic cinematic vertical illustration, no text"
+        }
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-19"
   }
 ]
