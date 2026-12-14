@@ -5396,5 +5396,97 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026122000
+  },
+  "2026-12-20_21": {
+    "title": "El muelle del colchón",
+    "hook": "El colchón se hundía sin nadie encima.",
+    "caption": "En una habitación vacía, un colchón repetía una presión que nadie podía explicar. ¿Habrías dormido allí? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "El colchón se hundía sin nadie encima. Dejé una caja sobre una esquina. Apareció otra marca al otro lado. Retiré la caja y ambas desaparecieron. Al tocar un muelle, el colchón atrapó mi martillo. Intenté abrirlo y el pliegue atrapó mis dedos. Liberé una mano. Junto a la otra apareció un hundimiento nuevo, como si alguien más apretara.",
+    "scenes": [
+      "Toolbox on striped mattress, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, medium angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Empty matching indentation on mattress, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, overhead angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Folded mattress trapping hammer handle, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, close side angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Deep indentation beside a hand trapped in folded fabric, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, tight detail, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "unoccupied bedroom in an old boarding house",
+        "object": "striped mattress with exposed steel spring"
+      },
+      "shots": [
+        {
+          "action": "Toolbox on striped mattress",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium angle",
+          "narration": "El colchón se hundía sin nadie encima. Dejé una caja sobre una esquina.",
+          "prompt": "Toolbox on striped mattress, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, medium angle, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "unoccupied bedroom in an old boarding house",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "medium angle",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "striped mattress with exposed steel spring"
+        },
+        {
+          "action": "Empty matching indentation on mattress",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "overhead angle",
+          "narration": "Apareció otra marca al otro lado. Retiré la caja y ambas desaparecieron.",
+          "prompt": "Empty matching indentation on mattress, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, overhead angle, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "unoccupied bedroom in an old boarding house",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "overhead angle",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "striped mattress with exposed steel spring"
+        },
+        {
+          "action": "Folded mattress trapping hammer handle",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close side angle",
+          "narration": "Al tocar un muelle, el colchón atrapó mi martillo. Intenté abrirlo y el pliegue atrapó mis dedos.",
+          "prompt": "Folded mattress trapping hammer handle, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, close side angle, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "unoccupied bedroom in an old boarding house",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "close side angle",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "striped mattress with exposed steel spring"
+        },
+        {
+          "action": "Deep indentation beside a hand trapped in folded fabric",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight detail",
+          "narration": "Liberé una mano. Junto a la otra apareció un hundimiento nuevo, como si alguien más apretara.",
+          "prompt": "Deep indentation beside a hand trapped in folded fabric, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, tight detail, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "unoccupied bedroom in an old boarding house",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "tight detail",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "striped mattress with exposed steel spring"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122001
   }
 }

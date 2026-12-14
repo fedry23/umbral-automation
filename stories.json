@@ -2856,5 +2856,90 @@
     },
     "editorial_protocol": "fixed-v1",
     "publish_date": "2026-12-19"
+  },
+  {
+    "title": "El muelle del colchón",
+    "hook": "El colchón se hundía sin nadie encima.",
+    "caption": "En una habitación vacía, un colchón repetía una presión que nadie podía explicar. ¿Habrías dormido allí? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "El colchón se hundía sin nadie encima. Había ido a vaciar una pensión cerrada y en la última habitación encontré un colchón roto con un muelle al descubierto. Dejé mi caja de herramientas sobre una esquina. Apareció otro hundimiento idéntico en el extremo opuesto del colchón, aunque allí no había puesto absolutamente nada. Retiré la caja y ambas marcas desaparecieron. Apreté un punto con el mango de un martillo. Otro punto se hundió al mismo tiempo, al otro lado. Quise comprobar si un muelle estaba enganchado al otro extremo. Levanté el colchón contra la pared y presioné el metal que sobresalía con el martillo. El colchón se dobló por la mitad y atrapó mi martillo. Intenté abrirlo apoyando ambas manos sobre la tela, pero las marcas opuestas me sujetaron los dedos. Tiré hacia atrás y conseguí liberar una mano. La otra seguía atrapada en el pliegue. Vi hundirse la tela a su lado, como si alguien más apretara.",
+    "scenes": [
+      "Sunken striped mattress with a protruding spring, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, wide side angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Toolbox on mattress with a second empty indentation, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, high oblique angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Two small matching depressions on the mattress surface, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, close overhead angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Mattress tilted against wall showing exposed spring, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, medium side angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Folded mattress trapping a hammer handle, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, close side angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Deep indentation beside a hand trapped in folded fabric, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, tight side detail, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "unoccupied bedroom in an old boarding house",
+        "object": "striped mattress with exposed steel spring"
+      },
+      "shots": [
+        {
+          "action": "Sunken striped mattress with a protruding spring",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide side angle",
+          "narration": "El colchón se hundía sin nadie encima. Había ido a vaciar una pensión cerrada y en la última habitación encontré un colchón roto con un muelle al descubierto.",
+          "prompt": "Sunken striped mattress with a protruding spring, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, wide side angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Toolbox on mattress with a second empty indentation",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "high oblique angle",
+          "narration": "Dejé mi caja de herramientas sobre una esquina. Apareció otro hundimiento idéntico en el extremo opuesto del colchón, aunque allí no había puesto absolutamente nada.",
+          "prompt": "Toolbox on mattress with a second empty indentation, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, high oblique angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Two small matching depressions on the mattress surface",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close overhead angle",
+          "narration": "Retiré la caja y ambas marcas desaparecieron. Apreté un punto con el mango de un martillo. Otro punto se hundió al mismo tiempo, al otro lado.",
+          "prompt": "Two small matching depressions on the mattress surface, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, close overhead angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Mattress tilted against wall showing exposed spring",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium side angle",
+          "narration": "Quise comprobar si un muelle estaba enganchado al otro extremo. Levanté el colchón contra la pared y presioné el metal que sobresalía con el martillo.",
+          "prompt": "Mattress tilted against wall showing exposed spring, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, medium side angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Folded mattress trapping a hammer handle",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close side angle",
+          "narration": "El colchón se dobló por la mitad y atrapó mi martillo. Intenté abrirlo apoyando ambas manos sobre la tela, pero las marcas opuestas me sujetaron los dedos.",
+          "prompt": "Folded mattress trapping a hammer handle, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, close side angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Deep indentation beside a hand trapped in folded fabric",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight side detail",
+          "narration": "Tiré hacia atrás y conseguí liberar una mano. La otra seguía atrapada en el pliegue. Vi hundirse la tela a su lado, como si alguien más apretara.",
+          "prompt": "Deep indentation beside a hand trapped in folded fabric, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, tight side detail, cold directional light, realistic cinematic vertical illustration, no text"
+        }
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-20"
   }
 ]
