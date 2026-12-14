@@ -4953,5 +4953,97 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 95217
+  },
+  "2026-12-18_09": {
+    "title": "El sobre de semillas",
+    "hook": "Las semillas germinaban sobre mis pasos.",
+    "caption": "En el vivero quedaron unas semillas que brotaban donde nadie había sembrado. ¿Te atreverías a seguir su rastro? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "Las semillas germinaban sobre mis pasos. Encontré un sobre abierto en el vivero. Cada huella que dejaba sobre el cemento producía un tallo. Probé con una zona limpia y brotó otro. Corrí hacia la salida, pero los tallos cubrieron la puerta. Al volver vi una bota vieja atrapada entre raíces. Me quedé inmóvil. Bajo mis botas aparecieron dos puntas verdes. No hacía falta caminar.",
+    "scenes": [
+      "Open seed envelope on concrete, abandoned nursery greenhouse, small brown seed envelope, close view, cold directional light, realistic cinematic vertical illustration, no text",
+      "Green seedlings tracing dusty footprints, abandoned nursery greenhouse, small brown seed envelope, low angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Roots and stems blocking doorway beside a discarded boot, abandoned nursery greenhouse, small brown seed envelope, wide angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Two sprouts beside stationary boot soles, abandoned nursery greenhouse, small brown seed envelope, close floor detail, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "abandoned nursery greenhouse",
+        "object": "small brown seed envelope"
+      },
+      "shots": [
+        {
+          "action": "Open seed envelope on concrete",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close view",
+          "narration": "Las semillas germinaban sobre mis pasos. Encontré un sobre abierto en el vivero.",
+          "prompt": "Open seed envelope on concrete, abandoned nursery greenhouse, small brown seed envelope, close view, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "abandoned nursery greenhouse",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "small brown seed envelope"
+        },
+        {
+          "action": "Green seedlings tracing dusty footprints",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low angle",
+          "narration": "Cada huella que dejaba sobre el cemento producía un tallo. Probé con una zona limpia y brotó otro.",
+          "prompt": "Green seedlings tracing dusty footprints, abandoned nursery greenhouse, small brown seed envelope, low angle, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "abandoned nursery greenhouse",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "low angle",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "small brown seed envelope"
+        },
+        {
+          "action": "Roots and stems blocking doorway beside a discarded boot",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide angle",
+          "narration": "Corrí hacia la salida, pero los tallos cubrieron la puerta. Al volver vi una bota vieja atrapada entre raíces.",
+          "prompt": "Roots and stems blocking doorway beside a discarded boot, abandoned nursery greenhouse, small brown seed envelope, wide angle, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "abandoned nursery greenhouse",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "wide angle",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "small brown seed envelope"
+        },
+        {
+          "action": "Two sprouts beside stationary boot soles",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close floor detail",
+          "narration": "Me quedé inmóvil. Bajo mis botas aparecieron dos puntas verdes. No hacía falta caminar.",
+          "prompt": "Two sprouts beside stationary boot soles, abandoned nursery greenhouse, small brown seed envelope, close floor detail, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "abandoned nursery greenhouse",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "close floor detail",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "small brown seed envelope"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026121800
   }
 }

@@ -2412,5 +2412,90 @@
     },
     "editorial_protocol": "fixed-v1",
     "publish_date": "2026-12-17"
+  },
+  {
+    "title": "El sobre de semillas",
+    "hook": "Las semillas germinaban sobre mis pasos.",
+    "caption": "En el vivero quedaron unas semillas que brotaban donde nadie había sembrado. ¿Te atreverías a seguir su rastro? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "Las semillas germinaban sobre mis pasos. Trabajaba de noche en un vivero y encontré un sobre abierto junto a la puerta del almacén. Dentro quedaban tres semillas negras. Al regresar con la escoba vi una hilera de brotes verdes sobre el cemento. Cada uno ocupaba exactamente el lugar donde había apoyado una bota. Para comprobarlo pisé una zona limpia y esperé. Del centro de mi huella salió un tallo. La raíz atravesó el suelo sin hacer ruido. Recogí el sobre para tirarlo fuera. Al caminar hacia la salida los brotes nuevos crecieron deprisa y sus hojas cubrieron las juntas de la puerta. Intenté volver por donde había venido. Los tallos de mis primeras huellas ya eran gruesos y habían levantado el cemento. Entre ellos distinguí una bota vieja. Dejé de moverme. En el polvo, debajo de mis dos botas, asomaron las puntas verdes. Las raíces ya no necesitaban que levantara los pies.",
+    "scenes": [
+      "Open seed envelope with three black seeds on concrete, abandoned nursery greenhouse, small brown seed envelope, close tabletop angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Small green seedlings along boot prints in concrete dust, abandoned nursery greenhouse, small brown seed envelope, low floor angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Single seedling emerging from a fresh dusty footprint, abandoned nursery greenhouse, small brown seed envelope, macro floor angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Seedlings clustered tightly along the closed door threshold, abandoned nursery greenhouse, small brown seed envelope, wide low angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Thick stems splitting concrete beside one discarded boot, abandoned nursery greenhouse, small brown seed envelope, medium ground angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Two green shoots emerging beside stationary boot soles, abandoned nursery greenhouse, small brown seed envelope, tight ground detail, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "abandoned nursery greenhouse",
+        "object": "small brown seed envelope"
+      },
+      "shots": [
+        {
+          "action": "Open seed envelope with three black seeds on concrete",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close tabletop angle",
+          "narration": "Las semillas germinaban sobre mis pasos. Trabajaba de noche en un vivero y encontré un sobre abierto junto a la puerta del almacén. Dentro quedaban tres semillas negras.",
+          "prompt": "Open seed envelope with three black seeds on concrete, abandoned nursery greenhouse, small brown seed envelope, close tabletop angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Small green seedlings along boot prints in concrete dust",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low floor angle",
+          "narration": "Al regresar con la escoba vi una hilera de brotes verdes sobre el cemento. Cada uno ocupaba exactamente el lugar donde había apoyado una bota.",
+          "prompt": "Small green seedlings along boot prints in concrete dust, abandoned nursery greenhouse, small brown seed envelope, low floor angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Single seedling emerging from a fresh dusty footprint",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro floor angle",
+          "narration": "Para comprobarlo pisé una zona limpia y esperé. Del centro de mi huella salió un tallo. La raíz atravesó el suelo sin hacer ruido.",
+          "prompt": "Single seedling emerging from a fresh dusty footprint, abandoned nursery greenhouse, small brown seed envelope, macro floor angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Seedlings clustered tightly along the closed door threshold",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide low angle",
+          "narration": "Recogí el sobre para tirarlo fuera. Al caminar hacia la salida los brotes nuevos crecieron deprisa y sus hojas cubrieron las juntas de la puerta.",
+          "prompt": "Seedlings clustered tightly along the closed door threshold, abandoned nursery greenhouse, small brown seed envelope, wide low angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Thick stems splitting concrete beside one discarded boot",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium ground angle",
+          "narration": "Intenté volver por donde había venido. Los tallos de mis primeras huellas ya eran gruesos y habían levantado el cemento. Entre ellos distinguí una bota vieja.",
+          "prompt": "Thick stems splitting concrete beside one discarded boot, abandoned nursery greenhouse, small brown seed envelope, medium ground angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Two green shoots emerging beside stationary boot soles",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight ground detail",
+          "narration": "Dejé de moverme. En el polvo, debajo de mis dos botas, asomaron las puntas verdes. Las raíces ya no necesitaban que levantara los pies.",
+          "prompt": "Two green shoots emerging beside stationary boot soles, abandoned nursery greenhouse, small brown seed envelope, tight ground detail, cold directional light, realistic cinematic vertical illustration, no text"
+        }
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-18"
   }
 ]
