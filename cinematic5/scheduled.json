@@ -5488,5 +5488,97 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026122001
+  },
+  "2026-12-21_09": {
+    "title": "La baldosa del vestíbulo",
+    "hook": "El vestíbulo perdía una baldosa con cada paso.",
+    "caption": "El suelo de un edificio vacío empezó a cambiar bajo los pies del vigilante. ¿Habrías seguido andando? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "El vestíbulo perdía una baldosa con cada paso. Entré para revisar una alarma. Caminé hacia el mostrador. La pared avanzó una baldosa. Intenté llegar a la puerta contando las juntas. Al quinto paso la puerta ya estaba torcida entre las paredes. Me quedé quieto. Solo quedaban dos baldosas bajo mis botas. No podía dar otro paso.",
+    "scenes": [
+      "Checkerboard floor inside empty hall, empty municipal building entrance hall, black and white tiled floor, wide view, cold directional light, realistic cinematic vertical illustration, no text",
+      "Exit door across narrowing checkerboard floor, empty municipal building entrance hall, black and white tiled floor, low view, cold directional light, realistic cinematic vertical illustration, no text",
+      "Doorframe squeezed between walls, empty municipal building entrance hall, black and white tiled floor, wide angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Two boots planted on the last floor tiles, empty municipal building entrance hall, black and white tiled floor, downward view, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "empty municipal building entrance hall",
+        "object": "black and white tiled floor"
+      },
+      "shots": [
+        {
+          "action": "Checkerboard floor inside empty hall",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide view",
+          "narration": "El vestíbulo perdía una baldosa con cada paso. Entré para revisar una alarma.",
+          "prompt": "Checkerboard floor inside empty hall, empty municipal building entrance hall, black and white tiled floor, wide view, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "empty municipal building entrance hall",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "wide view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "black and white tiled floor"
+        },
+        {
+          "action": "Exit door across narrowing checkerboard floor",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low view",
+          "narration": "Caminé hacia el mostrador. La pared avanzó una baldosa. Intenté llegar a la puerta contando las juntas.",
+          "prompt": "Exit door across narrowing checkerboard floor, empty municipal building entrance hall, black and white tiled floor, low view, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "empty municipal building entrance hall",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "low view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "black and white tiled floor"
+        },
+        {
+          "action": "Doorframe squeezed between walls",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide angle",
+          "narration": "Al quinto paso la puerta ya estaba torcida entre las paredes. Me quedé quieto.",
+          "prompt": "Doorframe squeezed between walls, empty municipal building entrance hall, black and white tiled floor, wide angle, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "empty municipal building entrance hall",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "wide angle",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "black and white tiled floor"
+        },
+        {
+          "action": "Two boots planted on the last floor tiles",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "downward view",
+          "narration": "Solo quedaban dos baldosas bajo mis botas. No podía dar otro paso.",
+          "prompt": "Two boots planted on the last floor tiles, empty municipal building entrance hall, black and white tiled floor, downward view, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "empty municipal building entrance hall",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "downward view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "black and white tiled floor"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122100
   }
 }

@@ -2667,5 +2667,90 @@
     },
     "series": "archive",
     "publish_date": "2026-12-20"
+  },
+  {
+    "title": "La baldosa del vestíbulo",
+    "hook": "El vestíbulo perdía una baldosa con cada paso.",
+    "caption": "El suelo de un edificio vacío empezó a cambiar bajo los pies del vigilante. ¿Habrías seguido andando? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "El vestíbulo perdía una baldosa con cada paso. Había entrado en un edificio municipal cerrado para revisar una alarma. El suelo era un damero blanco y negro. Di un paso y oí un golpe seco. Detrás de mi bota había desaparecido una fila de baldosas. Los dos extremos del vestíbulo parecían más próximos. Para asegurarme di otro paso hacia el mostrador. La pared del fondo avanzó la anchura de una baldosa. Dejé de caminar inmediatamente y miré la puerta. La salida quedaba a seis baldosas. Calculé que podía llegar antes de que el espacio se cerrase, así que avancé contando las juntas del suelo. Al quinto paso quedaban dos filas de baldosas entre las paredes. La puerta estaba torcida porque el marco ya no cabía en el vestíbulo. No di el último paso. Miré hacia abajo. Una baldosa blanca quedaba bajo cada bota. Si levantaba cualquiera de ellas, mi cuerpo tendría que caber en una sola.",
+    "scenes": [
+      "Checkerboard tiles stretching across an empty entrance hall, empty municipal building entrance hall, black and white tiled floor, wide low angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Checkerboard floor with a missing row between aligned walls, empty municipal building entrance hall, black and white tiled floor, low oblique angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Desk pressed unusually close to the back wall, empty municipal building entrance hall, black and white tiled floor, wide frontal angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Exit door beyond six checkerboard tiles, empty municipal building entrance hall, black and white tiled floor, low frontal angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Doorframe squeezed between narrowing walls, empty municipal building entrance hall, black and white tiled floor, wide frontal angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Two boots planted on the last white floor tiles between close walls, empty municipal building entrance hall, black and white tiled floor, tight downward angle, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "empty municipal building entrance hall",
+        "object": "black and white tiled floor"
+      },
+      "shots": [
+        {
+          "action": "Checkerboard tiles stretching across an empty entrance hall",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide low angle",
+          "narration": "El vestíbulo perdía una baldosa con cada paso. Había entrado en un edificio municipal cerrado para revisar una alarma. El suelo era un damero blanco y negro.",
+          "prompt": "Checkerboard tiles stretching across an empty entrance hall, empty municipal building entrance hall, black and white tiled floor, wide low angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Checkerboard floor with a missing row between aligned walls",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low oblique angle",
+          "narration": "Di un paso y oí un golpe seco. Detrás de mi bota había desaparecido una fila de baldosas. Los dos extremos del vestíbulo parecían más próximos.",
+          "prompt": "Checkerboard floor with a missing row between aligned walls, empty municipal building entrance hall, black and white tiled floor, low oblique angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Desk pressed unusually close to the back wall",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide frontal angle",
+          "narration": "Para asegurarme di otro paso hacia el mostrador. La pared del fondo avanzó la anchura de una baldosa. Dejé de caminar inmediatamente y miré la puerta.",
+          "prompt": "Desk pressed unusually close to the back wall, empty municipal building entrance hall, black and white tiled floor, wide frontal angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Exit door beyond six checkerboard tiles",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low frontal angle",
+          "narration": "La salida quedaba a seis baldosas. Calculé que podía llegar antes de que el espacio se cerrase, así que avancé contando las juntas del suelo.",
+          "prompt": "Exit door beyond six checkerboard tiles, empty municipal building entrance hall, black and white tiled floor, low frontal angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Doorframe squeezed between narrowing walls",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide frontal angle",
+          "narration": "Al quinto paso quedaban dos filas de baldosas entre las paredes. La puerta estaba torcida porque el marco ya no cabía en el vestíbulo.",
+          "prompt": "Doorframe squeezed between narrowing walls, empty municipal building entrance hall, black and white tiled floor, wide frontal angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Two boots planted on the last white floor tiles between close walls",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight downward angle",
+          "narration": "No di el último paso. Miré hacia abajo. Una baldosa blanca quedaba bajo cada bota. Si levantaba cualquiera de ellas, mi cuerpo tendría que caber en una sola.",
+          "prompt": "Two boots planted on the last white floor tiles between close walls, empty municipal building entrance hall, black and white tiled floor, tight downward angle, cold directional light, realistic cinematic vertical illustration, no text"
+        }
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-21"
   }
 ]
