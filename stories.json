@@ -2223,7 +2223,7 @@
     "narration": "El billete de vuelta tenía la misma muesca que acababa de hacerle al de ida. Trabajo limpiando el apeadero al final del turno. Para tirar los billetes usados los marco con una perforadora vieja que deja dos medias lunas juntas. Aquella noche encontré uno en el banco, lo marqué y lo eché al cubo. Al encender la luz del andén, el mismo cartón había vuelto al banco y llevaba mi nombre escrito a lápiz. Lo guardé en el bolsillo para enseñárselo al vigilante. Al pasar junto al cartel de horarios oí un tren detrás de mí. En la vía no había nada. Volví al banco porque por debajo de la madera salía luz, como si hubiera un vagón encendido bajo el suelo. Acerqué el billete a la ranura entre dos tablas. Desde abajo alguien lo recogió. Por la ranura asomó el billete de vuelta. Llevaba la misma muesca. Cuando di un paso atrás, oí la perforadora bajo mi pie y encontré dos medias lunas en la suela.",
     "scenes": [
       "The cleaner leans beside an empty green station bench, natural medium shot, empty station platform with a green slatted bench, buff card ticket with two crescent notches, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
-      "The cleaner uses a brass punch on one ticket, close detail with joint attached, empty station platform with a green slatted bench, buff card ticket with two crescent notches, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
+      "Two navy-cuffed hands press an old brass punch onto a buff card ticket with two crescent notches. Punch jaws meet the ticket edge; the paired cuts show beside them. Tight overhead close-up, empty station platform with a green slatted bench blurred behind, realistic photograph.",
       "The ticket lies flat on the green bench with one pencil mark, three quarter eye level, empty station platform with a green slatted bench, buff card ticket with two crescent notches, low natural light, single photographic still",
       "The cleaner looks down an empty rail line beneath a lamp, natural medium shot, empty station platform with a green slatted bench, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
       "The cleaner reaches towards a warm slit between two wooden slats, natural medium shot, empty station platform with a green slatted bench, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
@@ -2264,25 +2264,22 @@
         },
         {
           "narration": "Para tirar los billetes usados los marco con una perforadora vieja que deja dos medias lunas juntas. Aquella noche encontré uno en el banco, lo marqué y lo eché al cubo.",
-          "action": "The cleaner uses a brass punch on one ticket",
-          "camera": "close detail with joint attached",
-          "prompt": "The cleaner uses a brass punch on one ticket, close detail with joint attached, empty station platform with a green slatted bench, buff card ticket with two crescent notches, short-haired cleaner in a navy jacket and black-soled boots, low natural light, single photographic still",
+          "action": "Two navy-cuffed hands press an old brass punch against a ticket edge, leaving paired crescent cuts",
+          "camera": "tight overhead close-up",
+          "prompt": "Two navy-cuffed hands press an old brass punch onto a buff card ticket with two crescent notches. Punch jaws meet the ticket edge; the paired cuts show beside them. Tight overhead close-up, empty station platform with a green slatted bench blurred behind, realistic photograph.",
           "references": [
             "place",
-            "prop",
-            "lead"
+            "prop"
           ],
-          "visible_cast": [
-            "lead"
-          ],
-          "character_framing": "detail",
+          "visible_cast": [],
+          "character_framing": null,
           "location": "empty station platform with a green slatted bench",
           "lighting": "low natural light",
           "emotion": "unease",
-          "framing": "close detail with joint attached",
-          "wardrobe": "short-haired cleaner in a navy jacket and black-soled boots",
-          "characters": "short-haired cleaner in a navy jacket and black-soled boots",
-          "objects": "The cleaner uses a brass punch on one ticket"
+          "framing": "tight overhead close-up",
+          "wardrobe": "navy jacket cuffs",
+          "characters": "only two hands",
+          "objects": "old brass punch and buff card ticket with two crescent notches"
         },
         {
           "narration": "Al encender la luz del andén, el mismo cartón había vuelto al banco y llevaba mi nombre escrito a lápiz. Lo guardé en el bolsillo para enseñárselo al vigilante.",
