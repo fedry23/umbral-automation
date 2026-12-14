@@ -2941,5 +2941,90 @@
     },
     "editorial_protocol": "fixed-v1",
     "publish_date": "2026-12-20"
+  },
+  {
+    "title": "El saco de dormir",
+    "hook": "El saco se cerraba cuando alguien respiraba.",
+    "caption": "En un refugio desierto, un saco vacío empezó a cerrarse solo. ¿Te habrías acercado a comprobarlo? #UmbralTerror #RelatosDeTerror #Suspense",
+    "narration": "El saco se cerraba cuando alguien respiraba. Había llegado a un refugio de montaña para pasar la noche. Sobre el banco encontré un saco de dormir abierto. Me incliné sobre él y escuché un pequeño ruido metálico. Con cada espiración, la cremallera avanzaba un diente sin que nadie tirase de ella. Dejé de respirar. La cremallera se detuvo. Solté el aire y avanzó de nuevo. Quise comprobar qué había dentro antes de guardar el saco lejos de mis cosas. Deslicé mi linterna dentro del saco para iluminar el fondo. Al respirar, la cremallera se cerró sobre el cordón de la linterna y la dejó atrapada. Tiré del cordón para recuperarla. La tela se deslizó hasta el borde del banco y la abertura rodeó mi muñeca. Contuve el aire otra vez. La cremallera quedó inmóvil a medio cerrar. La puerta estaba abierta, pero tenía que soltar el aire para gritar. Y la linterna seguía brillando dentro del saco.",
+    "scenes": [
+      "Open green sleeping bag spread across a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide side angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Silver zipper slider halfway along the open fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, macro side angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Narrow opening between the two zipper edges, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close overhead angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Flashlight cord caught between closed zipper teeth, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close detail, cold directional light, realistic cinematic vertical illustration, no text",
+      "Green fabric opening around a sleeve at the wrist, isolated mountain shelter at night, dark green sleeping bag with silver zipper, medium side angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Silver zipper stopped beside a trapped sleeve with light glowing through fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, tight side angle, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "isolated mountain shelter at night",
+        "object": "dark green sleeping bag with silver zipper"
+      },
+      "shots": [
+        {
+          "action": "Open green sleeping bag spread across a wooden bench",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide side angle",
+          "narration": "El saco se cerraba cuando alguien respiraba. Había llegado a un refugio de montaña para pasar la noche. Sobre el banco encontré un saco de dormir abierto.",
+          "prompt": "Open green sleeping bag spread across a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide side angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Silver zipper slider halfway along the open fabric",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro side angle",
+          "narration": "Me incliné sobre él y escuché un pequeño ruido metálico. Con cada espiración, la cremallera avanzaba un diente sin que nadie tirase de ella. Dejé de respirar.",
+          "prompt": "Silver zipper slider halfway along the open fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, macro side angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Narrow opening between the two zipper edges",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close overhead angle",
+          "narration": "La cremallera se detuvo. Solté el aire y avanzó de nuevo. Quise comprobar qué había dentro antes de guardar el saco lejos de mis cosas.",
+          "prompt": "Narrow opening between the two zipper edges, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close overhead angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Flashlight cord caught between closed zipper teeth",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close detail",
+          "narration": "Deslicé mi linterna dentro del saco para iluminar el fondo. Al respirar, la cremallera se cerró sobre el cordón de la linterna y la dejó atrapada.",
+          "prompt": "Flashlight cord caught between closed zipper teeth, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close detail, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Green fabric opening around a sleeve at the wrist",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium side angle",
+          "narration": "Tiré del cordón para recuperarla. La tela se deslizó hasta el borde del banco y la abertura rodeó mi muñeca. Contuve el aire otra vez.",
+          "prompt": "Green fabric opening around a sleeve at the wrist, isolated mountain shelter at night, dark green sleeping bag with silver zipper, medium side angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Silver zipper stopped beside a trapped sleeve with light glowing through fabric",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight side angle",
+          "narration": "La cremallera quedó inmóvil a medio cerrar. La puerta estaba abierta, pero tenía que soltar el aire para gritar. Y la linterna seguía brillando dentro del saco.",
+          "prompt": "Silver zipper stopped beside a trapped sleeve with light glowing through fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, tight side angle, cold directional light, realistic cinematic vertical illustration, no text"
+        }
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-21"
   }
 ]

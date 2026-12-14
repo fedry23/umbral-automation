@@ -5580,5 +5580,97 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026122100
+  },
+  "2026-12-21_21": {
+    "title": "El saco de dormir",
+    "hook": "El saco se cerraba cuando alguien respiraba.",
+    "caption": "En un refugio desierto, un saco vacío empezó a cerrarse solo. ¿Te habrías acercado a comprobarlo? #UmbralTerror #RelatosDeTerror #Suspense",
+    "narration": "El saco se cerraba cuando alguien respiraba. Lo encontré abierto en un refugio de montaña. Con cada espiración, la cremallera avanzaba un diente. Contuve el aire y se detuvo. Introduje una linterna y el saco atrapó su cordón. Tiré de él y la abertura rodeó mi muñeca. La cremallera se detuvo. No podía gritar pidiendo ayuda sin volver a respirar.",
+    "scenes": [
+      "Open green sleeping bag on a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide view, cold directional light, realistic cinematic vertical illustration, no text",
+      "Silver zipper slider on green fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, macro view, cold directional light, realistic cinematic vertical illustration, no text",
+      "Flashlight cord trapped in zipper near sleeve, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close view, cold directional light, realistic cinematic vertical illustration, no text",
+      "Zipper stopped beside a sleeve with light glowing through fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, tight view, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "isolated mountain shelter at night",
+        "object": "dark green sleeping bag with silver zipper"
+      },
+      "shots": [
+        {
+          "action": "Open green sleeping bag on a wooden bench",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide view",
+          "narration": "El saco se cerraba cuando alguien respiraba. Lo encontré abierto en un refugio de montaña.",
+          "prompt": "Open green sleeping bag on a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide view, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "isolated mountain shelter at night",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "wide view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "dark green sleeping bag with silver zipper"
+        },
+        {
+          "action": "Silver zipper slider on green fabric",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro view",
+          "narration": "Con cada espiración, la cremallera avanzaba un diente. Contuve el aire y se detuvo.",
+          "prompt": "Silver zipper slider on green fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, macro view, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "isolated mountain shelter at night",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "macro view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "dark green sleeping bag with silver zipper"
+        },
+        {
+          "action": "Flashlight cord trapped in zipper near sleeve",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close view",
+          "narration": "Introduje una linterna y el saco atrapó su cordón. Tiré de él y la abertura rodeó mi muñeca.",
+          "prompt": "Flashlight cord trapped in zipper near sleeve, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close view, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "isolated mountain shelter at night",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "dark green sleeping bag with silver zipper"
+        },
+        {
+          "action": "Zipper stopped beside a sleeve with light glowing through fabric",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight view",
+          "narration": "La cremallera se detuvo. No podía gritar pidiendo ayuda sin volver a respirar.",
+          "prompt": "Zipper stopped beside a sleeve with light glowing through fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, tight view, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "isolated mountain shelter at night",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "tight view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "dark green sleeping bag with silver zipper"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122101
   }
 }
