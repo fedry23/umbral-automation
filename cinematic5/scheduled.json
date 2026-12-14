@@ -5229,5 +5229,97 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026121900
+  },
+  "2026-12-19_21": {
+    "title": "El saco de cal",
+    "hook": "La cal dibujaba lo que estaba enterrado.",
+    "caption": "En una obra abandonada, un saco de cal reveló algo bajo el patio. ¿Habrías seguido excavando? #UmbralTerror #RelatosDeTerror #Suspense",
+    "narration": "La cal dibujaba lo que estaba enterrado. Reveló una losa bajo el patio. La levanté y espolvoreé más polvo. Aparecieron unos peldaños que bajaban bajo la casa. Sobre el último escalón surgió la silueta de un cuerpo. Retrocedí hasta el saco. Bajo todo el patio aparecieron más siluetas. Estaban de pie, rodeando al único cuerpo tumbado.",
+    "scenes": [
+      "White rectangular outline in soil, abandoned stone courtyard excavation, open white lime sack, overhead view, cold directional light, realistic cinematic vertical illustration, no text",
+      "Uncovered stone steps in dark earth, abandoned stone courtyard excavation, open white lime sack, high angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "White human outline on stone stairs, abandoned stone courtyard excavation, open white lime sack, wide angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "White human outlines surrounding stone steps, abandoned stone courtyard excavation, open white lime sack, high angle, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "abandoned stone courtyard excavation",
+        "object": "open white lime sack"
+      },
+      "shots": [
+        {
+          "action": "White rectangular outline in soil",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "overhead view",
+          "narration": "La cal dibujaba lo que estaba enterrado. Reveló una losa bajo el patio.",
+          "prompt": "White rectangular outline in soil, abandoned stone courtyard excavation, open white lime sack, overhead view, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "abandoned stone courtyard excavation",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "overhead view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "open white lime sack"
+        },
+        {
+          "action": "Uncovered stone steps in dark earth",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "high angle",
+          "narration": "La levanté y espolvoreé más polvo. Aparecieron unos peldaños que bajaban bajo la casa.",
+          "prompt": "Uncovered stone steps in dark earth, abandoned stone courtyard excavation, open white lime sack, high angle, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "abandoned stone courtyard excavation",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "high angle",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "open white lime sack"
+        },
+        {
+          "action": "White human outline on stone stairs",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide angle",
+          "narration": "Sobre el último escalón surgió la silueta de un cuerpo. Retrocedí hasta el saco.",
+          "prompt": "White human outline on stone stairs, abandoned stone courtyard excavation, open white lime sack, wide angle, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "abandoned stone courtyard excavation",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "wide angle",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "open white lime sack"
+        },
+        {
+          "action": "White human outlines surrounding stone steps",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "high angle",
+          "narration": "Bajo todo el patio aparecieron más siluetas. Estaban de pie, rodeando al único cuerpo tumbado.",
+          "prompt": "White human outlines surrounding stone steps, abandoned stone courtyard excavation, open white lime sack, high angle, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "abandoned stone courtyard excavation",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "high angle",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "open white lime sack"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026121901
   }
 }

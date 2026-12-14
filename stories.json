@@ -2771,5 +2771,90 @@
     },
     "editorial_protocol": "fixed-v1",
     "publish_date": "2026-12-18"
+  },
+  {
+    "title": "El saco de cal",
+    "hook": "La cal dibujaba lo que estaba enterrado.",
+    "caption": "En una obra abandonada, un saco de cal reveló algo bajo el patio. ¿Habrías seguido excavando? #UmbralTerror #RelatosDeTerror #Suspense",
+    "narration": "La cal dibujaba lo que estaba enterrado. Estaba limpiando el patio de una casa antes de reformarla y encontré un saco abierto junto a un muro. El polvo se había derramado sobre la tierra. En mitad de la mancha blanca distinguí una silueta rectangular, como el borde de una losa enterrada. Cavé en ese punto y saqué una losa cuadrada. Para probar si la cal revelaba más cosas, espolvoreé un poco sobre otra zona del patio. Apareció la forma de una escalera bajo mis pies. Quité tierra hasta ver el primer peldaño. Los siguientes bajaban hacia el muro de la casa. Eché otro puñado sobre la escalera. El polvo formó la silueta de una persona tumbada bajo el último peldaño, con los brazos pegados al cuerpo. Retrocedí hasta el saco y vi otras siluetas dibujarse bajo toda la superficie del patio. Estaban de pie, una junto a otra, alrededor del único cuerpo tumbado.",
+    "scenes": [
+      "Open white sack beside a rough stone wall, abandoned stone courtyard excavation, open white lime sack, medium wide angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "White powder outlining a rectangle on dark soil, abandoned stone courtyard excavation, open white lime sack, overhead angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Partly uncovered square stone slab in loose soil, abandoned stone courtyard excavation, open white lime sack, ground level angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Stone steps emerging from excavated soil, abandoned stone courtyard excavation, open white lime sack, high oblique angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Human silhouette outlined in white powder across stone steps, abandoned stone courtyard excavation, open white lime sack, wide overhead angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Multiple upright human outlines in white powder around the stairs, abandoned stone courtyard excavation, open white lime sack, high angle, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "abandoned stone courtyard excavation",
+        "object": "open white lime sack"
+      },
+      "shots": [
+        {
+          "action": "Open white sack beside a rough stone wall",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium wide angle",
+          "narration": "La cal dibujaba lo que estaba enterrado. Estaba limpiando el patio de una casa antes de reformarla y encontré un saco abierto junto a un muro.",
+          "prompt": "Open white sack beside a rough stone wall, abandoned stone courtyard excavation, open white lime sack, medium wide angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "White powder outlining a rectangle on dark soil",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "overhead angle",
+          "narration": "El polvo se había derramado sobre la tierra. En mitad de la mancha blanca distinguí una silueta rectangular, como el borde de una losa enterrada.",
+          "prompt": "White powder outlining a rectangle on dark soil, abandoned stone courtyard excavation, open white lime sack, overhead angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Partly uncovered square stone slab in loose soil",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "ground level angle",
+          "narration": "Cavé en ese punto y saqué una losa cuadrada. Para probar si la cal revelaba más cosas, espolvoreé un poco sobre otra zona del patio.",
+          "prompt": "Partly uncovered square stone slab in loose soil, abandoned stone courtyard excavation, open white lime sack, ground level angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Stone steps emerging from excavated soil",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "high oblique angle",
+          "narration": "Apareció la forma de una escalera bajo mis pies. Quité tierra hasta ver el primer peldaño. Los siguientes bajaban hacia el muro de la casa.",
+          "prompt": "Stone steps emerging from excavated soil, abandoned stone courtyard excavation, open white lime sack, high oblique angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Human silhouette outlined in white powder across stone steps",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide overhead angle",
+          "narration": "Eché otro puñado sobre la escalera. El polvo formó la silueta de una persona tumbada bajo el último peldaño, con los brazos pegados al cuerpo.",
+          "prompt": "Human silhouette outlined in white powder across stone steps, abandoned stone courtyard excavation, open white lime sack, wide overhead angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Multiple upright human outlines in white powder around the stairs",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "high angle",
+          "narration": "Retrocedí hasta el saco y vi otras siluetas dibujarse bajo toda la superficie del patio. Estaban de pie, una junto a otra, alrededor del único cuerpo tumbado.",
+          "prompt": "Multiple upright human outlines in white powder around the stairs, abandoned stone courtyard excavation, open white lime sack, high angle, cold directional light, realistic cinematic vertical illustration, no text"
+        }
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-19"
   }
 ]
