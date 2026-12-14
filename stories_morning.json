@@ -2104,7 +2104,7 @@
       "One receipt lies on the white counter, establishing shot, small dry cleaner with a white counter, cream receipt with two round holes, low natural light, single photographic still",
       "The woman lifts a half lowered metal shutter, natural medium shot, small dry cleaner with a white counter, cream receipt with two round holes, short grey-haired woman in a green checked shirt, low natural light, single photographic still",
       "One mustard coat hangs in clear film with wet shoulders, three quarter eye level, small dry cleaner with a white counter, cream receipt with two round holes, low natural light, single photographic still",
-      "The same mustard coat returns on the rail with wet sleeves, stable medium shot, small dry cleaner with a white counter, low natural light, single photographic still",
+      "A short grey-haired woman in a green checked shirt holds one hanger. A separate hanger carrying an identical mustard coat slides back along the rail, sleeves visibly soaked to the elbows. Stable medium shot, small dry cleaner with a white counter, realistic photograph.",
       "The woman looks at one empty spot on the white counter, natural medium shot, small dry cleaner with a white counter, short grey-haired woman in a green checked shirt, low natural light, single photographic still",
       "One receipt pinned to a mustard lapel shows two small halos of condensation, close story reveal, small dry cleaner with a white counter, cream receipt with two round holes, low natural light, single photographic still"
     ],
@@ -2181,21 +2181,24 @@
         },
         {
           "narration": "Marta desenganchó la percha para dármelo. La barra dio otra vuelta y volvió a traerle el mismo abrigo, ahora mojado hasta los codos.",
-          "action": "The same mustard coat returns on the rail with wet sleeves",
+          "action": "Marta holds one hanger as an identical mustard coat with soaked sleeves returns on the rail",
           "camera": "stable medium shot",
-          "prompt": "The same mustard coat returns on the rail with wet sleeves, stable medium shot, small dry cleaner with a white counter, low natural light, single photographic still",
+          "prompt": "A short grey-haired woman in a green checked shirt holds one hanger. A separate hanger carrying an identical mustard coat slides back along the rail, sleeves visibly soaked to the elbows. Stable medium shot, small dry cleaner with a white counter, realistic photograph.",
           "references": [
-            "place"
+            "place",
+            "lead"
           ],
-          "visible_cast": [],
-          "character_framing": null,
+          "visible_cast": [
+            "lead"
+          ],
+          "character_framing": "medium",
           "location": "small dry cleaner with a white counter",
           "lighting": "low natural light",
           "emotion": "unease",
           "framing": "stable medium shot",
-          "wardrobe": "not visible",
-          "characters": "no defined cast",
-          "objects": "The same mustard coat returns on the rail with wet sleeves"
+          "wardrobe": "short grey-haired woman in a green checked shirt",
+          "characters": "short grey-haired woman in a green checked shirt",
+          "objects": "two identical mustard coats on separate hangers; returned sleeves soaked to the elbows"
         },
         {
           "narration": "Me pidió el resguardo; quería romperlo para que el motor se parara. No estaba en el mostrador.",
