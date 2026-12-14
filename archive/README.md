@@ -22,3 +22,9 @@ The four-week trial slots are listed in trial-slots.json. They alternate between
 
 ## 16 de diciembre (noche): El hielo que crece hacia el fondo
 - [Estudio experimental de brinículas en The Cryosphere](https://doi.org/10.5194/tc-18-2195-2024). Una salmuera fría y densa desciende bajo el hielo marino; el agua circundante se congela alrededor del flujo y forma un tubo hueco. Los planos son recreaciones, no una filmación científica.
+
+## 20 de diciembre (mañana): Los gusanos que devoran huesos
+- [MBARI: Osedax Studies](https://www.mbari.org/project/osedax-studies/). Observación inicial en 2002 sobre una ballena gris; raíces que penetran en huesos y bacterias simbióticas implicadas en la nutrición.
+- [MBARI: Whale carcass yields bone-devouring worms](https://www.mbari.org/news/whale-carcass-yields-bone-devouring-worms/). Descripción de las raíces de Osedax y aprovechamiento de lípidos óseos mediante bacterias simbióticas.
+- [Smithsonian Ocean: Zombie Worms Crave Bone](https://ocean.si.edu/ocean-life/invertebrates/zombie-worms-crave-bone). Ausencia de boca y estómago; nutrición basada en materia orgánica ósea.
+Ilustraciones y cortes anatómicos recreados; no son imágenes de la expedición ni material de terceros.

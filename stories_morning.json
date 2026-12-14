@@ -2582,5 +2582,90 @@
     },
     "editorial_protocol": "fixed-v1",
     "publish_date": "2026-12-19"
+  },
+  {
+    "title": "Los gusanos que devoran huesos",
+    "hook": "Hay gusanos que viven dentro de huesos.",
+    "caption": "En el fondo del océano, una ballena muerta puede alimentar gusanos sin boca. ¿Conocías a los Osedax? Recreación visual científica. #ArchivoUmbral #TerrorReal #Oceano",
+    "narration": "Hay gusanos que viven dentro de huesos. Cuando una ballena muere y su cuerpo llega al fondo del océano, puede convertirse en una fuente de alimento durante años. Tras quedar expuestos los huesos, algunos animales especializados aprovechan lo que permanece dentro de ellos. Entre esos animales están los gusanos marinos del género Osedax. Los investigadores del instituto MBARI encontraron estos gusanos en los huesos de una ballena gris en el año dos mil dos. No tienen boca ni aparato digestivo convencional. Una parte de su cuerpo se ramifica como las raíces de una planta y penetra en el hueso. Allí encuentran los compuestos orgánicos que necesitan. Las raíces albergan bacterias simbióticas que intervienen en la nutrición del gusano. Los microorganismos ayudan a aprovechar las grasas y otros compuestos orgánicos que contiene el esqueleto. Desde fuera solo se ven pequeños penachos sobresaliendo del hueso. Lo que parece una planta creciendo sobre un cadáver es, en realidad, un animal alimentándose del esqueleto.",
+    "scenes": [
+      "Whale skeleton resting on dark deep sea sediment, dark deep sea whale fall, pale whale rib on sediment, wide underwater angle, submersible lamp illumination, realistic cinematic vertical illustration, no text",
+      "Clusters of small red featherlike worms on exposed whale rib, dark deep sea whale fall, pale whale rib on sediment, close underwater angle, submersible lamp illumination, realistic cinematic vertical illustration, no text",
+      "Close view of red feathery palps emerging from small translucent worm tubes, dark deep sea whale fall, pale whale rib on sediment, macro underwater angle, submersible lamp illumination, realistic cinematic vertical illustration, no text",
+      "Scientific cutaway showing branching greenish roots entering whale bone, dark deep sea whale fall, pale whale rib on sediment, macro cross section, submersible lamp illumination, realistic cinematic vertical illustration, no text",
+      "Scientific cutaway showing microscopic bacteria within branching worm roots, dark deep sea whale fall, pale whale rib on sediment, macro scientific illustration, submersible lamp illumination, realistic cinematic vertical illustration, no text",
+      "Red feathery Osedax palps covering a whale rib, dark deep sea whale fall, pale whale rib on sediment, close underwater angle, submersible lamp illumination, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "dark deep sea whale fall",
+        "object": "pale whale rib on sediment"
+      },
+      "shots": [
+        {
+          "action": "Whale skeleton resting on dark deep sea sediment",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide underwater angle",
+          "narration": "Hay gusanos que viven dentro de huesos. Cuando una ballena muere y su cuerpo llega al fondo del océano, puede convertirse en una fuente de alimento durante años.",
+          "prompt": "Whale skeleton resting on dark deep sea sediment, dark deep sea whale fall, pale whale rib on sediment, wide underwater angle, submersible lamp illumination, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Clusters of small red featherlike worms on exposed whale rib",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close underwater angle",
+          "narration": "Tras quedar expuestos los huesos, algunos animales especializados aprovechan lo que permanece dentro de ellos. Entre esos animales están los gusanos marinos del género Osedax.",
+          "prompt": "Clusters of small red featherlike worms on exposed whale rib, dark deep sea whale fall, pale whale rib on sediment, close underwater angle, submersible lamp illumination, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Close view of red feathery palps emerging from small translucent worm tubes",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro underwater angle",
+          "narration": "Los investigadores del instituto MBARI encontraron estos gusanos en los huesos de una ballena gris en el año dos mil dos. No tienen boca ni aparato digestivo convencional.",
+          "prompt": "Close view of red feathery palps emerging from small translucent worm tubes, dark deep sea whale fall, pale whale rib on sediment, macro underwater angle, submersible lamp illumination, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Scientific cutaway showing branching greenish roots entering whale bone",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro cross section",
+          "narration": "Una parte de su cuerpo se ramifica como las raíces de una planta y penetra en el hueso. Allí encuentran los compuestos orgánicos que necesitan.",
+          "prompt": "Scientific cutaway showing branching greenish roots entering whale bone, dark deep sea whale fall, pale whale rib on sediment, macro cross section, submersible lamp illumination, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Scientific cutaway showing microscopic bacteria within branching worm roots",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro scientific illustration",
+          "narration": "Las raíces albergan bacterias simbióticas que intervienen en la nutrición del gusano. Los microorganismos ayudan a aprovechar las grasas y otros compuestos orgánicos que contiene el esqueleto.",
+          "prompt": "Scientific cutaway showing microscopic bacteria within branching worm roots, dark deep sea whale fall, pale whale rib on sediment, macro scientific illustration, submersible lamp illumination, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Red feathery Osedax palps covering a whale rib",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close underwater angle",
+          "narration": "Desde fuera solo se ven pequeños penachos sobresaliendo del hueso. Lo que parece una planta creciendo sobre un cadáver es, en realidad, un animal alimentándose del esqueleto.",
+          "prompt": "Red feathery Osedax palps covering a whale rib, dark deep sea whale fall, pale whale rib on sediment, close underwater angle, submersible lamp illumination, realistic cinematic vertical illustration, no text"
+        }
+      ]
+    },
+    "series": "archive",
+    "publish_date": "2026-12-20"
   }
 ]

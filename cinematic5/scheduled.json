@@ -5321,5 +5321,80 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026121901
+  },
+  "2026-12-20_09": {
+    "title": "Los gusanos que devoran huesos",
+    "hook": "Hay gusanos que viven dentro de huesos.",
+    "caption": "En el fondo del océano, una ballena muerta puede alimentar gusanos sin boca. ¿Conocías a los Osedax? Recreación visual científica. #ArchivoUmbral #TerrorReal #Oceano",
+    "narration": "Hay gusanos que viven dentro de huesos. Cuando una ballena llega al fondo del mar, su esqueleto puede alimentar a los Osedax. Estos gusanos no tienen boca ni aparato digestivo convencional. Sus raíces penetran en el hueso. Allí viven bacterias que les ayudan a obtener nutrientes. Los pequeños penachos que sobresalen del esqueleto pertenecen a animales, no a plantas.",
+    "scenes": [
+      "Whale skeleton on dark sediment, dark deep sea whale fall, pale whale rib on sediment, wide underwater view, submersible lamp illumination, realistic cinematic vertical illustration, no text",
+      "Scientific cutaway of worm roots entering bone, dark deep sea whale fall, pale whale rib on sediment, macro cross section, submersible lamp illumination, realistic cinematic vertical illustration, no text",
+      "Red feathery worm palps clustered on whale rib, dark deep sea whale fall, pale whale rib on sediment, close underwater view, submersible lamp illumination, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "dark deep sea whale fall",
+        "object": "pale whale rib on sediment"
+      },
+      "shots": [
+        {
+          "action": "Whale skeleton on dark sediment",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide underwater view",
+          "narration": "Hay gusanos que viven dentro de huesos. Cuando una ballena llega al fondo del mar, su esqueleto puede alimentar a los Osedax.",
+          "prompt": "Whale skeleton on dark sediment, dark deep sea whale fall, pale whale rib on sediment, wide underwater view, submersible lamp illumination, realistic cinematic vertical illustration, no text",
+          "location": "dark deep sea whale fall",
+          "lighting": "submersible lamp illumination",
+          "emotion": "unease",
+          "framing": "wide underwater view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "pale whale rib on sediment"
+        },
+        {
+          "action": "Scientific cutaway of worm roots entering bone",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro cross section",
+          "narration": "Estos gusanos no tienen boca ni aparato digestivo convencional. Sus raíces penetran en el hueso.",
+          "prompt": "Scientific cutaway of worm roots entering bone, dark deep sea whale fall, pale whale rib on sediment, macro cross section, submersible lamp illumination, realistic cinematic vertical illustration, no text",
+          "location": "dark deep sea whale fall",
+          "lighting": "submersible lamp illumination",
+          "emotion": "unease",
+          "framing": "macro cross section",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "pale whale rib on sediment"
+        },
+        {
+          "action": "Red feathery worm palps clustered on whale rib",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close underwater view",
+          "narration": "Allí viven bacterias que les ayudan a obtener nutrientes. Los pequeños penachos que sobresalen del esqueleto pertenecen a animales, no a plantas.",
+          "prompt": "Red feathery worm palps clustered on whale rib, dark deep sea whale fall, pale whale rib on sediment, close underwater view, submersible lamp illumination, realistic cinematic vertical illustration, no text",
+          "location": "dark deep sea whale fall",
+          "lighting": "submersible lamp illumination",
+          "emotion": "unease",
+          "framing": "close underwater view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "pale whale rib on sediment"
+        }
+      ]
+    },
+    "series": "archive",
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122000
   }
 }
