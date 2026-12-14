@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-14",
+  "container": "17944236744185965",
+  "status": "publish_intent",
+  "episode_number": 56,
+  "slot": "21",
+  "title": "Las medias lunas del billete",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 66.707,
+  "editorial_protocol": "fixed-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-14.jpg",
+  "opening_hook_version": "opening-hook-v1"
+}
