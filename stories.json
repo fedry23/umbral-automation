@@ -2686,5 +2686,90 @@
     },
     "series": "archive",
     "publish_date": "2026-12-16"
+  },
+  {
+    "title": "La mecha mojada",
+    "hook": "La vela ardía por debajo de la cera.",
+    "caption": "Una vela que no se apagaba empezó a consumir algo más que cera. ¿La habrías dejado encendida? #UmbralTerror #RelatosDeTerror #Suspense",
+    "narration": "La vela ardía por debajo de la cera. Me encargaba de cerrar la ermita y encontré una llama diminuta bajo el cuerpo de una vela. La parte superior estaba apagada. Acerqué el vaso de agua que usábamos para las flores y sumergí la vela hasta que la cera quedó cubierta. El fuego siguió encendido dentro del agua. Lo peor fue que el mantel, justo debajo del vaso, empezó a ennegrecerse sin que hubiese contacto con la llama. Entendí que el fuego quemaba aquello que sostenía la vela. Puse el vaso sobre las baldosas y vi cómo una junta se convertía lentamente en ceniza. Quise sacar la vela con unas pinzas largas. El metal se oscureció desde el extremo que la sujetaba hasta casi alcanzar el mango. Solté las pinzas. Cuando llegué a la puerta, vi una marca negra avanzar por la última baldosa. La ermita entera sostenía aquella vela. Y yo seguía dentro.",
+    "scenes": [
+      "Tiny flame under the candle base, dark village sacristy, short ivory candle in brass holder, close side angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Candle submerged in a clear glass of water, dark village sacristy, short ivory candle in brass holder, medium tabletop angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Black scorch mark spreading under the water glass, dark village sacristy, short ivory candle in brass holder, close overhead angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Glass on stone tiles above a charred grout line, dark village sacristy, short ivory candle in brass holder, low floor angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Long metal tongs with a blackened tip beside the glass, dark village sacristy, short ivory candle in brass holder, close floor angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Blackened floor seam reaching the closed doorway, dark village sacristy, short ivory candle in brass holder, wide low angle, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "dark village sacristy",
+        "object": "short ivory candle in brass holder"
+      },
+      "shots": [
+        {
+          "action": "Tiny flame under the candle base",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close side angle",
+          "narration": "La vela ardía por debajo de la cera. Me encargaba de cerrar la ermita y encontré una llama diminuta bajo el cuerpo de una vela.",
+          "prompt": "Tiny flame under the candle base, dark village sacristy, short ivory candle in brass holder, close side angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Candle submerged in a clear glass of water",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium tabletop angle",
+          "narration": "La parte superior estaba apagada. Acerqué el vaso de agua que usábamos para las flores y sumergí la vela hasta que la cera quedó cubierta.",
+          "prompt": "Candle submerged in a clear glass of water, dark village sacristy, short ivory candle in brass holder, medium tabletop angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Black scorch mark spreading under the water glass",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close overhead angle",
+          "narration": "El fuego siguió encendido dentro del agua. Lo peor fue que el mantel, justo debajo del vaso, empezó a ennegrecerse sin que hubiese contacto con la llama.",
+          "prompt": "Black scorch mark spreading under the water glass, dark village sacristy, short ivory candle in brass holder, close overhead angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Glass on stone tiles above a charred grout line",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low floor angle",
+          "narration": "Entendí que el fuego quemaba aquello que sostenía la vela. Puse el vaso sobre las baldosas y vi cómo una junta se convertía lentamente en ceniza.",
+          "prompt": "Glass on stone tiles above a charred grout line, dark village sacristy, short ivory candle in brass holder, low floor angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Long metal tongs with a blackened tip beside the glass",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close floor angle",
+          "narration": "Quise sacar la vela con unas pinzas largas. El metal se oscureció desde el extremo que la sujetaba hasta casi alcanzar el mango. Solté las pinzas.",
+          "prompt": "Long metal tongs with a blackened tip beside the glass, dark village sacristy, short ivory candle in brass holder, close floor angle, cold directional light, realistic cinematic vertical illustration, no text"
+        },
+        {
+          "action": "Blackened floor seam reaching the closed doorway",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide low angle",
+          "narration": "Cuando llegué a la puerta, vi una marca negra avanzar por la última baldosa. La ermita entera sostenía aquella vela. Y yo seguía dentro.",
+          "prompt": "Blackened floor seam reaching the closed doorway, dark village sacristy, short ivory candle in brass holder, wide low angle, cold directional light, realistic cinematic vertical illustration, no text"
+        }
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-18"
   }
 ]

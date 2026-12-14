@@ -5045,5 +5045,97 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026121800
+  },
+  "2026-12-18_21": {
+    "title": "La mecha mojada",
+    "hook": "La vela ardía por debajo de la cera.",
+    "caption": "Una vela que no se apagaba empezó a consumir algo más que cera. ¿La habrías dejado encendida? #UmbralTerror #RelatosDeTerror #Suspense",
+    "narration": "La vela ardía por debajo de la cera. La sumergí en un vaso. El fuego seguía vivo y el mantel se ennegreció debajo. Puse el vaso sobre las baldosas. La junta del suelo se volvió ceniza. Las pinzas también empezaron a quemarse cuando toqué la vela. Corrí hacia la puerta. La ermita entera sostenía esa vela y las baldosas ardían bajo mis pies.",
+    "scenes": [
+      "Candle burning beneath clear water, dark village sacristy, short ivory candle in brass holder, close angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Scorch mark under water glass on cloth, dark village sacristy, short ivory candle in brass holder, overhead view, cold directional light, realistic cinematic vertical illustration, no text",
+      "Blackened metal tongs beside candle glass, dark village sacristy, short ivory candle in brass holder, detail, cold directional light, realistic cinematic vertical illustration, no text",
+      "Charred floor seam reaching doorway, dark village sacristy, short ivory candle in brass holder, wide view, cold directional light, realistic cinematic vertical illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "dark village sacristy",
+        "object": "short ivory candle in brass holder"
+      },
+      "shots": [
+        {
+          "action": "Candle burning beneath clear water",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close angle",
+          "narration": "La vela ardía por debajo de la cera. La sumergí en un vaso.",
+          "prompt": "Candle burning beneath clear water, dark village sacristy, short ivory candle in brass holder, close angle, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "dark village sacristy",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "close angle",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "short ivory candle in brass holder"
+        },
+        {
+          "action": "Scorch mark under water glass on cloth",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "overhead view",
+          "narration": "El fuego seguía vivo y el mantel se ennegreció debajo. Puse el vaso sobre las baldosas.",
+          "prompt": "Scorch mark under water glass on cloth, dark village sacristy, short ivory candle in brass holder, overhead view, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "dark village sacristy",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "overhead view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "short ivory candle in brass holder"
+        },
+        {
+          "action": "Blackened metal tongs beside candle glass",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "detail",
+          "narration": "La junta del suelo se volvió ceniza. Las pinzas también empezaron a quemarse cuando toqué la vela.",
+          "prompt": "Blackened metal tongs beside candle glass, dark village sacristy, short ivory candle in brass holder, detail, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "dark village sacristy",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "detail",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "short ivory candle in brass holder"
+        },
+        {
+          "action": "Charred floor seam reaching doorway",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide view",
+          "narration": "Corrí hacia la puerta. La ermita entera sostenía esa vela y las baldosas ardían bajo mis pies.",
+          "prompt": "Charred floor seam reaching doorway, dark village sacristy, short ivory candle in brass holder, wide view, cold directional light, realistic cinematic vertical illustration, no text",
+          "location": "dark village sacristy",
+          "lighting": "cold directional light",
+          "emotion": "unease",
+          "framing": "wide view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "short ivory candle in brass holder"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026121801
   }
 }
