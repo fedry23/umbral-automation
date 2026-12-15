@@ -2832,5 +2832,88 @@
     },
     "series": "archive",
     "publish_date": "2026-12-22"
+  },
+  {
+    "title": "El perro de los azulejos",
+    "hook": "Al perro de los azulejos le faltaba la correa.",
+    "narration": "Al perro de los azulejos le faltaba la correa. Me habían encargado restaurar el zócalo del patio de mi abuela antes de vender la casa. En una foto antigua comprobé que seguía atado a la misma argolla de siempre. Justo por donde pasaba la correa se había abierto una grieta. Quité la pieza rota para llevarla al taller. Al volverme, el perro estaba en la baldosa de al lado. Tenía el hocico pegado al hueco. Moví la pieza hacia la puerta y oí uñas arañando la pared. El animal avanzó por el zócalo hasta quedarse justo debajo de mi mano. Entendí que seguía el extremo suelto de la correa. Devolví el azulejo a su sitio y rellené la grieta. El perro se sentó junto a la argolla. Recogí las herramientas. Al cruzar la puerta sentí un tirón en el tobillo. Había pisado la masilla fresca. Una línea azul unía mi bota con su collar.",
+    "caption": "Una grieta partió la correa del perro pintado en el zócalo. Cuando quité el azulejo, el perro me siguió por la pared.\n\n¿Dónde dejarías la pieza que falta? Envíale esta historia a quien siempre se fija en los detalles.\n\n#TerrorCotidiano #RelatosDeMiedo #Cerámica #UmbralTerror",
+    "scenes": [
+      "A painted blue greyhound beside an empty painted iron ring, frontal view, sunlit old tiled courtyard, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+      "A deep diagonal crack across a painted blue leash, macro detail, white glazed ceramic tile, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+      "Painted dog sniffing a square gap in the wall, low side view, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+      "A painted greyhound running along the tiled skirting, wide lateral shot, sunlit old tiled courtyard, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+      "A seated greyhound beside a freshly repaired blue leash, straight on medium view, cobalt blue painted greyhound, white glazed ceramic tile, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+      "One work boot with a thin cobalt line leading to the wall, downward close up, sunlit old tiled courtyard, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "sunlit old tiled courtyard",
+        "dog": "cobalt blue painted greyhound",
+        "tile": "white glazed ceramic tile"
+      },
+      "shots": [
+        {
+          "action": "A painted blue greyhound beside an empty painted iron ring",
+          "references": [
+            "place",
+            "dog"
+          ],
+          "camera": "frontal view",
+          "narration": "Al perro de los azulejos le faltaba la correa. Me habían encargado restaurar el zócalo del patio de mi abuela antes de vender la casa.",
+          "prompt": "A painted blue greyhound beside an empty painted iron ring, frontal view, sunlit old tiled courtyard, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "A deep diagonal crack across a painted blue leash",
+          "references": [
+            "tile"
+          ],
+          "camera": "macro detail",
+          "narration": "En una foto antigua comprobé que seguía atado a la misma argolla de siempre. Justo por donde pasaba la correa se había abierto una grieta.",
+          "prompt": "A deep diagonal crack across a painted blue leash, macro detail, white glazed ceramic tile, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "Painted dog sniffing a square gap in the wall",
+          "references": [
+            "dog"
+          ],
+          "camera": "low side view",
+          "narration": "Quité la pieza rota para llevarla al taller. Al volverme, el perro estaba en la baldosa de al lado. Tenía el hocico pegado al hueco.",
+          "prompt": "Painted dog sniffing a square gap in the wall, low side view, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "A painted greyhound running along the tiled skirting",
+          "references": [
+            "place",
+            "dog"
+          ],
+          "camera": "wide lateral shot",
+          "narration": "Moví la pieza hacia la puerta y oí uñas arañando la pared. El animal avanzó por el zócalo hasta quedarse justo debajo de mi mano.",
+          "prompt": "A painted greyhound running along the tiled skirting, wide lateral shot, sunlit old tiled courtyard, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "A seated greyhound beside a freshly repaired blue leash",
+          "references": [
+            "dog",
+            "tile"
+          ],
+          "camera": "straight on medium view",
+          "narration": "Entendí que seguía el extremo suelto de la correa. Devolví el azulejo a su sitio y rellené la grieta. El perro se sentó junto a la argolla.",
+          "prompt": "A seated greyhound beside a freshly repaired blue leash, straight on medium view, cobalt blue painted greyhound, white glazed ceramic tile, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "One work boot with a thin cobalt line leading to the wall",
+          "references": [
+            "place"
+          ],
+          "camera": "downward close up",
+          "narration": "Recogí las herramientas. Al cruzar la puerta sentí un tirón en el tobillo. Había pisado la masilla fresca. Una línea azul unía mi bota con su collar.",
+          "prompt": "One work boot with a thin cobalt line leading to the wall, downward close up, sunlit old tiled courtyard, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering"
+        }
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-23"
   }
 ]
