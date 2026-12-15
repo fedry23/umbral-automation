@@ -10,12 +10,16 @@ def prompts(shot, continuity, authored, fits):
     action = shot['action']
     camera = shot['camera']
     keys = list(dict.fromkeys([*shot.get('visible_cast', []), *shot['references']]))
-    anchors = [continuity[key] for key in keys]
+    # Do not repeat a prop that already appears verbatim in the action.
+    anchors = [continuity[key] for key in keys if continuity[key] not in action]
+    focus = ("single subject in the foreground, clear silhouette"
+             if shot.get("visible_cast") else "isolated focal detail, uncluttered background")
     candidates = [
         authored,
         ', '.join([action, *anchors, camera, 'single realistic photograph']),
+        ', '.join([action, *anchors, focus, camera]),
+        ', '.join([action, *anchors, 'single continuous view, dramatic side light', camera]),
         ', '.join([camera, action, *anchors, 'natural perspective']),
-        ', '.join([action, *anchors, camera]),
     ]
     # A long shared mood is expendable. The exact action and identity stay.
     for candidates_tail in ([action, *anchors, camera], [action, *anchors]):

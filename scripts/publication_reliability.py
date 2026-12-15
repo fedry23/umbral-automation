@@ -30,7 +30,7 @@ def due_slot(now=None):
     for slot in WORKFLOWS:
         target = now.replace(hour=int(slot), minute=0, second=0, microsecond=0)
         elapsed = (now-target).total_seconds()/60
-        if 10 <= elapsed <= 135:
+        if elapsed >= 10 and in_window(now.date().isoformat(), slot, now):
             return slot, elapsed
     return None, None
 
@@ -128,6 +128,11 @@ def active_publisher(repo, slot, day, now=None):
 def watchdog(now=None, root=Path(".")):
     now = local(now)
     slot, elapsed = due_slot(now)
+    # Use the existing watchdog alarms proactively when a cron has gone missing.
+    # This requests normal preparation only. Release still waits for the target.
+    if slot is None and now.hour in (8, 20):
+        slot = "09" if now.hour == 8 else "21"
+        elapsed = now.minute - 60
     if slot is None:
         print("No civil publication due for watchdog")
         return
@@ -142,6 +147,10 @@ def watchdog(now=None, root=Path(".")):
         raise RuntimeError(f"UNVERIFIED receipt {key}; reconcile, do not republish blindly")
     if pending.exists():
         raise RuntimeError(f"AMBIGUOUS {key}; durable intent requires Meta readback")
+    if elapsed < 0:
+        from scripts.editorial_preflight import inspect
+        if inspect(now.date(), 1, (slot,), root, require_cinematic=False):
+            raise RuntimeError("No valid dated story for preventive preparation")
     repo = os.environ["GITHUB_REPOSITORY"]
     if active_publisher(repo, slot, day, now):
         print(f"UNCONFIRMED {key}: existing publisher active")
