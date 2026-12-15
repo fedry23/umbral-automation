@@ -5796,5 +5796,150 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026122200
+  },
+  "2026-12-22_21": {
+    "title": "La cortina del fotomatón",
+    "hook": "Me dio las fotos antes de hacerlas.",
+    "narration": "Me dio las fotos antes de hacerlas. Primer flash. Mi bufanda se torció como en la foto. Segundo flash. Miré las monedas que se me cayeron. También estaba previsto. Tercer flash. Cerré los ojos. En la última, unos dedos abrían la cortina. Tiré para cerrarla. Llevaban mi anillo. El mío seguía en el asiento. Desde fuera, mi propia voz pidió permiso para entrar.",
+    "caption": "El fotomatón imprimió cuatro fotos antes del primer flash. En la última, alguien apartaba la cortina desde fuera.\n\n¿Saldrías antes del cuarto destello o esperarías sin moverte? Sigue a UMBRAL para el próximo relato.\n\n#RelatosDeTerror #Fotomatón #TerrorPsicológico #UmbralTerror",
+    "scenes": [
+      "A photo strip protruding from the metal dispenser, close side view, old railway station photo booth, narrow photo strip, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "The woman facing the lens with a crooked scarf, medium frontal shot, young woman with black bob and yellow scarf, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "Silver coins scattered under a round metal stool, floor level detail, old railway station photo booth, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "The woman blinking in stark white light, medium front portrait, young woman with black bob and yellow scarf, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "The woman gripping gathered red fabric against her chest, medium side shot, young woman with black bob and yellow scarf, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "A single hand with a silver ring gripping the curtain edge from outside, wrist visible close up, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "old railway station photo booth",
+        "curtain": "red velvet curtain",
+        "strip": "narrow photo strip",
+        "woman": "young woman with black bob and yellow scarf"
+      },
+      "shots": [
+        {
+          "action": "A photo strip protruding from the metal dispenser",
+          "references": [
+            "place",
+            "strip"
+          ],
+          "camera": "close side view",
+          "narration": "Me dio las fotos antes de hacerlas.",
+          "prompt": "A photo strip protruding from the metal dispenser, close side view, old railway station photo booth, narrow photo strip, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [],
+          "location": "old railway station photo booth",
+          "lighting": "harsh white flash and burgundy shadows",
+          "emotion": "suspense",
+          "framing": "close side view",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "old railway station photo booth, narrow photo strip"
+        },
+        {
+          "action": "The woman facing the lens with a crooked scarf",
+          "references": [
+            "woman",
+            "curtain"
+          ],
+          "camera": "medium frontal shot",
+          "narration": "Primer flash. Mi bufanda se torció como en la foto.",
+          "prompt": "The woman facing the lens with a crooked scarf, medium frontal shot, young woman with black bob and yellow scarf, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [
+            "woman"
+          ],
+          "character_framing": "medium",
+          "location": "old railway station photo booth",
+          "lighting": "harsh white flash and burgundy shadows",
+          "emotion": "suspense",
+          "framing": "medium frontal shot",
+          "wardrobe": "young woman with black bob and yellow scarf",
+          "characters": "one woman",
+          "objects": "young woman with black bob and yellow scarf, red velvet curtain"
+        },
+        {
+          "action": "Silver coins scattered under a round metal stool",
+          "references": [
+            "place"
+          ],
+          "camera": "floor level detail",
+          "narration": "Segundo flash. Miré las monedas que se me cayeron. También estaba previsto.",
+          "prompt": "Silver coins scattered under a round metal stool, floor level detail, old railway station photo booth, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [],
+          "location": "old railway station photo booth",
+          "lighting": "harsh white flash and burgundy shadows",
+          "emotion": "suspense",
+          "framing": "floor level detail",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "old railway station photo booth"
+        },
+        {
+          "action": "The woman blinking in stark white light",
+          "references": [
+            "woman"
+          ],
+          "camera": "medium front portrait",
+          "narration": "Tercer flash. Cerré los ojos.",
+          "prompt": "The woman blinking in stark white light, medium front portrait, young woman with black bob and yellow scarf, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [
+            "woman"
+          ],
+          "character_framing": "medium",
+          "location": "old railway station photo booth",
+          "lighting": "harsh white flash and burgundy shadows",
+          "emotion": "suspense",
+          "framing": "medium front portrait",
+          "wardrobe": "young woman with black bob and yellow scarf",
+          "characters": "one woman",
+          "objects": "young woman with black bob and yellow scarf"
+        },
+        {
+          "action": "The woman gripping gathered red fabric against her chest",
+          "references": [
+            "woman",
+            "curtain"
+          ],
+          "camera": "medium side shot",
+          "narration": "En la última, unos dedos abrían la cortina. Tiré para cerrarla.",
+          "prompt": "The woman gripping gathered red fabric against her chest, medium side shot, young woman with black bob and yellow scarf, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [
+            "woman"
+          ],
+          "character_framing": "medium",
+          "location": "old railway station photo booth",
+          "lighting": "harsh white flash and burgundy shadows",
+          "emotion": "suspense",
+          "framing": "medium side shot",
+          "wardrobe": "young woman with black bob and yellow scarf",
+          "characters": "one woman",
+          "objects": "young woman with black bob and yellow scarf, red velvet curtain"
+        },
+        {
+          "action": "A single hand with a silver ring gripping the curtain edge from outside",
+          "references": [
+            "curtain"
+          ],
+          "camera": "wrist visible close up",
+          "narration": "Llevaban mi anillo. El mío seguía en el asiento. Desde fuera, mi propia voz pidió permiso para entrar.",
+          "prompt": "A single hand with a silver ring gripping the curtain edge from outside, wrist visible close up, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [],
+          "location": "old railway station photo booth",
+          "lighting": "harsh white flash and burgundy shadows",
+          "emotion": "suspense",
+          "framing": "wrist visible close up",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "red velvet curtain"
+        }
+      ],
+      "cast": [
+        "woman"
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122201
   }
 }
