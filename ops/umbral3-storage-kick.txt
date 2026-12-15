@@ -18,3 +18,4 @@ Owner-only encrypted V3.1 preview transport, no raw image export (2026-11-21)
 2026-11-22: OWNER CATCHUP 09:00. Release exact reviewed SHA-approved original El ascensor de servicio only, after Meta reconciliation, no duplicates.
 2026-12-10: preparar sin publicar los siete días siguientes; verificar íntegramente los paquetes privados.
 2026-12-11: reintentar únicamente paquetes no verificados, con recomposición por plano y mismo umbral.
+2026-12-16 | Reserva privada del 16 al 22, con los catorce guiones comprobados.
