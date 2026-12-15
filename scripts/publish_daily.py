@@ -87,6 +87,21 @@ def full_caption(text, day):
     return text[:2200-len(marker)-2] + "\n\n" + marker
 
 
+class ContainerRejected(RuntimeError):
+    """Explicit, transient rejection of an unpublished container only."""
+
+
+def slot_open(day, *, release=False):
+    clock = now_local()
+    # Do not let a long wait or an API call leak past the civil window.
+    if test_release_allowed(day) or one_time_late_allowed(day):
+        return publication_date_allowed(day)
+    if clock.date().isoformat() != day:
+        return False
+    start, stop = (5, 15) if SLOT == "09" else (17, 24)
+    return (int(SLOT) if release else start) <= clock.hour < stop
+
+
 def api(method, path, params=None):
     token = os.environ.get("IG_ACCESS_TOKEN")
     if not token:
@@ -118,6 +133,9 @@ def api(method, path, params=None):
                 code, msg = exc.code, "HTTP error"
             finally:
                 exc.close()
+            if (method == "POST" and path == f"{ACCOUNT}/media"
+                    and code in (1, 2) and exc.code not in (401, 403, 429)):
+                raise ContainerRejected(f"Meta rechazó la preparación, código {code}") from None
             raise RuntimeError(f"Instagram Graph API {method} error {code}: {msg}") from None
         except (urllib.error.URLError, TimeoutError):
             if method == "GET" and attempt + 1 < attempts:
@@ -205,13 +223,29 @@ def token_preflight():
         print("Token validado; caduca UTC",dt.datetime.fromtimestamp(expiry,dt.timezone.utc).isoformat())
 
 
+def create_container(day, payload):
+    """Retry only a known, rejected /media request, never /media_publish."""
+    for pause in (0, 30, 120):
+        if pause:
+            time.sleep(pause)
+            if not slot_open(day) or already_published(day):
+                raise RuntimeError("Preparación cancelada al volver a conciliar")
+        if (not slot_open(day) or intent_path(day).exists()
+                or (Path("docs/published") / (receipt_key(day) + ".json")).exists()):
+            raise RuntimeError("Turno cerrado o con registro previo")
+        try:
+            return api("POST", f"{ACCOUNT}/media", payload)
+        except ContainerRejected:
+            if pause == 120:
+                raise
+            print("::warning::Rechazo transitorio al crear contenedor. Se comprobará el turno de nuevo.")
+
+
 def prepare(day, video_url, cover_url=None):
     if not publication_date_allowed(day):
         raise ValueError("La fecha programada no es la fecha local de hoy")
-    # Reliability-first: a valid, dated Reel may be prepared late on the same day.
-    # The caller still verifies story/date, Instagram state and durable intent.
-    if not publication_date_allowed(day):
-        raise RuntimeError("La recuperación solo puede publicar el episodio de hoy")
+    if not slot_open(day):
+        raise RuntimeError("Fuera de la ventana local de preparación")
     if not video_url.startswith("https://"):
         raise ValueError("Instagram requiere una URL HTTPS pública")
     if cover_url:
@@ -239,7 +273,7 @@ def prepare(day, video_url, cover_url=None):
                "caption": full_caption(caption, day), "share_to_feed": "true"}
     if cover_url:
         payload["cover_url"] = cover_url
-    res = api("POST", f"{ACCOUNT}/media", payload)
+    res = create_container(day, payload)
     container = res["id"]
     print("Contenedor creado, esperando procesado")
     # Meta can need several minutes; never publish unfinished media.
@@ -252,7 +286,7 @@ def prepare(day, video_url, cover_url=None):
                       "date": day, "title": story["title"], "cover_url": cover_url,
                       "episode_number": story.get("episode_number"), **metadata}
             (OUT / "prepared.json").write_text(json.dumps(result))
-            print("Contenedor terminado; listo para las 21:00")
+            print(f"Contenedor terminado para el turno de las {SLOT}:00")
             return
         if code in ("ERROR", "EXPIRED"):
             raise RuntimeError("Instagram rechazó el contenedor: " + str(code) + "; detalle=" + str(status.get("status", "sin detalle"))[:400])
@@ -295,7 +329,7 @@ def publish(day):
         # committed immediately before the irreversible Meta publication call.
         if now_local() < target_time(day):
             wait_until_target(day)
-        if not publication_date_allowed(day):
+        if not slot_open(day, release=True):
             raise RuntimeError("Expired date before POST; do not publish")
         persist_intent(day, data)
         # The initial Meta read happened before the persistent intent. Reconcile
@@ -303,7 +337,7 @@ def publish(day):
         # shared workflow lock and durable intent are still held.
         # Incomplete/ambiguous Meta reads must fail closed, never cause a POST.
         published_at_release = already_published(day)
-        if not publication_date_allowed(day):
+        if not slot_open(day, release=True):
             raise RuntimeError("Expired date during final Meta reconciliation; do not publish")
         if published_at_release:
             print("Reel detectado en la comprobación final; no se publica otra vez")
@@ -388,16 +422,27 @@ def persist_intent(day, data):
         raise RuntimeError("Publicación bloqueada: falta activar registro persistente")
     subprocess.run(["git","pull","--rebase","origin","main"], check=True)
     path = intent_path(day)
-    if path.exists():
-        raise RuntimeError("Existing intent after refresh; do not POST")
+    if path.exists() or (Path("docs/published") / path.name).exists():
+        raise RuntimeError("Existing intent or receipt after refresh; do not POST")
     check_episode(day, data.get("episode_number"), series=series_of(data))
     story, _ = read_story(day)
+    if os.getenv("UMBRAL_DYNAMIC_EPISODES") == "1" and not test_release_allowed(day):
+        try:
+            from .series_identity import CATALOGS
+        except ImportError:
+            from series_identity import CATALOGS
+        rows = [s for s in json.loads(Path(CATALOGS[SLOT]).read_text(encoding="utf-8"))
+                if s.get("publish_date") == day]
+        if len(rows) != 1 or any(story.get(k) != rows[0].get(k) for k in (
+                "title", "series", "narration", "caption", "scenes", "storyboard",
+                "visual_pack", "recreated_sounds", "editorial_protocol", "image_seed_base")):
+            raise ValueError("Stale storyboard or editorial version after refresh")
     if story.get("episode_number") != data.get("episode_number"):
         raise ValueError("Prepared container episode mismatch")
     for key, value in render_metadata(day, story).items():
         if data.get(key) != value:
             raise ValueError("Prepared container metadata mismatch")
-    if not publication_date_allowed(day):
+    if not slot_open(day, release=True):
         raise RuntimeError("Expired publication date")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({"date": day, "container": data["container"],
@@ -427,7 +472,10 @@ def record_verified(day, media_id, data):
     path.write_text(json.dumps(output,indent=2,ensure_ascii=False))
     for attempt in range(12):
         media = api("GET",media_id,{"fields":"id,permalink,media_type,media_product_type,thumbnail_url,timestamp"})
-        if media.get("permalink") and media.get("media_product_type") == "REELS":
+        if (media.get("id") == media_id and media.get("media_product_type") == "REELS"
+                and isinstance(media.get("permalink"), str)
+                and media["permalink"].startswith("https://www.instagram.com/reel/")
+                and media.get("timestamp")):
             output.update(permalink=media["permalink"],verification="published_media_read_back")
             if media.get("timestamp"):
                 output["published_at"] = media["timestamp"]

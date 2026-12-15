@@ -44,3 +44,52 @@ class EditorialPreflightTests(unittest.TestCase):
         self.assertIn("repetidos", inspect(self.when, 1, ("21",), self.root)[0][3])
         self.write("stories.json", [self.story, self.story])
         self.assertIn("2 relatos", inspect(self.when, 1, ("21",), self.root)[0][3])
+
+
+class ReserveCommandTests(unittest.TestCase):
+    def invoke(self, issues, *args):
+        import contextlib
+        import io
+        from unittest.mock import patch
+        from scripts import editorial_preflight as check
+
+        output = io.StringIO()
+        with patch.object(check, "inspect", return_value=issues) as run, \
+                patch("sys.argv", ["preflight", "--date", "2026-12-15", *args]), \
+                contextlib.redirect_stdout(output), contextlib.redirect_stderr(output):
+            code = check.main()
+        return code, output.getvalue(), run
+
+    def test_strict_detects_both_slots_missing_on_last_day(self):
+        missing = [(6, "2026-12-22", slot, "Falta relato") for slot in ("09", "21")]
+        code, log, run = self.invoke(missing, "--reserve", "--strict")
+        self.assertEqual(code, 1)
+        self.assertIn("12/14", log)
+        self.assertEqual(log.count("::error::"), 2)
+        run.assert_called_once_with(dt.date(2026, 12, 16), 7)
+
+    def test_existing_warning_window_is_unchanged(self):
+        code, log, _ = self.invoke([(3, "2026-12-19", "09", "Falta")], "--reserve")
+        self.assertEqual(code, 0)
+        self.assertIn("::warning::", log)
+        self.assertIn("13/14", log)
+        code, log, _ = self.invoke([(2, "2026-12-18", "09", "Falta")], "--reserve")
+        self.assertEqual(code, 1)
+        self.assertIn("::error::", log)
+
+    def test_complete_editorial_queue_does_not_claim_ready_media(self):
+        code, log, _ = self.invoke([], "--reserve", "--strict")
+        self.assertEqual(code, 0)
+        self.assertIn("14/14", log)
+        self.assertIn("no valida los MP4", log)
+
+    def test_slot_still_checks_the_long_version_independently(self):
+        code, _, run = self.invoke([], "--slot", "09")
+        self.assertEqual(code, 0)
+        run.assert_called_once_with(dt.date(2026, 12, 15), 1, ("09",),
+                                    require_cinematic=False)
+
+    def test_strict_cannot_be_used_for_a_single_slot(self):
+        with self.assertRaises(SystemExit) as error:
+            self.invoke([], "--slot", "21", "--strict")
+        self.assertEqual(error.exception.code, 2)

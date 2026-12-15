@@ -56,7 +56,8 @@ def inventory(root=Path("."), baseline=10):
             raise ValueError(f"Unverified receipt: {path}")
         if not isinstance(media_id, str) or not media_id.strip() or not row.get("permalink"):
             raise ValueError(f"Incomplete receipt: {path}")
-        if path.stem != receipt_key(row.get("date"), "09" if path.stem.endswith("_09") else "21"):
+        slot = "09" if path.stem.endswith("_09") else "21"
+        if row.get("slot", slot) != slot or path.stem != receipt_key(row.get("date"), slot):
             raise ValueError(f"Receipt date mismatch: {path}")
         if type(number) is not int or number < 1 or number in numbers[series] or media_id in ids:
             raise ValueError(f"Invalid or duplicate episode/media: {path}")

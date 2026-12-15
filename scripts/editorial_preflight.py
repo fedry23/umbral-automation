@@ -85,7 +85,11 @@ def main():
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--slot", choices=SLOTS)
     mode.add_argument("--reserve", action="store_true")
+    parser.add_argument("--strict", action="store_true",
+                        help="With --reserve, require every editorial slot through day seven")
     args = parser.parse_args()
+    if args.strict and not args.reserve:
+        parser.error("--strict requires --reserve")
     today = args.date or dt.datetime.now(MADRID).date()
     # Do not suppress a valid long fallback if the short cut is missing/invalid.
     if args.slot:
@@ -93,7 +97,11 @@ def main():
         urgent_days = 1
     else:
         issues = inspect(today + dt.timedelta(days=1), 7)
-        urgent_days = 3
+        # Keep the existing near-term alert policy independent of batch readiness.
+        urgent_days = 7 if args.strict else 3
+        total = 7 * len(SLOTS)
+        print(f"Guiones validados: {total - len(issues)}/{total}. "
+              "La comprobación editorial no valida los MP4.")
     for offset, day, slot, issue in issues:
         level = "error" if offset < urgent_days else "warning"
         print(f"::{level}::Cola UMBRAL {day} {slot}:00: {issue}", file=sys.stderr)

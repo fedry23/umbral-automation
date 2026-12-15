@@ -54,6 +54,11 @@ def forecast(root, now, days=7):
         except (ValueError, KeyError) as error:
             yield {"date": local_day, "slot": slot, "error": str(error)}
             return
+    # Validate the catalogues once per projection rather than parsing the entire
+    # week for each slot. This cache never survives a change of checkout.
+    begin = dt.date.fromisoformat(future[0]["date"])
+    length = (dt.date.fromisoformat(future[-1]["date"]) - begin).days + 1
+    issues = {(d, s): reason for _, d, s, reason in editorial.inspect(begin, length, root=root)}
     for row in future:
         day, slot = row["date"], row["slot"]
         if receipt_key(day, slot) in receipts:
@@ -68,9 +73,8 @@ def forecast(root, now, days=7):
             yield {**row, "error": str(error)}
             break
         numbers[series] += 1
-        issues = editorial.inspect(dt.date.fromisoformat(day), 1, (slot,), root)
-        if issues:
-            yield {**row, "error": issues[0][-1]}
+        if (day, slot) in issues:
+            yield {**row, "error": issues[day, slot]}
             continue
         yield spec(root, day, slot, numbers[series], story)
 
@@ -202,6 +206,23 @@ def unpack(raw, plan, destination=None):
 def label(plan):
     return f"{plan['date']} {plan['slot']}:00"
 
+def require_batch(root, stamp, date, offset):
+    """Validate the exact seven days selected by the push, even across midnight."""
+    pushed = dt.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+    if pushed.utcoffset() is None or offset not in range(7):
+        raise ValueError("Invalid batch anchor")
+    local = pushed.astimezone(editorial.MADRID)
+    first = local.date() + dt.timedelta(days=int(local.hour >= 21))
+    if date != (first + dt.timedelta(days=offset)).isoformat():
+        raise ValueError("Batch date mismatch")
+    issues = editorial.inspect(first, 7, root=root)
+    if issues:
+        for _, day, slot, error in issues:
+            print(f"::error::Guion {day} {slot}: {error}")
+        raise ValueError(f"Tanda incompleta: {14 - len(issues)}/14 guiones")
+    print(f"UMBRAL_BATCH_SCRIPTS=14/14 start={first}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--mode", choices=["plan", "render", "store", "restore", "eligible"], required=True)
@@ -214,6 +235,8 @@ def main():
     if args.mode == "plan":
         from scripts.umbral3_hf_storage import HfBucketStore
         now = dt.datetime.now(editorial.MADRID)
+        if os.environ.get("BOOTSTRAP") == "true":
+            require_batch(root, os.environ["PUSHED_AT"], args.date, int(os.environ["OFFSET"]))
         store = HfBucketStore.from_oidc()
         ready = checked = 0
         missing = []
@@ -222,6 +245,8 @@ def main():
                     or (args.date and plan["date"] != args.date)):
                 continue
             checked += 1
+            if "error" in plan and args.date:
+                raise ValueError(f"{label(plan)} no disponible: {plan['error']}")
             if "error" in plan:
                 print(f"{label(plan)} no disponible: {plan['error']}")
                 continue
@@ -232,6 +257,8 @@ def main():
                 print(f"{label(plan)} paquete privado verificado")
             else:
                 missing.append(plan)
+        if args.date and not checked:
+            raise ValueError("Franja de la tanda vencida, ya cerrada o fuera de previsión")
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as file:
             print(f"render={'true' if missing else 'false'}", file=file)
         print(f"UMBRAL_RESERVE_READY={ready}/{checked}; techo de la reserva 14")
