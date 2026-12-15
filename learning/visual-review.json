@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Contact sheets from official stored MP4s matched to Instagram receipt, including historical tests; judged against visible subtitles. A missing label is not artistic approval.",
-  "reviewed_at": "2026-12-13",
+  "reviewed_at": "2026-12-15",
   "reviews": [
     {
       "title": "La costura",
@@ -534,6 +534,20 @@
         "continuity"
       ],
       "notes": "En el tendedero aparecen telas sin la forma clara de la camisa. En el plano final se ve a un hombre de perfil, pero no se distingue el botón blanco del puño contra el cristal ni se lee claramente la figura como reflejo. No se atribuye este montaje a la reserva privada ni a un reintento concreto. Intro y cierre visibles.",
+      "sampled_frames": 13
+    },
+    {
+      "title": "El resguardo perforado",
+      "instagram_media_id": "18125402566950199",
+      "permalink": "https://www.instagram.com/reel/Dg9LEEQirKo/",
+      "receipt": "2026-12-15_09",
+      "status": "reviewed",
+      "labels": [
+        "mismatch",
+        "continuity",
+        "abstract"
+      ],
+      "notes": "En el plano del regreso del abrigo aparece colgada una camisa a cuadros; no se ven Marta sujetando una percha ni los dos abrigos mostaza. En planos previos, el abrigo se muestra como mosaico y Marta no conserva el mismo aspecto al pasar de la persiana al mostrador. La apertura con gancho y el cierre sí son visibles.",
       "sampled_frames": 13
     }
   ]
