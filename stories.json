@@ -3128,5 +3128,88 @@
     },
     "editorial_protocol": "fixed-v1",
     "publish_date": "2026-12-22"
+  },
+  {
+    "title": "El asiento del velatorio",
+    "hook": "Las sillas del velatorio giraban al cerrarlas.",
+    "narration": "Las sillas del velatorio giraban al cerrarlas. Aquella noche me tocaba recoger la sala pequeña. Quedaban seis sillas negras frente al ataúd de mi tío. Plegué la primera. Las otras cinco chirriaron a la vez. Habían girado apenas unos centímetros hacia el perchero donde había dejado mi abrigo. Cerré otra y volvieron a girar. Pensé que se inclinaba el suelo. Cambié el abrigo de sitio. Al plegar la tercera, las demás apuntaron a la puerta. Conocía aquel abrigo. Mi tío me lo había regalado cuando enfermó. Lo saqué al pasillo y cerré dos sillas seguidas. La última quedó mirando a través del cristal. Me puse el abrigo para irme. Mientras abrochaba el último botón, vi que la silla seguía de espaldas al ataúd. La plegué y cesó el ruido. Entonces oí un roce grave y lento sobre las baldosas. Ya no quedaban sillas que pudieran girar. Al levantar la vista, el ataúd apuntaba hacia mí.",
+    "caption": "Al plegar una silla del velatorio, todas las demás giraron hacia mí. Solo quedaba una forma de averiguar qué estaban mirando.\n\n¿Volverías a abrir la última silla? Sigue a UMBRAL para descubrir el próximo relato.\n\n#Suspense #HistoriasDeTerror #Velatorio #UmbralTerror",
+    "scenes": [
+      "Six black chairs facing a closed coffin, symmetrical wide shot, empty funeral viewing room, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "Angled row of chairs pointing at a coat stand, low oblique view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "A wool coat hanging alone on a door hook, frontal view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "A lone chair facing a frosted glass door, wide rear view, empty funeral viewing room, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "A folded chair resting flat beside a single candle, downward shot, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "Narrow end of an oak coffin aimed directly at the camera with fresh scuffs on tiles, floor level head on view, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "empty funeral viewing room",
+        "chair": "black folding chair",
+        "box": "closed oak coffin",
+        "coat": "brown wool coat"
+      },
+      "shots": [
+        {
+          "action": "Six black chairs facing a closed coffin",
+          "references": [
+            "place",
+            "box"
+          ],
+          "camera": "symmetrical wide shot",
+          "narration": "Las sillas del velatorio giraban al cerrarlas. Aquella noche me tocaba recoger la sala pequeña. Quedaban seis sillas negras frente al ataúd de mi tío.",
+          "prompt": "Six black chairs facing a closed coffin, symmetrical wide shot, empty funeral viewing room, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "Angled row of chairs pointing at a coat stand",
+          "references": [
+            "coat"
+          ],
+          "camera": "low oblique view",
+          "narration": "Plegué la primera. Las otras cinco chirriaron a la vez. Habían girado apenas unos centímetros hacia el perchero donde había dejado mi abrigo.",
+          "prompt": "Angled row of chairs pointing at a coat stand, low oblique view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "A wool coat hanging alone on a door hook",
+          "references": [
+            "coat"
+          ],
+          "camera": "frontal view",
+          "narration": "Cerré otra y volvieron a girar. Pensé que se inclinaba el suelo. Cambié el abrigo de sitio. Al plegar la tercera, las demás apuntaron a la puerta.",
+          "prompt": "A wool coat hanging alone on a door hook, frontal view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "A lone chair facing a frosted glass door",
+          "references": [
+            "place",
+            "chair"
+          ],
+          "camera": "wide rear view",
+          "narration": "Conocía aquel abrigo. Mi tío me lo había regalado cuando enfermó. Lo saqué al pasillo y cerré dos sillas seguidas. La última quedó mirando a través del cristal.",
+          "prompt": "A lone chair facing a frosted glass door, wide rear view, empty funeral viewing room, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "A folded chair resting flat beside a single candle",
+          "references": [
+            "chair"
+          ],
+          "camera": "downward shot",
+          "narration": "Me puse el abrigo para irme. Mientras abrochaba el último botón, vi que la silla seguía de espaldas al ataúd. La plegué y cesó el ruido.",
+          "prompt": "A folded chair resting flat beside a single candle, downward shot, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "Narrow end of an oak coffin aimed directly at the camera with fresh scuffs on tiles",
+          "references": [
+            "box"
+          ],
+          "camera": "floor level head on view",
+          "narration": "Entonces oí un roce grave y lento sobre las baldosas. Ya no quedaban sillas que pudieran girar. Al levantar la vista, el ataúd apuntaba hacia mí.",
+          "prompt": "Narrow end of an oak coffin aimed directly at the camera with fresh scuffs on tiles, floor level head on view, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+        }
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-23"
   }
 ]
