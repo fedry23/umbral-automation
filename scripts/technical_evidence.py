@@ -5,6 +5,7 @@ A provider retrieval timestamp is not a guarantee of actual measurement age.
 Unknown freshness and missing editorial protocol are excluded from decisions.
 """
 import argparse
+import os
 import datetime as dt
 import json
 from pathlib import Path
@@ -63,6 +64,8 @@ def join_observations(receipts, snapshots):
                 age = (measured-published).total_seconds()/3600
                 if not 166 <= age <= 170:
                     raise ValueError("not a comparable seven-day measurement")
+                if receipt.get("opening_hook_version"):
+                    raise ValueError("concurrent opening experiment")
                 if receipt.get("editorial_protocol") != "fixed-v1":
                     raise ValueError("editorial control not documented")
                 if receipt.get("cover_verification",{}).get("matched") is not True:
@@ -109,4 +112,8 @@ if __name__ == "__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("--root",type=Path,default=Path("."))
     args=parser.parse_args()
-    print(json.dumps(report(args.root),indent=2,allow_nan=False))
+    result = report(args.root)
+    if os.getenv("GITHUB_ACTIONS"):
+        print("Technical evidence processed. Public logs exclude account data.")
+    else:
+        print(json.dumps(result, indent=2, allow_nan=False))

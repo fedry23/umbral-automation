@@ -83,11 +83,14 @@ def main():
     if not result["rows"] and not result["errors"]:
         print("No eligible seven-day publication receipts")
         return
-    folder=Path("learning/technical-measurements")
-    folder.mkdir(parents=True,exist_ok=True)
-    dest=folder/("meta-"+now.strftime("%Y%m%dT%H%M%SZ")+".json")
-    with dest.open("x",encoding="utf-8") as file:
-        json.dump(result,file,indent=2,allow_nan=False)
+    # This checkout is public and the legacy workflow stages learning/.
+    # Keep live results in memory. Persist only via the private account task.
+    from .technical_evidence import join_observations
+    receipts = [(p.stem, json.loads(p.read_text()))
+                for p in Path("docs/published").glob("*.json")]
+    eligible, _ = join_observations(receipts, [result])
+    print("Matched-age data validated in memory. No public snapshot written.")
+    print("Comparable rows:", len(eligible))
     print("Captured live metric rows:",len(result["rows"]),"unavailable:",len(result["errors"]))
 
 if __name__=="__main__":
