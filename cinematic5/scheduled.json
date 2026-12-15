@@ -5672,5 +5672,129 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026122101
+  },
+  "2026-12-22_09": {
+    "title": "El reloj de las setas",
+    "hook": "Estas setas tienen un reloj en la oscuridad.",
+    "narration": "Estas setas tienen un reloj en la oscuridad. En Brasil, brillan de verde al anochecer. Producen su propia luz. Su brillo sigue un ritmo diario. Los científicos llevaron al bosque unas setas de acrílico. Las iluminadas atraparon cuarenta y dos insectos en cinco noches. Las apagadas, doce. Al marcharse de una seta real, esos visitantes podrían transportar sus esporas. Aún es una hipótesis.",
+    "caption": "En un bosque de Brasil, hay setas que se iluminan al caer la noche. Para averiguar quién veía aquella luz, los científicos escondieron unas cuantas imitaciones entre las hojas.\n\n¿Te acercarías a ese resplandor verde? Comparte este Archivo con quien sale al monte de noche. Imágenes recreadas.\n\n#ArchivoUmbral #Bioluminiscencia #NaturalezaExtraña #UmbralTerror",
+    "scenes": [
+      "Tiny green lights dotting the dark forest floor, wide ground level view, Brazilian palm forest, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "Green radial gills beneath a mushroom cap, extreme macro from below, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "Luminous mushroom at peak brightness among dark leaves, portrait side view, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "A clear artificial cap with a tiny unlit diode inside, tabletop close up, translucent acrylic mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "Small winged insects landing on a glowing artificial cap, tight side shot, translucent acrylic mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "A winged insect taking flight above one luminous cap, backlit macro, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "Brazilian palm forest",
+        "fungus": "pale green luminous mushroom",
+        "model": "translucent acrylic mushroom"
+      },
+      "shots": [
+        {
+          "action": "Tiny green lights dotting the dark forest floor",
+          "references": [
+            "place"
+          ],
+          "camera": "wide ground level view",
+          "narration": "Estas setas tienen un reloj en la oscuridad. En Brasil, brillan de verde al anochecer.",
+          "prompt": "Tiny green lights dotting the dark forest floor, wide ground level view, Brazilian palm forest, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+          "location": "Brazilian palm forest",
+          "lighting": "faint green light against deep navy shadows",
+          "emotion": "curiosity",
+          "framing": "wide ground level view",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "Brazilian palm forest"
+        },
+        {
+          "action": "Green radial gills beneath a mushroom cap",
+          "references": [
+            "fungus"
+          ],
+          "camera": "extreme macro from below",
+          "narration": "Producen su propia luz.",
+          "prompt": "Green radial gills beneath a mushroom cap, extreme macro from below, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+          "location": "Brazilian palm forest",
+          "lighting": "faint green light against deep navy shadows",
+          "emotion": "curiosity",
+          "framing": "extreme macro from below",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "pale green luminous mushroom"
+        },
+        {
+          "action": "Luminous mushroom at peak brightness among dark leaves",
+          "references": [
+            "fungus"
+          ],
+          "camera": "portrait side view",
+          "narration": "Su brillo sigue un ritmo diario.",
+          "prompt": "Luminous mushroom at peak brightness among dark leaves, portrait side view, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+          "location": "Brazilian palm forest",
+          "lighting": "faint green light against deep navy shadows",
+          "emotion": "curiosity",
+          "framing": "portrait side view",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "pale green luminous mushroom"
+        },
+        {
+          "action": "A clear artificial cap with a tiny unlit diode inside",
+          "references": [
+            "model"
+          ],
+          "camera": "tabletop close up",
+          "narration": "Los científicos llevaron al bosque unas setas de acrílico.",
+          "prompt": "A clear artificial cap with a tiny unlit diode inside, tabletop close up, translucent acrylic mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+          "location": "Brazilian palm forest",
+          "lighting": "faint green light against deep navy shadows",
+          "emotion": "curiosity",
+          "framing": "tabletop close up",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "translucent acrylic mushroom"
+        },
+        {
+          "action": "Small winged insects landing on a glowing artificial cap",
+          "references": [
+            "model"
+          ],
+          "camera": "tight side shot",
+          "narration": "Las iluminadas atraparon cuarenta y dos insectos en cinco noches. Las apagadas, doce.",
+          "prompt": "Small winged insects landing on a glowing artificial cap, tight side shot, translucent acrylic mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+          "location": "Brazilian palm forest",
+          "lighting": "faint green light against deep navy shadows",
+          "emotion": "curiosity",
+          "framing": "tight side shot",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "translucent acrylic mushroom"
+        },
+        {
+          "action": "A winged insect taking flight above one luminous cap",
+          "references": [
+            "fungus"
+          ],
+          "camera": "backlit macro",
+          "narration": "Al marcharse de una seta real, esos visitantes podrían transportar sus esporas. Aún es una hipótesis.",
+          "prompt": "A winged insect taking flight above one luminous cap, backlit macro, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+          "location": "Brazilian palm forest",
+          "lighting": "faint green light against deep navy shadows",
+          "emotion": "curiosity",
+          "framing": "backlit macro",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "pale green luminous mushroom"
+        }
+      ]
+    },
+    "series": "archive",
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122200
   }
 }

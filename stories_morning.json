@@ -2752,5 +2752,85 @@
     },
     "editorial_protocol": "fixed-v1",
     "publish_date": "2026-12-21"
+  },
+  {
+    "title": "El reloj de las setas",
+    "hook": "Estas setas tienen un reloj en la oscuridad.",
+    "narration": "Estas setas tienen un reloj en la oscuridad. En un bosque de palmeras de Brasil, al caer la noche, aparecen pequeños puntos de luz verde entre las hojas. Si te acercaras a uno, encontrarías un sombrero con láminas debajo. Es una seta capaz de producir su propia luz mediante una reacción química. Al estudiar este hongo, un equipo de investigadores descubrió que la intensidad del resplandor seguía un ritmo diario. El brillo alcanzaba su máximo durante la noche. Quedaba una pregunta. ¿Quién se fijaría en una señal tan tenue? Para averiguarlo, los científicos llevaron al bosque unas imitaciones de acrílico. Unas se iluminaban de verde y otras permanecían apagadas. Tras cinco noches, las luminosas habían atrapado cuarenta y dos insectos. Las oscuras, solo doce. La luz atraía visitantes. Y aquí viene lo inquietante. Al alejarse de una seta de verdad, esos visitantes podrían llevarse sus esporas y sembrar, sin saberlo, nuevas luces en la oscuridad.",
+    "caption": "En un bosque de Brasil, hay setas que se iluminan al caer la noche. Para averiguar quién veía aquella luz, los científicos escondieron unas cuantas imitaciones entre las hojas.\n\n¿Te acercarías a ese resplandor verde? Comparte este Archivo con quien sale al monte de noche. Imágenes recreadas.\n\n#ArchivoUmbral #Bioluminiscencia #NaturalezaExtraña #UmbralTerror",
+    "scenes": [
+      "Tiny green lights dotting the dark forest floor, wide ground level view, Brazilian palm forest, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "Green radial gills beneath a mushroom cap, extreme macro from below, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "Luminous mushroom at peak brightness among dark leaves, portrait side view, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "A clear artificial cap with a tiny unlit diode inside, tabletop close up, translucent acrylic mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "Small winged insects landing on a glowing artificial cap, tight side shot, translucent acrylic mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "A winged insect taking flight above one luminous cap, backlit macro, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "Brazilian palm forest",
+        "fungus": "pale green luminous mushroom",
+        "model": "translucent acrylic mushroom"
+      },
+      "shots": [
+        {
+          "action": "Tiny green lights dotting the dark forest floor",
+          "references": [
+            "place"
+          ],
+          "camera": "wide ground level view",
+          "narration": "Estas setas tienen un reloj en la oscuridad. En un bosque de palmeras de Brasil, al caer la noche, aparecen pequeños puntos de luz verde entre las hojas.",
+          "prompt": "Tiny green lights dotting the dark forest floor, wide ground level view, Brazilian palm forest, faint green light against deep navy shadows, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "Green radial gills beneath a mushroom cap",
+          "references": [
+            "fungus"
+          ],
+          "camera": "extreme macro from below",
+          "narration": "Si te acercaras a uno, encontrarías un sombrero con láminas debajo. Es una seta capaz de producir su propia luz mediante una reacción química.",
+          "prompt": "Green radial gills beneath a mushroom cap, extreme macro from below, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "Luminous mushroom at peak brightness among dark leaves",
+          "references": [
+            "fungus"
+          ],
+          "camera": "portrait side view",
+          "narration": "Al estudiar este hongo, un equipo de investigadores descubrió que la intensidad del resplandor seguía un ritmo diario. El brillo alcanzaba su máximo durante la noche.",
+          "prompt": "Luminous mushroom at peak brightness among dark leaves, portrait side view, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "A clear artificial cap with a tiny unlit diode inside",
+          "references": [
+            "model"
+          ],
+          "camera": "tabletop close up",
+          "narration": "Quedaba una pregunta. ¿Quién se fijaría en una señal tan tenue? Para averiguarlo, los científicos llevaron al bosque unas imitaciones de acrílico.",
+          "prompt": "A clear artificial cap with a tiny unlit diode inside, tabletop close up, translucent acrylic mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "Small winged insects landing on a glowing artificial cap",
+          "references": [
+            "model"
+          ],
+          "camera": "tight side shot",
+          "narration": "Unas se iluminaban de verde y otras permanecían apagadas. Tras cinco noches, las luminosas habían atrapado cuarenta y dos insectos. Las oscuras, solo doce.",
+          "prompt": "Small winged insects landing on a glowing artificial cap, tight side shot, translucent acrylic mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "A winged insect taking flight above one luminous cap",
+          "references": [
+            "fungus"
+          ],
+          "camera": "backlit macro",
+          "narration": "La luz atraía visitantes. Y aquí viene lo inquietante. Al alejarse de una seta de verdad, esos visitantes podrían llevarse sus esporas y sembrar, sin saberlo, nuevas luces en la oscuridad.",
+          "prompt": "A winged insect taking flight above one luminous cap, backlit macro, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering"
+        }
+      ]
+    },
+    "series": "archive",
+    "publish_date": "2026-12-22"
   }
 ]
