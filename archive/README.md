@@ -28,3 +28,7 @@ The four-week trial slots are listed in trial-slots.json. They alternate between
 - [MBARI: Whale carcass yields bone-devouring worms](https://www.mbari.org/news/whale-carcass-yields-bone-devouring-worms/). Descripción de las raíces de Osedax y aprovechamiento de lípidos óseos mediante bacterias simbióticas.
 - [Smithsonian Ocean: Zombie Worms Crave Bone](https://ocean.si.edu/ocean-life/invertebrates/zombie-worms-crave-bone). Ausencia de boca y estómago; nutrición basada en materia orgánica ósea.
 Ilustraciones y cortes anatómicos recreados; no son imágenes de la expedición ni material de terceros.
+
+## 22 de diciembre de 2026 (mañana) · El reloj de las setas
+
+[Oliveira y colaboradores, Current Biology, 2015](https://doi.org/10.1016/j.cub.2015.02.021) estudiaron la emisión de luz de Neonothopanus gardneri en Brasil. La intensidad sigue un ritmo circadiano con un máximo nocturno. En el [experimento de campo](https://pmc.ncbi.nlm.nih.gov/articles/PMC4382382/), las réplicas iluminadas atrajeron 42 insectos frente a 12 en las apagadas en cinco noches. Que los visitantes dispersen esporas es una hipótesis. Las escenas son recreaciones.

@@ -3026,5 +3026,190 @@
     },
     "editorial_protocol": "fixed-v1",
     "publish_date": "2026-12-21"
+  },
+  {
+    "title": "La cortina del fotomatón",
+    "hook": "El fotomatón me dio las fotos antes de hacerlas.",
+    "narration": "El fotomatón me dio las fotos antes de hacerlas. Necesitaba renovar el abono. Entré en la cabina de la estación y me quité el anillo para peinarme. En la primera salía yo, con la bufanda torcida. Me la coloqué bien, pero un extremo se enganchó en el taburete. Saltó el primer flash. En la segunda miraba al suelo. Decidí mirar al frente. Entonces se me cayeron las monedas. Bajé la cabeza justo cuando volvió a dispararse la cámara. En la tercera tenía los ojos cerrados. El fogonazo me hizo parpadear. Me quedaba una fotografía y apenas tres segundos para evitarla. En ella, unos dedos separaban la cortina roja desde fuera. Agarré la tela por el centro y tiré con todas mis fuerzas para mantenerla cerrada. Vi mi anillo en uno de aquellos dedos. Miré el asiento. Allí seguía el mío. Saltó el cuarto flash. Desde fuera, mi propia voz preguntó si podía pasar.",
+    "caption": "El fotomatón imprimió cuatro fotos antes del primer flash. En la última, alguien apartaba la cortina desde fuera.\n\n¿Saldrías antes del cuarto destello o esperarías sin moverte? Sigue a UMBRAL para el próximo relato.\n\n#RelatosDeTerror #Fotomatón #TerrorPsicológico #UmbralTerror",
+    "scenes": [
+      "A photo strip protruding from the metal dispenser, close side view, old railway station photo booth, narrow photo strip, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "The woman facing the lens with a crooked scarf, medium frontal shot, young woman with black bob and yellow scarf, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "Silver coins scattered under a round metal stool, floor level detail, old railway station photo booth, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "The woman blinking in stark white light, medium front portrait, young woman with black bob and yellow scarf, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "The woman gripping gathered red fabric against her chest, medium side shot, young woman with black bob and yellow scarf, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "A single hand with a silver ring gripping the curtain edge from outside, wrist visible close up, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "old railway station photo booth",
+        "curtain": "red velvet curtain",
+        "strip": "narrow photo strip",
+        "woman": "young woman with black bob and yellow scarf"
+      },
+      "shots": [
+        {
+          "action": "A photo strip protruding from the metal dispenser",
+          "references": [
+            "place",
+            "strip"
+          ],
+          "camera": "close side view",
+          "narration": "El fotomatón me dio las fotos antes de hacerlas. Necesitaba renovar el abono. Entré en la cabina de la estación y me quité el anillo para peinarme.",
+          "prompt": "A photo strip protruding from the metal dispenser, close side view, old railway station photo booth, narrow photo strip, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": []
+        },
+        {
+          "action": "The woman facing the lens with a crooked scarf",
+          "references": [
+            "woman",
+            "curtain"
+          ],
+          "camera": "medium frontal shot",
+          "narration": "En la primera salía yo, con la bufanda torcida. Me la coloqué bien, pero un extremo se enganchó en el taburete. Saltó el primer flash.",
+          "prompt": "The woman facing the lens with a crooked scarf, medium frontal shot, young woman with black bob and yellow scarf, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [
+            "woman"
+          ],
+          "character_framing": "medium"
+        },
+        {
+          "action": "Silver coins scattered under a round metal stool",
+          "references": [
+            "place"
+          ],
+          "camera": "floor level detail",
+          "narration": "En la segunda miraba al suelo. Decidí mirar al frente. Entonces se me cayeron las monedas. Bajé la cabeza justo cuando volvió a dispararse la cámara.",
+          "prompt": "Silver coins scattered under a round metal stool, floor level detail, old railway station photo booth, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": []
+        },
+        {
+          "action": "The woman blinking in stark white light",
+          "references": [
+            "woman"
+          ],
+          "camera": "medium front portrait",
+          "narration": "En la tercera tenía los ojos cerrados. El fogonazo me hizo parpadear. Me quedaba una fotografía y apenas tres segundos para evitarla.",
+          "prompt": "The woman blinking in stark white light, medium front portrait, young woman with black bob and yellow scarf, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [
+            "woman"
+          ],
+          "character_framing": "medium"
+        },
+        {
+          "action": "The woman gripping gathered red fabric against her chest",
+          "references": [
+            "woman",
+            "curtain"
+          ],
+          "camera": "medium side shot",
+          "narration": "En ella, unos dedos separaban la cortina roja desde fuera. Agarré la tela por el centro y tiré con todas mis fuerzas para mantenerla cerrada.",
+          "prompt": "The woman gripping gathered red fabric against her chest, medium side shot, young woman with black bob and yellow scarf, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [
+            "woman"
+          ],
+          "character_framing": "medium"
+        },
+        {
+          "action": "A single hand with a silver ring gripping the curtain edge from outside",
+          "references": [
+            "curtain"
+          ],
+          "camera": "wrist visible close up",
+          "narration": "Vi mi anillo en uno de aquellos dedos. Miré el asiento. Allí seguía el mío. Saltó el cuarto flash. Desde fuera, mi propia voz preguntó si podía pasar.",
+          "prompt": "A single hand with a silver ring gripping the curtain edge from outside, wrist visible close up, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": []
+        }
+      ],
+      "cast": [
+        "woman"
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-22"
+  },
+  {
+    "title": "El asiento del velatorio",
+    "hook": "Las sillas del velatorio giraban al cerrarlas.",
+    "narration": "Las sillas del velatorio giraban al cerrarlas. Aquella noche me tocaba recoger la sala pequeña. Quedaban seis sillas negras frente al ataúd de mi tío. Plegué la primera. Las otras cinco chirriaron a la vez. Habían girado apenas unos centímetros hacia el perchero donde había dejado mi abrigo. Cerré otra y volvieron a girar. Pensé que se inclinaba el suelo. Cambié el abrigo de sitio. Al plegar la tercera, las demás apuntaron a la puerta. Conocía aquel abrigo. Mi tío me lo había regalado cuando enfermó. Lo saqué al pasillo y cerré dos sillas seguidas. La última quedó mirando a través del cristal. Me puse el abrigo para irme. Mientras abrochaba el último botón, vi que la silla seguía de espaldas al ataúd. La plegué y cesó el ruido. Entonces oí un roce grave y lento sobre las baldosas. Ya no quedaban sillas que pudieran girar. Al levantar la vista, el ataúd apuntaba hacia mí.",
+    "caption": "Al plegar una silla del velatorio, todas las demás giraron hacia mí. Solo quedaba una forma de averiguar qué estaban mirando.\n\n¿Volverías a abrir la última silla? Sigue a UMBRAL para descubrir el próximo relato.\n\n#Suspense #HistoriasDeTerror #Velatorio #UmbralTerror",
+    "scenes": [
+      "Six black chairs facing a closed coffin, symmetrical wide shot, empty funeral viewing room, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "Angled row of chairs pointing at a coat stand, low oblique view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "A wool coat hanging alone on a door hook, frontal view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "A lone chair facing a frosted glass door, wide rear view, empty funeral viewing room, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "A folded chair resting flat beside a single candle, downward shot, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "Narrow end of an oak coffin aimed directly at the camera with fresh scuffs on tiles, floor level head on view, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "empty funeral viewing room",
+        "chair": "black folding chair",
+        "box": "closed oak coffin",
+        "coat": "brown wool coat"
+      },
+      "shots": [
+        {
+          "action": "Six black chairs facing a closed coffin",
+          "references": [
+            "place",
+            "box"
+          ],
+          "camera": "symmetrical wide shot",
+          "narration": "Las sillas del velatorio giraban al cerrarlas. Aquella noche me tocaba recoger la sala pequeña. Quedaban seis sillas negras frente al ataúd de mi tío.",
+          "prompt": "Six black chairs facing a closed coffin, symmetrical wide shot, empty funeral viewing room, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "Angled row of chairs pointing at a coat stand",
+          "references": [
+            "coat"
+          ],
+          "camera": "low oblique view",
+          "narration": "Plegué la primera. Las otras cinco chirriaron a la vez. Habían girado apenas unos centímetros hacia el perchero donde había dejado mi abrigo.",
+          "prompt": "Angled row of chairs pointing at a coat stand, low oblique view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "A wool coat hanging alone on a door hook",
+          "references": [
+            "coat"
+          ],
+          "camera": "frontal view",
+          "narration": "Cerré otra y volvieron a girar. Pensé que se inclinaba el suelo. Cambié el abrigo de sitio. Al plegar la tercera, las demás apuntaron a la puerta.",
+          "prompt": "A wool coat hanging alone on a door hook, frontal view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "A lone chair facing a frosted glass door",
+          "references": [
+            "place",
+            "chair"
+          ],
+          "camera": "wide rear view",
+          "narration": "Conocía aquel abrigo. Mi tío me lo había regalado cuando enfermó. Lo saqué al pasillo y cerré dos sillas seguidas. La última quedó mirando a través del cristal.",
+          "prompt": "A lone chair facing a frosted glass door, wide rear view, empty funeral viewing room, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "A folded chair resting flat beside a single candle",
+          "references": [
+            "chair"
+          ],
+          "camera": "downward shot",
+          "narration": "Me puse el abrigo para irme. Mientras abrochaba el último botón, vi que la silla seguía de espaldas al ataúd. La plegué y cesó el ruido.",
+          "prompt": "A folded chair resting flat beside a single candle, downward shot, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+        },
+        {
+          "action": "Narrow end of an oak coffin aimed directly at the camera with fresh scuffs on tiles",
+          "references": [
+            "box"
+          ],
+          "camera": "floor level head on view",
+          "narration": "Entonces oí un roce grave y lento sobre las baldosas. Ya no quedaban sillas que pudieran girar. Al levantar la vista, el ataúd apuntaba hacia mí.",
+          "prompt": "Narrow end of an oak coffin aimed directly at the camera with fresh scuffs on tiles, floor level head on view, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+        }
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-23"
   }
 ]

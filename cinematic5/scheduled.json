@@ -5672,5 +5672,526 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026122101
+  },
+  "2026-12-22_09": {
+    "title": "El reloj de las setas",
+    "hook": "Estas setas tienen un reloj en la oscuridad.",
+    "narration": "Estas setas tienen un reloj en la oscuridad. En Brasil, brillan de verde al anochecer. Producen su propia luz. Su brillo sigue un ritmo diario. Los científicos llevaron al bosque unas setas de acrílico. Las iluminadas atraparon cuarenta y dos insectos en cinco noches. Las apagadas, doce. Al marcharse de una seta real, esos visitantes podrían transportar sus esporas. Aún es una hipótesis.",
+    "caption": "En un bosque de Brasil, hay setas que se iluminan al caer la noche. Para averiguar quién veía aquella luz, los científicos escondieron unas cuantas imitaciones entre las hojas.\n\n¿Te acercarías a ese resplandor verde? Comparte este Archivo con quien sale al monte de noche. Imágenes recreadas.\n\n#ArchivoUmbral #Bioluminiscencia #NaturalezaExtraña #UmbralTerror",
+    "scenes": [
+      "Tiny green lights dotting the dark forest floor, wide ground level view, Brazilian palm forest, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "Green radial gills beneath a mushroom cap, extreme macro from below, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "Luminous mushroom at peak brightness among dark leaves, portrait side view, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "A clear artificial cap with a tiny unlit diode inside, tabletop close up, translucent acrylic mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "Small winged insects landing on a glowing artificial cap, tight side shot, translucent acrylic mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+      "A winged insect taking flight above one luminous cap, backlit macro, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "Brazilian palm forest",
+        "fungus": "pale green luminous mushroom",
+        "model": "translucent acrylic mushroom"
+      },
+      "shots": [
+        {
+          "action": "Tiny green lights dotting the dark forest floor",
+          "references": [
+            "place"
+          ],
+          "camera": "wide ground level view",
+          "narration": "Estas setas tienen un reloj en la oscuridad. En Brasil, brillan de verde al anochecer.",
+          "prompt": "Tiny green lights dotting the dark forest floor, wide ground level view, Brazilian palm forest, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+          "location": "Brazilian palm forest",
+          "lighting": "faint green light against deep navy shadows",
+          "emotion": "curiosity",
+          "framing": "wide ground level view",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "Brazilian palm forest"
+        },
+        {
+          "action": "Green radial gills beneath a mushroom cap",
+          "references": [
+            "fungus"
+          ],
+          "camera": "extreme macro from below",
+          "narration": "Producen su propia luz.",
+          "prompt": "Green radial gills beneath a mushroom cap, extreme macro from below, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+          "location": "Brazilian palm forest",
+          "lighting": "faint green light against deep navy shadows",
+          "emotion": "curiosity",
+          "framing": "extreme macro from below",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "pale green luminous mushroom"
+        },
+        {
+          "action": "Luminous mushroom at peak brightness among dark leaves",
+          "references": [
+            "fungus"
+          ],
+          "camera": "portrait side view",
+          "narration": "Su brillo sigue un ritmo diario.",
+          "prompt": "Luminous mushroom at peak brightness among dark leaves, portrait side view, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+          "location": "Brazilian palm forest",
+          "lighting": "faint green light against deep navy shadows",
+          "emotion": "curiosity",
+          "framing": "portrait side view",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "pale green luminous mushroom"
+        },
+        {
+          "action": "A clear artificial cap with a tiny unlit diode inside",
+          "references": [
+            "model"
+          ],
+          "camera": "tabletop close up",
+          "narration": "Los científicos llevaron al bosque unas setas de acrílico.",
+          "prompt": "A clear artificial cap with a tiny unlit diode inside, tabletop close up, translucent acrylic mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+          "location": "Brazilian palm forest",
+          "lighting": "faint green light against deep navy shadows",
+          "emotion": "curiosity",
+          "framing": "tabletop close up",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "translucent acrylic mushroom"
+        },
+        {
+          "action": "Small winged insects landing on a glowing artificial cap",
+          "references": [
+            "model"
+          ],
+          "camera": "tight side shot",
+          "narration": "Las iluminadas atraparon cuarenta y dos insectos en cinco noches. Las apagadas, doce.",
+          "prompt": "Small winged insects landing on a glowing artificial cap, tight side shot, translucent acrylic mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+          "location": "Brazilian palm forest",
+          "lighting": "faint green light against deep navy shadows",
+          "emotion": "curiosity",
+          "framing": "tight side shot",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "translucent acrylic mushroom"
+        },
+        {
+          "action": "A winged insect taking flight above one luminous cap",
+          "references": [
+            "fungus"
+          ],
+          "camera": "backlit macro",
+          "narration": "Al marcharse de una seta real, esos visitantes podrían transportar sus esporas. Aún es una hipótesis.",
+          "prompt": "A winged insect taking flight above one luminous cap, backlit macro, pale green luminous mushroom, faint green light against deep navy shadows, vertical cinematic photograph, no lettering",
+          "location": "Brazilian palm forest",
+          "lighting": "faint green light against deep navy shadows",
+          "emotion": "curiosity",
+          "framing": "backlit macro",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "pale green luminous mushroom"
+        }
+      ]
+    },
+    "series": "archive",
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122200
+  },
+  "2026-12-22_21": {
+    "title": "La cortina del fotomatón",
+    "hook": "Me dio las fotos antes de hacerlas.",
+    "narration": "Me dio las fotos antes de hacerlas. Primer flash. Mi bufanda se torció como en la foto. Segundo flash. Miré las monedas que se me cayeron. También estaba previsto. Tercer flash. Cerré los ojos. En la última, unos dedos abrían la cortina. Tiré para cerrarla. Llevaban mi anillo. El mío seguía en el asiento. Desde fuera, mi propia voz pidió permiso para entrar.",
+    "caption": "El fotomatón imprimió cuatro fotos antes del primer flash. En la última, alguien apartaba la cortina desde fuera.\n\n¿Saldrías antes del cuarto destello o esperarías sin moverte? Sigue a UMBRAL para el próximo relato.\n\n#RelatosDeTerror #Fotomatón #TerrorPsicológico #UmbralTerror",
+    "scenes": [
+      "A photo strip protruding from the metal dispenser, close side view, old railway station photo booth, narrow photo strip, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "The woman facing the lens with a crooked scarf, medium frontal shot, young woman with black bob and yellow scarf, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "Silver coins scattered under a round metal stool, floor level detail, old railway station photo booth, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "The woman blinking in stark white light, medium front portrait, young woman with black bob and yellow scarf, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "The woman gripping gathered red fabric against her chest, medium side shot, young woman with black bob and yellow scarf, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+      "A single hand with a silver ring gripping the curtain edge from outside, wrist visible close up, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "old railway station photo booth",
+        "curtain": "red velvet curtain",
+        "strip": "narrow photo strip",
+        "woman": "young woman with black bob and yellow scarf"
+      },
+      "shots": [
+        {
+          "action": "A photo strip protruding from the metal dispenser",
+          "references": [
+            "place",
+            "strip"
+          ],
+          "camera": "close side view",
+          "narration": "Me dio las fotos antes de hacerlas.",
+          "prompt": "A photo strip protruding from the metal dispenser, close side view, old railway station photo booth, narrow photo strip, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [],
+          "location": "old railway station photo booth",
+          "lighting": "harsh white flash and burgundy shadows",
+          "emotion": "suspense",
+          "framing": "close side view",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "old railway station photo booth, narrow photo strip"
+        },
+        {
+          "action": "The woman facing the lens with a crooked scarf",
+          "references": [
+            "woman",
+            "curtain"
+          ],
+          "camera": "medium frontal shot",
+          "narration": "Primer flash. Mi bufanda se torció como en la foto.",
+          "prompt": "The woman facing the lens with a crooked scarf, medium frontal shot, young woman with black bob and yellow scarf, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [
+            "woman"
+          ],
+          "character_framing": "medium",
+          "location": "old railway station photo booth",
+          "lighting": "harsh white flash and burgundy shadows",
+          "emotion": "suspense",
+          "framing": "medium frontal shot",
+          "wardrobe": "young woman with black bob and yellow scarf",
+          "characters": "one woman",
+          "objects": "young woman with black bob and yellow scarf, red velvet curtain"
+        },
+        {
+          "action": "Silver coins scattered under a round metal stool",
+          "references": [
+            "place"
+          ],
+          "camera": "floor level detail",
+          "narration": "Segundo flash. Miré las monedas que se me cayeron. También estaba previsto.",
+          "prompt": "Silver coins scattered under a round metal stool, floor level detail, old railway station photo booth, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [],
+          "location": "old railway station photo booth",
+          "lighting": "harsh white flash and burgundy shadows",
+          "emotion": "suspense",
+          "framing": "floor level detail",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "old railway station photo booth"
+        },
+        {
+          "action": "The woman blinking in stark white light",
+          "references": [
+            "woman"
+          ],
+          "camera": "medium front portrait",
+          "narration": "Tercer flash. Cerré los ojos.",
+          "prompt": "The woman blinking in stark white light, medium front portrait, young woman with black bob and yellow scarf, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [
+            "woman"
+          ],
+          "character_framing": "medium",
+          "location": "old railway station photo booth",
+          "lighting": "harsh white flash and burgundy shadows",
+          "emotion": "suspense",
+          "framing": "medium front portrait",
+          "wardrobe": "young woman with black bob and yellow scarf",
+          "characters": "one woman",
+          "objects": "young woman with black bob and yellow scarf"
+        },
+        {
+          "action": "The woman gripping gathered red fabric against her chest",
+          "references": [
+            "woman",
+            "curtain"
+          ],
+          "camera": "medium side shot",
+          "narration": "En la última, unos dedos abrían la cortina. Tiré para cerrarla.",
+          "prompt": "The woman gripping gathered red fabric against her chest, medium side shot, young woman with black bob and yellow scarf, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [
+            "woman"
+          ],
+          "character_framing": "medium",
+          "location": "old railway station photo booth",
+          "lighting": "harsh white flash and burgundy shadows",
+          "emotion": "suspense",
+          "framing": "medium side shot",
+          "wardrobe": "young woman with black bob and yellow scarf",
+          "characters": "one woman",
+          "objects": "young woman with black bob and yellow scarf, red velvet curtain"
+        },
+        {
+          "action": "A single hand with a silver ring gripping the curtain edge from outside",
+          "references": [
+            "curtain"
+          ],
+          "camera": "wrist visible close up",
+          "narration": "Llevaban mi anillo. El mío seguía en el asiento. Desde fuera, mi propia voz pidió permiso para entrar.",
+          "prompt": "A single hand with a silver ring gripping the curtain edge from outside, wrist visible close up, red velvet curtain, harsh white flash and burgundy shadows, vertical cinematic photograph, no lettering",
+          "visible_cast": [],
+          "location": "old railway station photo booth",
+          "lighting": "harsh white flash and burgundy shadows",
+          "emotion": "suspense",
+          "framing": "wrist visible close up",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "red velvet curtain"
+        }
+      ],
+      "cast": [
+        "woman"
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122201
+  },
+  "2026-12-23_09": {
+    "title": "El perro de los azulejos",
+    "hook": "Al perro pintado le faltaba la correa.",
+    "narration": "Al perro pintado le faltaba la correa. Una grieta cruzaba el azulejo justo por la correa. Levanté la pieza. El perro cambió de baldosa. Seguí moviendo la pieza. Me siguió por la pared. Reparé la correa con masilla. Se sentó. Al salir, algo tiró de mi tobillo. Había pisado la masilla. La línea azul terminaba en mi bota.",
+    "caption": "Una grieta partió la correa del perro pintado en el zócalo. Cuando quité el azulejo, el perro me siguió por la pared.\n\n¿Dónde dejarías la pieza que falta? Envíale esta historia a quien siempre se fija en los detalles.\n\n#TerrorCotidiano #RelatosDeMiedo #Cerámica #UmbralTerror",
+    "scenes": [
+      "A painted blue greyhound beside an empty painted iron ring, frontal view, sunlit old tiled courtyard, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+      "A deep diagonal crack across a painted blue leash, macro detail, white glazed ceramic tile, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+      "Painted dog sniffing a square gap in the wall, low side view, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+      "A painted greyhound running along the tiled skirting, wide lateral shot, sunlit old tiled courtyard, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+      "A seated greyhound beside a freshly repaired blue leash, straight on medium view, cobalt blue painted greyhound, white glazed ceramic tile, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+      "One work boot with a thin cobalt line leading to the wall, downward close up, sunlit old tiled courtyard, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "sunlit old tiled courtyard",
+        "dog": "cobalt blue painted greyhound",
+        "tile": "white glazed ceramic tile"
+      },
+      "shots": [
+        {
+          "action": "A painted blue greyhound beside an empty painted iron ring",
+          "references": [
+            "place",
+            "dog"
+          ],
+          "camera": "frontal view",
+          "narration": "Al perro pintado le faltaba la correa.",
+          "prompt": "A painted blue greyhound beside an empty painted iron ring, frontal view, sunlit old tiled courtyard, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+          "location": "sunlit old tiled courtyard",
+          "lighting": "pale winter sunlight and hard shadows",
+          "emotion": "suspense",
+          "framing": "frontal view",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "sunlit old tiled courtyard, cobalt blue painted greyhound"
+        },
+        {
+          "action": "A deep diagonal crack across a painted blue leash",
+          "references": [
+            "tile"
+          ],
+          "camera": "macro detail",
+          "narration": "Una grieta cruzaba el azulejo justo por la correa.",
+          "prompt": "A deep diagonal crack across a painted blue leash, macro detail, white glazed ceramic tile, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+          "location": "sunlit old tiled courtyard",
+          "lighting": "pale winter sunlight and hard shadows",
+          "emotion": "suspense",
+          "framing": "macro detail",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "white glazed ceramic tile"
+        },
+        {
+          "action": "Painted dog sniffing a square gap in the wall",
+          "references": [
+            "dog"
+          ],
+          "camera": "low side view",
+          "narration": "Levanté la pieza. El perro cambió de baldosa.",
+          "prompt": "Painted dog sniffing a square gap in the wall, low side view, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+          "location": "sunlit old tiled courtyard",
+          "lighting": "pale winter sunlight and hard shadows",
+          "emotion": "suspense",
+          "framing": "low side view",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "cobalt blue painted greyhound"
+        },
+        {
+          "action": "A painted greyhound running along the tiled skirting",
+          "references": [
+            "place",
+            "dog"
+          ],
+          "camera": "wide lateral shot",
+          "narration": "Seguí moviendo la pieza. Me siguió por la pared.",
+          "prompt": "A painted greyhound running along the tiled skirting, wide lateral shot, sunlit old tiled courtyard, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+          "location": "sunlit old tiled courtyard",
+          "lighting": "pale winter sunlight and hard shadows",
+          "emotion": "suspense",
+          "framing": "wide lateral shot",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "sunlit old tiled courtyard, cobalt blue painted greyhound"
+        },
+        {
+          "action": "A seated greyhound beside a freshly repaired blue leash",
+          "references": [
+            "dog",
+            "tile"
+          ],
+          "camera": "straight on medium view",
+          "narration": "Reparé la correa con masilla. Se sentó.",
+          "prompt": "A seated greyhound beside a freshly repaired blue leash, straight on medium view, cobalt blue painted greyhound, white glazed ceramic tile, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+          "location": "sunlit old tiled courtyard",
+          "lighting": "pale winter sunlight and hard shadows",
+          "emotion": "suspense",
+          "framing": "straight on medium view",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "cobalt blue painted greyhound, white glazed ceramic tile"
+        },
+        {
+          "action": "One work boot with a thin cobalt line leading to the wall",
+          "references": [
+            "place"
+          ],
+          "camera": "downward close up",
+          "narration": "Al salir, algo tiró de mi tobillo. Había pisado la masilla. La línea azul terminaba en mi bota.",
+          "prompt": "One work boot with a thin cobalt line leading to the wall, downward close up, sunlit old tiled courtyard, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
+          "location": "sunlit old tiled courtyard",
+          "lighting": "pale winter sunlight and hard shadows",
+          "emotion": "suspense",
+          "framing": "downward close up",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "sunlit old tiled courtyard"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122300
+  },
+  "2026-12-23_21": {
+    "title": "El asiento del velatorio",
+    "hook": "Las sillas giraban cada vez que plegaba una.",
+    "narration": "Las sillas giraban cada vez que plegaba una. Las demás apuntaban hacia mi abrigo. Cambié el abrigo de sitio. Volvieron a señalarlo. Lo saqué al pasillo. La última silla miró hacia el cristal. Me puse el abrigo de mi tío. Plegué la última. Ya no quedaban sillas. Oí arrastrar algo mucho más pesado. El ataúd había girado hacia mí.",
+    "caption": "Al plegar una silla del velatorio, todas las demás giraron hacia mí. Solo quedaba una forma de averiguar qué estaban mirando.\n\n¿Volverías a abrir la última silla? Sigue a UMBRAL para descubrir el próximo relato.\n\n#Suspense #HistoriasDeTerror #Velatorio #UmbralTerror",
+    "scenes": [
+      "Six black chairs facing a closed coffin, symmetrical wide shot, empty funeral viewing room, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "Angled row of chairs pointing at a coat stand, low oblique view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "A wool coat hanging alone on a door hook, frontal view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "A lone chair facing a frosted glass door, wide rear view, empty funeral viewing room, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "A folded chair resting flat beside a single candle, downward shot, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "Narrow end of an oak coffin aimed directly at the camera with fresh scuffs on tiles, floor level head on view, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "empty funeral viewing room",
+        "chair": "black folding chair",
+        "box": "closed oak coffin",
+        "coat": "brown wool coat"
+      },
+      "shots": [
+        {
+          "action": "Six black chairs facing a closed coffin",
+          "references": [
+            "place",
+            "box"
+          ],
+          "camera": "symmetrical wide shot",
+          "narration": "Las sillas giraban cada vez que plegaba una.",
+          "prompt": "Six black chairs facing a closed coffin, symmetrical wide shot, empty funeral viewing room, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+          "location": "empty funeral viewing room",
+          "lighting": "cold overhead light and amber candlelight",
+          "emotion": "suspense",
+          "framing": "symmetrical wide shot",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "empty funeral viewing room, closed oak coffin"
+        },
+        {
+          "action": "Angled row of chairs pointing at a coat stand",
+          "references": [
+            "coat"
+          ],
+          "camera": "low oblique view",
+          "narration": "Las demás apuntaban hacia mi abrigo.",
+          "prompt": "Angled row of chairs pointing at a coat stand, low oblique view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+          "location": "empty funeral viewing room",
+          "lighting": "cold overhead light and amber candlelight",
+          "emotion": "suspense",
+          "framing": "low oblique view",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "brown wool coat"
+        },
+        {
+          "action": "A wool coat hanging alone on a door hook",
+          "references": [
+            "coat"
+          ],
+          "camera": "frontal view",
+          "narration": "Cambié el abrigo de sitio. Volvieron a señalarlo.",
+          "prompt": "A wool coat hanging alone on a door hook, frontal view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+          "location": "empty funeral viewing room",
+          "lighting": "cold overhead light and amber candlelight",
+          "emotion": "suspense",
+          "framing": "frontal view",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "brown wool coat"
+        },
+        {
+          "action": "A lone chair facing a frosted glass door",
+          "references": [
+            "place",
+            "chair"
+          ],
+          "camera": "wide rear view",
+          "narration": "Lo saqué al pasillo. La última silla miró hacia el cristal.",
+          "prompt": "A lone chair facing a frosted glass door, wide rear view, empty funeral viewing room, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+          "location": "empty funeral viewing room",
+          "lighting": "cold overhead light and amber candlelight",
+          "emotion": "suspense",
+          "framing": "wide rear view",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "empty funeral viewing room, black folding chair"
+        },
+        {
+          "action": "A folded chair resting flat beside a single candle",
+          "references": [
+            "chair"
+          ],
+          "camera": "downward shot",
+          "narration": "Me puse el abrigo de mi tío. Plegué la última.",
+          "prompt": "A folded chair resting flat beside a single candle, downward shot, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+          "location": "empty funeral viewing room",
+          "lighting": "cold overhead light and amber candlelight",
+          "emotion": "suspense",
+          "framing": "downward shot",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "black folding chair"
+        },
+        {
+          "action": "Narrow end of an oak coffin aimed directly at the camera with fresh scuffs on tiles",
+          "references": [
+            "box"
+          ],
+          "camera": "floor level head on view",
+          "narration": "Ya no quedaban sillas. Oí arrastrar algo mucho más pesado. El ataúd había girado hacia mí.",
+          "prompt": "Narrow end of an oak coffin aimed directly at the camera with fresh scuffs on tiles, floor level head on view, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+          "location": "empty funeral viewing room",
+          "lighting": "cold overhead light and amber candlelight",
+          "emotion": "suspense",
+          "framing": "floor level head on view",
+          "wardrobe": "not visible",
+          "characters": "no face visible",
+          "objects": "closed oak coffin"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122301
   }
 }
