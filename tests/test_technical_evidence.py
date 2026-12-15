@@ -55,3 +55,22 @@ class TechnicalEvidence(unittest.TestCase):
             parse_insights({"data":payload["data"][:2]})
         with self.assertRaises(ValueError):
             parse_insights({"data":payload["data"]+[payload["data"][0]]})
+
+
+class PrivateEvidenceTests(unittest.TestCase):
+    def test_public_collector_writes_no_private_files_or_values(self):
+        from unittest.mock import patch
+        from scripts import collect_technical_insights as collector
+        data = {"rows": [{"media_reach": 14249}], "errors": []}
+        with patch.object(collector, "collect", return_value=data), \
+                patch("pathlib.Path.open", side_effect=AssertionError("unexpected file access")), \
+                patch("pathlib.Path.glob", return_value=[]), patch("builtins.print") as output:
+            collector.main()
+            self.assertNotIn("14249", str(output.call_args_list))
+
+    def test_music_rejects_simultaneous_opening_changes(self):
+        fixture = TechnicalEvidence()
+        fixture.setUp()
+        receipt = dict(fixture.receipt, opening_hook_version="opening-hook-v1")
+        rows, _ = join_observations([("2026-11-19_09", receipt)], [fixture.snapshot])
+        self.assertEqual([], rows)

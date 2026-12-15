@@ -122,3 +122,11 @@ def evaluate(rows, experiment=EXPERIMENT):
     else:
         decision = "hold"
     return {"decision": decision, "sample": summary, "effects": effects}
+
+
+def frozen_mix(policy):
+    """An unknown or changing audiovisual policy blocks an editorial trial."""
+    return (isinstance(policy, dict) and set(policy) == {"schema", "experiment", "mode"}
+            and type(policy["schema"]) is int and policy["schema"] == 1
+            and isinstance(policy["experiment"], str) and policy["experiment"] in VARIANTS
+            and policy["mode"] in ("hold", "promoted"))
