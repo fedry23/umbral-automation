@@ -567,8 +567,15 @@ def load_stories():
     return stories
 
 
+def evening_can_anticipate_morning(day, now):
+    from scripts.publication_reliability import morning_generation
+    current_day, still_open = morning_generation(now=now, root=BASE)
+    return day.isoformat() > current_day or (day.isoformat() == current_day and still_open)
+
+
 def render():
-    date = dt.date.fromisoformat(os.getenv('UMBRAL_DATE', dt.datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()))
+    now = dt.datetime.now(ZoneInfo('Europe/Madrid'))
+    date = dt.date.fromisoformat(os.getenv('UMBRAL_DATE', now.date().isoformat()))
     morning = os.getenv('UMBRAL_SLOT') == '09'
     stories = load_stories()
     if morning:
@@ -610,7 +617,9 @@ def render():
         from scripts.episode_state import planned_episode
         story = {**story, 'episode_number': planned_episode(
             date.isoformat(), '09' if morning else '21', BASE,
-            anticipate_morning=os.getenv('UMBRAL_ANTICIPATE_MORNING') == '1', series=series_of(story))}
+            anticipate_morning=(os.getenv('UMBRAL_ANTICIPATE_MORNING') == '1'
+                               and evening_can_anticipate_morning(date, now)),
+            series=series_of(story))}
         from scripts.technical_learning import load_profile
         active_profile = load_profile(date.isoformat(), '09' if morning else '21', BASE)
         story['technical_profile'] = active_profile
