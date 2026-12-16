@@ -65,3 +65,28 @@ class VisualFeedbackTest(unittest.TestCase):
                 generate_images({**cut,"series":"archive"},folder)
             with self.assertRaisesRegex(ValueError,"exact title and shot list"):
                 generate_images({**cut,"scenes":list(reversed(cut["scenes"]))},folder)
+
+
+class ReviewedShotFocus(unittest.TestCase):
+    def test_exact_framing_keeps_targets_and_acceptance(self):
+        from scripts.reserve_shot_retry import prompts
+        from scripts.visual_feedback import focus_cues
+        root = Path(__file__).resolve().parents[1]
+        morning = next(x for x in json.loads((root / "stories_morning.json").read_text())
+                       if x.get("publish_date") == "2026-12-16")
+        evening = json.loads((root / "cinematic5/scheduled.json").read_text())["2026-12-16_21"]
+        for story, index in ((morning, 0), (evening, 2)):
+            board = story["storyboard"]
+            shots = board["shots"]
+            targets = semantic_targets(shots, board["continuity"])
+            self.assertEqual([i for i, s in enumerate(shots) if focus_cues(s)], [index])
+            shot = shots[index]
+            revised = targeted_prompt(shot, {})
+            self.assertNotEqual(revised, shot["prompt"])
+            self.assertIn(shot["action"], revised)
+            self.assertEqual(targeted_prompt(shot, {}, fits=lambda s: False), shot["prompt"])
+            variants = prompts(shot, board["continuity"], revised, lambda s: True)
+            self.assertTrue(all(shot["action"] in v for v in variants[:4]))
+            self.assertEqual(len(set(variants[:4])), 4)
+            self.assertEqual(semantic_targets(shots, board["continuity"]), targets)
+            self.assertFalse(focus_cues(dict(shot, prompt=shot["prompt"]+" changed")))

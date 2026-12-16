@@ -35,7 +35,9 @@ def visual_recipe():
             'low_memory':os.getenv('UMBRAL_LOW_MEMORY','0'),
             'code':{p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest()
                     for p in ('render.py','image_quality.py','scripts/storyboard.py',
-                              'scripts/technical_learning.py','scripts/umbral3_semantic.py','requirements.txt','requirements-test.txt')}}
+                              'scripts/technical_learning.py','scripts/visual_feedback.py',
+                              'scripts/reserve_shot_retry.py','learning/shot-focus.json',
+                              'scripts/umbral3_semantic.py','requirements.txt','requirements-test.txt')}}
 
 def prepare(story,day,slot,store):
     recipe=visual_recipe()

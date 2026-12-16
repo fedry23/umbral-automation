@@ -254,7 +254,7 @@ def generate_images(story, out, *, model_revision=None):
     recovery_budget = 2  # Keep the existing official/legacy limit.
     if reserve_qa:
         from scripts.reserve_shot_retry import MAX_EXTRA_PER_VIDEO, MAX_EXTRA_PER_SHOT
-        from scripts.reserve_shot_retry import prompts as recovery_prompts, needs_retry, failure_summary
+        from scripts.reserve_shot_retry import needs_retry, failure_summary
         recovery_budget = MAX_EXTRA_PER_VIDEO
     for i, scene in enumerate(visual_shots(story)):
         scene_start = time.monotonic()
@@ -279,13 +279,18 @@ def generate_images(story, out, *, model_revision=None):
         attempt_limit = min(max_attempts, 2) if allow_action_retry or reserve_qa else max_attempts
         max_extra = (MAX_EXTRA_PER_SHOT if reserve_qa else
                      int(allow_action_retry and max_attempts > attempt_limit))
-        if reserve_qa:
-            alternatives = recovery_prompts(authored[i], story['storyboard']['continuity'], prompt,
-                fits=lambda value: len(pipe.tokenizer(value, truncation=False).input_ids)
-                                   <= pipe.tokenizer.model_max_length)
+        # Technical fallback previously regenerated a failed shot with the
+        # exact same wording. Vary only that shot and preserve the attempt cap.
+        technical_retry = bool(authored and not rank_shot and not reserve_qa)
+        alternatives = None
         for attempt in range(attempt_limit + max_extra):
             attempt_prompt = prompt
             action_retry = attempt >= attempt_limit
+            if alternatives is None and (reserve_qa or (technical_retry and attempt)):
+                from scripts.reserve_shot_retry import prompts as recovery_prompts
+                alternatives = recovery_prompts(authored[i], story['storyboard']['continuity'], prompt,
+                    fits=lambda value: len(pipe.tokenizer(value, truncation=False).input_ids)
+                                       <= pipe.tokenizer.model_max_length)
             if reserve_qa:
                 if action_retry:
                     if not recovery_budget or not needs_retry(attempts):
@@ -294,6 +299,8 @@ def generate_images(story, out, *, model_revision=None):
                 # Alternate framing only for this shot; previously selected shots stay fixed.
                 if alternatives:
                     attempt_prompt = alternatives[attempt % len(alternatives)]
+            elif technical_retry and attempt and alternatives:
+                attempt_prompt = alternatives[attempt % len(alternatives)]
             elif action_retry:
                 from scripts.umbral3_semantic import choose_candidate
                 # A model outage is not evidence that a different seed will help.
