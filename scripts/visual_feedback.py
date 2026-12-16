@@ -34,11 +34,28 @@ def load_prior(path=DEFAULT):
     except (OSError, ValueError, AttributeError):
         return {}
 
+def focus_cues(shot):
+    """Match only the reviewed full prompt. Never change the CLIP scoring targets."""
+    try:
+        table = json.loads(DEFAULT.with_name("shot-focus.json").read_text(encoding="utf-8"))
+        cues = table.get(shot.get("prompt"), [])
+        if isinstance(cues, list) and all(isinstance(v, str) and 0 < len(v) <= 90 for v in cues):
+            return cues[:3]
+    except (OSError, ValueError, TypeError, AttributeError):
+        pass
+    return []
+
+
 def targeted_prompt(shot, prior, *, fits=lambda prompt: True):
     """Preserve the authored action/anchors while adding at most two short cues."""
     base, action = shot["prompt"], shot["action"]
     frame = f'{action} {shot["camera"]}'
     additions = []
+    cues = focus_cues(shot)
+    if cues and base.startswith(action):
+        focused = action + ", " + cues[0] + base[len(action):]
+        if fits(focused):
+            base = focused
     if prior.get("anatomy", 0) >= 2 and BODY.search(frame):
         if DETAIL.search(frame):
             additions.append("natural framing, connected anatomy")

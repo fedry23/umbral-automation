@@ -14,8 +14,11 @@ def prompts(shot, continuity, authored, fits):
     anchors = [continuity[key] for key in keys if continuity[key] not in action]
     focus = ("single subject in the foreground, clear silhouette"
              if shot.get("visible_cast") else "isolated focal detail, uncluttered background")
+    from scripts.visual_feedback import focus_cues
+    details = focus_cues(shot)[1:]
     candidates = [
         authored,
+        *(', '.join([action, *anchors, detail, camera]) for detail in details),
         ', '.join([action, *anchors, camera, 'single realistic photograph']),
         ', '.join([action, *anchors, focus, camera]),
         ', '.join([action, *anchors, 'single continuous view, dramatic side light', camera]),
