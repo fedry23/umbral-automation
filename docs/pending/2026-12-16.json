@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-16",
+  "container": "17944662750185965",
+  "status": "publish_intent",
+  "episode_number": 5,
+  "slot": "21",
+  "title": "El hielo que crece hacia el fondo",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 60.50725,
+  "editorial_protocol": null,
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-16.jpg",
+  "series": "archive"
+}
