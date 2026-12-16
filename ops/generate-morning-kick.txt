@@ -1,1 +1,2 @@
 2026-11-21 04:25 Europe/Madrid | recuperacion anticipada generacion 09 | solo render, sin Meta ni publicación | la programación cron no había arrancado
+2026-12-16 | Preparación oficial de las 09:00 con encuadre revisado. Solo generación.
