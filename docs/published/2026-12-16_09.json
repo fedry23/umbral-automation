@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-16",
+  "title": "La cabina de secado",
+  "episode_number": 59,
+  "instagram_media_id": "17970547863050213",
+  "published_at": "2026-12-16T09:28:51+0000",
+  "verification": "published_media_read_back",
+  "cover_url_sent": "https://fedry23.github.io/umbral-automation/reels/2026-12-16_09.jpg",
+  "slot": "09",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 73.68441666666666,
+  "editorial_protocol": "fixed-v1",
+  "permalink": "https://www.instagram.com/reel/DhASC6mT4Do/",
+  "cover_verification": {
+    "matched": true,
+    "mean_pixel_error": 0.0,
+    "method": "center-crop resize mean absolute RGB error <18/255"
+  }
+}
