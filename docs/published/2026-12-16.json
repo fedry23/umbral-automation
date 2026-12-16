@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-16",
+  "title": "El hielo que crece hacia el fondo",
+  "episode_number": 5,
+  "instagram_media_id": "18617046088066480",
+  "published_at": "2026-12-16T20:00:06+0000",
+  "verification": "published_media_read_back",
+  "cover_url_sent": "https://fedry23.github.io/umbral-automation/reels/2026-12-16.jpg",
+  "slot": "21",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 60.50725,
+  "editorial_protocol": null,
+  "series": "archive",
+  "permalink": "https://www.instagram.com/reel/DhBJHVbNkf9/",
+  "cover_verification": {
+    "matched": true,
+    "mean_pixel_error": 0.0,
+    "method": "center-crop resize mean absolute RGB error <18/255"
+  }
+}
