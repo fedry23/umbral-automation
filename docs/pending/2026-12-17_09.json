@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-17",
+  "container": "17944754481185965",
+  "status": "publish_intent",
+  "episode_number": 60,
+  "slot": "09",
+  "title": "La tecla de borrar",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 70.55775,
+  "editorial_protocol": "fixed-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-17_09.jpg"
+}
