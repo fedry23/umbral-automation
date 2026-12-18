@@ -3211,5 +3211,175 @@
     },
     "editorial_protocol": "fixed-v1",
     "publish_date": "2026-12-23"
+  },
+  {
+    "title": "La silla plegable",
+    "hook": "La silla volvió a abrirse sola.",
+    "narration": "La silla volvió a abrirse sola. plegué la última del salón municipal y la apoyé contra la pared. Tenía una goma roja en una pata: así sabía cuál cojeaba sin tener que abrirlas todas. Guardé la llave en el bolsillo. Me agaché a recoger una taza. Detrás de mí sonó el chasquido de una bisagra. La silla de la goma roja volvía a estar abierta, mirando a la puerta. La plegué otra vez y la até a una segunda silla con el cordón de las cortinas. Di dos pasos. Sonó el chasquido, pero las dos sillas seguían atadas. El ruido venía del pasillo. Allí había otra silla abierta, con la misma goma roja. La empujé para despejar la salida. En cuanto se movió, la puerta se cerró sola. Tiré del pomo sin conseguir abrir. Desde debajo de la puerta, alguien deslizó la goma roja hacia mí. Miré la silla del pasillo. En la pata desnuda ya no había goma: llevaba puesta mi llave, doblada alrededor del tubo.",
+    "caption": "La silla que cojeaba volvió a abrirse. Até dos juntas y oí el mismo chasquido al otro lado.\n\n¿Entrarías en el pasillo? Sigue UMBRAL para el próximo relato.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "scenes": [
+      "A worker pockets a brass key next to a folded gray chair with one red foot cap, empty municipal hall, gray folding chair with red foot cap, medium detail, dim practical light, vertical cinematic photograph, no text",
+      "A worker lifts a paper cup beside an open chair with the red foot cap, empty municipal hall, gray folding chair with red foot cap, low side view, dim practical light, vertical cinematic photograph, no text",
+      "A beige cord wraps around two folded gray chairs, empty municipal hall, gray folding chair with red foot cap, close oblique view, dim practical light, vertical cinematic photograph, no text",
+      "An open chair blocks the corridor with tied chairs visible behind it, empty municipal hall, gray folding chair with red foot cap, hallway wide view, dim practical light, vertical cinematic photograph, no text",
+      "A loose red foot cap protrudes beneath a shut door, empty municipal hall, gray folding chair with red foot cap, floor-level close-up, dim practical light, vertical cinematic photograph, no text",
+      "One brass key bent tightly around a bare metal chair leg, empty municipal hall, gray folding chair with red foot cap, macro view, dim practical light, vertical cinematic photograph, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "empty municipal hall",
+        "object": "gray folding chair with red foot cap"
+      },
+      "shots": [
+        {
+          "action": "A worker pockets a brass key next to a folded gray chair with one red foot cap",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium detail",
+          "narration": "La silla volvió a abrirse sola. plegué la última del salón municipal y la apoyé contra la pared. Tenía una goma roja en una pata: así sabía cuál cojeaba sin tener que abrirlas todas. Guardé la llave en el bolsillo.",
+          "prompt": "A worker pockets a brass key next to a folded gray chair with one red foot cap, empty municipal hall, gray folding chair with red foot cap, medium detail, dim practical light, vertical cinematic photograph, no text"
+        },
+        {
+          "action": "A worker lifts a paper cup beside an open chair with the red foot cap",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low side view",
+          "narration": "Me agaché a recoger una taza. Detrás de mí sonó el chasquido de una bisagra. La silla de la goma roja volvía a estar abierta, mirando a la puerta.",
+          "prompt": "A worker lifts a paper cup beside an open chair with the red foot cap, empty municipal hall, gray folding chair with red foot cap, low side view, dim practical light, vertical cinematic photograph, no text"
+        },
+        {
+          "action": "A beige cord wraps around two folded gray chairs",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close oblique view",
+          "narration": "La plegué otra vez y la até a una segunda silla con el cordón de las cortinas. Di dos pasos. Sonó el chasquido, pero las dos sillas seguían atadas.",
+          "prompt": "A beige cord wraps around two folded gray chairs, empty municipal hall, gray folding chair with red foot cap, close oblique view, dim practical light, vertical cinematic photograph, no text"
+        },
+        {
+          "action": "An open chair blocks the corridor with tied chairs visible behind it",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "hallway wide view",
+          "narration": "El ruido venía del pasillo. Allí había otra silla abierta, con la misma goma roja. La empujé para despejar la salida.",
+          "prompt": "An open chair blocks the corridor with tied chairs visible behind it, empty municipal hall, gray folding chair with red foot cap, hallway wide view, dim practical light, vertical cinematic photograph, no text"
+        },
+        {
+          "action": "A loose red foot cap protrudes beneath a shut door",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "floor-level close-up",
+          "narration": "En cuanto se movió, la puerta se cerró sola. Tiré del pomo sin conseguir abrir. Desde debajo de la puerta, alguien deslizó la goma roja hacia mí.",
+          "prompt": "A loose red foot cap protrudes beneath a shut door, empty municipal hall, gray folding chair with red foot cap, floor-level close-up, dim practical light, vertical cinematic photograph, no text"
+        },
+        {
+          "action": "One brass key bent tightly around a bare metal chair leg",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro view",
+          "narration": "Miré la silla del pasillo. En la pata desnuda ya no había goma: llevaba puesta mi llave, doblada alrededor del tubo.",
+          "prompt": "One brass key bent tightly around a bare metal chair leg, empty municipal hall, gray folding chair with red foot cap, macro view, dim practical light, vertical cinematic photograph, no text"
+        }
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-24"
+  },
+  {
+    "title": "La arandela de cobre",
+    "hook": "El columpio sonó desde dentro del armario.",
+    "narration": "El columpio sonó desde dentro del armario. Esa tarde había desmontado su cadena en el parque municipal. Una arandela de cobre, más antigua que las demás, se me quedó pegada al guante. La guardé para buscar una de la misma medida. En el almacén, la dejé junto al tornillo de banco. Volvió a sonar el chirrido que había oído tantas veces en el parque, una vez al ir y otra al volver. Venía del armario de repuestos. Abrí una puerta y vi que un gancho vacío oscilaba despacio. Cada vez que volvía hacia mí, rozaba un arañazo brillante en la chapa. Puse la arandela sobre el gancho. El ruido paró, pero el armario se inclinó hacia delante como si alguien se hubiera sentado dentro. Cogí la pieza y regresé al parque. Metí la arandela en el tornillo del columpio y apreté la tuerca hasta el fondo. Entonces vi el asiento. Ya no colgaba vacío: llevaba encima la puerta del armario, con el arañazo brillante mirando hacia arriba.",
+    "caption": "Me guardé una arandela de un columpio para cambiarla. El chirrido se vino conmigo.\n\n¿Devolverías la pieza después de oír eso? Sigue UMBRAL para el próximo relato.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "scenes": [
+      "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text",
+      "One washer lies beside a bench vise under a work light, quiet municipal playground at dusk, one tarnished copper washer, workbench close-up, dim practical light, vertical cinematic photograph, no text",
+      "One bare metal hook angles toward a fresh scratch inside a cabinet, quiet municipal playground at dusk, one tarnished copper washer, cabinet side detail, dim practical light, vertical cinematic photograph, no text",
+      "A copper washer hangs from the hook of a tilted metal cabinet, quiet municipal playground at dusk, one tarnished copper washer, medium low-angle view, dim practical light, vertical cinematic photograph, no text",
+      "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text",
+      "A scratched metal cabinet door rests across one empty black swing seat, quiet municipal playground at dusk, one tarnished copper washer, ground-level medium shot, dim practical light, vertical cinematic photograph, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "quiet municipal playground at dusk",
+        "object": "one tarnished copper washer"
+      },
+      "shots": [
+        {
+          "action": "A worker holds one tarnished copper washer beneath an empty swing bracket",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium close view",
+          "narration": "El columpio sonó desde dentro del armario. Esa tarde había desmontado su cadena en el parque municipal. Una arandela de cobre, más antigua que las demás, se me quedó pegada al guante. La guardé para buscar una de la misma medida.",
+          "prompt": "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text"
+        },
+        {
+          "action": "One washer lies beside a bench vise under a work light",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "workbench close-up",
+          "narration": "En el almacén, la dejé junto al tornillo de banco. Volvió a sonar el chirrido que había oído tantas veces en el parque, una vez al ir y otra al volver.",
+          "prompt": "One washer lies beside a bench vise under a work light, quiet municipal playground at dusk, one tarnished copper washer, workbench close-up, dim practical light, vertical cinematic photograph, no text"
+        },
+        {
+          "action": "One bare metal hook angles toward a fresh scratch inside a cabinet",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "cabinet side detail",
+          "narration": "Venía del armario de repuestos. Abrí una puerta y vi que un gancho vacío oscilaba despacio. Cada vez que volvía hacia mí, rozaba un arañazo brillante en la chapa.",
+          "prompt": "One bare metal hook angles toward a fresh scratch inside a cabinet, quiet municipal playground at dusk, one tarnished copper washer, cabinet side detail, dim practical light, vertical cinematic photograph, no text"
+        },
+        {
+          "action": "A copper washer hangs from the hook of a tilted metal cabinet",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium low-angle view",
+          "narration": "Puse la arandela sobre el gancho. El ruido paró, pero el armario se inclinó hacia delante como si alguien se hubiera sentado dentro.",
+          "prompt": "A copper washer hangs from the hook of a tilted metal cabinet, quiet municipal playground at dusk, one tarnished copper washer, medium low-angle view, dim practical light, vertical cinematic photograph, no text"
+        },
+        {
+          "action": "A gloved hand tightens a nut next to one copper washer on a swing bracket",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close-up from below",
+          "narration": "Cogí la pieza y regresé al parque. Metí la arandela en el tornillo del columpio y apreté la tuerca hasta el fondo.",
+          "prompt": "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text"
+        },
+        {
+          "action": "A scratched metal cabinet door rests across one empty black swing seat",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "ground-level medium shot",
+          "narration": "Entonces vi el asiento. Ya no colgaba vacío: llevaba encima la puerta del armario, con el arañazo brillante mirando hacia arriba.",
+          "prompt": "A scratched metal cabinet door rests across one empty black swing seat, quiet municipal playground at dusk, one tarnished copper washer, ground-level medium shot, dim practical light, vertical cinematic photograph, no text"
+        }
+      ]
+    },
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-25"
   }
 ]
