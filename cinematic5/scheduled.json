@@ -6193,5 +6193,517 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026122301
+  },
+  "2026-12-24_09": {
+    "title": "La ventosa de la estrella",
+    "hook": "La estrella reflejada seguía colgada.",
+    "narration": "La estrella reflejada seguía colgada. Laura tiró de la ventosa del adorno torcido. El cartón le cayó en la mano. Su reflejo no se movió del cristal. Salió a la calle y encontró la misma pestaña bajo los dedos. La despegó. Dentro se apagaron las luces. Su llave ya no abría. Al fondo, otra Laura se llevaba el cartón. Una ventosa nueva apareció detrás del cristal, justo a la altura de su boca.",
+    "caption": "La estrella se soltó. En el escaparate, su reflejo siguió en el mismo sitio.\n\n¿Probarías a tocar el cristal desde la calle? Compártelo con quien se fija en los reflejos.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "scenes": [
+      "A woman reaches for a crooked cardboard star on glass, narrow green stationery shopfront, cardboard star, medium side view, cold winter daylight, vertical cinematic photograph, no text",
+      "A woman holds the detached star below an identical hanging reflection, narrow green stationery shopfront, cardboard star, medium oblique view, cold winter daylight, vertical cinematic photograph, no text",
+      "One finger touches a cracked suction tab on the sidewalk side of glass, narrow green stationery shopfront, cardboard star, exterior close-up, cold winter daylight, vertical cinematic photograph, no text",
+      "A hand peels a clear suction tab from a dark shop window, narrow green stationery shopfront, cardboard star, exterior oblique detail, cold winter daylight, vertical cinematic photograph, no text",
+      "A key turns in the closed shop door as a woman walks away inside, narrow green stationery shopfront, cardboard star, exterior medium view, cold winter daylight, vertical cinematic photograph, no text",
+      "One clear suction tab behind the glass aligned with a woman's mouth, narrow green stationery shopfront, cardboard star, tight exterior profile, cold winter daylight, vertical cinematic photograph, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "narrow green stationery shopfront",
+        "object": "cardboard star"
+      },
+      "shots": [
+        {
+          "action": "A woman reaches for a crooked cardboard star on glass",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium side view",
+          "narration": "La estrella reflejada seguía colgada. Laura tiró de la ventosa del adorno torcido.",
+          "prompt": "A woman reaches for a crooked cardboard star on glass, narrow green stationery shopfront, cardboard star, medium side view, cold winter daylight, vertical cinematic photograph, no text",
+          "location": "narrow green stationery shopfront",
+          "lighting": "cold winter daylight",
+          "emotion": "suspense",
+          "framing": "medium side view",
+          "wardrobe": "rust cardigan",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "cardboard star"
+        },
+        {
+          "action": "A woman holds the detached star below an identical hanging reflection",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium oblique view",
+          "narration": "El cartón le cayó en la mano. Su reflejo no se movió del cristal.",
+          "prompt": "A woman holds the detached star below an identical hanging reflection, narrow green stationery shopfront, cardboard star, medium oblique view, cold winter daylight, vertical cinematic photograph, no text",
+          "location": "narrow green stationery shopfront",
+          "lighting": "cold winter daylight",
+          "emotion": "suspense",
+          "framing": "medium oblique view",
+          "wardrobe": "rust cardigan",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "cardboard star"
+        },
+        {
+          "action": "One finger touches a cracked suction tab on the sidewalk side of glass",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "exterior close-up",
+          "narration": "Salió a la calle y encontró la misma pestaña bajo los dedos.",
+          "prompt": "One finger touches a cracked suction tab on the sidewalk side of glass, narrow green stationery shopfront, cardboard star, exterior close-up, cold winter daylight, vertical cinematic photograph, no text",
+          "location": "narrow green stationery shopfront",
+          "lighting": "cold winter daylight",
+          "emotion": "suspense",
+          "framing": "exterior close-up",
+          "wardrobe": "rust cardigan",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "cardboard star"
+        },
+        {
+          "action": "A hand peels a clear suction tab from a dark shop window",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "exterior oblique detail",
+          "narration": "La despegó. Dentro se apagaron las luces.",
+          "prompt": "A hand peels a clear suction tab from a dark shop window, narrow green stationery shopfront, cardboard star, exterior oblique detail, cold winter daylight, vertical cinematic photograph, no text",
+          "location": "narrow green stationery shopfront",
+          "lighting": "cold winter daylight",
+          "emotion": "suspense",
+          "framing": "exterior oblique detail",
+          "wardrobe": "rust cardigan",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "cardboard star"
+        },
+        {
+          "action": "A key turns in the closed shop door as a woman walks away inside",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "exterior medium view",
+          "narration": "Su llave ya no abría. Al fondo, otra Laura se llevaba el cartón.",
+          "prompt": "A key turns in the closed shop door as a woman walks away inside, narrow green stationery shopfront, cardboard star, exterior medium view, cold winter daylight, vertical cinematic photograph, no text",
+          "location": "narrow green stationery shopfront",
+          "lighting": "cold winter daylight",
+          "emotion": "suspense",
+          "framing": "exterior medium view",
+          "wardrobe": "rust cardigan",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "cardboard star"
+        },
+        {
+          "action": "One clear suction tab behind the glass aligned with a woman's mouth",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight exterior profile",
+          "narration": "Una ventosa nueva apareció detrás del cristal, justo a la altura de su boca.",
+          "prompt": "One clear suction tab behind the glass aligned with a woman's mouth, narrow green stationery shopfront, cardboard star, tight exterior profile, cold winter daylight, vertical cinematic photograph, no text",
+          "location": "narrow green stationery shopfront",
+          "lighting": "cold winter daylight",
+          "emotion": "suspense",
+          "framing": "tight exterior profile",
+          "wardrobe": "rust cardigan",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "cardboard star"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122409
+  },
+  "2026-12-24_21": {
+    "title": "La silla plegable",
+    "hook": "La silla volvió a abrirse sola.",
+    "narration": "La silla volvió a abrirse sola. La reconocí por la goma roja de una pata. Recogí un vaso. La silla abierta miraba hacia la puerta. Até las dos sillas plegadas con el cordón de las cortinas. En el pasillo apareció otra igual, abierta y con la misma goma. La puerta se cerró. La goma roja salió por debajo. Mi llave estaba doblada alrededor de la pata desnuda.",
+    "caption": "La silla que cojeaba volvió a abrirse. Até dos juntas y oí el mismo chasquido al otro lado.\n\n¿Entrarías en el pasillo? Sigue UMBRAL para el próximo relato.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "scenes": [
+      "A worker pockets a brass key next to a folded gray chair with one red foot cap, empty municipal hall, gray folding chair with red foot cap, medium detail, dim practical light, vertical cinematic photograph, no text",
+      "A worker lifts a paper cup beside an open chair with the red foot cap, empty municipal hall, gray folding chair with red foot cap, low side view, dim practical light, vertical cinematic photograph, no text",
+      "A beige cord wraps around two folded gray chairs, empty municipal hall, gray folding chair with red foot cap, close oblique view, dim practical light, vertical cinematic photograph, no text",
+      "An open chair blocks the corridor with tied chairs visible behind it, empty municipal hall, gray folding chair with red foot cap, hallway wide view, dim practical light, vertical cinematic photograph, no text",
+      "A loose red foot cap protrudes beneath a shut door, empty municipal hall, gray folding chair with red foot cap, floor-level close-up, dim practical light, vertical cinematic photograph, no text",
+      "One brass key bent tightly around a bare metal chair leg, empty municipal hall, gray folding chair with red foot cap, macro view, dim practical light, vertical cinematic photograph, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "empty municipal hall",
+        "object": "gray folding chair with red foot cap"
+      },
+      "shots": [
+        {
+          "action": "A worker pockets a brass key next to a folded gray chair with one red foot cap",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium detail",
+          "narration": "La silla volvió a abrirse sola. La reconocí por la goma roja de una pata.",
+          "prompt": "A worker pockets a brass key next to a folded gray chair with one red foot cap, empty municipal hall, gray folding chair with red foot cap, medium detail, dim practical light, vertical cinematic photograph, no text",
+          "location": "empty municipal hall",
+          "lighting": "dim practical light",
+          "emotion": "suspense",
+          "framing": "medium detail",
+          "wardrobe": "gray work jacket",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "gray folding chair with red foot cap"
+        },
+        {
+          "action": "A worker lifts a paper cup beside an open chair with the red foot cap",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low side view",
+          "narration": "Recogí un vaso. La silla abierta miraba hacia la puerta.",
+          "prompt": "A worker lifts a paper cup beside an open chair with the red foot cap, empty municipal hall, gray folding chair with red foot cap, low side view, dim practical light, vertical cinematic photograph, no text",
+          "location": "empty municipal hall",
+          "lighting": "dim practical light",
+          "emotion": "suspense",
+          "framing": "low side view",
+          "wardrobe": "gray work jacket",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "gray folding chair with red foot cap"
+        },
+        {
+          "action": "A beige cord wraps around two folded gray chairs",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close oblique view",
+          "narration": "Até las dos sillas plegadas con el cordón de las cortinas.",
+          "prompt": "A beige cord wraps around two folded gray chairs, empty municipal hall, gray folding chair with red foot cap, close oblique view, dim practical light, vertical cinematic photograph, no text",
+          "location": "empty municipal hall",
+          "lighting": "dim practical light",
+          "emotion": "suspense",
+          "framing": "close oblique view",
+          "wardrobe": "gray work jacket",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "gray folding chair with red foot cap"
+        },
+        {
+          "action": "An open chair blocks the corridor with tied chairs visible behind it",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "hallway wide view",
+          "narration": "En el pasillo apareció otra igual, abierta y con la misma goma.",
+          "prompt": "An open chair blocks the corridor with tied chairs visible behind it, empty municipal hall, gray folding chair with red foot cap, hallway wide view, dim practical light, vertical cinematic photograph, no text",
+          "location": "empty municipal hall",
+          "lighting": "dim practical light",
+          "emotion": "suspense",
+          "framing": "hallway wide view",
+          "wardrobe": "gray work jacket",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "gray folding chair with red foot cap"
+        },
+        {
+          "action": "A loose red foot cap protrudes beneath a shut door",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "floor-level close-up",
+          "narration": "La puerta se cerró. La goma roja salió por debajo.",
+          "prompt": "A loose red foot cap protrudes beneath a shut door, empty municipal hall, gray folding chair with red foot cap, floor-level close-up, dim practical light, vertical cinematic photograph, no text",
+          "location": "empty municipal hall",
+          "lighting": "dim practical light",
+          "emotion": "suspense",
+          "framing": "floor-level close-up",
+          "wardrobe": "gray work jacket",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "gray folding chair with red foot cap"
+        },
+        {
+          "action": "One brass key bent tightly around a bare metal chair leg",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro view",
+          "narration": "Mi llave estaba doblada alrededor de la pata desnuda.",
+          "prompt": "One brass key bent tightly around a bare metal chair leg, empty municipal hall, gray folding chair with red foot cap, macro view, dim practical light, vertical cinematic photograph, no text",
+          "location": "empty municipal hall",
+          "lighting": "dim practical light",
+          "emotion": "suspense",
+          "framing": "macro view",
+          "wardrobe": "gray work jacket",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "gray folding chair with red foot cap"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122421
+  },
+  "2026-12-25_09": {
+    "title": "La bayeta de las marcas",
+    "hook": "Las marcas aparecían antes que las manos.",
+    "narration": "Las marcas aparecían antes que las manos. Limpié el vaho con una bayeta amarilla. Cuatro dedos quedaron marcados fuera, en un tercero sin balcón. Una mano subió por el cristal y encajó en las marcas. Solté la bayeta. El vaho dibujó una cara. Cerré el pestillo y bajé. La mano no cayó. Dentro, mi bayeta borraba justo el sitio donde había puesto la cara.",
+    "caption": "Limpié el vaho del cristal y aparecieron dedos en el lado de fuera, tres plantas por encima de la calle.\n\n¿Volverías a pasar la bayeta? Envíalo a quien nunca deja un cristal empañado.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "scenes": [
+      "A hand drags a yellow cloth across a fogged window, third floor laundrette window, yellow cleaning cloth, side detail, cold winter daylight, vertical cinematic photograph, no text",
+      "Four clean fingertip marks break the mist on the outside of a high window, third floor laundrette window, yellow cleaning cloth, high oblique close-up, cold winter daylight, vertical cinematic photograph, no text",
+      "A right hand pressed against four existing marks on the outside pane, third floor laundrette window, yellow cleaning cloth, tight oblique view, cold winter daylight, vertical cinematic photograph, no text",
+      "A dropped yellow cloth and a face-shaped clear patch in the window mist, third floor laundrette window, yellow cleaning cloth, medium diagonal view, cold winter daylight, vertical cinematic photograph, no text",
+      "A woman on the sidewalk looks up toward a high fogged window, third floor laundrette window, yellow cleaning cloth, exterior low-angle view, cold winter daylight, vertical cinematic photograph, no text",
+      "A yellow cloth held flat against the inside of a high window with no hand visible, third floor laundrette window, yellow cleaning cloth, exterior telephoto view, cold winter daylight, vertical cinematic photograph, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "third floor laundrette window",
+        "object": "yellow cleaning cloth"
+      },
+      "shots": [
+        {
+          "action": "A hand drags a yellow cloth across a fogged window",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "side detail",
+          "narration": "Las marcas aparecían antes que las manos. Limpié el vaho con una bayeta amarilla.",
+          "prompt": "A hand drags a yellow cloth across a fogged window, third floor laundrette window, yellow cleaning cloth, side detail, cold winter daylight, vertical cinematic photograph, no text",
+          "location": "third floor laundrette window",
+          "lighting": "cold winter daylight",
+          "emotion": "suspense",
+          "framing": "side detail",
+          "wardrobe": "navy knit jumper",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "yellow cleaning cloth"
+        },
+        {
+          "action": "Four clean fingertip marks break the mist on the outside of a high window",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "high oblique close-up",
+          "narration": "Cuatro dedos quedaron marcados fuera, en un tercero sin balcón.",
+          "prompt": "Four clean fingertip marks break the mist on the outside of a high window, third floor laundrette window, yellow cleaning cloth, high oblique close-up, cold winter daylight, vertical cinematic photograph, no text",
+          "location": "third floor laundrette window",
+          "lighting": "cold winter daylight",
+          "emotion": "suspense",
+          "framing": "high oblique close-up",
+          "wardrobe": "navy knit jumper",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "yellow cleaning cloth"
+        },
+        {
+          "action": "A right hand pressed against four existing marks on the outside pane",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight oblique view",
+          "narration": "Una mano subió por el cristal y encajó en las marcas.",
+          "prompt": "A right hand pressed against four existing marks on the outside pane, third floor laundrette window, yellow cleaning cloth, tight oblique view, cold winter daylight, vertical cinematic photograph, no text",
+          "location": "third floor laundrette window",
+          "lighting": "cold winter daylight",
+          "emotion": "suspense",
+          "framing": "tight oblique view",
+          "wardrobe": "navy knit jumper",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "yellow cleaning cloth"
+        },
+        {
+          "action": "A dropped yellow cloth and a face-shaped clear patch in the window mist",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium diagonal view",
+          "narration": "Solté la bayeta. El vaho dibujó una cara.",
+          "prompt": "A dropped yellow cloth and a face-shaped clear patch in the window mist, third floor laundrette window, yellow cleaning cloth, medium diagonal view, cold winter daylight, vertical cinematic photograph, no text",
+          "location": "third floor laundrette window",
+          "lighting": "cold winter daylight",
+          "emotion": "suspense",
+          "framing": "medium diagonal view",
+          "wardrobe": "navy knit jumper",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "yellow cleaning cloth"
+        },
+        {
+          "action": "A woman on the sidewalk looks up toward a high fogged window",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "exterior low-angle view",
+          "narration": "Cerré el pestillo y bajé. La mano no cayó.",
+          "prompt": "A woman on the sidewalk looks up toward a high fogged window, third floor laundrette window, yellow cleaning cloth, exterior low-angle view, cold winter daylight, vertical cinematic photograph, no text",
+          "location": "third floor laundrette window",
+          "lighting": "cold winter daylight",
+          "emotion": "suspense",
+          "framing": "exterior low-angle view",
+          "wardrobe": "navy knit jumper",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "yellow cleaning cloth"
+        },
+        {
+          "action": "A yellow cloth held flat against the inside of a high window with no hand visible",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "exterior telephoto view",
+          "narration": "Dentro, mi bayeta borraba justo el sitio donde había puesto la cara.",
+          "prompt": "A yellow cloth held flat against the inside of a high window with no hand visible, third floor laundrette window, yellow cleaning cloth, exterior telephoto view, cold winter daylight, vertical cinematic photograph, no text",
+          "location": "third floor laundrette window",
+          "lighting": "cold winter daylight",
+          "emotion": "suspense",
+          "framing": "exterior telephoto view",
+          "wardrobe": "navy knit jumper",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "yellow cleaning cloth"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122509
+  },
+  "2026-12-25_21": {
+    "title": "La arandela de cobre",
+    "hook": "El columpio sonó desde dentro del armario.",
+    "narration": "El columpio sonó desde dentro del armario. Había guardado su arandela de cobre. Dejé la pieza en el banco. Sonó el chirrido de ida y vuelta. En el armario, un gancho vacío rozaba la chapa. Colgué la arandela. El armario se inclinó hacia mí. Devolví la arandela al columpio y apreté la tuerca. La puerta del armario estaba sobre el asiento, con el mismo arañazo.",
+    "caption": "Me guardé una arandela de un columpio para cambiarla. El chirrido se vino conmigo.\n\n¿Devolverías la pieza después de oír eso? Sigue UMBRAL para el próximo relato.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "scenes": [
+      "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text",
+      "One washer lies beside a bench vise under a work light, quiet municipal playground at dusk, one tarnished copper washer, workbench close-up, dim practical light, vertical cinematic photograph, no text",
+      "One bare metal hook angles toward a fresh scratch inside a cabinet, quiet municipal playground at dusk, one tarnished copper washer, cabinet side detail, dim practical light, vertical cinematic photograph, no text",
+      "A copper washer hangs from the hook of a tilted metal cabinet, quiet municipal playground at dusk, one tarnished copper washer, medium low-angle view, dim practical light, vertical cinematic photograph, no text",
+      "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text",
+      "A scratched metal cabinet door rests across one empty black swing seat, quiet municipal playground at dusk, one tarnished copper washer, ground-level medium shot, dim practical light, vertical cinematic photograph, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "quiet municipal playground at dusk",
+        "object": "one tarnished copper washer"
+      },
+      "shots": [
+        {
+          "action": "A worker holds one tarnished copper washer beneath an empty swing bracket",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium close view",
+          "narration": "El columpio sonó desde dentro del armario. Había guardado su arandela de cobre.",
+          "prompt": "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text",
+          "location": "quiet municipal playground at dusk",
+          "lighting": "dim practical light",
+          "emotion": "suspense",
+          "framing": "medium close view",
+          "wardrobe": "olive maintenance jacket",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "one tarnished copper washer"
+        },
+        {
+          "action": "One washer lies beside a bench vise under a work light",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "workbench close-up",
+          "narration": "Dejé la pieza en el banco. Sonó el chirrido de ida y vuelta.",
+          "prompt": "One washer lies beside a bench vise under a work light, quiet municipal playground at dusk, one tarnished copper washer, workbench close-up, dim practical light, vertical cinematic photograph, no text",
+          "location": "quiet municipal playground at dusk",
+          "lighting": "dim practical light",
+          "emotion": "suspense",
+          "framing": "workbench close-up",
+          "wardrobe": "olive maintenance jacket",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "one tarnished copper washer"
+        },
+        {
+          "action": "One bare metal hook angles toward a fresh scratch inside a cabinet",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "cabinet side detail",
+          "narration": "En el armario, un gancho vacío rozaba la chapa.",
+          "prompt": "One bare metal hook angles toward a fresh scratch inside a cabinet, quiet municipal playground at dusk, one tarnished copper washer, cabinet side detail, dim practical light, vertical cinematic photograph, no text",
+          "location": "quiet municipal playground at dusk",
+          "lighting": "dim practical light",
+          "emotion": "suspense",
+          "framing": "cabinet side detail",
+          "wardrobe": "olive maintenance jacket",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "one tarnished copper washer"
+        },
+        {
+          "action": "A copper washer hangs from the hook of a tilted metal cabinet",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium low-angle view",
+          "narration": "Colgué la arandela. El armario se inclinó hacia mí.",
+          "prompt": "A copper washer hangs from the hook of a tilted metal cabinet, quiet municipal playground at dusk, one tarnished copper washer, medium low-angle view, dim practical light, vertical cinematic photograph, no text",
+          "location": "quiet municipal playground at dusk",
+          "lighting": "dim practical light",
+          "emotion": "suspense",
+          "framing": "medium low-angle view",
+          "wardrobe": "olive maintenance jacket",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "one tarnished copper washer"
+        },
+        {
+          "action": "A gloved hand tightens a nut next to one copper washer on a swing bracket",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close-up from below",
+          "narration": "Devolví la arandela al columpio y apreté la tuerca.",
+          "prompt": "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text",
+          "location": "quiet municipal playground at dusk",
+          "lighting": "dim practical light",
+          "emotion": "suspense",
+          "framing": "close-up from below",
+          "wardrobe": "olive maintenance jacket",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "one tarnished copper washer"
+        },
+        {
+          "action": "A scratched metal cabinet door rests across one empty black swing seat",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "ground-level medium shot",
+          "narration": "La puerta del armario estaba sobre el asiento, con el mismo arañazo.",
+          "prompt": "A scratched metal cabinet door rests across one empty black swing seat, quiet municipal playground at dusk, one tarnished copper washer, ground-level medium shot, dim practical light, vertical cinematic photograph, no text",
+          "location": "quiet municipal playground at dusk",
+          "lighting": "dim practical light",
+          "emotion": "suspense",
+          "framing": "ground-level medium shot",
+          "wardrobe": "olive maintenance jacket",
+          "characters": "fictional adult or no one visible as required by the shot",
+          "objects": "one tarnished copper washer"
+        }
+      ]
+    },
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122521
   }
 }
