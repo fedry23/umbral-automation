@@ -2780,7 +2780,7 @@
     "scenes": [
       "Open white sack beside a rough stone wall, abandoned stone courtyard excavation, open white lime sack, medium wide angle, cold directional light, realistic cinematic vertical illustration, no text",
       "White powder outlining a rectangle on dark soil, abandoned stone courtyard excavation, open white lime sack, overhead angle, cold directional light, realistic cinematic vertical illustration, no text",
-      "Partly uncovered square stone slab in loose soil, abandoned stone courtyard excavation, open white lime sack, ground level angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Gloved hands lift one square gray slab above its matching hole, visible air gap above loose soil, open white lime sack at edge, abandoned stone courtyard excavation, ground-level close-up, cold light, cinematic realism, vertical, no stairs or text",
       "Stone steps emerging from excavated soil, abandoned stone courtyard excavation, open white lime sack, high oblique angle, cold directional light, realistic cinematic vertical illustration, no text",
       "Human silhouette outlined in white powder across stone steps, abandoned stone courtyard excavation, open white lime sack, wide overhead angle, cold directional light, realistic cinematic vertical illustration, no text",
       "Multiple upright human outlines in white powder around the stairs, abandoned stone courtyard excavation, open white lime sack, high angle, cold directional light, realistic cinematic vertical illustration, no text"
@@ -2813,14 +2813,14 @@
           "prompt": "White powder outlining a rectangle on dark soil, abandoned stone courtyard excavation, open white lime sack, overhead angle, cold directional light, realistic cinematic vertical illustration, no text"
         },
         {
-          "action": "Partly uncovered square stone slab in loose soil",
+          "action": "Gloved hands lift one square gray stone slab above its matching hole",
           "references": [
             "place",
             "object"
           ],
           "camera": "ground level angle",
           "narration": "Cavé en ese punto y saqué una losa cuadrada. Para probar si la cal revelaba más cosas, espolvoreé un poco sobre otra zona del patio.",
-          "prompt": "Partly uncovered square stone slab in loose soil, abandoned stone courtyard excavation, open white lime sack, ground level angle, cold directional light, realistic cinematic vertical illustration, no text"
+          "prompt": "Gloved hands lift one square gray slab above its matching hole, visible air gap above loose soil, open white lime sack at edge, abandoned stone courtyard excavation, ground-level close-up, cold light, cinematic realism, vertical, no stairs or text"
         },
         {
           "action": "Stone steps emerging from excavated soil",
