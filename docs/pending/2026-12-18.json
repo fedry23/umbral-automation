@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-18",
+  "container": "17945089143185965",
+  "status": "publish_intent",
+  "episode_number": 63,
+  "slot": "21",
+  "title": "La mecha mojada",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "music-minus-1.4db",
+    "music_gain": 0.85
+  },
+  "duration_seconds": 64.10966666666667,
+  "editorial_protocol": "fixed-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-18.jpg"
+}
