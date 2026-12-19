@@ -3,9 +3,11 @@ import math
 
 try:
     from .series_identity import is_archive
+    from . import scene_first
     from .opening_hook import validate_opening_hook
 except ImportError:
     from series_identity import is_archive
+    import scene_first
     from opening_hook import validate_opening_hook
 
 START = "2026-12-07"
@@ -40,14 +42,15 @@ def validate_full_story(story, day, marks, video_duration):
                    for v in values):
             raise ValueError("marcas no numéricas")
         end_intro, start_outro, total = (marks[k] for k in ("intro_end", "outro_start", "duration"))
-        if (intro["start"] != 0
+        lead = scene_first.validate(story, marks)
+        if (intro["start"] != lead
                 or not math.isclose(intro["end"], end_intro, abs_tol=.02)
                 or not math.isclose(narrative["start"], end_intro, abs_tol=.02)
                 or not math.isclose(narrative["end"], start_outro, abs_tol=.02)
                 or not math.isclose(outro["start"], start_outro, abs_tol=.02)
                 or not math.isclose(outro["end"], total, abs_tol=.02)
                 or not math.isclose(total, video_duration, abs_tol=.30)
-                or end_intro < 1 or total-start_outro < 1
+                or end_intro - lead < 1 or total-start_outro < 1
                 or narrative["voice_end"] - narrative["start"] < MIN_STORY_SECONDS
                 or any(not part["start"] + .60 <= part["voice_end"] <= part["end"]
                        for part in (intro, narrative, outro))):

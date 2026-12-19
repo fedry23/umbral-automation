@@ -82,8 +82,17 @@ def full_caption(text, day):
     if not test_release_allowed(day):
         story = json.loads((OUT / "story_used.json").read_text(encoding="utf-8"))
         marker += receipt_marker_suffix(story)
-    if marker in text:
+    if marker in text.splitlines():
         return text
+    if (not test_release_allowed(day) and day >= "2026-12-20"
+            and os.getenv("UMBRAL_DYNAMIC_EPISODES") == "1"):
+        try:
+            from .caption_copy import public_copy
+        except ImportError:
+            from caption_copy import public_copy
+        text = public_copy(text, caption_heading(story), story["caption"])
+        if len(text) + len(marker) + 2 > 2200:
+            raise ValueError("La descripción excede el límite antes de añadir la marca")
     return text[:2200-len(marker)-2] + "\n\n" + marker
 
 
@@ -387,7 +396,7 @@ def render_metadata(day, story):
     if type(duration) not in (int, float) or not math.isfinite(duration) or duration <= 0:
         raise ValueError("Invalid render duration")
     editorial = story.get("editorial_protocol")
-    if editorial is not None and editorial != "fixed-v1":
+    if editorial is not None and editorial not in ("fixed-v1", "scene-first-v1"):
         raise ValueError("Unknown editorial protocol")
     metadata = {"slot": SLOT, "technical_profile": profile, "duration_seconds": duration,
                 "editorial_protocol": editorial}
@@ -435,7 +444,7 @@ def persist_intent(day, data):
                 if s.get("publish_date") == day]
         if len(rows) != 1 or any(story.get(k) != rows[0].get(k) for k in (
                 "title", "series", "narration", "caption", "scenes", "storyboard",
-                "visual_pack", "recreated_sounds", "editorial_protocol", "image_seed_base")):
+                "visual_pack", "recreated_sounds", "editorial_protocol", "image_seed_base", "cover_scene_index")):
             raise ValueError("Stale storyboard or editorial version after refresh")
     if story.get("episode_number") != data.get("episode_number"):
         raise ValueError("Prepared container episode mismatch")

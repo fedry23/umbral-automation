@@ -61,6 +61,11 @@ def profile_for(day, slot, policy):
 def load_profile(day, slot, root=Path(".")):
     try:
         policy = json.loads((Path(root) / "learning/technical-policy.json").read_text(encoding="utf-8"))
+        # Keep the original mix of prepared media through the last scheduled arm.
+        if (policy == {"schema": 1, "experiment": EXPERIMENT, "mode": "hold"}
+                and "2026-11-19" <= day <= "2026-12-20"
+                and (Path(root) / "learning/music-balance-2026.json").is_file()):
+            policy = json.loads((Path(root) / "learning/music-balance-2026.json").read_text())
     except (OSError, ValueError):
         policy = None
     return profile_for(day, slot, policy)

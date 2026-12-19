@@ -80,45 +80,69 @@ def make_thumbnail(story, images, destination):
                           method=Image.Resampling.LANCZOS,
                           centering=(0.5, 0.5))
 
-    # Dark translucent gradient: important typography remains high contrast.
-    opacity = Image.new("L", (1, HEIGHT))
-    values = []
-    for y in range(HEIGHT):
-        focus = math.exp(-((y - 975) / 600) ** 2)
-        values.append(min(225, round(65 + 95 * focus + 15 * (y / HEIGHT))))
-    opacity.putdata(values)
-    opacity = opacity.resize((WIDTH, HEIGHT))
-    darkness = Image.new("RGB", (WIDTH, HEIGHT), (8, 6, 13))
-    image = Image.composite(darkness, bg, opacity)
-    d = ImageDraw.Draw(image)
+    if story.get("editorial_protocol") == "scene-first-v1":
+        # Keep the clue visible above the title, even in a centre-square crop.
+        shade = Image.new("L", (1, HEIGHT))
+        shade.putdata([round(18 + 200 * min(1, max(0, (y - 775) / 480))
+                             + 117 * math.exp(-((y - 510) / 180) ** 2))
+                       for y in range(HEIGHT)])
+        image = Image.composite(Image.new("RGB", bg.size, (8, 6, 12)), bg, shade.resize(bg.size))
+        d = ImageDraw.Draw(image)
+        _center_text(d, 482, "UMBRAL   /   " + badge(story), _font(True, 40),
+                     (255, 240, 230), stroke_width=2)
+        for size in range(102, 47, -2):
+            font = _font(True, size)
+            lines = _lines(d, title.upper(), font, WIDTH - 160)
+            if lines:
+                break
+        if not lines:
+            raise ValueError("Título demasiado largo para la portada")
+        y = 1380 - (font.size + 15) * len(lines)
+        d.rectangle((476, y - 28, 604, y - 21), fill=(240, 58, 60))
+        for line in lines:
+            _center_text(d, y, line, font, (255, 249, 242), stroke_width=2)
+            y += font.size + 15
+        _center_text(d, 1400, "@umbral.terror", _font(False, 36), (240, 207, 204))
+    else:
+        # Dark translucent gradient: important typography remains high contrast.
+        opacity = Image.new("L", (1, HEIGHT))
+        values = []
+        for y in range(HEIGHT):
+            focus = math.exp(-((y - 975) / 600) ** 2)
+            values.append(min(225, round(65 + 95 * focus + 15 * (y / HEIGHT))))
+        opacity.putdata(values)
+        opacity = opacity.resize((WIDTH, HEIGHT))
+        darkness = Image.new("RGB", (WIDTH, HEIGHT), (8, 6, 13))
+        image = Image.composite(darkness, bg, opacity)
+        d = ImageDraw.Draw(image)
 
-    # All important text sits in the centre square (y=420..1500).
-    # Thus the same cover works in 9:16 Reels and cropped profile grid.
-    cx = WIDTH // 2
-    d.rounded_rectangle((cx - 65, 545, cx + 65, 550), radius=3, fill=(188, 24, 44))
-    _center_text(d, 575, "UMBRAL", _font(True, 90), (245, 237, 236), stroke_width=1)
-    _center_text(d, 697, badge({**story, "episode_number": episode}), _font(True, 36), (233, 108, 119))
+        # All important text sits in the centre square (y=420..1500).
+        # Thus the same cover works in 9:16 Reels and cropped profile grid.
+        cx = WIDTH // 2
+        d.rounded_rectangle((cx - 65, 545, cx + 65, 550), radius=3, fill=(188, 24, 44))
+        _center_text(d, 575, "UMBRAL", _font(True, 90), (245, 237, 236), stroke_width=1)
+        _center_text(d, 697, badge({**story, "episode_number": episode}), _font(True, 36), (233, 108, 119))
 
-    title_lines = None
-    font = None
-    for sz in range(91, 50, -3):
-        f = _font(True, sz)
-        result = _lines(d, title.upper(), f, WIDTH - 145, max_lines=3)
-        if result:
-            title_lines, font = result, f
-            break
-    if title_lines is None:
-        raise ValueError("Título demasiado largo para la miniatura")
+        title_lines = None
+        font = None
+        for sz in range(91, 50, -3):
+            f = _font(True, sz)
+            result = _lines(d, title.upper(), f, WIDTH - 145, max_lines=3)
+            if result:
+                title_lines, font = result, f
+                break
+        if title_lines is None:
+            raise ValueError("Título demasiado largo para la miniatura")
 
-    advance = font.size + 20
-    start = 945 - (len(title_lines) * advance) // 2
-    for i, line in enumerate(title_lines):
-        _center_text(d, start + i * advance, line, font, (255, 253, 249),
-                     stroke_width=2)
-    d.line((350, 1185, 730, 1185), fill=(170, 43, 57), width=3)
-    _center_text(d, 1215, "NO MIRES ATRÁS", _font(False, 30), (218, 201, 204))
-    # Atmospheric footer (outside central crop; title remains unaffected).
-    _center_text(d, 1710, "@UMBRAL.TERROR", _font(True, 29), (193, 184, 189))
+        advance = font.size + 20
+        start = 945 - (len(title_lines) * advance) // 2
+        for i, line in enumerate(title_lines):
+            _center_text(d, start + i * advance, line, font, (255, 253, 249),
+                         stroke_width=2)
+        d.line((350, 1185, 730, 1185), fill=(170, 43, 57), width=3)
+        _center_text(d, 1215, "NO MIRES ATRÁS", _font(False, 30), (218, 201, 204))
+        # Atmospheric footer (outside central crop; title remains unaffected).
+        _center_text(d, 1710, "@UMBRAL.TERROR", _font(True, 29), (193, 184, 189))
 
     destination = Path(destination)
     destination.parent.mkdir(parents=True, exist_ok=True)

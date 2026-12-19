@@ -2859,12 +2859,12 @@
   },
   {
     "title": "El muelle del colchón",
-    "hook": "El colchón se hundía sin nadie encima.",
-    "caption": "En una habitación vacía, un colchón repetía una presión que nadie podía explicar. ¿Habrías dormido allí? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
-    "narration": "El colchón se hundía sin nadie encima. Había ido a vaciar una pensión cerrada y en la última habitación encontré un colchón roto con un muelle al descubierto. Dejé mi caja de herramientas sobre una esquina. Apareció otro hundimiento idéntico en el extremo opuesto del colchón, aunque allí no había puesto absolutamente nada. Retiré la caja y ambas marcas desaparecieron. Apreté un punto con el mango de un martillo. Otro punto se hundió al mismo tiempo, al otro lado. Quise comprobar si un muelle estaba enganchado al otro extremo. Levanté el colchón contra la pared y presioné el metal que sobresalía con el martillo. El colchón se dobló por la mitad y atrapó mi martillo. Intenté abrirlo apoyando ambas manos sobre la tela, pero las marcas opuestas me sujetaron los dedos. Tiré hacia atrás y conseguí liberar una mano. La otra seguía atrapada en el pliegue. Vi hundirse la tela a su lado, como si alguien más apretara.",
+    "hook": "El colchón se hundió a mi lado.",
+    "caption": "Dejé la caja de herramientas sobre la cama. Al otro lado se hundió el colchón, como si alguien acabara de sentarse.\n\n¿Levantarías la caja o mirarías debajo de la cama?\n\nSigue a @umbral.terror. Mañana, el peligro está en el suelo.\n\n#TerrorPsicológico #RelatosDeTerror #UmbralTerror",
+    "narration": "El colchón se hundió a mi lado. Había ido a vaciar una pensión cerrada y en la última habitación encontré un colchón roto con un muelle al descubierto. Dejé mi caja de herramientas sobre una esquina. Apareció otro hundimiento idéntico en el extremo opuesto del colchón, aunque allí no había puesto absolutamente nada. Retiré la caja y ambas marcas desaparecieron. Apreté un punto con el mango de un martillo. Otro punto se hundió al mismo tiempo, al otro lado. Quise comprobar si un muelle estaba enganchado al otro extremo. Levanté el colchón contra la pared y presioné el metal que sobresalía con el martillo. El colchón se dobló por la mitad y atrapó mi martillo. Intenté abrirlo apoyando ambas manos sobre la tela, pero las marcas opuestas me sujetaron los dedos. Tiré hacia atrás y conseguí liberar una mano. La otra seguía atrapada en el pliegue. Vi hundirse la tela a su lado, como si alguien más apretara.",
     "scenes": [
       "Sunken striped mattress with a protruding spring, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, wide side angle, cold directional light, realistic cinematic vertical illustration, no text",
-      "Toolbox on mattress with a second empty indentation, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, high oblique angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "Red metal toolbox and a matching deep empty dent on opposite sides of the bed, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, overhead close shot, hard window light, vertical film photograph, no text",
       "Two small matching depressions on the mattress surface, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, close overhead angle, cold directional light, realistic cinematic vertical illustration, no text",
       "Mattress tilted against wall showing exposed spring, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, medium side angle, cold directional light, realistic cinematic vertical illustration, no text",
       "Folded mattress trapping a hammer handle, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, close side angle, cold directional light, realistic cinematic vertical illustration, no text",
@@ -2884,18 +2884,18 @@
             "object"
           ],
           "camera": "wide side angle",
-          "narration": "El colchón se hundía sin nadie encima. Había ido a vaciar una pensión cerrada y en la última habitación encontré un colchón roto con un muelle al descubierto.",
+          "narration": "El colchón se hundió a mi lado. Había ido a vaciar una pensión cerrada y en la última habitación encontré un colchón roto con un muelle al descubierto.",
           "prompt": "Sunken striped mattress with a protruding spring, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, wide side angle, cold directional light, realistic cinematic vertical illustration, no text"
         },
         {
-          "action": "Toolbox on mattress with a second empty indentation",
+          "action": "Red metal toolbox and a matching deep empty dent on opposite sides of the bed",
           "references": [
             "place",
             "object"
           ],
-          "camera": "high oblique angle",
+          "camera": "overhead close shot",
           "narration": "Dejé mi caja de herramientas sobre una esquina. Apareció otro hundimiento idéntico en el extremo opuesto del colchón, aunque allí no había puesto absolutamente nada.",
-          "prompt": "Toolbox on mattress with a second empty indentation, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, high oblique angle, cold directional light, realistic cinematic vertical illustration, no text"
+          "prompt": "Red metal toolbox and a matching deep empty dent on opposite sides of the bed, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, overhead close shot, hard window light, vertical film photograph, no text"
         },
         {
           "action": "Two small matching depressions on the mattress surface",
@@ -2939,17 +2939,19 @@
         }
       ]
     },
-    "editorial_protocol": "fixed-v1",
-    "publish_date": "2026-12-20"
+    "editorial_protocol": "scene-first-v1",
+    "publish_date": "2026-12-20",
+    "cover_scene_index": 1,
+    "image_seed_base": 2026622021
   },
   {
     "title": "El saco de dormir",
-    "hook": "El saco se cerraba cuando alguien respiraba.",
-    "caption": "En un refugio desierto, un saco vacío empezó a cerrarse solo. ¿Te habrías acercado a comprobarlo? #UmbralTerror #RelatosDeTerror #Suspense",
-    "narration": "El saco se cerraba cuando alguien respiraba. Había llegado a un refugio de montaña para pasar la noche. Sobre el banco encontré un saco de dormir abierto. Me incliné sobre él y escuché un pequeño ruido metálico. Con cada espiración, la cremallera avanzaba un diente sin que nadie tirase de ella. Dejé de respirar. La cremallera se detuvo. Solté el aire y avanzó de nuevo. Quise comprobar qué había dentro antes de guardar el saco lejos de mis cosas. Deslicé mi linterna dentro del saco para iluminar el fondo. Al respirar, la cremallera se cerró sobre el cordón de la linterna y la dejó atrapada. Tiré del cordón para recuperarla. La tela se deslizó hasta el borde del banco y la abertura rodeó mi muñeca. Contuve el aire otra vez. La cremallera quedó inmóvil a medio cerrar. La puerta estaba abierta, pero tenía que soltar el aire para gritar. Y la linterna seguía brillando dentro del saco.",
+    "hook": "La cremallera seguía mi respiración.",
+    "caption": "Cada vez que soltaba el aire, la cremallera del saco avanzaba un diente. Estaba solo en el refugio.\n\n¿Meterías la linterna en el saco para ver el fondo?\n\nSigue a @umbral.terror para descubrir la pista que esconde cada relato.\n\n#TerrorDeMontaña #HistoriasDeMiedo #UmbralTerror",
+    "narration": "La cremallera seguía mi respiración. Había llegado a un refugio de montaña para pasar la noche. Sobre el banco encontré un saco de dormir abierto. Me incliné sobre él y escuché un pequeño ruido metálico. Con cada espiración, la cremallera avanzaba un diente sin que nadie tirase de ella. Dejé de respirar. La cremallera se detuvo. Solté el aire y avanzó de nuevo. Quise comprobar qué había dentro antes de guardar el saco lejos de mis cosas. Deslicé mi linterna dentro del saco para iluminar el fondo. Al respirar, la cremallera se cerró sobre el cordón de la linterna y la dejó atrapada. Tiré del cordón para recuperarla. La tela se deslizó hasta el borde del banco y la abertura rodeó mi muñeca. Contuve el aire otra vez. La cremallera quedó inmóvil a medio cerrar. La puerta estaba abierta, pero tenía que soltar el aire para gritar. Y la linterna seguía brillando dentro del saco.",
     "scenes": [
       "Open green sleeping bag spread across a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide side angle, cold directional light, realistic cinematic vertical illustration, no text",
-      "Silver zipper slider halfway along the open fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, macro side angle, cold directional light, realistic cinematic vertical illustration, no text",
+      "A metal zip pull halfway along an empty sleeping bag, dark green sleeping bag with silver zipper, macro side view, narrow torch beam, vertical film photograph, no text",
       "Narrow opening between the two zipper edges, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close overhead angle, cold directional light, realistic cinematic vertical illustration, no text",
       "Flashlight cord caught between closed zipper teeth, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close detail, cold directional light, realistic cinematic vertical illustration, no text",
       "Green fabric opening around a sleeve at the wrist, isolated mountain shelter at night, dark green sleeping bag with silver zipper, medium side angle, cold directional light, realistic cinematic vertical illustration, no text",
@@ -2969,18 +2971,17 @@
             "object"
           ],
           "camera": "wide side angle",
-          "narration": "El saco se cerraba cuando alguien respiraba. Había llegado a un refugio de montaña para pasar la noche. Sobre el banco encontré un saco de dormir abierto.",
+          "narration": "La cremallera seguía mi respiración. Había llegado a un refugio de montaña para pasar la noche. Sobre el banco encontré un saco de dormir abierto.",
           "prompt": "Open green sleeping bag spread across a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide side angle, cold directional light, realistic cinematic vertical illustration, no text"
         },
         {
-          "action": "Silver zipper slider halfway along the open fabric",
+          "action": "A metal zip pull halfway along an empty sleeping bag",
           "references": [
-            "place",
             "object"
           ],
-          "camera": "macro side angle",
+          "camera": "macro side view",
           "narration": "Me incliné sobre él y escuché un pequeño ruido metálico. Con cada espiración, la cremallera avanzaba un diente sin que nadie tirase de ella. Dejé de respirar.",
-          "prompt": "Silver zipper slider halfway along the open fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, macro side angle, cold directional light, realistic cinematic vertical illustration, no text"
+          "prompt": "A metal zip pull halfway along an empty sleeping bag, dark green sleeping bag with silver zipper, macro side view, narrow torch beam, vertical film photograph, no text"
         },
         {
           "action": "Narrow opening between the two zipper edges",
@@ -3024,8 +3025,10 @@
         }
       ]
     },
-    "editorial_protocol": "fixed-v1",
-    "publish_date": "2026-12-21"
+    "editorial_protocol": "scene-first-v1",
+    "publish_date": "2026-12-21",
+    "cover_scene_index": 1,
+    "image_seed_base": 2026622121
   },
   {
     "title": "La cortina del fotomatón",
@@ -3131,15 +3134,15 @@
   },
   {
     "title": "El asiento del velatorio",
-    "hook": "Las sillas del velatorio giraban al cerrarlas.",
-    "narration": "Las sillas del velatorio giraban al cerrarlas. Aquella noche me tocaba recoger la sala pequeña. Quedaban seis sillas negras frente al ataúd de mi tío. Plegué la primera. Las otras cinco chirriaron a la vez. Habían girado apenas unos centímetros hacia el perchero donde había dejado mi abrigo. Cerré otra y volvieron a girar. Pensé que se inclinaba el suelo. Cambié el abrigo de sitio. Al plegar la tercera, las demás apuntaron a la puerta. Conocía aquel abrigo. Mi tío me lo había regalado cuando enfermó. Lo saqué al pasillo y cerré dos sillas seguidas. La última quedó mirando a través del cristal. Me puse el abrigo para irme. Mientras abrochaba el último botón, vi que la silla seguía de espaldas al ataúd. La plegué y cesó el ruido. Entonces oí un roce grave y lento sobre las baldosas. Ya no quedaban sillas que pudieran girar. Al levantar la vista, el ataúd apuntaba hacia mí.",
-    "caption": "Al plegar una silla del velatorio, todas las demás giraron hacia mí. Solo quedaba una forma de averiguar qué estaban mirando.\n\n¿Volverías a abrir la última silla? Sigue a UMBRAL para descubrir el próximo relato.\n\n#Suspense #HistoriasDeTerror #Velatorio #UmbralTerror",
+    "hook": "Las sillas miraban a mi abrigo.",
+    "narration": "Las sillas miraban a mi abrigo. Aquella noche me tocaba recoger la sala pequeña. Quedaban seis sillas negras frente al ataúd de mi tío. Plegué la primera. Las otras cinco chirriaron a la vez. Habían girado apenas unos centímetros hacia el perchero donde había dejado mi abrigo. Cerré otra y volvieron a girar. Pensé que se inclinaba el suelo. Cambié el abrigo de sitio. Al plegar la tercera, las demás apuntaron a la puerta. Conocía aquel abrigo. Mi tío me lo había regalado cuando enfermó. Lo saqué al pasillo y cerré dos sillas seguidas. La última quedó mirando a través del cristal. Me puse el abrigo para irme. Mientras abrochaba el último botón, vi que la silla seguía de espaldas al ataúd. La plegué y cesó el ruido. A una pata le habían puesto una goma roja. Entonces oí un roce grave y lento sobre las baldosas. Ya no quedaban sillas que pudieran girar. Al levantar la vista, el ataúd apuntaba hacia mí.",
+    "caption": "Plegué una silla del velatorio. Las otras cinco giraron hacia el abrigo que me había regalado mi tío.\n\n¿Te pondrías el abrigo para volver a casa?\n\nFíjate en la pata de la última silla. Mañana a las 21:00 volverás a verla en @umbral.terror.\n\n#HistoriasDeTerror #Velatorio #UmbralTerror",
     "scenes": [
       "Six black chairs facing a closed coffin, symmetrical wide shot, empty funeral viewing room, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
       "Angled row of chairs pointing at a coat stand, low oblique view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
       "A wool coat hanging alone on a door hook, frontal view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
       "A lone chair facing a frosted glass door, wide rear view, empty funeral viewing room, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
-      "A folded chair resting flat beside a single candle, downward shot, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
+      "Folded chair by a candle with one red rubber foot cap, black folding chair, downward shot, amber candlelight, vertical film photograph, no text",
       "Narrow end of an oak coffin aimed directly at the camera with fresh scuffs on tiles, floor level head on view, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
     ],
     "storyboard": {
@@ -3158,7 +3161,7 @@
             "box"
           ],
           "camera": "symmetrical wide shot",
-          "narration": "Las sillas del velatorio giraban al cerrarlas. Aquella noche me tocaba recoger la sala pequeña. Quedaban seis sillas negras frente al ataúd de mi tío.",
+          "narration": "Las sillas miraban a mi abrigo. Aquella noche me tocaba recoger la sala pequeña. Quedaban seis sillas negras frente al ataúd de mi tío.",
           "prompt": "Six black chairs facing a closed coffin, symmetrical wide shot, empty funeral viewing room, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
         },
         {
@@ -3190,13 +3193,13 @@
           "prompt": "A lone chair facing a frosted glass door, wide rear view, empty funeral viewing room, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
         },
         {
-          "action": "A folded chair resting flat beside a single candle",
+          "action": "Folded chair by a candle with one red rubber foot cap",
           "references": [
             "chair"
           ],
           "camera": "downward shot",
-          "narration": "Me puse el abrigo para irme. Mientras abrochaba el último botón, vi que la silla seguía de espaldas al ataúd. La plegué y cesó el ruido.",
-          "prompt": "A folded chair resting flat beside a single candle, downward shot, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering"
+          "narration": "Me puse el abrigo para irme. Mientras abrochaba el último botón, vi que la silla seguía de espaldas al ataúd. La plegué y cesó el ruido. A una pata le habían puesto una goma roja.",
+          "prompt": "Folded chair by a candle with one red rubber foot cap, black folding chair, downward shot, amber candlelight, vertical film photograph, no text"
         },
         {
           "action": "Narrow end of an oak coffin aimed directly at the camera with fresh scuffs on tiles",
@@ -3209,21 +3212,23 @@
         }
       ]
     },
-    "editorial_protocol": "fixed-v1",
-    "publish_date": "2026-12-23"
+    "editorial_protocol": "scene-first-v1",
+    "publish_date": "2026-12-23",
+    "cover_scene_index": 1,
+    "image_seed_base": 2026622321
   },
   {
     "title": "La silla plegable",
-    "hook": "La silla volvió a abrirse sola.",
-    "narration": "La silla volvió a abrirse sola. plegué la última del salón municipal y la apoyé contra la pared. Tenía una goma roja en una pata: así sabía cuál cojeaba sin tener que abrirlas todas. Guardé la llave en el bolsillo. Me agaché a recoger una taza. Detrás de mí sonó el chasquido de una bisagra. La silla de la goma roja volvía a estar abierta, mirando a la puerta. La plegué otra vez y la até a una segunda silla con el cordón de las cortinas. Di dos pasos. Sonó el chasquido, pero las dos sillas seguían atadas. El ruido venía del pasillo. Allí había otra silla abierta, con la misma goma roja. La empujé para despejar la salida. En cuanto se movió, la puerta se cerró sola. Tiré del pomo sin conseguir abrir. Desde debajo de la puerta, alguien deslizó la goma roja hacia mí. Miré la silla del pasillo. En la pata desnuda ya no había goma: llevaba puesta mi llave, doblada alrededor del tubo.",
-    "caption": "La silla que cojeaba volvió a abrirse. Até dos juntas y oí el mismo chasquido al otro lado.\n\n¿Entrarías en el pasillo? Sigue UMBRAL para el próximo relato.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "hook": "La silla del velatorio se abrió sola.",
+    "narration": "La silla del velatorio se abrió sola. Plegué la última silla que nos devolvieron del velatorio. Reconocí la goma roja que le puse en la pata para que no cojeara. Guardé la llave en el bolsillo. Me agaché a recoger una taza. Detrás de mí sonó el chasquido de una bisagra. La silla de la goma roja volvía a estar abierta, mirando a la puerta. La plegué otra vez y la até a una segunda silla con el cordón de las cortinas. Di dos pasos. Sonó el chasquido, pero las dos sillas seguían atadas. El ruido venía del pasillo. Allí había otra silla abierta, con la misma goma roja. La empujé para despejar la salida. En cuanto se movió, la puerta se cerró sola. Tiré del pomo sin conseguir abrir. Desde debajo de la puerta, alguien deslizó la goma roja hacia mí. Miré la silla del pasillo. En la pata desnuda ya no había goma: llevaba puesta mi llave, doblada alrededor del tubo.",
+    "caption": "Volvió la silla del velatorio. La até a otra con un cordón. La bisagra volvió a sonar en el pasillo y las dos seguían delante de mí.\n\n¿Abrirías la puerta con la llave en la mano?\n\nSigue a @umbral.terror. Mañana, fíjate en el cristal.\n\n#Nochebuena #TerrorCotidiano #UmbralTerror",
     "scenes": [
       "A worker pockets a brass key next to a folded gray chair with one red foot cap, empty municipal hall, gray folding chair with red foot cap, medium detail, dim practical light, vertical cinematic photograph, no text",
       "A worker lifts a paper cup beside an open chair with the red foot cap, empty municipal hall, gray folding chair with red foot cap, low side view, dim practical light, vertical cinematic photograph, no text",
       "A beige cord wraps around two folded gray chairs, empty municipal hall, gray folding chair with red foot cap, close oblique view, dim practical light, vertical cinematic photograph, no text",
-      "An open chair blocks the corridor with tied chairs visible behind it, empty municipal hall, gray folding chair with red foot cap, hallway wide view, dim practical light, vertical cinematic photograph, no text",
-      "A loose red foot cap protrudes beneath a shut door, empty municipal hall, gray folding chair with red foot cap, floor-level close-up, dim practical light, vertical cinematic photograph, no text",
-      "One brass key bent tightly around a bare metal chair leg, empty municipal hall, gray folding chair with red foot cap, macro view, dim practical light, vertical cinematic photograph, no text"
+      "One open gray metal chair blocks a narrow hallway, a red rubber foot on one leg, gray folding chair with red foot cap, low view through doorway, single bare bulb, vertical film photograph, no text",
+      "A red rubber cap sticks out under a closed wooden door, empty municipal hall, extreme low close-up, light under door, vertical film photograph, no text",
+      "A bent brass key wrapped around a bare metal chair leg, empty municipal hall, floor level macro, thin stripe of tungsten light, vertical film photograph, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -3239,7 +3244,7 @@
             "object"
           ],
           "camera": "medium detail",
-          "narration": "La silla volvió a abrirse sola. plegué la última del salón municipal y la apoyé contra la pared. Tenía una goma roja en una pata: así sabía cuál cojeaba sin tener que abrirlas todas. Guardé la llave en el bolsillo.",
+          "narration": "La silla del velatorio se abrió sola. Plegué la última silla que nos devolvieron del velatorio. Reconocí la goma roja que le puse en la pata para que no cojeara. Guardé la llave en el bolsillo.",
           "prompt": "A worker pockets a brass key next to a folded gray chair with one red foot cap, empty municipal hall, gray folding chair with red foot cap, medium detail, dim practical light, vertical cinematic photograph, no text"
         },
         {
@@ -3263,58 +3268,59 @@
           "prompt": "A beige cord wraps around two folded gray chairs, empty municipal hall, gray folding chair with red foot cap, close oblique view, dim practical light, vertical cinematic photograph, no text"
         },
         {
-          "action": "An open chair blocks the corridor with tied chairs visible behind it",
+          "action": "One open gray metal chair blocks a narrow hallway, a red rubber foot on one leg",
           "references": [
-            "place",
             "object"
           ],
-          "camera": "hallway wide view",
+          "camera": "low view through doorway",
           "narration": "El ruido venía del pasillo. Allí había otra silla abierta, con la misma goma roja. La empujé para despejar la salida.",
-          "prompt": "An open chair blocks the corridor with tied chairs visible behind it, empty municipal hall, gray folding chair with red foot cap, hallway wide view, dim practical light, vertical cinematic photograph, no text"
+          "prompt": "One open gray metal chair blocks a narrow hallway, a red rubber foot on one leg, gray folding chair with red foot cap, low view through doorway, single bare bulb, vertical film photograph, no text"
         },
         {
-          "action": "A loose red foot cap protrudes beneath a shut door",
+          "action": "A red rubber cap sticks out under a closed wooden door",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
-          "camera": "floor-level close-up",
+          "camera": "extreme low close-up",
           "narration": "En cuanto se movió, la puerta se cerró sola. Tiré del pomo sin conseguir abrir. Desde debajo de la puerta, alguien deslizó la goma roja hacia mí.",
-          "prompt": "A loose red foot cap protrudes beneath a shut door, empty municipal hall, gray folding chair with red foot cap, floor-level close-up, dim practical light, vertical cinematic photograph, no text"
+          "prompt": "A red rubber cap sticks out under a closed wooden door, empty municipal hall, extreme low close-up, light under door, vertical film photograph, no text"
         },
         {
-          "action": "One brass key bent tightly around a bare metal chair leg",
+          "action": "A bent brass key wrapped around a bare metal chair leg",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
-          "camera": "macro view",
+          "camera": "floor level macro",
           "narration": "Miré la silla del pasillo. En la pata desnuda ya no había goma: llevaba puesta mi llave, doblada alrededor del tubo.",
-          "prompt": "One brass key bent tightly around a bare metal chair leg, empty municipal hall, gray folding chair with red foot cap, macro view, dim practical light, vertical cinematic photograph, no text"
+          "prompt": "A bent brass key wrapped around a bare metal chair leg, empty municipal hall, floor level macro, thin stripe of tungsten light, vertical film photograph, no text"
         }
       ]
     },
-    "editorial_protocol": "fixed-v1",
-    "publish_date": "2026-12-24"
+    "editorial_protocol": "scene-first-v1",
+    "publish_date": "2026-12-24",
+    "cover_scene_index": 3,
+    "image_seed_base": 2026622421
   },
   {
     "title": "La arandela de cobre",
-    "hook": "El columpio sonó desde dentro del armario.",
-    "narration": "El columpio sonó desde dentro del armario. Esa tarde había desmontado su cadena en el parque municipal. Una arandela de cobre, más antigua que las demás, se me quedó pegada al guante. La guardé para buscar una de la misma medida. En el almacén, la dejé junto al tornillo de banco. Volvió a sonar el chirrido que había oído tantas veces en el parque, una vez al ir y otra al volver. Venía del armario de repuestos. Abrí una puerta y vi que un gancho vacío oscilaba despacio. Cada vez que volvía hacia mí, rozaba un arañazo brillante en la chapa. Puse la arandela sobre el gancho. El ruido paró, pero el armario se inclinó hacia delante como si alguien se hubiera sentado dentro. Cogí la pieza y regresé al parque. Metí la arandela en el tornillo del columpio y apreté la tuerca hasta el fondo. Entonces vi el asiento. Ya no colgaba vacío: llevaba encima la puerta del armario, con el arañazo brillante mirando hacia arriba.",
-    "caption": "Me guardé una arandela de un columpio para cambiarla. El chirrido se vino conmigo.\n\n¿Devolverías la pieza después de oír eso? Sigue UMBRAL para el próximo relato.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "hook": "El columpio sonó dentro del armario.",
+    "narration": "El columpio sonó dentro del armario. Esa tarde había desmontado su cadena en el parque municipal. Una arandela de cobre, más antigua que las demás, se me quedó pegada al guante. La guardé para buscar una de la misma medida. En el almacén, la dejé junto al tornillo de banco. Volvió a sonar el chirrido que había oído tantas veces en el parque, una vez al ir y otra al volver. Venía del armario de repuestos. Abrí una puerta y vi que un gancho vacío oscilaba despacio. Cada vez que volvía hacia mí, rozaba un arañazo brillante en la chapa. Puse la arandela sobre el gancho. El ruido paró, pero el armario se inclinó hacia delante como si alguien se hubiera sentado dentro. Cogí la pieza y regresé al parque. Metí la arandela en el tornillo del columpio y apreté la tuerca hasta el fondo. Entonces vi el asiento. Ya no colgaba vacío: llevaba encima la puerta del armario, con el arañazo brillante mirando hacia arriba.",
+    "caption": "Desmonté un columpio y me guardé una arandela. En el almacén, el chirrido sonó otra vez.\n\n¿Abrirías el armario o devolverías la pieza al parque?\n\nSigue a @umbral.terror para escuchar el próximo relato con los ojos cerrados.\n\n#TerrorSonoro #HistoriasDeMiedo #UmbralTerror",
     "scenes": [
       "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text",
-      "One washer lies beside a bench vise under a work light, quiet municipal playground at dusk, one tarnished copper washer, workbench close-up, dim practical light, vertical cinematic photograph, no text",
-      "One bare metal hook angles toward a fresh scratch inside a cabinet, quiet municipal playground at dusk, one tarnished copper washer, cabinet side detail, dim practical light, vertical cinematic photograph, no text",
-      "A copper washer hangs from the hook of a tilted metal cabinet, quiet municipal playground at dusk, one tarnished copper washer, medium low-angle view, dim practical light, vertical cinematic photograph, no text",
+      "A lone copper washer next to an old vise on a workbench, municipal workshop with a steel locker, one tarnished copper washer, detail view, yellow work lamp, vertical film photograph, no text",
+      "A bare crooked metal hook beside a bright fresh scratch inside a locker, dented gray steel locker, macro close-up, oblique side lighting, vertical film photograph, no text",
+      "A copper washer hangs from the hook of a cabinet tilted away from the wall, municipal workshop with a steel locker, one tarnished copper washer, dented gray steel locker, low wide view, yellow work lamp, vertical film photograph, no text",
       "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text",
-      "A scratched metal cabinet door rests across one empty black swing seat, quiet municipal playground at dusk, one tarnished copper washer, ground-level medium shot, dim practical light, vertical cinematic photograph, no text"
+      "A scratched gray locker door rests across a black rubber swing seat, quiet municipal playground at dusk, low medium shot, blue hour, vertical film photograph, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "quiet municipal playground at dusk",
-        "object": "one tarnished copper washer"
+        "object": "one tarnished copper washer",
+        "store": "municipal workshop with a steel locker",
+        "cabinet": "dented gray steel locker"
       },
       "shots": [
         {
@@ -3324,38 +3330,38 @@
             "object"
           ],
           "camera": "medium close view",
-          "narration": "El columpio sonó desde dentro del armario. Esa tarde había desmontado su cadena en el parque municipal. Una arandela de cobre, más antigua que las demás, se me quedó pegada al guante. La guardé para buscar una de la misma medida.",
+          "narration": "El columpio sonó dentro del armario. Esa tarde había desmontado su cadena en el parque municipal. Una arandela de cobre, más antigua que las demás, se me quedó pegada al guante. La guardé para buscar una de la misma medida.",
           "prompt": "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text"
         },
         {
-          "action": "One washer lies beside a bench vise under a work light",
+          "action": "A lone copper washer next to an old vise on a workbench",
           "references": [
-            "place",
+            "store",
             "object"
           ],
-          "camera": "workbench close-up",
+          "camera": "detail view",
           "narration": "En el almacén, la dejé junto al tornillo de banco. Volvió a sonar el chirrido que había oído tantas veces en el parque, una vez al ir y otra al volver.",
-          "prompt": "One washer lies beside a bench vise under a work light, quiet municipal playground at dusk, one tarnished copper washer, workbench close-up, dim practical light, vertical cinematic photograph, no text"
+          "prompt": "A lone copper washer next to an old vise on a workbench, municipal workshop with a steel locker, one tarnished copper washer, detail view, yellow work lamp, vertical film photograph, no text"
         },
         {
-          "action": "One bare metal hook angles toward a fresh scratch inside a cabinet",
+          "action": "A bare crooked metal hook beside a bright fresh scratch inside a locker",
           "references": [
-            "place",
-            "object"
+            "cabinet"
           ],
-          "camera": "cabinet side detail",
+          "camera": "macro close-up",
           "narration": "Venía del armario de repuestos. Abrí una puerta y vi que un gancho vacío oscilaba despacio. Cada vez que volvía hacia mí, rozaba un arañazo brillante en la chapa.",
-          "prompt": "One bare metal hook angles toward a fresh scratch inside a cabinet, quiet municipal playground at dusk, one tarnished copper washer, cabinet side detail, dim practical light, vertical cinematic photograph, no text"
+          "prompt": "A bare crooked metal hook beside a bright fresh scratch inside a locker, dented gray steel locker, macro close-up, oblique side lighting, vertical film photograph, no text"
         },
         {
-          "action": "A copper washer hangs from the hook of a tilted metal cabinet",
+          "action": "A copper washer hangs from the hook of a cabinet tilted away from the wall",
           "references": [
-            "place",
-            "object"
+            "store",
+            "object",
+            "cabinet"
           ],
-          "camera": "medium low-angle view",
+          "camera": "low wide view",
           "narration": "Puse la arandela sobre el gancho. El ruido paró, pero el armario se inclinó hacia delante como si alguien se hubiera sentado dentro.",
-          "prompt": "A copper washer hangs from the hook of a tilted metal cabinet, quiet municipal playground at dusk, one tarnished copper washer, medium low-angle view, dim practical light, vertical cinematic photograph, no text"
+          "prompt": "A copper washer hangs from the hook of a cabinet tilted away from the wall, municipal workshop with a steel locker, one tarnished copper washer, dented gray steel locker, low wide view, yellow work lamp, vertical film photograph, no text"
         },
         {
           "action": "A gloved hand tightens a nut next to one copper washer on a swing bracket",
@@ -3368,18 +3374,102 @@
           "prompt": "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text"
         },
         {
-          "action": "A scratched metal cabinet door rests across one empty black swing seat",
+          "action": "A scratched gray locker door rests across a black rubber swing seat",
+          "references": [
+            "place"
+          ],
+          "camera": "low medium shot",
+          "narration": "Entonces vi el asiento. Ya no colgaba vacío: llevaba encima la puerta del armario, con el arañazo brillante mirando hacia arriba.",
+          "prompt": "A scratched gray locker door rests across a black rubber swing seat, quiet municipal playground at dusk, low medium shot, blue hour, vertical film photograph, no text"
+        }
+      ]
+    },
+    "editorial_protocol": "scene-first-v1",
+    "publish_date": "2026-12-25",
+    "cover_scene_index": 2,
+    "image_seed_base": 2026622521
+  },
+  {
+    "title": "Tres golpes en el cristal",
+    "hook": "Mi hermano llamó un año después.",
+    "narration": "Mi hermano llamó un año después. Llevaba un año desaparecido. Esa tarde por fin me habían devuelto su furgoneta y fui al garaje a recogerla. Encontré su móvil entre el asiento y el freno de mano. Al contestar reconocí el ruido del intermitente izquierdo. Siempre daba dos chasquidos seguidos. Me dijo que había pinchado en la curva del kilómetro ocho. Pensé que era una grabación. Le pedí que diera tres golpes en el cristal. Los oí en mi ventanilla. Le dije que estaba al volante. Me quité la luna de madera que llevaba al cuello y la colgué del espejo para que pudiera reconocerla. Encendí los faros. Por encima del volante vi a mi hermano correr hacia mí desde una cabina. Cuando abrió la puerta, el garaje se apagó. Volví a encender la luz. Estaba de pie en la curva, con el auricular en la mano. En el asiento que yo acababa de dejar, mi hermano contestaba al móvil.",
+    "caption": "Mi hermano llevaba un año desaparecido. Su vieja furgoneta seguía recibiendo llamadas.\n\n¿En qué momento habrías dejado de escuchar?\n\nSi has oído los tres golpes, vuelve a «El teléfono de la curva» y fíjate en el retrovisor.\n\n#Misterio #TerrorEnCarretera #UmbralTerror",
+    "scenes": [
+      "A glowing mobile phone wedged in the cracked driver seat, white van in a dark garage, overhead close-up, cold fluorescent light, vertical film photograph, no text",
+      "A single green turn indicator glowing on an old dashboard, white van in a dark garage, driver point of view, cold fluorescent light, vertical film photograph, no text",
+      "A cracked windshield facing a concrete garage wall, white van in a dark garage, wide interior view, cold fluorescent light, vertical film photograph, no text",
+      "A wooden moon hanging by a leather cord from the rearview mirror, white van in a dark garage, small wooden crescent pendant, close side view, cold fluorescent light, vertical film photograph, no text",
+      "Glass phone box suddenly visible through a cracked windshield, small wooden crescent pendant, wide view from the driver seat, dark blue dusk, vertical film photograph, no text",
+      "A black telephone receiver in the foreground facing a white van with glowing headlights, roadside glass phone booth at dusk, view from inside a phone booth, cold dusk and amber headlights, vertical film photograph, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "white van in a dark garage",
+        "object": "small wooden crescent pendant",
+        "road": "roadside glass phone booth at dusk"
+      },
+      "shots": [
+        {
+          "action": "A glowing mobile phone wedged in the cracked driver seat",
+          "references": [
+            "place"
+          ],
+          "camera": "overhead close-up",
+          "narration": "Mi hermano llamó un año después. Llevaba un año desaparecido. Esa tarde por fin me habían devuelto su furgoneta y fui al garaje a recogerla.",
+          "prompt": "A glowing mobile phone wedged in the cracked driver seat, white van in a dark garage, overhead close-up, cold fluorescent light, vertical film photograph, no text"
+        },
+        {
+          "action": "A single green turn indicator glowing on an old dashboard",
+          "references": [
+            "place"
+          ],
+          "camera": "driver point of view",
+          "narration": "Encontré su móvil entre el asiento y el freno de mano. Al contestar reconocí el ruido del intermitente izquierdo. Siempre daba dos chasquidos seguidos.",
+          "prompt": "A single green turn indicator glowing on an old dashboard, white van in a dark garage, driver point of view, cold fluorescent light, vertical film photograph, no text"
+        },
+        {
+          "action": "A cracked windshield facing a concrete garage wall",
+          "references": [
+            "place"
+          ],
+          "camera": "wide interior view",
+          "narration": "Me dijo que había pinchado en la curva del kilómetro ocho. Pensé que era una grabación. Le pedí que diera tres golpes en el cristal.",
+          "prompt": "A cracked windshield facing a concrete garage wall, white van in a dark garage, wide interior view, cold fluorescent light, vertical film photograph, no text"
+        },
+        {
+          "action": "A wooden moon hanging by a leather cord from the rearview mirror",
           "references": [
             "place",
             "object"
           ],
-          "camera": "ground-level medium shot",
-          "narration": "Entonces vi el asiento. Ya no colgaba vacío: llevaba encima la puerta del armario, con el arañazo brillante mirando hacia arriba.",
-          "prompt": "A scratched metal cabinet door rests across one empty black swing seat, quiet municipal playground at dusk, one tarnished copper washer, ground-level medium shot, dim practical light, vertical cinematic photograph, no text"
+          "camera": "close side view",
+          "narration": "Los oí en mi ventanilla. Le dije que estaba al volante. Me quité la luna de madera que llevaba al cuello y la colgué del espejo para que pudiera reconocerla.",
+          "prompt": "A wooden moon hanging by a leather cord from the rearview mirror, white van in a dark garage, small wooden crescent pendant, close side view, cold fluorescent light, vertical film photograph, no text"
+        },
+        {
+          "action": "Glass phone box suddenly visible through a cracked windshield",
+          "references": [
+            "object"
+          ],
+          "camera": "wide view from the driver seat",
+          "narration": "Encendí los faros. Por encima del volante vi a mi hermano correr hacia mí desde una cabina. Cuando abrió la puerta, el garaje se apagó.",
+          "prompt": "Glass phone box suddenly visible through a cracked windshield, small wooden crescent pendant, wide view from the driver seat, dark blue dusk, vertical film photograph, no text"
+        },
+        {
+          "action": "A black telephone receiver in the foreground facing a white van with glowing headlights",
+          "references": [
+            "road"
+          ],
+          "camera": "view from inside a phone booth",
+          "narration": "Volví a encender la luz. Estaba de pie en la curva, con el auricular en la mano. En el asiento que yo acababa de dejar, mi hermano contestaba al móvil.",
+          "prompt": "A black telephone receiver in the foreground facing a white van with glowing headlights, roadside glass phone booth at dusk, view from inside a phone booth, cold dusk and amber headlights, vertical film photograph, no text"
         }
       ]
     },
-    "editorial_protocol": "fixed-v1",
-    "publish_date": "2026-12-25"
+    "cover_scene_index": 0,
+    "publish_date": "2026-12-26",
+    "editorial_protocol": "scene-first-v1",
+    "image_seed_base": 2026622621
   }
 ]
