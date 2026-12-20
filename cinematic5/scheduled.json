@@ -5492,7 +5492,7 @@
   "2026-12-21_09": {
     "title": "La baldosa del vestíbulo",
     "hook": "El vestíbulo perdía una baldosa con cada paso.",
-    "caption": "El suelo de un edificio vacío empezó a cambiar bajo los pies del vigilante. ¿Habrías seguido andando? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "caption": "Me separaban seis baldosas de la salida. Di un paso y la pared también se acercó.\n\n¿Correrías hasta la puerta o te quedarías quieto?\n\nPásaselo a quien siempre calcula la salida más corta.\n\n#TerrorCotidiano #Microrrelatos #UmbralTerror",
     "narration": "El vestíbulo perdía una baldosa con cada paso. Entré para revisar una alarma. Caminé hacia el mostrador. La pared avanzó una baldosa. Intenté llegar a la puerta contando las juntas. Al quinto paso la puerta ya estaba torcida entre las paredes. Me quedé quieto. Solo quedaban dos baldosas bajo mis botas. No podía dar otro paso.",
     "scenes": [
       "Checkerboard floor inside empty hall, empty municipal building entrance hall, black and white tiled floor, wide view, cold directional light, realistic cinematic vertical illustration, no text",
@@ -5584,7 +5584,7 @@
   "2026-12-21_21": {
     "title": "El saco de dormir",
     "hook": "El saco se cerraba cuando alguien respiraba.",
-    "caption": "En un refugio desierto, un saco vacío empezó a cerrarse solo. ¿Te habrías acercado a comprobarlo? #UmbralTerror #RelatosDeTerror #Suspense",
+    "caption": "Cada vez que soltaba el aire, la cremallera del saco avanzaba un diente. Estaba solo en el refugio.\n\n¿Meterías la linterna en el saco para ver el fondo?\n\nSigue a @umbral.terror para descubrir la pista que esconde cada relato.\n\n#TerrorDeMontaña #HistoriasDeMiedo #UmbralTerror",
     "narration": "El saco se cerraba cuando alguien respiraba. Lo encontré abierto en un refugio de montaña. Con cada espiración, la cremallera avanzaba un diente. Contuve el aire y se detuvo. Introduje una linterna y el saco atrapó su cordón. Tiré de él y la abertura rodeó mi muñeca. La cremallera se detuvo. No podía gritar pidiendo ayuda sin volver a respirar.",
     "scenes": [
       "Open green sleeping bag on a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide view, cold directional light, realistic cinematic vertical illustration, no text",
@@ -5946,7 +5946,7 @@
     "title": "El perro de los azulejos",
     "hook": "Al perro pintado le faltaba la correa.",
     "narration": "Al perro pintado le faltaba la correa. Una grieta cruzaba el azulejo justo por la correa. Levanté la pieza. El perro cambió de baldosa. Seguí moviendo la pieza. Me siguió por la pared. Reparé la correa con masilla. Se sentó. Al salir, algo tiró de mi tobillo. Había pisado la masilla. La línea azul terminaba en mi bota.",
-    "caption": "Una grieta partió la correa del perro pintado en el zócalo. Cuando quité el azulejo, el perro me siguió por la pared.\n\n¿Dónde dejarías la pieza que falta? Envíale esta historia a quien siempre se fija en los detalles.\n\n#TerrorCotidiano #RelatosDeMiedo #Cerámica #UmbralTerror",
+    "caption": "Quité un azulejo del patio de mi abuela. El perro pintado en la pared se acercó al hueco.\n\n¿Volverías a colocar la pieza o te la llevarías?\n\nMándaselo a quien aún guarda las fotos de la casa de sus abuelos.\n\n#TerrorCotidiano #RelatosDeMiedo #Azulejos #UmbralTerror",
     "scenes": [
       "A painted blue greyhound beside an empty painted iron ring, frontal view, sunlit old tiled courtyard, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
       "A deep diagonal crack across a painted blue leash, macro detail, white glazed ceramic tile, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
@@ -6071,8 +6071,8 @@
   "2026-12-23_21": {
     "title": "El asiento del velatorio",
     "hook": "Las sillas giraban cada vez que plegaba una.",
-    "narration": "Las sillas giraban cada vez que plegaba una. Las demás apuntaban hacia mi abrigo. Cambié el abrigo de sitio. Volvieron a señalarlo. Lo saqué al pasillo. La última silla miró hacia el cristal. Me puse el abrigo de mi tío. Plegué la última. Ya no quedaban sillas. Oí arrastrar algo mucho más pesado. El ataúd había girado hacia mí.",
-    "caption": "Al plegar una silla del velatorio, todas las demás giraron hacia mí. Solo quedaba una forma de averiguar qué estaban mirando.\n\n¿Volverías a abrir la última silla? Sigue a UMBRAL para descubrir el próximo relato.\n\n#Suspense #HistoriasDeTerror #Velatorio #UmbralTerror",
+    "narration": "Las sillas giraban cada vez que plegaba una. Las demás apuntaban hacia mi abrigo. Cambié el abrigo de sitio. Volvieron a señalarlo. Lo saqué al pasillo. La última silla miró hacia el cristal. Me puse el abrigo de mi tío. Plegué la última, la de la goma roja. Ya no quedaban sillas. Oí arrastrar algo mucho más pesado. El ataúd había girado hacia mí.",
+    "caption": "Plegué una silla del velatorio. Las otras cinco giraron hacia el abrigo que me había regalado mi tío.\n\n¿Te pondrías el abrigo para volver a casa?\n\nFíjate en la pata de la última silla. Mañana a las 21:00 volverás a verla en @umbral.terror.\n\n#HistoriasDeTerror #Velatorio #UmbralTerror",
     "scenes": [
       "Six black chairs facing a closed coffin, symmetrical wide shot, empty funeral viewing room, closed oak coffin, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
       "Angled row of chairs pointing at a coat stand, low oblique view, brown wool coat, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
@@ -6162,7 +6162,7 @@
             "chair"
           ],
           "camera": "downward shot",
-          "narration": "Me puse el abrigo de mi tío. Plegué la última.",
+          "narration": "Me puse el abrigo de mi tío. Plegué la última, la de la goma roja.",
           "prompt": "A folded chair resting flat beside a single candle, downward shot, black folding chair, cold overhead light and amber candlelight, vertical cinematic photograph, no lettering",
           "location": "empty funeral viewing room",
           "lighting": "cold overhead light and amber candlelight",
@@ -6198,7 +6198,7 @@
     "title": "La ventosa de la estrella",
     "hook": "La estrella reflejada seguía colgada.",
     "narration": "La estrella reflejada seguía colgada. Laura tiró de la ventosa del adorno torcido. El cartón le cayó en la mano. Su reflejo no se movió del cristal. Salió a la calle y encontró la misma pestaña bajo los dedos. La despegó. Dentro se apagaron las luces. Su llave ya no abría. Al fondo, otra Laura se llevaba el cartón. Una ventosa nueva apareció detrás del cristal, justo a la altura de su boca.",
-    "caption": "La estrella se soltó. En el escaparate, su reflejo siguió en el mismo sitio.\n\n¿Probarías a tocar el cristal desde la calle? Compártelo con quien se fija en los reflejos.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "caption": "Laura tenía la estrella de cartón en la mano. En el escaparate, su reflejo seguía colgado.\n\n¿De qué lado del cristal buscarías la ventosa?\n\nCompártelo con quien se fija en los reflejos de los escaparates.\n\n#TerrorNavideño #RelatosDeMiedo #UmbralTerror",
     "scenes": [
       "A woman reaches for a crooked cardboard star on glass, narrow green stationery shopfront, cardboard star, medium side view, cold winter daylight, vertical cinematic photograph, no text",
       "A woman holds the detached star below an identical hanging reflection, narrow green stationery shopfront, cardboard star, medium oblique view, cold winter daylight, vertical cinematic photograph, no text",
@@ -6324,9 +6324,9 @@
   },
   "2026-12-24_21": {
     "title": "La silla plegable",
-    "hook": "La silla volvió a abrirse sola.",
-    "narration": "La silla volvió a abrirse sola. La reconocí por la goma roja de una pata. Recogí un vaso. La silla abierta miraba hacia la puerta. Até las dos sillas plegadas con el cordón de las cortinas. En el pasillo apareció otra igual, abierta y con la misma goma. La puerta se cerró. La goma roja salió por debajo. Mi llave estaba doblada alrededor de la pata desnuda.",
-    "caption": "La silla que cojeaba volvió a abrirse. Até dos juntas y oí el mismo chasquido al otro lado.\n\n¿Entrarías en el pasillo? Sigue UMBRAL para el próximo relato.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "hook": "La silla del velatorio se abrió sola.",
+    "narration": "La silla del velatorio se abrió sola. La reconocí por la goma roja de una pata. Recogí un vaso. La silla abierta miraba hacia la puerta. Até las dos sillas plegadas con el cordón de las cortinas. En el pasillo apareció otra igual, abierta y con la misma goma. La puerta se cerró. La goma roja salió por debajo. Mi llave estaba doblada alrededor de la pata desnuda.",
+    "caption": "Volvió la silla del velatorio. La até a otra con un cordón. La bisagra volvió a sonar en el pasillo y las dos seguían delante de mí.\n\n¿Abrirías la puerta con la llave en la mano?\n\nSigue a @umbral.terror. Mañana, fíjate en el cristal.\n\n#Nochebuena #TerrorCotidiano #UmbralTerror",
     "scenes": [
       "A worker pockets a brass key next to a folded gray chair with one red foot cap, empty municipal hall, gray folding chair with red foot cap, medium detail, dim practical light, vertical cinematic photograph, no text",
       "A worker lifts a paper cup beside an open chair with the red foot cap, empty municipal hall, gray folding chair with red foot cap, low side view, dim practical light, vertical cinematic photograph, no text",
@@ -6349,7 +6349,7 @@
             "object"
           ],
           "camera": "medium detail",
-          "narration": "La silla volvió a abrirse sola. La reconocí por la goma roja de una pata.",
+          "narration": "La silla del velatorio se abrió sola. La reconocí por la goma roja de una pata.",
           "prompt": "A worker pockets a brass key next to a folded gray chair with one red foot cap, empty municipal hall, gray folding chair with red foot cap, medium detail, dim practical light, vertical cinematic photograph, no text",
           "location": "empty municipal hall",
           "lighting": "dim practical light",
@@ -6454,7 +6454,7 @@
     "title": "La bayeta de las marcas",
     "hook": "Las marcas aparecían antes que las manos.",
     "narration": "Las marcas aparecían antes que las manos. Limpié el vaho con una bayeta amarilla. Cuatro dedos quedaron marcados fuera, en un tercero sin balcón. Una mano subió por el cristal y encajó en las marcas. Solté la bayeta. El vaho dibujó una cara. Cerré el pestillo y bajé. La mano no cayó. Dentro, mi bayeta borraba justo el sitio donde había puesto la cara.",
-    "caption": "Limpié el vaho del cristal y aparecieron dedos en el lado de fuera, tres plantas por encima de la calle.\n\n¿Volverías a pasar la bayeta? Envíalo a quien nunca deja un cristal empañado.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "caption": "Limpié el vaho del cristal y aparecieron cuatro huellas por fuera. La lavandería está en un tercero.\n\n¿Echarías el pestillo o bajarías a mirar desde la calle?\n\nPásaselo a quien dibuja caras en las ventanas empañadas.\n\n#TerrorPsicológico #RelatosDeMiedo #UmbralTerror",
     "scenes": [
       "A hand drags a yellow cloth across a fogged window, third floor laundrette window, yellow cleaning cloth, side detail, cold winter daylight, vertical cinematic photograph, no text",
       "Four clean fingertip marks break the mist on the outside of a high window, third floor laundrette window, yellow cleaning cloth, high oblique close-up, cold winter daylight, vertical cinematic photograph, no text",
@@ -6582,7 +6582,7 @@
     "title": "La arandela de cobre",
     "hook": "El columpio sonó desde dentro del armario.",
     "narration": "El columpio sonó desde dentro del armario. Había guardado su arandela de cobre. Dejé la pieza en el banco. Sonó el chirrido de ida y vuelta. En el armario, un gancho vacío rozaba la chapa. Colgué la arandela. El armario se inclinó hacia mí. Devolví la arandela al columpio y apreté la tuerca. La puerta del armario estaba sobre el asiento, con el mismo arañazo.",
-    "caption": "Me guardé una arandela de un columpio para cambiarla. El chirrido se vino conmigo.\n\n¿Devolverías la pieza después de oír eso? Sigue UMBRAL para el próximo relato.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "caption": "Desmonté un columpio y me guardé una arandela. En el almacén, el chirrido sonó otra vez.\n\n¿Abrirías el armario o devolverías la pieza al parque?\n\nSigue a @umbral.terror para escuchar el próximo relato con los ojos cerrados.\n\n#TerrorSonoro #HistoriasDeMiedo #UmbralTerror",
     "scenes": [
       "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text",
       "One washer lies beside a bench vise under a work light, quiet municipal playground at dusk, one tarnished copper washer, workbench close-up, dim practical light, vertical cinematic photograph, no text",
@@ -6705,5 +6705,255 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026122521
+  },
+  "2026-12-26_09": {
+    "title": "El teléfono de la curva",
+    "hook": "Sonó la cabina sin cable.",
+    "narration": "Sonó la cabina sin cable. Había parado por un pinchazo. El cable cortado colgaba de la pared. Descolgué. Mi hermana pidió tres golpes en el cristal. Los di. Dijo que estaba sentada al volante de mi furgoneta. Se encendieron los faros. Del espejo colgaba su luna de madera. Me senté para apagar las luces. Sonó mi móvil. Oí mis propios nudillos en el cristal.",
+    "caption": "En la curva del kilómetro ocho sonó un teléfono sin cable. Mi hermana me pidió que diera tres golpes en el cristal.\n\n¿Habrías obedecido al reconocer su voz?\n\nA las 21:00, en @umbral.terror, escucharás el otro extremo de la llamada.\n\n#TerrorEnCarretera #RelatosDeTerror #UmbralTerror",
+    "scenes": [
+      "A white van with a flat tire beside an abandoned phone booth, roadside glass phone booth at dusk, wide roadside view, cold dusk and amber headlights, vertical film photograph, no text",
+      "A severed telephone line with exposed copper ends below a payphone, roadside glass phone booth at dusk, black telephone receiver, low detail shot, cold dusk and amber headlights, vertical film photograph, no text",
+      "Three fresh knuckle marks on misted glass beside the handset, black telephone receiver, oblique macro view, cold dusk and amber headlights, vertical film photograph, no text",
+      "An empty driver seat seen through a clear patch in fogged glass, roadside glass phone booth at dusk, eye level view, cold dusk and amber headlights, vertical film photograph, no text",
+      "A wooden crescent pendant hanging from the rearview mirror, white van with a cracked windshield, interior close-up, amber headlights and cold dusk, vertical film photograph, no text",
+      "A ringing mobile phone on the worn seat beside the handbrake, white van with a cracked windshield, over the steering wheel, cold dusk, vertical film photograph, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "roadside glass phone booth at dusk",
+        "object": "black telephone receiver",
+        "van": "white van with a cracked windshield"
+      },
+      "shots": [
+        {
+          "action": "A white van with a flat tire beside an abandoned phone booth",
+          "references": [
+            "place"
+          ],
+          "camera": "wide roadside view",
+          "narration": "Sonó la cabina sin cable. Había parado por un pinchazo.",
+          "prompt": "A white van with a flat tire beside an abandoned phone booth, roadside glass phone booth at dusk, wide roadside view, cold dusk and amber headlights, vertical film photograph, no text",
+          "location": "roadside glass phone booth at dusk",
+          "lighting": "cold dusk and amber headlights",
+          "emotion": "isolation",
+          "framing": "wide roadside view",
+          "wardrobe": "navy jacket",
+          "characters": "adult narrator off camera",
+          "objects": "black telephone receiver"
+        },
+        {
+          "action": "A severed telephone line with exposed copper ends below a payphone",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low detail shot",
+          "narration": "El cable cortado colgaba de la pared. Descolgué.",
+          "prompt": "A severed telephone line with exposed copper ends below a payphone, roadside glass phone booth at dusk, black telephone receiver, low detail shot, cold dusk and amber headlights, vertical film photograph, no text",
+          "location": "roadside glass phone booth at dusk",
+          "lighting": "cold dusk and amber headlights",
+          "emotion": "doubt",
+          "framing": "low detail shot",
+          "wardrobe": "navy jacket",
+          "characters": "adult narrator off camera",
+          "objects": "black telephone receiver"
+        },
+        {
+          "action": "Three fresh knuckle marks on misted glass beside the handset",
+          "references": [
+            "object"
+          ],
+          "camera": "oblique macro view",
+          "narration": "Mi hermana pidió tres golpes en el cristal. Los di.",
+          "prompt": "Three fresh knuckle marks on misted glass beside the handset, black telephone receiver, oblique macro view, cold dusk and amber headlights, vertical film photograph, no text",
+          "location": "roadside glass phone booth at dusk",
+          "lighting": "cold dusk and amber headlights",
+          "emotion": "recognition",
+          "framing": "oblique macro view",
+          "wardrobe": "navy jacket",
+          "characters": "adult narrator off camera",
+          "objects": "black telephone receiver"
+        },
+        {
+          "action": "An empty driver seat seen through a clear patch in fogged glass",
+          "references": [
+            "place"
+          ],
+          "camera": "eye level view",
+          "narration": "Dijo que estaba sentada al volante de mi furgoneta.",
+          "prompt": "An empty driver seat seen through a clear patch in fogged glass, roadside glass phone booth at dusk, eye level view, cold dusk and amber headlights, vertical film photograph, no text",
+          "location": "roadside glass phone booth at dusk",
+          "lighting": "cold dusk and amber headlights",
+          "emotion": "unease",
+          "framing": "eye level view",
+          "wardrobe": "navy jacket",
+          "characters": "adult narrator off camera",
+          "objects": "black telephone receiver"
+        },
+        {
+          "action": "A wooden crescent pendant hanging from the rearview mirror",
+          "references": [
+            "van"
+          ],
+          "camera": "interior close-up",
+          "narration": "Se encendieron los faros. Del espejo colgaba su luna de madera.",
+          "prompt": "A wooden crescent pendant hanging from the rearview mirror, white van with a cracked windshield, interior close-up, amber headlights and cold dusk, vertical film photograph, no text",
+          "location": "roadside glass phone booth at dusk",
+          "lighting": "amber headlights and cold dusk",
+          "emotion": "fear",
+          "framing": "interior close-up",
+          "wardrobe": "navy jacket",
+          "characters": "adult narrator off camera",
+          "objects": "black telephone receiver"
+        },
+        {
+          "action": "A ringing mobile phone on the worn seat beside the handbrake",
+          "references": [
+            "van"
+          ],
+          "camera": "over the steering wheel",
+          "narration": "Me senté para apagar las luces. Sonó mi móvil. Oí mis propios nudillos en el cristal.",
+          "prompt": "A ringing mobile phone on the worn seat beside the handbrake, white van with a cracked windshield, over the steering wheel, cold dusk, vertical film photograph, no text",
+          "location": "roadside glass phone booth at dusk",
+          "lighting": "cold dusk",
+          "emotion": "dread",
+          "framing": "over the steering wheel",
+          "wardrobe": "navy jacket",
+          "characters": "adult narrator off camera",
+          "objects": "black telephone receiver"
+        }
+      ]
+    },
+    "cover_scene_index": 1,
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122609
+  },
+  "2026-12-26_21": {
+    "title": "Tres golpes en el cristal",
+    "hook": "Mi hermano llamó un año después.",
+    "narration": "Mi hermano llamó un año después. Llevaba un año desaparecido. Por su móvil oí el intermitente roto de la furgoneta. Le pedí tres golpes en el cristal. Sonaron en mi ventanilla. Colgué mi luna de madera del espejo. Encendí los faros. Vi una cabina en lugar del garaje. Ahora yo sostenía el auricular. Mi hermano contestaba al móvil en mi asiento.",
+    "caption": "Mi hermano llevaba un año desaparecido. Su vieja furgoneta seguía recibiendo llamadas.\n\n¿En qué momento habrías dejado de escuchar?\n\nSi has oído los tres golpes, vuelve a «El teléfono de la curva» y fíjate en el retrovisor.\n\n#Misterio #TerrorEnCarretera #UmbralTerror",
+    "scenes": [
+      "A glowing mobile phone wedged in the cracked driver seat, white van in a dark garage, overhead close-up, cold fluorescent light, vertical film photograph, no text",
+      "A single green turn indicator glowing on an old dashboard, white van in a dark garage, driver point of view, cold fluorescent light, vertical film photograph, no text",
+      "A cracked windshield facing a concrete garage wall, white van in a dark garage, wide interior view, cold fluorescent light, vertical film photograph, no text",
+      "A wooden moon hanging by a leather cord from the rearview mirror, white van in a dark garage, small wooden crescent pendant, close side view, cold fluorescent light, vertical film photograph, no text",
+      "Glass phone box suddenly visible through a cracked windshield, small wooden crescent pendant, wide view from the driver seat, dark blue dusk, vertical film photograph, no text",
+      "A black telephone receiver in the foreground facing a white van with glowing headlights, roadside glass phone booth at dusk, view from inside a phone booth, cold dusk and amber headlights, vertical film photograph, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "white van in a dark garage",
+        "object": "small wooden crescent pendant",
+        "road": "roadside glass phone booth at dusk"
+      },
+      "shots": [
+        {
+          "action": "A glowing mobile phone wedged in the cracked driver seat",
+          "references": [
+            "place"
+          ],
+          "camera": "overhead close-up",
+          "narration": "Mi hermano llamó un año después. Llevaba un año desaparecido.",
+          "prompt": "A glowing mobile phone wedged in the cracked driver seat, white van in a dark garage, overhead close-up, cold fluorescent light, vertical film photograph, no text",
+          "location": "white van in a dark garage",
+          "lighting": "cold fluorescent light",
+          "emotion": "shock",
+          "framing": "overhead close-up",
+          "wardrobe": "brown canvas coat",
+          "characters": "adult narrator off camera",
+          "objects": "small wooden crescent pendant"
+        },
+        {
+          "action": "A single green turn indicator glowing on an old dashboard",
+          "references": [
+            "place"
+          ],
+          "camera": "driver point of view",
+          "narration": "Por su móvil oí el intermitente roto de la furgoneta.",
+          "prompt": "A single green turn indicator glowing on an old dashboard, white van in a dark garage, driver point of view, cold fluorescent light, vertical film photograph, no text",
+          "location": "white van in a dark garage",
+          "lighting": "cold fluorescent light",
+          "emotion": "recognition",
+          "framing": "driver point of view",
+          "wardrobe": "brown canvas coat",
+          "characters": "adult narrator off camera",
+          "objects": "small wooden crescent pendant"
+        },
+        {
+          "action": "A cracked windshield facing a concrete garage wall",
+          "references": [
+            "place"
+          ],
+          "camera": "wide interior view",
+          "narration": "Le pedí tres golpes en el cristal.",
+          "prompt": "A cracked windshield facing a concrete garage wall, white van in a dark garage, wide interior view, cold fluorescent light, vertical film photograph, no text",
+          "location": "white van in a dark garage",
+          "lighting": "cold fluorescent light",
+          "emotion": "suspicion",
+          "framing": "wide interior view",
+          "wardrobe": "brown canvas coat",
+          "characters": "adult narrator off camera",
+          "objects": "small wooden crescent pendant"
+        },
+        {
+          "action": "A wooden moon hanging by a leather cord from the rearview mirror",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close side view",
+          "narration": "Sonaron en mi ventanilla. Colgué mi luna de madera del espejo.",
+          "prompt": "A wooden moon hanging by a leather cord from the rearview mirror, white van in a dark garage, small wooden crescent pendant, close side view, cold fluorescent light, vertical film photograph, no text",
+          "location": "white van in a dark garage",
+          "lighting": "cold fluorescent light",
+          "emotion": "hope",
+          "framing": "close side view",
+          "wardrobe": "brown canvas coat",
+          "characters": "adult narrator off camera",
+          "objects": "small wooden crescent pendant"
+        },
+        {
+          "action": "Glass phone box suddenly visible through a cracked windshield",
+          "references": [
+            "object"
+          ],
+          "camera": "wide view from the driver seat",
+          "narration": "Encendí los faros. Vi una cabina en lugar del garaje.",
+          "prompt": "Glass phone box suddenly visible through a cracked windshield, small wooden crescent pendant, wide view from the driver seat, dark blue dusk, vertical film photograph, no text",
+          "location": "white van in a dark garage",
+          "lighting": "dark blue dusk",
+          "emotion": "alarm",
+          "framing": "wide view from the driver seat",
+          "wardrobe": "brown canvas coat",
+          "characters": "adult narrator off camera",
+          "objects": "small wooden crescent pendant"
+        },
+        {
+          "action": "A black telephone receiver in the foreground facing a white van with glowing headlights",
+          "references": [
+            "road"
+          ],
+          "camera": "view from inside a phone booth",
+          "narration": "Ahora yo sostenía el auricular. Mi hermano contestaba al móvil en mi asiento.",
+          "prompt": "A black telephone receiver in the foreground facing a white van with glowing headlights, roadside glass phone booth at dusk, view from inside a phone booth, cold dusk and amber headlights, vertical film photograph, no text",
+          "location": "white van in a dark garage",
+          "lighting": "cold dusk and amber headlights",
+          "emotion": "dread",
+          "framing": "view from inside a phone booth",
+          "wardrobe": "brown canvas coat",
+          "characters": "adult narrator off camera",
+          "objects": "small wooden crescent pendant"
+        }
+      ]
+    },
+    "cover_scene_index": 0,
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "image_seed_base": 2026122621
   }
 }

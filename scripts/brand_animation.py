@@ -11,6 +11,7 @@ from functools import lru_cache
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 from scripts.series_identity import is_archive
+from scripts import scene_first
 from scripts.brand_cards import font, fit_title, draw_opening_hook
 
 W, H, FPS = 720, 1280, 24
@@ -153,8 +154,12 @@ def frame(story, kind, t, duration):
         style, lines = fit_title(od, story['title'], max_width=610)
         for i,line in enumerate(lines):
             center(line,730+i*(style.size+12),style,(239,231,225))
+    elif scene_first.enabled(story):
+        center("¿Has visto la pista?", 480, font(44), (244, 231, 220))
+        center("Terror a las 9 y a las 21", 558, font(32, False), (247, 234, 224))
+        center("Sigue a @umbral.terror", 622, font(36), (246, 147, 142))
     image = Image.alpha_composite(image.convert('RGBA'),overlay).convert('RGB')
-    fade = min(1,t/.35)
+    fade = 1 if not closing and scene_first.enabled(story) else min(1,t/.35)
     if closing:
         fade *= min(1,max(0,(duration-t)/.75))
     # A channel LUT gives identical truncation without allocating a float image.

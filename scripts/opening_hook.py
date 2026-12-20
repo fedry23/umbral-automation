@@ -5,8 +5,10 @@ from pathlib import Path
 
 try:
     from .series_identity import is_archive
+    from . import scene_first
 except ImportError:
     from series_identity import is_archive
+    import scene_first
 
 HOOK_VERSION = "opening-hook-v1"
 
@@ -31,11 +33,14 @@ def select_opening_hook(story, hooks=None):
 
 
 def hook_marker(story):
+    if scene_first.enabled(story):
+        return {"version": scene_first.VERSION, "text": scene_first.split(story)[0]}
     text = select_opening_hook(story)
     return {"version": HOOK_VERSION, "text": text} if text else None
 
 
 def validate_opening_hook(story, marks):
+    scene_first.validate(story, marks)
     marker = hook_marker(story)
     if marks.get("opening_hook") != marker:
         raise ValueError("Apertura obsoleta: el gancho no coincide con la prueba vigente")

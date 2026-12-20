@@ -9,6 +9,8 @@ on:
       - 'requirements*.txt'
       - '.github/actions/**'
       - 'stories.json'
+      - 'cinematic5/scheduled.json'
+      - 'learning/technical-policy.json'
       - 'stories_morning.json'
       - 'audio_engine.py'
       - 'scripts/**'
@@ -29,7 +31,7 @@ concurrency:
 
 jobs:
   validar:
-    if: github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'integration/umbral-3')
+    if: github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:

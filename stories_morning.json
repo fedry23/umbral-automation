@@ -2670,16 +2670,16 @@
   },
   {
     "title": "La baldosa del vestíbulo",
-    "hook": "El vestíbulo perdía una baldosa con cada paso.",
-    "caption": "El suelo de un edificio vacío empezó a cambiar bajo los pies del vigilante. ¿Habrías seguido andando? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
-    "narration": "El vestíbulo perdía una baldosa con cada paso. Había entrado en un edificio municipal cerrado para revisar una alarma. El suelo era un damero blanco y negro. Di un paso y oí un golpe seco. Detrás de mi bota había desaparecido una fila de baldosas. Los dos extremos del vestíbulo parecían más próximos. Para asegurarme di otro paso hacia el mostrador. La pared del fondo avanzó la anchura de una baldosa. Dejé de caminar inmediatamente y miré la puerta. La salida quedaba a seis baldosas. Calculé que podía llegar antes de que el espacio se cerrase, así que avancé contando las juntas del suelo. Al quinto paso quedaban dos filas de baldosas entre las paredes. La puerta estaba torcida porque el marco ya no cabía en el vestíbulo. No di el último paso. Miré hacia abajo. Una baldosa blanca quedaba bajo cada bota. Si levantaba cualquiera de ellas, mi cuerpo tendría que caber en una sola.",
+    "hook": "Cada paso me quitaba una baldosa.",
+    "caption": "Me separaban seis baldosas de la salida. Di un paso y la pared también se acercó.\n\n¿Correrías hasta la puerta o te quedarías quieto?\n\nPásaselo a quien siempre calcula la salida más corta.\n\n#TerrorCotidiano #Microrrelatos #UmbralTerror",
+    "narration": "Cada paso me quitaba una baldosa. Había entrado en un edificio municipal cerrado para revisar una alarma. El suelo era un damero blanco y negro. Di un paso y oí un golpe seco. Detrás de mi bota había desaparecido una fila de baldosas. Los dos extremos del vestíbulo parecían más próximos. Para asegurarme di otro paso hacia el mostrador. La pared del fondo avanzó la anchura de una baldosa. Dejé de caminar inmediatamente y miré la puerta. La salida quedaba a seis baldosas. Calculé que podía llegar antes de que el espacio se cerrase, así que avancé contando las juntas del suelo. Al quinto paso quedaban dos filas de baldosas entre las paredes. La puerta estaba torcida porque el marco ya no cabía en el vestíbulo. No di el último paso. Miré hacia abajo. Una baldosa blanca quedaba bajo cada bota. Si levantaba cualquiera de ellas, mi cuerpo tendría que caber en una sola.",
     "scenes": [
       "Checkerboard tiles stretching across an empty entrance hall, empty municipal building entrance hall, black and white tiled floor, wide low angle, cold directional light, realistic cinematic vertical illustration, no text",
       "Checkerboard floor with a missing row between aligned walls, empty municipal building entrance hall, black and white tiled floor, low oblique angle, cold directional light, realistic cinematic vertical illustration, no text",
       "Desk pressed unusually close to the back wall, empty municipal building entrance hall, black and white tiled floor, wide frontal angle, cold directional light, realistic cinematic vertical illustration, no text",
       "Exit door beyond six checkerboard tiles, empty municipal building entrance hall, black and white tiled floor, low frontal angle, cold directional light, realistic cinematic vertical illustration, no text",
       "Doorframe squeezed between narrowing walls, empty municipal building entrance hall, black and white tiled floor, wide frontal angle, cold directional light, realistic cinematic vertical illustration, no text",
-      "Two boots planted on the last white floor tiles between close walls, empty municipal building entrance hall, black and white tiled floor, tight downward angle, cold directional light, realistic cinematic vertical illustration, no text"
+      "Two black work boots on two white tiles squeezed between close walls, black and white tiled floor, straight down view, cold light, vertical film photograph, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -2695,7 +2695,7 @@
             "object"
           ],
           "camera": "wide low angle",
-          "narration": "El vestíbulo perdía una baldosa con cada paso. Había entrado en un edificio municipal cerrado para revisar una alarma. El suelo era un damero blanco y negro.",
+          "narration": "Cada paso me quitaba una baldosa. Había entrado en un edificio municipal cerrado para revisar una alarma. El suelo era un damero blanco y negro.",
           "prompt": "Checkerboard tiles stretching across an empty entrance hall, empty municipal building entrance hall, black and white tiled floor, wide low angle, cold directional light, realistic cinematic vertical illustration, no text"
         },
         {
@@ -2739,19 +2739,20 @@
           "prompt": "Doorframe squeezed between narrowing walls, empty municipal building entrance hall, black and white tiled floor, wide frontal angle, cold directional light, realistic cinematic vertical illustration, no text"
         },
         {
-          "action": "Two boots planted on the last white floor tiles between close walls",
+          "action": "Two black work boots on two white tiles squeezed between close walls",
           "references": [
-            "place",
             "object"
           ],
-          "camera": "tight downward angle",
+          "camera": "straight down view",
           "narration": "No di el último paso. Miré hacia abajo. Una baldosa blanca quedaba bajo cada bota. Si levantaba cualquiera de ellas, mi cuerpo tendría que caber en una sola.",
-          "prompt": "Two boots planted on the last white floor tiles between close walls, empty municipal building entrance hall, black and white tiled floor, tight downward angle, cold directional light, realistic cinematic vertical illustration, no text"
+          "prompt": "Two black work boots on two white tiles squeezed between close walls, black and white tiled floor, straight down view, cold light, vertical film photograph, no text"
         }
       ]
     },
-    "editorial_protocol": "fixed-v1",
-    "publish_date": "2026-12-21"
+    "editorial_protocol": "scene-first-v1",
+    "publish_date": "2026-12-21",
+    "cover_scene_index": 1,
+    "image_seed_base": 2026622109
   },
   {
     "title": "El reloj de las setas",
@@ -2835,9 +2836,9 @@
   },
   {
     "title": "El perro de los azulejos",
-    "hook": "Al perro de los azulejos le faltaba la correa.",
-    "narration": "Al perro de los azulejos le faltaba la correa. Me habían encargado restaurar el zócalo del patio de mi abuela antes de vender la casa. En una foto antigua comprobé que seguía atado a la misma argolla de siempre. Justo por donde pasaba la correa se había abierto una grieta. Quité la pieza rota para llevarla al taller. Al volverme, el perro estaba en la baldosa de al lado. Tenía el hocico pegado al hueco. Moví la pieza hacia la puerta y oí uñas arañando la pared. El animal avanzó por el zócalo hasta quedarse justo debajo de mi mano. Entendí que seguía el extremo suelto de la correa. Devolví el azulejo a su sitio y rellené la grieta. El perro se sentó junto a la argolla. Recogí las herramientas. Al cruzar la puerta sentí un tirón en el tobillo. Había pisado la masilla fresca. Una línea azul unía mi bota con su collar.",
-    "caption": "Una grieta partió la correa del perro pintado en el zócalo. Cuando quité el azulejo, el perro me siguió por la pared.\n\n¿Dónde dejarías la pieza que falta? Envíale esta historia a quien siempre se fija en los detalles.\n\n#TerrorCotidiano #RelatosDeMiedo #Cerámica #UmbralTerror",
+    "hook": "El perro pintado me siguió por la pared.",
+    "narration": "El perro pintado me siguió por la pared. Me habían encargado restaurar el zócalo del patio de mi abuela antes de vender la casa. En una foto antigua comprobé que seguía atado a la misma argolla de siempre. Justo por donde pasaba la correa se había abierto una grieta. Quité la pieza rota para llevarla al taller. Al volverme, el perro estaba en la baldosa de al lado. Tenía el hocico pegado al hueco. Moví la pieza hacia la puerta y oí uñas arañando la pared. El animal avanzó por el zócalo hasta quedarse justo debajo de mi mano. Entendí que seguía el extremo suelto de la correa. Devolví el azulejo a su sitio y rellené la grieta. El perro se sentó junto a la argolla. Recogí las herramientas. Al cruzar la puerta sentí un tirón en el tobillo. Había pisado la masilla fresca. Una línea azul unía mi bota con su collar.",
+    "caption": "Quité un azulejo del patio de mi abuela. El perro pintado en la pared se acercó al hueco.\n\n¿Volverías a colocar la pieza o te la llevarías?\n\nMándaselo a quien aún guarda las fotos de la casa de sus abuelos.\n\n#TerrorCotidiano #RelatosDeMiedo #Azulejos #UmbralTerror",
     "scenes": [
       "A painted blue greyhound beside an empty painted iron ring, frontal view, sunlit old tiled courtyard, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
       "A deep diagonal crack across a painted blue leash, macro detail, white glazed ceramic tile, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering",
@@ -2861,7 +2862,7 @@
             "dog"
           ],
           "camera": "frontal view",
-          "narration": "Al perro de los azulejos le faltaba la correa. Me habían encargado restaurar el zócalo del patio de mi abuela antes de vender la casa.",
+          "narration": "El perro pintado me siguió por la pared. Me habían encargado restaurar el zócalo del patio de mi abuela antes de vender la casa.",
           "prompt": "A painted blue greyhound beside an empty painted iron ring, frontal view, sunlit old tiled courtyard, cobalt blue painted greyhound, pale winter sunlight and hard shadows, vertical cinematic photograph, no lettering"
         },
         {
@@ -2913,14 +2914,16 @@
         }
       ]
     },
-    "editorial_protocol": "fixed-v1",
-    "publish_date": "2026-12-23"
+    "editorial_protocol": "scene-first-v1",
+    "publish_date": "2026-12-23",
+    "cover_scene_index": 3,
+    "image_seed_base": 2026622309
   },
   {
     "title": "La ventosa de la estrella",
-    "hook": "La estrella reflejada seguía colgada.",
-    "narration": "La estrella reflejada seguía colgada. Antes de abrir la papelería, Laura quiso quitar del escaparate una estrella de cartón que se había torcido. La sujetaba una ventosa transparente, con una grieta en la punta. Tiró de la pestaña. La estrella le cayó en la mano, pero en el cristal quedó su reflejo, aún colgado. Laura acercó el cartón al vidrio. El reflejo se giró solo y dejó ver la grieta de la ventosa. Entonces vio algo más: la estrella reflejada estaba pegada al lado de la calle. Abrió la puerta, salió y tocó el vidrio. Encontró la ventosa bajo los dedos. Al despegarla, se apagaron las luces dentro de la tienda. Quiso entrar para encenderlas. La llave giró sin mover la cerradura. En el escaparate, la otra Laura se alejó hacia el mostrador con la estrella en la mano. Desde fuera, Laura solo pudo ver una nueva ventosa. Estaba adherida al cristal por dentro, justo a la altura de su boca.",
-    "caption": "La estrella se soltó. En el escaparate, su reflejo siguió en el mismo sitio.\n\n¿Probarías a tocar el cristal desde la calle? Compártelo con quien se fija en los reflejos.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "hook": "El reflejo no cayó con la estrella.",
+    "narration": "El reflejo no cayó con la estrella. Antes de abrir la papelería, Laura quiso quitar del escaparate una estrella de cartón que se había torcido. La sujetaba una ventosa transparente, con una grieta en la punta. Tiró de la pestaña. La estrella le cayó en la mano, pero en el cristal quedó su reflejo, aún colgado. Laura acercó el cartón al vidrio. El reflejo se giró solo y dejó ver la grieta de la ventosa. Entonces vio algo más: la estrella reflejada estaba pegada al lado de la calle. Abrió la puerta, salió y tocó el vidrio. Encontró la ventosa bajo los dedos. Al despegarla, se apagaron las luces dentro de la tienda. Quiso entrar para encenderlas. La llave giró sin mover la cerradura. En el escaparate, la otra Laura se alejó hacia el mostrador con la estrella en la mano. Desde fuera, Laura solo pudo ver una nueva ventosa. Estaba adherida al cristal por dentro, justo a la altura de su boca.",
+    "caption": "Laura tenía la estrella de cartón en la mano. En el escaparate, su reflejo seguía colgado.\n\n¿De qué lado del cristal buscarías la ventosa?\n\nCompártelo con quien se fija en los reflejos de los escaparates.\n\n#TerrorNavideño #RelatosDeMiedo #UmbralTerror",
     "scenes": [
       "A woman reaches for a crooked cardboard star on glass, narrow green stationery shopfront, cardboard star, medium side view, cold winter daylight, vertical cinematic photograph, no text",
       "A woman holds the detached star below an identical hanging reflection, narrow green stationery shopfront, cardboard star, medium oblique view, cold winter daylight, vertical cinematic photograph, no text",
@@ -2943,7 +2946,7 @@
             "object"
           ],
           "camera": "medium side view",
-          "narration": "La estrella reflejada seguía colgada. Antes de abrir la papelería, Laura quiso quitar del escaparate una estrella de cartón que se había torcido. La sujetaba una ventosa transparente, con una grieta en la punta.",
+          "narration": "El reflejo no cayó con la estrella. Antes de abrir la papelería, Laura quiso quitar del escaparate una estrella de cartón que se había torcido. La sujetaba una ventosa transparente, con una grieta en la punta.",
           "prompt": "A woman reaches for a crooked cardboard star on glass, narrow green stationery shopfront, cardboard star, medium side view, cold winter daylight, vertical cinematic photograph, no text"
         },
         {
@@ -2998,20 +3001,22 @@
         }
       ]
     },
-    "editorial_protocol": "fixed-v1",
-    "publish_date": "2026-12-24"
+    "editorial_protocol": "scene-first-v1",
+    "publish_date": "2026-12-24",
+    "cover_scene_index": 1,
+    "image_seed_base": 2026622409
   },
   {
     "title": "La bayeta de las marcas",
-    "hook": "Las marcas aparecían antes que las manos.",
-    "narration": "Las marcas aparecían antes que las manos. abrí la lavandería comunitaria. Había dejado una bayeta amarilla sobre el alféizar. La cogí para limpiar el vaho del cristal. Al retirar la bayeta quedaron cuatro huellas en la cara exterior. Estábamos en un tercero y debajo solo había una pared lisa. Me incliné para buscar el saliente donde alguien pudiera haberse apoyado. Mientras miraba, otras cuatro huellas aparecieron más arriba. Después llegó una mano: subió desde el borde inferior y encajó en las primeras marcas. Era la derecha. Yo llevaba la bayeta en la izquierda. Dejé caer la bayeta y retrocedí. En el vaho que aún quedaba, a mi altura, se abrió un hueco con la forma de una cara. Pasé el pestillo y bajé a la calle por la escalera. Desde la acera vi la mano apartarse del cristal, pero no caer. El cristal estaba limpio por fuera. Dentro, mi bayeta amarilla se movía sola, secando justo el sitio donde yo había puesto la cara.",
-    "caption": "Limpié el vaho del cristal y aparecieron dedos en el lado de fuera, tres plantas por encima de la calle.\n\n¿Volverías a pasar la bayeta? Envíalo a quien nunca deja un cristal empañado.\n\n#UmbralTerror #RelatosDeMiedo #TerrorCotidiano",
+    "hook": "Las huellas llegaron antes que la mano.",
+    "narration": "Las huellas llegaron antes que la mano. Abrí la lavandería comunitaria. Había dejado una bayeta amarilla sobre el alféizar. La cogí para limpiar el vaho del cristal. Al retirar la bayeta quedaron cuatro huellas en la cara exterior. Estábamos en un tercero y debajo solo había una pared lisa. Me incliné para buscar el saliente donde alguien pudiera haberse apoyado. Mientras miraba, otras cuatro huellas aparecieron más arriba. Después llegó una mano: subió desde el borde inferior y encajó en las primeras marcas. Era la derecha. Yo llevaba la bayeta en la izquierda. Dejé caer la bayeta y retrocedí. En el vaho que aún quedaba, a mi altura, se abrió un hueco con la forma de una cara. Pasé el pestillo y bajé a la calle por la escalera. Desde la acera vi la mano apartarse del cristal, pero no caer. El cristal estaba limpio por fuera. Dentro, mi bayeta amarilla se movía sola, secando justo el sitio donde yo había puesto la cara.",
+    "caption": "Limpié el vaho del cristal y aparecieron cuatro huellas por fuera. La lavandería está en un tercero.\n\n¿Echarías el pestillo o bajarías a mirar desde la calle?\n\nPásaselo a quien dibuja caras en las ventanas empañadas.\n\n#TerrorPsicológico #RelatosDeMiedo #UmbralTerror",
     "scenes": [
       "A hand drags a yellow cloth across a fogged window, third floor laundrette window, yellow cleaning cloth, side detail, cold winter daylight, vertical cinematic photograph, no text",
       "Four clean fingertip marks break the mist on the outside of a high window, third floor laundrette window, yellow cleaning cloth, high oblique close-up, cold winter daylight, vertical cinematic photograph, no text",
-      "A right hand pressed against four existing marks on the outside pane, third floor laundrette window, yellow cleaning cloth, tight oblique view, cold winter daylight, vertical cinematic photograph, no text",
+      "Fingertips pressed against four clear spots on a misty pane, third floor laundrette window, tight oblique view, cold dawn, vertical film photograph, no text",
       "A dropped yellow cloth and a face-shaped clear patch in the window mist, third floor laundrette window, yellow cleaning cloth, medium diagonal view, cold winter daylight, vertical cinematic photograph, no text",
-      "A woman on the sidewalk looks up toward a high fogged window, third floor laundrette window, yellow cleaning cloth, exterior low-angle view, cold winter daylight, vertical cinematic photograph, no text",
+      "A woman on the sidewalk looks up at a high window, third floor laundrette window, low-angle exterior shot, winter light, vertical film photograph, no text",
       "A yellow cloth held flat against the inside of a high window with no hand visible, third floor laundrette window, yellow cleaning cloth, exterior telephoto view, cold winter daylight, vertical cinematic photograph, no text"
     ],
     "storyboard": {
@@ -3028,7 +3033,7 @@
             "object"
           ],
           "camera": "side detail",
-          "narration": "Las marcas aparecían antes que las manos. abrí la lavandería comunitaria. Había dejado una bayeta amarilla sobre el alféizar. La cogí para limpiar el vaho del cristal.",
+          "narration": "Las huellas llegaron antes que la mano. Abrí la lavandería comunitaria. Había dejado una bayeta amarilla sobre el alféizar. La cogí para limpiar el vaho del cristal.",
           "prompt": "A hand drags a yellow cloth across a fogged window, third floor laundrette window, yellow cleaning cloth, side detail, cold winter daylight, vertical cinematic photograph, no text"
         },
         {
@@ -3042,14 +3047,13 @@
           "prompt": "Four clean fingertip marks break the mist on the outside of a high window, third floor laundrette window, yellow cleaning cloth, high oblique close-up, cold winter daylight, vertical cinematic photograph, no text"
         },
         {
-          "action": "A right hand pressed against four existing marks on the outside pane",
+          "action": "Fingertips pressed against four clear spots on a misty pane",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "tight oblique view",
           "narration": "Mientras miraba, otras cuatro huellas aparecieron más arriba. Después llegó una mano: subió desde el borde inferior y encajó en las primeras marcas. Era la derecha. Yo llevaba la bayeta en la izquierda.",
-          "prompt": "A right hand pressed against four existing marks on the outside pane, third floor laundrette window, yellow cleaning cloth, tight oblique view, cold winter daylight, vertical cinematic photograph, no text"
+          "prompt": "Fingertips pressed against four clear spots on a misty pane, third floor laundrette window, tight oblique view, cold dawn, vertical film photograph, no text"
         },
         {
           "action": "A dropped yellow cloth and a face-shaped clear patch in the window mist",
@@ -3062,14 +3066,13 @@
           "prompt": "A dropped yellow cloth and a face-shaped clear patch in the window mist, third floor laundrette window, yellow cleaning cloth, medium diagonal view, cold winter daylight, vertical cinematic photograph, no text"
         },
         {
-          "action": "A woman on the sidewalk looks up toward a high fogged window",
+          "action": "A woman on the sidewalk looks up at a high window",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
-          "camera": "exterior low-angle view",
+          "camera": "low-angle exterior shot",
           "narration": "Pasé el pestillo y bajé a la calle por la escalera. Desde la acera vi la mano apartarse del cristal, pero no caer.",
-          "prompt": "A woman on the sidewalk looks up toward a high fogged window, third floor laundrette window, yellow cleaning cloth, exterior low-angle view, cold winter daylight, vertical cinematic photograph, no text"
+          "prompt": "A woman on the sidewalk looks up at a high window, third floor laundrette window, low-angle exterior shot, winter light, vertical film photograph, no text"
         },
         {
           "action": "A yellow cloth held flat against the inside of a high window with no hand visible",
@@ -3083,7 +3086,92 @@
         }
       ]
     },
-    "editorial_protocol": "fixed-v1",
-    "publish_date": "2026-12-25"
+    "editorial_protocol": "scene-first-v1",
+    "publish_date": "2026-12-25",
+    "cover_scene_index": 2,
+    "image_seed_base": 2026622509
+  },
+  {
+    "title": "El teléfono de la curva",
+    "hook": "Sonó la cabina sin cable.",
+    "narration": "Sonó la cabina sin cable. Aparqué en la curva del kilómetro ocho porque se me había pinchado una rueda. La cabina llevaba años abandonada. El cable de la línea colgaba de la pared, cortado a ras del suelo. Aun así, el timbre seguía sonando. Descolgué. Era mi hermana. Me pidió que diera tres golpes en el cristal para saber si estaba cerca. Al tercero, oí su respiración al otro lado. Froté el vaho con la manga. Allí fuera solo estaba mi furgoneta. Le pregunté desde dónde me llamaba. Me dijo que estaba sentada al volante. Los faros se encendieron. Me aparté de la puerta. En el retrovisor interior vi la luna de madera que mi hermana llevaba al cuello. Corrí hasta la furgoneta y abrí la puerta. No había nadie. Me senté para apagar las luces. Sonó mi móvil, encajado junto al freno de mano. Al contestar, escuché mis propios nudillos dando tres golpes en el cristal.",
+    "caption": "En la curva del kilómetro ocho sonó un teléfono sin cable. Mi hermana me pidió que diera tres golpes en el cristal.\n\n¿Habrías obedecido al reconocer su voz?\n\nA las 21:00, en @umbral.terror, escucharás el otro extremo de la llamada.\n\n#TerrorEnCarretera #RelatosDeTerror #UmbralTerror",
+    "scenes": [
+      "A white van with a flat tire beside an abandoned phone booth, roadside glass phone booth at dusk, wide roadside view, cold dusk and amber headlights, vertical film photograph, no text",
+      "A severed telephone line with exposed copper ends below a payphone, roadside glass phone booth at dusk, black telephone receiver, low detail shot, cold dusk and amber headlights, vertical film photograph, no text",
+      "Three fresh knuckle marks on misted glass beside the handset, black telephone receiver, oblique macro view, cold dusk and amber headlights, vertical film photograph, no text",
+      "An empty driver seat seen through a clear patch in fogged glass, roadside glass phone booth at dusk, eye level view, cold dusk and amber headlights, vertical film photograph, no text",
+      "A wooden crescent pendant hanging from the rearview mirror, white van with a cracked windshield, interior close-up, amber headlights and cold dusk, vertical film photograph, no text",
+      "A ringing mobile phone on the worn seat beside the handbrake, white van with a cracked windshield, over the steering wheel, cold dusk, vertical film photograph, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "roadside glass phone booth at dusk",
+        "object": "black telephone receiver",
+        "van": "white van with a cracked windshield"
+      },
+      "shots": [
+        {
+          "action": "A white van with a flat tire beside an abandoned phone booth",
+          "references": [
+            "place"
+          ],
+          "camera": "wide roadside view",
+          "narration": "Sonó la cabina sin cable. Aparqué en la curva del kilómetro ocho porque se me había pinchado una rueda. La cabina llevaba años abandonada.",
+          "prompt": "A white van with a flat tire beside an abandoned phone booth, roadside glass phone booth at dusk, wide roadside view, cold dusk and amber headlights, vertical film photograph, no text"
+        },
+        {
+          "action": "A severed telephone line with exposed copper ends below a payphone",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low detail shot",
+          "narration": "El cable de la línea colgaba de la pared, cortado a ras del suelo. Aun así, el timbre seguía sonando. Descolgué.",
+          "prompt": "A severed telephone line with exposed copper ends below a payphone, roadside glass phone booth at dusk, black telephone receiver, low detail shot, cold dusk and amber headlights, vertical film photograph, no text"
+        },
+        {
+          "action": "Three fresh knuckle marks on misted glass beside the handset",
+          "references": [
+            "object"
+          ],
+          "camera": "oblique macro view",
+          "narration": "Era mi hermana. Me pidió que diera tres golpes en el cristal para saber si estaba cerca. Al tercero, oí su respiración al otro lado.",
+          "prompt": "Three fresh knuckle marks on misted glass beside the handset, black telephone receiver, oblique macro view, cold dusk and amber headlights, vertical film photograph, no text"
+        },
+        {
+          "action": "An empty driver seat seen through a clear patch in fogged glass",
+          "references": [
+            "place"
+          ],
+          "camera": "eye level view",
+          "narration": "Froté el vaho con la manga. Allí fuera solo estaba mi furgoneta. Le pregunté desde dónde me llamaba. Me dijo que estaba sentada al volante.",
+          "prompt": "An empty driver seat seen through a clear patch in fogged glass, roadside glass phone booth at dusk, eye level view, cold dusk and amber headlights, vertical film photograph, no text"
+        },
+        {
+          "action": "A wooden crescent pendant hanging from the rearview mirror",
+          "references": [
+            "van"
+          ],
+          "camera": "interior close-up",
+          "narration": "Los faros se encendieron. Me aparté de la puerta. En el retrovisor interior vi la luna de madera que mi hermana llevaba al cuello.",
+          "prompt": "A wooden crescent pendant hanging from the rearview mirror, white van with a cracked windshield, interior close-up, amber headlights and cold dusk, vertical film photograph, no text"
+        },
+        {
+          "action": "A ringing mobile phone on the worn seat beside the handbrake",
+          "references": [
+            "van"
+          ],
+          "camera": "over the steering wheel",
+          "narration": "Corrí hasta la furgoneta y abrí la puerta. No había nadie. Me senté para apagar las luces. Sonó mi móvil, encajado junto al freno de mano. Al contestar, escuché mis propios nudillos dando tres golpes en el cristal.",
+          "prompt": "A ringing mobile phone on the worn seat beside the handbrake, white van with a cracked windshield, over the steering wheel, cold dusk, vertical film photograph, no text"
+        }
+      ]
+    },
+    "cover_scene_index": 1,
+    "publish_date": "2026-12-26",
+    "editorial_protocol": "scene-first-v1",
+    "image_seed_base": 2026622609
   }
 ]

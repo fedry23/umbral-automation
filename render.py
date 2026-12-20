@@ -10,6 +10,7 @@ import time
 from zoneinfo import ZoneInfo
 
 from scripts.series_identity import caption_heading, is_archive, series_of
+from scripts import scene_first
 
 BASE = Path(__file__).resolve().parent
 OUT = BASE / 'output'
@@ -71,6 +72,8 @@ def episode_intro(story):
         raise ValueError('La historia necesita un episode_number fijo y positivo')
     if is_archive(story):
         return f"Archivo UMBRAL número {number}: {story['title']}."
+    if scene_first.enabled(story):
+        return f"Historia {number}. {story['title']}."
     return f"Historia número {number}: {story['title']}."
 
 
@@ -80,8 +83,11 @@ def generate_branded_voice(story, out):
     if 'technical_profile' in story:
         from scripts.technical_learning import parameters_for
         options['story_speed'] = parameters_for(story['technical_profile'])['story_speed']
+    text = story['narration']
+    if scene_first.enabled(story):
+        options['cold_open'], text, _ = scene_first.split(story)
     return generate_branded_narration(
-        episode_intro(story), story['narration'], OUTRO_PHRASE, out, phrases, **options)
+        episode_intro(story), text, OUTRO_PHRASE, out, phrases, **options)
 
 
 def ass_time(seconds):
@@ -89,7 +95,7 @@ def ass_time(seconds):
     return f'{ticks // 360000}:{ticks // 6000 % 60:02}:{ticks // 100 % 60:02}.{ticks % 100:02}'
 
 
-def write_subtitles(cues, dest, outline=3):
+def write_subtitles(cues, dest, outline=3, opening=False):
     if type(outline) is not int or outline not in (3, 4):
         raise ValueError('Invalid subtitle outline')
     header = '''[Script Info]
@@ -109,6 +115,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         # No se permiten comandos ASS procedentes del relato.
         text = text.replace('\\', '').replace('{', '').replace('}', '')
         text = r'\N'.join(subtitle_lines(text))
+        if opening and not events:
+            # Fixed local ASS markup after sanitising all author text.
+            text = r'{\fs40\bord4\shad1}' + text
         events.append(f'Dialogue: 0,{ass_time(start)},{ass_time(end)},Default,,0,0,0,,{text}')
     dest.write_text(header + '\n'.join(events) + '\n', encoding='utf-8')
 
@@ -232,7 +241,10 @@ def generate_images(story, out, *, model_revision=None):
         strict_semantic = True
     has_cast = authored and any(len(shot.get("visible_cast", [])) == 1 for shot in authored)
     ranker, role_references = None, {}
-    if strict_semantic or has_cast:
+    # Compare every authored shot for new stories, including scenes without actors.
+    # Preserve the existing strict reserve and the bounded regular fallback.
+    rank_all = scene_first.enabled(story) and bool(authored)
+    if strict_semantic or has_cast or rank_all:
         if not authored:
             raise ValueError('Semantic experiment requires authored storyboard')
         from scripts.umbral3_semantic import SceneRanker, MODEL, appearance_similarity
@@ -274,7 +286,7 @@ def generate_images(story, out, *, model_revision=None):
         cast = authored[i].get('visible_cast', []) if authored else []
         # An image embedding of a group cannot tell which person belongs to a role.
         role = cast[0] if len(cast) == 1 else None
-        rank_shot = ranker is not None and (strict_semantic or role is not None)
+        rank_shot = ranker is not None and (strict_semantic or rank_all or role is not None)
         allow_action_retry = rank_shot and not strict_semantic
         attempt_limit = min(max_attempts, 2) if allow_action_retry or reserve_qa else max_attempts
         max_extra = (MAX_EXTRA_PER_SHOT if reserve_qa else
@@ -331,7 +343,7 @@ def generate_images(story, out, *, model_revision=None):
             else:
                 score, reasons = assess_image(image)
             if rank_shot:
-                if strict_semantic:
+                if strict_semantic or rank_all:
                     for previous in paths[:-1]:
                         with Image.open(previous) as prev:
                             _, prior_reasons = assess_image(image, prev)
@@ -376,6 +388,13 @@ def generate_images(story, out, *, model_revision=None):
             except (RuntimeError, ValueError):
                 semantic_match = False
                 selected = next((j for j, candidate in enumerate(candidates) if candidate is not None), None)
+                if rank_all and selected is not None:
+                    # Even a fallback must prefer the closest match, and stay flagged.
+                    eligible = (j for j, img in enumerate(candidates) if img is not None)
+                    def rank(j):
+                        margin = attempts[j].get('semantic_margin')
+                        return (margin if margin is not None else float('-inf'), attempts[j]['score'])
+                    selected = max(eligible, key=rank)
                 if strict_semantic or selected is None:
                     report.append({'scene': i + 1, 'attempts': attempts,
                                    'accepted_score': None, 'selected_candidate': None,
@@ -400,7 +419,7 @@ def generate_images(story, out, *, model_revision=None):
                                f'{max_attempts} intentos: {best_reasons}')
         path = out / f'scene_{i:02}.png'
         best_image.save(path)
-        review_required = role is not None and (not rank_shot or not semantic_match)
+        review_required = (rank_all or role is not None) and (not rank_shot or not semantic_match)
         if review_required:
             print(f'Plano {i + 1}: revisar acción y personaje; respaldo solo técnico', flush=True)
         report.append({'scene': i + 1, 'attempts': attempts,
@@ -475,7 +494,12 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
             bounds = shot_boundaries(storyboard, cues, branding)
             if len(bounds) != len(images) + 1:
                 raise ValueError('Storyboard/image count mismatch')
-        timeline = ([(intro, intro_end)]
+        lead = branding.get('sections', {}).get('cold_open', {}).get('end', 0)
+        prefix = []
+        if lead:
+            lead_story = json.loads((out / 'brand_story.json').read_text())
+            prefix = [(images[lead_story["cover_scene_index"]], lead)]
+        timeline = (prefix + [(intro, intro_end - lead)]
                     + [(img, bounds[i + 1] - bounds[i]) for i, img in enumerate(images)]
                     + [(outro, duration - outro_start)])
     animated_inputs = []
@@ -484,7 +508,7 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
         story = json.loads((out / 'brand_story.json').read_text())
         brand_dir = out / 'branding'
         brand_dir.mkdir(exist_ok=True)
-        for kind, seconds in [('intro', intro_end), ('outro', duration-outro_start)]:
+        for kind, seconds in [('intro', intro_end-lead), ('outro', duration-outro_start)]:
             clip = render_brand(story, kind, seconds, brand_dir)
             animated_inputs.extend(['-i', str(clip.resolve())])
     lines = []
@@ -505,9 +529,9 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
           "d=1:s=720x1280:fps=24,ass=subtitles.ass[v]")
     if branding is not None:
         vf = vf.replace('ass=subtitles.ass[v]', 'null[base]')
-        vf += (f";[3:v]setpts=PTS-STARTPTS[intro];"
+        vf += (f";[3:v]setpts=PTS-STARTPTS+{lead}/TB[intro];"
                f"[4:v]setpts=PTS-STARTPTS+{outro_start}/TB[outro];"
-               f"[base][intro]overlay=eof_action=pass:enable='lt(t,{intro_end})'[opened];"
+               f"[base][intro]overlay=eof_action=pass:enable='gte(t,{lead})*lt(t,{intro_end})'[opened];"
                f"[opened][outro]overlay=eof_action=pass:enable='gte(t,{outro_start})',"
                "ass=subtitles.ass[v]")
     af = (f"[1:a]volume=1[voice];[2:a]volume={music_gain:g}[music];"
@@ -662,6 +686,8 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
     if 'storyboard' in story:
         from scripts.storyboard import validate_storyboard
         storyboard = validate_storyboard(story)
+        if scene_first.enabled(story):
+            storyboard = scene_first.split(story)[2]
     out.mkdir(parents=True, exist_ok=True)
     started = time.monotonic()
     cues, duration = generate_branded_voice(story, out)
@@ -680,7 +706,22 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
     voiced = time.monotonic()
     from scripts.technical_learning import parameters_for, DEFAULT_PARAMETERS
     params = parameters_for(active_profile) if active_profile is not None else DEFAULT_PARAMETERS
-    write_subtitles(cues, out / 'subtitles.ass', outline=params['subtitle_outline'])
+    subtitles = list(cues)
+    if scene_first.enabled(story):
+        # The complete opening is readable even when the phone is muted.
+        lead = timing['sections']['cold_open']['end']
+        opening = [t for a, b, t in cues if b <= lead]
+        if ' '.join(opening) != story['hook']:
+            raise ValueError("La voz de apertura no corresponde al guion")
+        try:
+            subtitle_lines(story['hook'])
+        except ValueError:
+            # Longer sentences use the original voice-aligned chunks, also from frame zero.
+            subtitles[0] = (0, cues[0][1], cues[0][2])
+        else:
+            subtitles = [(0, lead, story['hook']), *cues[len(opening):]]
+    write_subtitles(subtitles, out / 'subtitles.ass', outline=params['subtitle_outline'],
+                    opening=scene_first.enabled(story))
     if storyboard is not None:
         from scripts.storyboard import shot_boundaries
         bounds = shot_boundaries(storyboard, cues, timing)
@@ -751,7 +792,7 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
     (out / 'story_used.json').write_text(json.dumps({'date': str(date), **story}, ensure_ascii=False, indent=2))
     (out / 'caption.txt').write_text(
         caption_heading(story) + "\n"
-        + story['caption'] + ('\n' if is_archive(story) else '\n#UmbralTerror #RelatosDeTerror\n'),
+        + story['caption'] + '\n',
         encoding='utf-8')
     print(f'Vídeo verificado: {outfile} ({duration:.2f}s)')
     return outfile

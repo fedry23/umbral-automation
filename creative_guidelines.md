@@ -1,6 +1,14 @@
 # UMBRAL · Guía creativa basada en datos
 
-**Estado:** inicial. Aún NO hay muestra suficiente para optimizar por rendimiento.
+## Pauta vigente desde el 21 de diciembre de 2026
+
+Para Historias nuevas usa `editorial_protocol` con valor `scene-first-v1`. Escribe primero una situación que se pueda ver y oír. La primera frase de la narración larga y de su primer plano coincide literalmente con `hook`, ocupa entre tres y diez palabras y acaba en punto. Deja al menos otra frase completa en ese plano. Prueba su lectura en dos líneas en móvil. El narrador dice la apertura una vez, presenta la Historia y retoma el resto. Mantén el cierre habitual.
+
+Elige en `cover_scene_index` el índice de una pista visible, de 0 a 5, sin mostrar la solución. El plano abre el vídeo y sirve de portada. Comprueba en cada escena que los objetos estén en el lugar y el momento correctos. Para la Historia larga usa una semilla `image_seed_base` distinta por turno. El campo `scenes` reproduce los seis prompts, en el mismo orden y sin cambios. En la copia corta interna conserva el título y el pie de foto. Archivo mantiene su formato y su contrato de verificación de fuentes.
+
+Abre la descripción con la anomalía y una consecuencia. Propón una sola decisión que tenga sentido dentro del relato. Alterna una razón concreta para volver con una invitación a compartir relevante. Si dos historias se responden, cada una debe poder entenderse sola. Comprueba la otra franja antes de anunciarla. Evita prometer fechas no cubiertas, finales revelados, peticiones de interacción vacías y sustos gráficos. Escribe entre tres y cinco etiquetas únicas. Revisa tildes, mayúsculas y concordancia en texto, guion y planos.
+
+Registra el protocolo real del recibo. Compara por fecha de consulta, franja y duración en privado. Los cambios de presentación forman un conjunto editorial. No atribuyas el resultado a un elemento aislado. No publiques cifras internas. Las referencias de estilo anteriores quedan subordinadas a esta pauta.
 
 ## Identidad y calidad
 - Todo es ficción original. No presentar los relatos inventados como «casos reales», investigaciones ni noticias.
@@ -38,7 +46,7 @@ Los Reels anteriores han acumulado elementos extraños sin justificar y giros qu
 Resume en una frase quién está allí, qué quiere, qué regla rompe la normalidad y qué precio paga. Después enlaza los seis planos con «por eso»; si entre dos solo cabe «y entonces», reescribe el enlace. El final debe pagar una pista visible de los primeros planos y no añadir otra regla. Elige para cada plano una acción o consecuencia concreta que encaje con su fragmento. Usa la versión de 140–170 palabras como guion oficial; el corte breve de Historia es solo material interno. No rellenes con pausas ni alargues las cortinillas para alcanzar duración.
 
 ### Introducción y cierre de marca
-El motor audiovisual agrega automáticamente **«Historia número N: Título»** con voz grave y un cierre grave propio. Son piezas de marca, NO forman parte de narration y no deben repetirse ni aparecer como un giro adicional. La voz del relato no se altera. Asignar episode_number único, creciente e inmutable, incluso en episodios de prueba públicos. El episodio 6 «La luz del rellano» está reservado para la prueba cinematográfica. Calcular siempre el siguiente número como máximo existente + 1; no renumerar el episodio 5 ya programado.
+El motor añade el título numerado y el cierre. No los incluyas en la narración. La ruta oficial asigna el número a partir de los recibos de su serie.
 
 ## Ciclo semanal de mejora
 - Analizar métricas **reales** de Reels publicados (vistas, alcance, me gusta, compartidos, guardados).

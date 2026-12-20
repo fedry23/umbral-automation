@@ -173,7 +173,7 @@ def extract_run_zip(raw, date):
                 raise ValueError("Artefacto obsoleto: perfil audiovisual distinto al vigente")
             if not caption.startswith(caption_heading(story) + "\n"):
                 raise ValueError("Descripción y número de episodio no coinciden")
-            comparison_keys = ("title", "narration", "caption", "scenes", "editorial_protocol", "series", "visual_pack", "recreated_sounds", "storyboard", "image_seed_base")
+            comparison_keys = ("title", "narration", "caption", "scenes", "editorial_protocol", "series", "visual_pack", "recreated_sounds", "storyboard", "image_seed_base", "cover_scene_index")
         else:
             comparison_keys = ("title", "episode_number", "narration")
         variant = story.get("cinematic_render")

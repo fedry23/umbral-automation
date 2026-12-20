@@ -232,46 +232,50 @@ def generate_ambient_score(duration, cues, out, seed=7300):
     return dest
 
 
-def generate_branded_narration(intro, story, outro, out, split_phrases, pipeline=None, story_speed=None):
+def generate_branded_narration(intro, story, outro, out, split_phrases, pipeline=None, story_speed=None, cold_open=None):
     """The story uses the former lower-pitched branding voice; intro/outro are natural.
 
-    A single Kokoro pipeline is reused for all three segments to keep CPU cost down.
-    Only the central story is pitch-shifted by ~3 semitones using FFmpeg.
+    A single voice pipeline is reused across all sections.
+    The lead sentence and the story use the same voice filter.
     Each section keeps correctly scaled cue offsets and audio boundaries.
     """
     from scripts.peninsular_voice import VoiceUnavailable
     owns_voice = pipeline is None
     if owns_voice:
         pipeline = _preferred_voice()
+    lead = {"cold_open": cold_open} if cold_open else {}
     try:
-        return _generate_branded_narration(intro, story, outro, out, split_phrases, pipeline, story_speed)
+        return _generate_branded_narration(intro, story, outro, out, split_phrases, pipeline, story_speed, **lead)
     except VoiceUnavailable:
         if not owns_voice:
             raise
         print("Voz peninsular incompleta; se repiten las tres secciones con Kokoro", flush=True)
         return _generate_branded_narration(intro, story, outro, out, split_phrases,
-                                           _kokoro_pipeline(), story_speed)
+                                           _kokoro_pipeline(), story_speed, **lead)
 
 
-def _generate_branded_narration(intro, story, outro, out, split_phrases, pipeline, story_speed):
+def _generate_branded_narration(intro, story, outro, out, split_phrases, pipeline, story_speed, cold_open=None):
     import subprocess
     import tempfile
     deep_filter = PENINSULAR_FILTER if _is_peninsular(pipeline) else LEGACY_FILTER
     blocks, cues, cursor = [], [], 0
     timing = {}
     with tempfile.TemporaryDirectory(prefix="umbral-voice-") as tmp:
-        for key, text in (("intro", intro), ("story", story), ("outro", outro)):
+        sections = [("intro", intro), ("story", story), ("outro", outro)]
+        if cold_open:
+            sections.insert(0, ("cold_open", cold_open))
+        for key, text in sections:
             segment_start = cursor / RATE
             segment = Path(tmp) / key
             segment.mkdir()
             options = {"pipeline": pipeline}
-            if key == "story" and story_speed is not None:
+            if key in ("cold_open", "story") and story_speed is not None:
                 options["speed_override"] = story_speed
             part_cues, original_duration = generate_narration(
                 text, segment, split_phrases, **options)
             src = segment / 'voice.wav'
             final_path = src
-            if key == "story":
+            if key in ("cold_open", "story"):
                 final_path = segment / 'lowered.wav'
                 subprocess.run([
                     'ffmpeg', '-hide_banner', '-loglevel', 'error', '-y',
@@ -281,15 +285,21 @@ def _generate_branded_narration(intro, story, outro, out, split_phrases, pipelin
             audio, sample_rate = sf.read(final_path, dtype='float32')
             if sample_rate != RATE or audio.ndim != 1 or audio.size == 0:
                 raise ValueError('Audio de marca incompatible')
-            new_duration = audio.size / RATE
-            ratio = new_duration / original_duration
+            ratio = (audio.size / RATE) / original_duration
+            if key == "cold_open":
+                # Keep the first consonant. Cut only measured leading/trailing silence.
+                trim = max(0, int((part_cues[0][0] * ratio - .075) * RATE))
+                stop = round((part_cues[-1][1] * ratio + .18) * RATE)
+                audio = audio[trim:stop]
+                part_cues = [(a - trim / RATE / ratio, b - trim / RATE / ratio, t)
+                             for a, b, t in part_cues]
             cues.extend((cursor / RATE + a * ratio,
                          cursor / RATE + b * ratio, phrase)
                         for a, b, phrase in part_cues)
             blocks.append(audio)
             cursor += audio.size
             voice_end = cursor / RATE
-            if key != "outro":
+            if key not in ("outro", "cold_open"):
                 pause = np.zeros(round(RATE * (0.50 if key == "intro" else 0.75)),
                                  dtype=np.float32)
                 blocks.append(pause)
@@ -297,6 +307,8 @@ def _generate_branded_narration(intro, story, outro, out, split_phrases, pipelin
             timing[key] = {'start': segment_start,
                            'voice_end': voice_end,
                            'end': cursor / RATE}
+            if key == "cold_open":
+                timing[key].update(text=text, speech_start=cues[0][0], voice_end=cues[-1][1])
     Path(out).mkdir(parents=True, exist_ok=True)
     sf.write(Path(out) / 'voice.wav', np.concatenate(blocks), RATE)
     _voice_metadata(out, pipeline)

@@ -1,5 +1,17 @@
 # UMBRAL
 
+## Producción desde el 21 de diciembre de 2026
+
+Las Historias que llevan `editorial_protocol: scene-first-v1` abren con la frase original, un plano elegido y el subtítulo desde el primer fotograma. Después se presentan número y título y continúa el guion sin repetir la frase. Se mantienen los seis planos, el relato de 140–170 palabras y el cierre. La portada usa el plano de apertura. Las fechas ya preparadas con otra versión siguen siendo válidas según su propio contrato. Archivo conserva su montaje y contador independientes. Horas oficiales de Madrid, 09:00 y 21:00.
+
+La guía de escritura y comprobación está en [creative_guidelines.md](creative_guidelines.md). El archivo de intercambio de texto conserva la cabecera numerada para que generación, reserva y publicación comprueben su identidad. Solo se reordena el texto validado al preparar la descripción final. La marca de control sigue en su propia línea. El código de auditoría distingue franjas y series.
+
+La mezcla se mantiene en control tras el último turno preasignado del 20 de diciembre. El perfil anterior queda archivado para reproducir los paquetes ya preparados. No se presume que un cambio haya aumentado la audiencia. Para medir en privado, usar `scripts.growth_review.summarize(receipts, snapshots, hours=24)` con los recibos leídos de Instagram y capturas locales de Windsor. Admite también 72 y 168 horas. La ventana corresponde a la consulta, que puede tener retraso de proveedor. Agrupa por serie, turno, formato, apertura, mezcla y tramo de duración. Nunca subir las capturas, salidas ni métricas a este repositorio público.
+
+Comprobar el catálogo futuro con `python -m scripts.editorial_preflight --reserve --strict`. El resultado indica disponibilidad de guiones. Los vídeos terminados requieren validación privada aparte. Para volver al formato convencional en un guion futuro sin preparar, elegir `fixed-v1` antes de generar, sin modificar reservas en curso, intentos ni recibos.
+
+Las notas fechadas de operación más abajo describen revisiones anteriores. Para conocer el estado vigente, comprobar los workflows activos, recibos y preflight de Meta. No usar fechas históricas de credenciales para determinar la caducidad actual.
+
 ## Política editorial desde el 07/12/2026
 
 Las **Historias** oficiales usan el guion completo de 140–170 palabras, al menos 35 segundos de narración y secciones separadas de intro y cierre, con voz e imagen de marca. El corte de 25–35 segundos solo se publica en **Archivo UMBRAL**. Se conservan las imágenes aprobadas, el storyboard, la voz habitual, la música, los horarios y la numeración. Un render viejo de una Historia corta se descarta antes de publicar y el publicador puede regenerar la versión completa por la ruta existente.

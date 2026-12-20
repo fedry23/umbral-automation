@@ -9,6 +9,7 @@ import unicodedata
 from zoneinfo import ZoneInfo
 
 from scripts.cinematic5 import validate as validate_cut
+from scripts import scene_first, caption_copy
 from scripts.cinematic5_policy import enabled
 from scripts.series_identity import series_of
 from scripts.storyboard import cast_identity, validate_storyboard
@@ -57,7 +58,14 @@ def inspect(start, days, slots=("09", "21"), root=ROOT, *,
                 series_of(story)
                 if full_story_required(story, day):
                     validate_story_length(story)
-                    validate_storyboard(story)
+                    shots = validate_storyboard(story)
+                    if scene_first.enabled(story):
+                        scene_first.split(story)
+                        caption_copy.validate_copy(story)
+                        if story["scenes"] != [shot["prompt"] for shot in shots]:
+                            raise ValueError("Las imágenes no corresponden a los planos")
+                        if type(story.get("cover_scene_index")) is not int or not 0 <= story["cover_scene_index"] < len(shots):
+                            raise ValueError("Falta el plano para la portada y la apertura")
                 if len(story["scenes"]) != 6 or "episode_number" in story:
                     raise ValueError("El respaldo necesita seis escenas y numeración dinámica")
                 if any(frequencies[field][_identity(story[field])] != 1 for field in frequencies):
