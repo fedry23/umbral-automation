@@ -1,0 +1,21 @@
+[
+ ["La baldosa del vestíbulo",2,"había desaparecido una fila de baldosas","tile","baldosa-vestibulo"],
+ ["El botón de nácar",1,"rebotar dentro del tambor","button","boton-nacar"],
+ ["La cortina del fotomatón",1,"me dio las fotos","photo","cortina-fotomaton"],
+ ["El perro de los azulejos",4,"El animal avanzó por el zócalo","dog","perro-azulejos"],
+ ["El asiento del velatorio",2,"Habían girado apenas unos centímetros","chairs","asiento-velatorio"],
+ ["La ventosa de la estrella",2,"La estrella le cayó en la mano","star","ventosa-estrella"],
+ ["La silla plegable",2,"volvía a estar abierta","fold","silla-plegable"],
+ ["La bayeta de las marcas",6,"mi bayeta amarilla se movía sola","cloth","bayeta-marcas"],
+ ["La arandela de cobre",3,"un gancho vacío oscilaba despacio","hook","arandela-cobre"],
+ ["El teléfono de la curva",6,"Sonó mi móvil","phone","telefono-curva"],
+ ["Tres golpes en el cristal",4,"la colgué del espejo","moon","tres-golpes-cristal"],
+ ["El molde de escayola",5,"cayó la llave del taller","key","molde-escayola"],
+ ["El último probador",3,"Abrí la cortina","curtain","ultimo-probador"],
+ ["El grito del refugio",4,"un anillo golpeó tres veces","ring","grito-refugio"],
+ ["La nieve de agosto",5,"la cuerda se tensó hacia el bosque","rope-approved","nieve-agosto"],
+ ["Al otro lado de la costura",6,"Solo consigo mover un diente","zipper-meta","otro-lado-costura"],
+ ["La habitación que respiraba",1,"El cerrojo se cerró por fuera","bolt-closure","habitacion-respiraba"],
+ ["El hueco bajo la cama",4,"cortó la cuerda","cut-rope","hueco-bajo-cama"],
+ ["El segundo guante",4,"Tiré del pomo","wardrobe","segundo-guante"]
+]

@@ -211,8 +211,13 @@ def extract_run_zip(raw, date):
             raise ValueError("Artefacto obsoleto: no coincide con episodio oficial vigente")
         if z.getinfo("music.wav").file_size < 20000:
             raise ValueError("La música original está vacía")
+        try:
+            from . import story_motion
+        except ImportError:
+            from scripts import story_motion
+        motion_files = story_motion.verify(story, expected, z.read)
         for filename in [expected, "story_used.json", "caption.txt",
-                         "cover.jpg", "branding_timing.json"]:
+                         "cover.jpg", "branding_timing.json", *motion_files]:
             (OUT / filename).write_bytes(z.read(filename))
     validate_cover(OUT / "cover.jpg")
     marks = json.loads((OUT / "branding_timing.json").read_text(encoding="utf-8"))

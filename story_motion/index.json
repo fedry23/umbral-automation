@@ -1,0 +1,230 @@
+{
+  "La baldosa del vestíbulo": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 2,
+        "cue": "había desaparecido una fila de baldosas",
+        "action": "Checkerboard floor with a missing row between aligned walls",
+        "asset": "baldosa-vestibulo.mp4",
+        "sha256": "f15cb0522a912fc191cd2b2fbdd143eae6c25b51e12766642b5225affb50cad9"
+      }
+    ]
+  },
+  "El botón de nácar": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 1,
+        "cue": "rebotar dentro del tambor",
+        "action": "Pearl button on a polished perforated steel drum",
+        "asset": "boton-nacar.mp4",
+        "sha256": "4cc23dddf7d09bcb1c4f3fc522b79a5436e7b700dadc2b4b1757eaaf0c3f0991"
+      }
+    ]
+  },
+  "La cortina del fotomatón": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 1,
+        "cue": "me dio las fotos",
+        "action": "A photo strip protruding from the metal dispenser",
+        "asset": "cortina-fotomaton.mp4",
+        "sha256": "9c5cf215396f7c8fb4038c44daf4382404ab880687cb28ae6e7093e6808ea910"
+      }
+    ]
+  },
+  "El perro de los azulejos": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 4,
+        "cue": "El animal avanzó por el zócalo",
+        "action": "A painted greyhound running along the tiled skirting",
+        "asset": "perro-azulejos.mp4",
+        "sha256": "e7953ad9b1023cb5b5d1f61f1462fd0fb0cf9cec2657e59ed057ee55f785a633"
+      }
+    ]
+  },
+  "El asiento del velatorio": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 2,
+        "cue": "Habían girado apenas unos centímetros",
+        "action": "Angled row of chairs pointing at a coat stand",
+        "asset": "asiento-velatorio.mp4",
+        "sha256": "cfef25c3fc6408a78c9334c3bf4029f24a6306ecbac523315537ff628aac64d8"
+      }
+    ]
+  },
+  "La ventosa de la estrella": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 2,
+        "cue": "La estrella le cayó en la mano",
+        "action": "A woman holds the detached star below an identical hanging reflection",
+        "asset": "ventosa-estrella.mp4",
+        "sha256": "42fb38e297e8aa7e7fea5476886a55696943029319d06602a3d5752d05cc0b94"
+      }
+    ]
+  },
+  "La silla plegable": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 2,
+        "cue": "volvía a estar abierta",
+        "action": "A worker lifts a paper cup beside an open chair with the red foot cap",
+        "asset": "silla-plegable.mp4",
+        "sha256": "5f38e9a76e10a4236d9eb534a46a7f2391a2f6b382f55cdc6b04c82f2cbfed6a"
+      }
+    ]
+  },
+  "La bayeta de las marcas": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 6,
+        "cue": "mi bayeta amarilla se movía sola",
+        "action": "A yellow cloth held flat against the inside of a high window with no hand visible",
+        "asset": "bayeta-marcas.mp4",
+        "sha256": "0347f591a92014c2394500d7b35856df9e84bf3f1545cd63512cf1088af1b203"
+      }
+    ]
+  },
+  "La arandela de cobre": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "un gancho vacío oscilaba despacio",
+        "action": "A bare crooked metal hook beside a bright fresh scratch inside a locker",
+        "asset": "arandela-cobre.mp4",
+        "sha256": "dbda412b510717c47b1722063ea804b5874ddf95fd7c6384f5898e79d038b219"
+      }
+    ]
+  },
+  "El teléfono de la curva": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 6,
+        "cue": "Sonó mi móvil",
+        "action": "A ringing mobile phone on the worn seat beside the handbrake",
+        "asset": "telefono-curva.mp4",
+        "sha256": "53dc17a0a6c53b1a5463fced921fd3d6a5035525f4dea93c7f92741eeee28e4e"
+      }
+    ]
+  },
+  "Tres golpes en el cristal": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 4,
+        "cue": "la colgué del espejo",
+        "action": "A wooden moon hanging by a leather cord from the rearview mirror",
+        "asset": "tres-golpes-cristal.mp4",
+        "sha256": "1c7859622ad0c1602bd4486d66432323df8f6b8a3af1d04e246d726a5bf0c468"
+      }
+    ]
+  },
+  "El molde de escayola": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 5,
+        "cue": "cayó la llave del taller",
+        "action": "An old iron key on a chipped enamel plate",
+        "asset": "molde-escayola.mp4",
+        "sha256": "2433bde1c99c854a7c8d93b8b67a2b39b30e144dda35d6a0024f22b9f1a5da27"
+      }
+    ]
+  },
+  "El último probador": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "Abrí la cortina",
+        "action": "An unprinted paper clothing tag hanging on the fitting room door",
+        "asset": "ultimo-probador.mp4",
+        "sha256": "fe6639957a7fee2cf6ad7c2e1d53e0b4400f180b9fac87e0549cf0cffcffc442"
+      }
+    ]
+  },
+  "El grito del refugio": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 4,
+        "cue": "un anillo golpeó tres veces",
+        "action": "A circular ring pressing through the fabric above wood",
+        "asset": "grito-refugio.mp4",
+        "sha256": "b813b1dab9c85c322eca3f148e268490b0751d1d8c46f3db81769bd82ed9f608"
+      }
+    ]
+  },
+  "La nieve de agosto": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 5,
+        "cue": "la cuerda se tensó hacia el bosque",
+        "action": "A taut yellow rope stretching through the open door into the snow",
+        "asset": "nieve-agosto.mp4",
+        "sha256": "465ed9d7d6809a3dbdb23866bf96174bd584858163cc3dc731a615f4dae454c4"
+      }
+    ]
+  },
+  "Al otro lado de la costura": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 6,
+        "cue": "Solo consigo mover un diente",
+        "action": "A flashlight beside a silver zipper slider on a bench",
+        "asset": "otro-lado-costura.mp4",
+        "sha256": "910e0e37c80245095253ca0c31cb1e30f971d52ed231d970901a2c6cdc1fa069"
+      }
+    ]
+  },
+  "La habitación que respiraba": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 1,
+        "cue": "El cerrojo se cerró por fuera",
+        "action": "Iron bolt firmly closed on the outside of a timber cabin",
+        "asset": "habitacion-respiraba.mp4",
+        "sha256": "ee0383a5df9e59a5a5fdd715752be3c65113f25c7847c57aadd343c90602c738"
+      }
+    ]
+  },
+  "El hueco bajo la cama": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 4,
+        "cue": "cortó la cuerda",
+        "action": "A severed yellow rope and a pocketknife on a striped rug",
+        "asset": "hueco-bajo-cama.mp4",
+        "sha256": "5440ba2a117173b3c350c2a77e3b772a897099620e0886b93be26ec097a6d439"
+      }
+    ]
+  },
+  "El segundo guante": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 4,
+        "cue": "Tiré del pomo",
+        "action": "Two tight knots in yellow rope on the doorstep",
+        "asset": "segundo-guante.mp4",
+        "sha256": "2e56d4b23549b0f7253922c120d3cd11dc6ab58ca7f9f1ab41cd481736c83d9d"
+      }
+    ]
+  }
+}
