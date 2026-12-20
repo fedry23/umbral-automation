@@ -512,6 +512,7 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
                     + [(img, bounds[i + 1] - bounds[i]) for i, img in enumerate(images)]
                     + [(outro, duration - outro_start)])
     animated_inputs = []
+    motion_clips = []
     zipper = False
     if branding is not None:
         from scripts.brand_animation import render_brand
@@ -526,6 +527,23 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
             insert = render_brand(story, 'zipper', lead, brand_dir)
             animated_inputs.extend(['-i', str(insert.resolve())])
             zipper = True
+        from scripts import interactive_motion
+        effects = interactive_motion.plan(story, storyboard)
+        if effects:
+            for index, (image, effect) in enumerate(zip(images, effects)):
+                clip = interactive_motion.render(image, effect, bounds[index+1]-bounds[index],
+                                                 brand_dir / f"action_{index+1:02}.mp4", index+810)
+                motion_clips.append((3+len(animated_inputs)//2, bounds[index], bounds[index+1]))
+                animated_inputs.extend(['-i', str(clip.resolve())])
+            if lead:
+                clip = brand_dir / f"action_{story['cover_scene_index']+1:02}.mp4"
+                motion_clips.append((3+len(animated_inputs)//2, 0, lead))
+                animated_inputs.extend(['-i', str(clip.resolve())])
+            (out / 'interactive_motion.json').write_text(json.dumps({
+                'version': 'interactive-motion-v1', 'scope': 'layered-effects',
+                'shots': [{'action': shot['action'], 'effect': effect, 'start': bounds[i], 'end': bounds[i+1]}
+                          for i, (shot, effect) in enumerate(zip(storyboard, effects))]
+            }, ensure_ascii=False))
     # ffconcat can restart the filter clock when a 512x896 card interrupts
     # 720x1280 scenes. Decode each distinct input into one fixed RGB format.
     from PIL import Image
@@ -569,6 +587,15 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
         vf = vf.replace("ass=subtitles.ass[v]", "null[story]")
         vf += (f";[story][5:v]overlay=eof_action=pass:enable='lt(t,{lead})',"
                "ass=subtitles.ass[v]")
+    if motion_clips:
+        vf = vf.replace("ass=subtitles.ass[v]", "null[pre_motion]")
+        previous = "pre_motion"
+        for index, (source, start, end) in enumerate(motion_clips):
+            vf += (f";[{source}:v]fps=24,setpts=PTS-STARTPTS+{start:.6f}/TB[action{index}];"
+                   f"[{previous}][action{index}]overlay=eof_action=pass:"
+                   f"enable='gte(t,{start:.6f})*lt(t,{end:.6f})'[motion{index}]")
+            previous = f"motion{index}"
+        vf += f";[{previous}]ass=subtitles.ass[v]"
     af = (f"[1:a]volume=1[voice];[2:a]volume={music_gain:g}[music];"
           "[voice][music]amix=inputs=2:duration=first:normalize=0,"
           "alimiter=limit=0.92[mixed]")
@@ -739,7 +766,9 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
     if story.get('publish_date') == str(date):
         validate_full_story(story, date, timing, duration)
     from music_engine import generate_ambient_score
-    generate_ambient_score(duration, cues, out, seed=7300 + date.toordinal() % 10000)
+    interactive_sound = story.get('interactive', {}).get('id') == 'el-saco' and bool(story['interactive'].get('path'))
+    generate_ambient_score(duration, cues, out, seed=7300 + date.toordinal() % 10000,
+                           interactive=interactive_sound)
     voiced = time.monotonic()
     from scripts.technical_learning import parameters_for, DEFAULT_PARAMETERS
     params = parameters_for(active_profile) if active_profile is not None else DEFAULT_PARAMETERS

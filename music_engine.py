@@ -32,7 +32,7 @@ def speech_gain(n, cues):
     return gain
 
 
-def generate_ambient_score(duration, cues, out, seed=7300):
+def generate_ambient_score(duration, cues, out, seed=7300, *, interactive=False):
     """Detuned drones and sparse metallic swells; no samples or jump scares."""
     if not math.isfinite(duration) or duration <= 0 or round(duration * RATE) < 2:
         raise ValueError('La música necesita una duración positiva')
@@ -77,9 +77,29 @@ def generate_ambient_score(duration, cues, out, seed=7300):
 
     folder=Path(out)
     dest = folder / 'music.wav'
+    profile = PROFILE
+    if interactive:
+        # Keep the original dark score, soften it and cap it against the
+        # actual voice WAV rather than normalizing the final mix upward.
+        voice, sample_rate = sf.read(folder / 'voice.wav', always_2d=True)
+        if sample_rate != RATE or abs(len(voice)-n) > .3*RATE or not np.isfinite(voice).all():
+            raise ValueError("No se puede medir la voz para la mezcla interactiva")
+        gain = speech_gain(n, cues)
+        speaking = gain <= .48001
+        limit = min(len(voice), n)
+        voice_active = voice[:limit][speaking[:limit]]
+        bed_active = score[:limit][speaking[:limit]]
+        if not len(voice_active):
+            raise ValueError("Faltan marcas de voz para la mezcla interactiva")
+        voice_rms = float(np.sqrt(np.mean(voice_active**2)))
+        bed_rms = float(np.sqrt(np.mean(bed_active**2)))
+        if min(voice_rms, bed_rms) < 1e-7:
+            raise ValueError("Locución o ambiente sin señal medible")
+        score *= min(.84, voice_rms * 10**(-21/20) / bed_rms)
+        profile = "umbral-interactive-dread-v1"
     sf.write(dest, score.astype(np.float32), RATE)
     (folder/'music_profile.json').write_text(json.dumps({
-        "score": PROFILE, "ducking": True, "samples": n,
+        "score": profile, "ducking": True, "samples": n,
         "rms_dbfs": round(20*math.log10(max(1e-9,float(np.sqrt(np.mean(score**2))))),2)
     }),encoding="utf-8")
     return dest
