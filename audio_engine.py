@@ -232,8 +232,8 @@ def generate_ambient_score(duration, cues, out, seed=7300):
     return dest
 
 
-def generate_branded_narration(intro, story, outro, out, split_phrases, pipeline=None, story_speed=None, cold_open=None):
-    """The story uses the former lower-pitched branding voice; intro/outro are natural.
+def generate_branded_narration(intro, story, outro, out, split_phrases, pipeline=None, story_speed=None, cold_open=None, interactive=False):
+    """The interactive series swaps the intro and narrator. The outro stays natural.
 
     A single voice pipeline is reused across all sections.
     The lead sentence and the story use the same voice filter.
@@ -244,6 +244,8 @@ def generate_branded_narration(intro, story, outro, out, split_phrases, pipeline
     if owns_voice:
         pipeline = _preferred_voice()
     lead = {"cold_open": cold_open} if cold_open else {}
+    if interactive:
+        lead["interactive"] = True
     try:
         return _generate_branded_narration(intro, story, outro, out, split_phrases, pipeline, story_speed, **lead)
     except VoiceUnavailable:
@@ -254,7 +256,7 @@ def generate_branded_narration(intro, story, outro, out, split_phrases, pipeline
                                            _kokoro_pipeline(), story_speed, **lead)
 
 
-def _generate_branded_narration(intro, story, outro, out, split_phrases, pipeline, story_speed, cold_open=None):
+def _generate_branded_narration(intro, story, outro, out, split_phrases, pipeline, story_speed, cold_open=None, interactive=False):
     import subprocess
     import tempfile
     deep_filter = PENINSULAR_FILTER if _is_peninsular(pipeline) else LEGACY_FILTER
@@ -275,7 +277,8 @@ def _generate_branded_narration(intro, story, outro, out, split_phrases, pipelin
                 text, segment, split_phrases, **options)
             src = segment / 'voice.wav'
             final_path = src
-            if key in ("cold_open", "story"):
+            lower = key == "intro" if interactive else key in ("cold_open", "story")
+            if lower:
                 final_path = segment / 'lowered.wav'
                 subprocess.run([
                     'ffmpeg', '-hide_banner', '-loglevel', 'error', '-y',
@@ -307,6 +310,8 @@ def _generate_branded_narration(intro, story, outro, out, split_phrases, pipelin
             timing[key] = {'start': segment_start,
                            'voice_end': voice_end,
                            'end': cursor / RATE}
+            if interactive:
+                timing[key]["voice_role"] = "grave" if lower else "natural"
             if key == "cold_open":
                 timing[key].update(text=text, speech_start=cues[0][0], voice_end=cues[-1][1])
     Path(out).mkdir(parents=True, exist_ok=True)

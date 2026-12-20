@@ -52,6 +52,10 @@ def main():
         if phrase not in subs:
             raise RuntimeError("Falta texto del estreno")
     marks = json.loads((out/"branding_timing.json").read_text())
+    roles = {k:v.get("voice_role") for k,v in marks["sections"].items()}
+    if roles != dict(cold_open="natural", intro="grave", story="natural", outro="natural"):
+        raise ValueError("El montaje no tiene las voces elegidas")
+    print("VOCES_OK", roles, flush=True)
     print("Duración", round(marks["duration"], 2), "s. Vídeo y opciones listos para revisión.")
 
 

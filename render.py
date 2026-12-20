@@ -88,6 +88,8 @@ def generate_branded_voice(story, out):
     text = story['narration']
     if scene_first.enabled(story):
         options['cold_open'], text, _ = scene_first.split(story)
+    if story.get('interactive'):
+        options['interactive'] = True
     ending = OUTRO_PHRASE
     if story.get('interactive', {}).get('options'):
         ending = "¿Qué harías tú? Vota en la encuesta de este reel. Tú decides cómo sigue."
