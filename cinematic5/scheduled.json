@@ -5583,9 +5583,9 @@
   },
   "2026-12-21_21": {
     "title": "El saco de dormir",
-    "hook": "El saco se cerraba cuando alguien respiraba.",
-    "caption": "Cada vez que soltaba el aire, la cremallera del saco avanzaba un diente. Estaba solo en el refugio.\n\n¿Meterías la linterna en el saco para ver el fondo?\n\nSigue a @umbral.terror para descubrir la pista que esconde cada relato.\n\n#TerrorDeMontaña #HistoriasDeMiedo #UmbralTerror",
-    "narration": "El saco se cerraba cuando alguien respiraba. Lo encontré abierto en un refugio de montaña. Con cada espiración, la cremallera avanzaba un diente. Contuve el aire y se detuvo. Introduje una linterna y el saco atrapó su cordón. Tiré de él y la abertura rodeó mi muñeca. La cremallera se detuvo. No podía gritar pidiendo ayuda sin volver a respirar.",
+    "hook": "La cremallera seguía mi respiración.",
+    "caption": "La cremallera se cierra con cada respiración. ¿Gritas pidiendo ayuda o cortas el saco sin saber qué hay dentro?\n\nEl saco de dormir · 1/3. Vota en la encuesta. La opción más votada cambia la segunda parte. Si hay empate, lo decide el azar.\n\nSigue a @umbral.terror para ver qué le pasa cuando suelte el aire.\n\n#TerrorDeMontaña #TerrorInteractivo #UmbralTerror",
+    "narration": "La cremallera seguía mi respiración. Encontré un saco abierto en el refugio. Cada vez que soltaba aire, se cerraba un diente. Alguien susurró mi nombre. Al meter la linterna, el saco me atrapó la muñeca. Saqué la navaja. Oí pasos fuera. Gritar cerraría la cremallera. Apoyé la hoja en la tela. Una mano diminuta la tocó desde dentro.",
     "scenes": [
       "Open green sleeping bag on a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide view, cold directional light, realistic cinematic vertical illustration, no text",
       "Silver zipper slider on green fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, macro view, cold directional light, realistic cinematic vertical illustration, no text",
@@ -5606,7 +5606,7 @@
             "object"
           ],
           "camera": "wide view",
-          "narration": "El saco se cerraba cuando alguien respiraba. Lo encontré abierto en un refugio de montaña.",
+          "narration": "La cremallera seguía mi respiración. Encontré un saco abierto en el refugio.",
           "prompt": "Open green sleeping bag on a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide view, cold directional light, realistic cinematic vertical illustration, no text",
           "location": "isolated mountain shelter at night",
           "lighting": "cold directional light",
@@ -5623,7 +5623,7 @@
             "object"
           ],
           "camera": "macro view",
-          "narration": "Con cada espiración, la cremallera avanzaba un diente. Contuve el aire y se detuvo.",
+          "narration": "Cada vez que soltaba aire, se cerraba un diente. Alguien susurró mi nombre.",
           "prompt": "Silver zipper slider on green fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, macro view, cold directional light, realistic cinematic vertical illustration, no text",
           "location": "isolated mountain shelter at night",
           "lighting": "cold directional light",
@@ -5640,7 +5640,7 @@
             "object"
           ],
           "camera": "close view",
-          "narration": "Introduje una linterna y el saco atrapó su cordón. Tiré de él y la abertura rodeó mi muñeca.",
+          "narration": "Al meter la linterna, el saco me atrapó la muñeca. Saqué la navaja. Oí pasos fuera.",
           "prompt": "Flashlight cord trapped in zipper near sleeve, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close view, cold directional light, realistic cinematic vertical illustration, no text",
           "location": "isolated mountain shelter at night",
           "lighting": "cold directional light",
@@ -5657,7 +5657,7 @@
             "object"
           ],
           "camera": "tight view",
-          "narration": "La cremallera se detuvo. No podía gritar pidiendo ayuda sin volver a respirar.",
+          "narration": "Gritar cerraría la cremallera. Apoyé la hoja en la tela. Una mano diminuta la tocó desde dentro.",
           "prompt": "Zipper stopped beside a sleeve with light glowing through fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, tight view, cold directional light, realistic cinematic vertical illustration, no text",
           "location": "isolated mountain shelter at night",
           "lighting": "cold directional light",
@@ -5671,7 +5671,16 @@
     },
     "format": "cinematic-5",
     "episode_number": 0,
-    "image_seed_base": 2026122101
+    "image_seed_base": 2026122101,
+    "interactive": {
+      "id": "el-saco",
+      "parts": 3,
+      "path": "",
+      "options": [
+        "A · Gritar pidiendo ayuda",
+        "B · Cortar el saco"
+      ]
+    }
   },
   "2026-12-22_09": {
     "title": "El reloj de las setas",
@@ -6955,5 +6964,272 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026122621
+  },
+  "2026-12-27_09": {
+    "title": "El molde de escayola",
+    "hook": "La escayola empezó a sudar.",
+    "narration": "La escayola empezó a sudar. Ordenaba el taller de mi padre. Entre los moldes había un puño cerrado. Cada vez que oía un chasquido se abría otro dedo. Puse debajo un plato. Cayó la llave del taller. La mía seguía en mi bolsillo. Intenté sacarla y mi puño se cerró de golpe. Oigo a mi hijo buscar un plato.",
+    "caption": "Una mano de escayola está sudando. Los dedos se abren uno a uno.\n\n¿Esperarías a ver qué guarda en el puño?\n\nPásaselo a quien aún guarda las llaves de casa de sus padres.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
+    "scenes": [
+      "Droplets running down a white plaster fist, life size plaster fist, tight macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "Rows of open plaster hands beside a single closed fist, dusty sculpture workshop with wooden benches, wide view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "Plaster fist with one straight little finger above a plate, life size plaster fist, close shot, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A small white plate at the edge of a dusty bench, dusty sculpture workshop with wooden benches, life size plaster fist, low view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "dusty sculpture workshop with wooden benches",
+        "object": "life size plaster fist"
+      },
+      "shots": [
+        {
+          "action": "Droplets running down a white plaster fist",
+          "references": [
+            "object"
+          ],
+          "camera": "tight macro view",
+          "narration": "La escayola empezó a sudar. Ordenaba el taller de mi padre.",
+          "prompt": "Droplets running down a white plaster fist, life size plaster fist, tight macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "dusty sculpture workshop with wooden benches",
+          "lighting": "cold blue light and amber reflections",
+          "emotion": "unease",
+          "framing": "tight macro view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "life size plaster fist"
+        },
+        {
+          "action": "Rows of open plaster hands beside a single closed fist",
+          "references": [
+            "place"
+          ],
+          "camera": "wide view",
+          "narration": "Entre los moldes había un puño cerrado. Cada vez que oía un chasquido se abría otro dedo.",
+          "prompt": "Rows of open plaster hands beside a single closed fist, dusty sculpture workshop with wooden benches, wide view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "dusty sculpture workshop with wooden benches",
+          "lighting": "cold blue light and amber reflections",
+          "emotion": "unease",
+          "framing": "wide view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "dusty sculpture workshop with wooden benches"
+        },
+        {
+          "action": "Plaster fist with one straight little finger above a plate",
+          "references": [
+            "object"
+          ],
+          "camera": "close shot",
+          "narration": "Puse debajo un plato. Cayó la llave del taller.",
+          "prompt": "Plaster fist with one straight little finger above a plate, life size plaster fist, close shot, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "dusty sculpture workshop with wooden benches",
+          "lighting": "cold blue light and amber reflections",
+          "emotion": "unease",
+          "framing": "close shot",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "life size plaster fist"
+        },
+        {
+          "action": "A small white plate at the edge of a dusty bench",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low view",
+          "narration": "La mía seguía en mi bolsillo. Intenté sacarla y mi puño se cerró de golpe. Oigo a mi hijo buscar un plato.",
+          "prompt": "A small white plate at the edge of a dusty bench, dusty sculpture workshop with wooden benches, life size plaster fist, low view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "dusty sculpture workshop with wooden benches",
+          "lighting": "cold blue light and amber reflections",
+          "emotion": "unease",
+          "framing": "low view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "dusty sculpture workshop with wooden benches, life size plaster fist"
+        }
+      ]
+    },
+    "image_seed_base": 20622709,
+    "format": "cinematic-5",
+    "episode_number": 0
+  },
+  "2026-12-27_21": {
+    "title": "El silbido de un rayo",
+    "hook": "Hay rayos que silban en el espacio.",
+    "narration": "Hay rayos que silban en el espacio. Una nota aguda cae durante varios segundos. Nace en una tormenta en la Tierra. Un rayo emite ondas electromagnéticas que pueden viajar entre hemisferios siguiendo el campo magnético. Un receptor permite convertir la señal en sonido. El satélite Polar captó varios de estos silbidos en cuarenta y ocho segundos. En el espectrograma parecen arañazos que caen.",
+    "caption": "Un rayo deja una señal que se puede escuchar como un silbido.\n\n¿Habrías reconocido una tormenta en esa nota descendente?\n\nSigue a @umbral.terror para descubrir otros sonidos extraños. Imágenes recreadas. Fuente NASA, Polar PWI.\n\n#ArchivoUmbral #MisteriosDelEspacio #Ciencia",
+    "scenes": [
+      "A single lightning bolt below the curved blue limb of Earth, illustrated Earth seen from space, orbital view, deep blue light, vertical cinematic illustration, no text",
+      "A white lightning fork among dense night clouds, illustrated Earth seen from space, top down view, deep blue light, vertical cinematic illustration, no text",
+      "A glowing descending trace on dark graph paper, illustrated spectrogram monitor, detail view, deep blue light, vertical cinematic illustration, no text",
+      "Thin falling lines on a dark blue spectrogram monitor, illustrated spectrogram monitor, close-up illustration, deep blue light, vertical cinematic illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "illustrated Earth seen from space",
+        "object": "illustrated spectrogram monitor"
+      },
+      "shots": [
+        {
+          "action": "A single lightning bolt below the curved blue limb of Earth",
+          "references": [
+            "place"
+          ],
+          "camera": "orbital view",
+          "narration": "Hay rayos que silban en el espacio. Una nota aguda cae durante varios segundos.",
+          "prompt": "A single lightning bolt below the curved blue limb of Earth, illustrated Earth seen from space, orbital view, deep blue light, vertical cinematic illustration, no text",
+          "location": "illustrated Earth seen from space",
+          "lighting": "deep blue light",
+          "emotion": "unease",
+          "framing": "orbital view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "illustrated Earth seen from space"
+        },
+        {
+          "action": "A white lightning fork among dense night clouds",
+          "references": [
+            "place"
+          ],
+          "camera": "top down view",
+          "narration": "Nace en una tormenta en la Tierra. Un rayo emite ondas electromagnéticas que pueden viajar entre hemisferios siguiendo el campo magnético.",
+          "prompt": "A white lightning fork among dense night clouds, illustrated Earth seen from space, top down view, deep blue light, vertical cinematic illustration, no text",
+          "location": "illustrated Earth seen from space",
+          "lighting": "deep blue light",
+          "emotion": "unease",
+          "framing": "top down view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "illustrated Earth seen from space"
+        },
+        {
+          "action": "A glowing descending trace on dark graph paper",
+          "references": [
+            "object"
+          ],
+          "camera": "detail view",
+          "narration": "Un receptor permite convertir la señal en sonido.",
+          "prompt": "A glowing descending trace on dark graph paper, illustrated spectrogram monitor, detail view, deep blue light, vertical cinematic illustration, no text",
+          "location": "illustrated Earth seen from space",
+          "lighting": "deep blue light",
+          "emotion": "unease",
+          "framing": "detail view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "illustrated spectrogram monitor"
+        },
+        {
+          "action": "Thin falling lines on a dark blue spectrogram monitor",
+          "references": [
+            "object"
+          ],
+          "camera": "close-up illustration",
+          "narration": "El satélite Polar captó varios de estos silbidos en cuarenta y ocho segundos. En el espectrograma parecen arañazos que caen.",
+          "prompt": "Thin falling lines on a dark blue spectrogram monitor, illustrated spectrogram monitor, close-up illustration, deep blue light, vertical cinematic illustration, no text",
+          "location": "illustrated Earth seen from space",
+          "lighting": "deep blue light",
+          "emotion": "unease",
+          "framing": "close-up illustration",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "illustrated spectrogram monitor"
+        }
+      ]
+    },
+    "image_seed_base": 20622721,
+    "series": "archive",
+    "format": "cinematic-5",
+    "episode_number": 0
+  },
+  "2026-12-29_21": {
+    "title": "El último probador",
+    "hook": "El maniquí llevaba mi alianza.",
+    "narration": "El maniquí llevaba mi alianza. Me la había quitado para probarme un traje. Solo quedaba la marca sobre el taburete. Llamé a la dependienta. Me quité la chaqueta. El maniquí hizo lo mismo. La dependienta entró y me abrochó la camisa hasta el cuello. Intenté darle las gracias. No tenía boca. Fuera, mi hermano pagaba el traje del maniquí.",
+    "caption": "El maniquí de la tienda llevaba mi alianza. Luego se quitó la chaqueta a la vez que yo.\n\n¿Te atreverías a tocarle la mano?\n\nSigue a @umbral.terror para escuchar el próximo relato.\n\n#RelatoDeTerror #Maniquí #UmbralTerror",
+    "scenes": [
+      "Gold wedding band on a rigid plastic ring finger, white shop mannequin in a navy suit, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "Empty ring imprint beside a wallet on a velvet stool, narrow fitting room with a burgundy curtain, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A strip of white gauze beneath a tailored shirt, white shop mannequin in a navy suit, waist framing, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A perfectly smooth faceless mannequin seen in a narrow mirror, narrow fitting room with a burgundy curtain, white shop mannequin in a navy suit, frontal view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "narrow fitting room with a burgundy curtain",
+        "object": "white shop mannequin in a navy suit"
+      },
+      "shots": [
+        {
+          "action": "Gold wedding band on a rigid plastic ring finger",
+          "references": [
+            "object"
+          ],
+          "camera": "macro detail",
+          "narration": "El maniquí llevaba mi alianza. Me la había quitado para probarme un traje.",
+          "prompt": "Gold wedding band on a rigid plastic ring finger, white shop mannequin in a navy suit, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "narrow fitting room with a burgundy curtain",
+          "lighting": "cold blue light and amber reflections",
+          "emotion": "unease",
+          "framing": "macro detail",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "white shop mannequin in a navy suit"
+        },
+        {
+          "action": "Empty ring imprint beside a wallet on a velvet stool",
+          "references": [
+            "place"
+          ],
+          "camera": "overhead view",
+          "narration": "Solo quedaba la marca sobre el taburete. Llamé a la dependienta.",
+          "prompt": "Empty ring imprint beside a wallet on a velvet stool, narrow fitting room with a burgundy curtain, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "narrow fitting room with a burgundy curtain",
+          "lighting": "cold blue light and amber reflections",
+          "emotion": "unease",
+          "framing": "overhead view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "narrow fitting room with a burgundy curtain"
+        },
+        {
+          "action": "A strip of white gauze beneath a tailored shirt",
+          "references": [
+            "object"
+          ],
+          "camera": "waist framing",
+          "narration": "Me quité la chaqueta. El maniquí hizo lo mismo. La dependienta entró y me abrochó la camisa hasta el cuello.",
+          "prompt": "A strip of white gauze beneath a tailored shirt, white shop mannequin in a navy suit, waist framing, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "narrow fitting room with a burgundy curtain",
+          "lighting": "cold blue light and amber reflections",
+          "emotion": "unease",
+          "framing": "waist framing",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "white shop mannequin in a navy suit"
+        },
+        {
+          "action": "A perfectly smooth faceless mannequin seen in a narrow mirror",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "frontal view",
+          "narration": "Intenté darle las gracias. No tenía boca. Fuera, mi hermano pagaba el traje del maniquí.",
+          "prompt": "A perfectly smooth faceless mannequin seen in a narrow mirror, narrow fitting room with a burgundy curtain, white shop mannequin in a navy suit, frontal view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "narrow fitting room with a burgundy curtain",
+          "lighting": "cold blue light and amber reflections",
+          "emotion": "unease",
+          "framing": "frontal view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "narrow fitting room with a burgundy curtain, white shop mannequin in a navy suit"
+        }
+      ]
+    },
+    "image_seed_base": 20622921,
+    "format": "cinematic-5",
+    "episode_number": 0
   }
 }

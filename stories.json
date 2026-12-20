@@ -2945,8 +2945,8 @@
   {
     "title": "El saco de dormir",
     "hook": "La cremallera seguía mi respiración.",
-    "caption": "Cada vez que soltaba el aire, la cremallera del saco avanzaba un diente. Estaba solo en el refugio.\n\n¿Meterías la linterna en el saco para ver el fondo?\n\nSigue a @umbral.terror para descubrir la pista que esconde cada relato.\n\n#TerrorDeMontaña #HistoriasDeMiedo #UmbralTerror",
-    "narration": "La cremallera seguía mi respiración. Había llegado a un refugio de montaña para pasar la noche. Sobre el banco encontré un saco de dormir abierto. Me incliné sobre él y escuché un pequeño ruido metálico. Con cada espiración, la cremallera avanzaba un diente sin que nadie tirase de ella. Dejé de respirar. La cremallera se detuvo. Solté el aire y avanzó de nuevo. Quise comprobar qué había dentro antes de guardar el saco lejos de mis cosas. Deslicé mi linterna dentro del saco para iluminar el fondo. Al respirar, la cremallera se cerró sobre el cordón de la linterna y la dejó atrapada. Tiré del cordón para recuperarla. La tela se deslizó hasta el borde del banco y la abertura rodeó mi muñeca. Contuve el aire otra vez. La cremallera quedó inmóvil a medio cerrar. La puerta estaba abierta, pero tenía que soltar el aire para gritar. Y la linterna seguía brillando dentro del saco.",
+    "caption": "La cremallera se cierra con cada respiración. ¿Gritas pidiendo ayuda o cortas el saco sin saber qué hay dentro?\n\nEl saco de dormir · 1/3. Vota en la encuesta. La opción más votada cambia la segunda parte. Si hay empate, lo decide el azar.\n\nSigue a @umbral.terror para ver qué le pasa cuando suelte el aire.\n\n#TerrorDeMontaña #TerrorInteractivo #UmbralTerror",
+    "narration": "La cremallera seguía mi respiración. Llegué al refugio poco antes de que empezara a nevar. Alguien había dejado un saco de dormir abierto sobre el banco. Me incliné para mirar dentro. Con cada bocanada de aire que soltaba, la cremallera avanzaba un diente. Nadie tiraba de ella. Contuve la respiración. Se detuvo. Solté el aire por la nariz. Otro diente. Desde el fondo del saco oí a alguien decir mi nombre, muy bajito. Metí la linterna para verle la cara. La cremallera se cerró sobre el cordón. Tiré de él para recuperar la linterna y la tela se movió. Antes de que pudiera apartarme, la abertura me atrapó la muñeca. Aguanté el aire. Con la mano libre saqué mi navaja. Fuera se oían pasos. Podía gritar, pero el saco se cerraría del todo. Apoyé la hoja contra la tela. Desde dentro, una mano diminuta se apoyó justo en la punta.",
     "scenes": [
       "Open green sleeping bag spread across a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide side angle, cold directional light, realistic cinematic vertical illustration, no text",
       "A metal zip pull halfway along an empty sleeping bag, dark green sleeping bag with silver zipper, macro side view, narrow torch beam, vertical film photograph, no text",
@@ -2969,7 +2969,7 @@
             "object"
           ],
           "camera": "wide side angle",
-          "narration": "La cremallera seguía mi respiración. Había llegado a un refugio de montaña para pasar la noche. Sobre el banco encontré un saco de dormir abierto.",
+          "narration": "La cremallera seguía mi respiración. Llegué al refugio poco antes de que empezara a nevar. Alguien había dejado un saco de dormir abierto sobre el banco.",
           "prompt": "Open green sleeping bag spread across a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide side angle, cold directional light, realistic cinematic vertical illustration, no text"
         },
         {
@@ -2978,7 +2978,7 @@
             "object"
           ],
           "camera": "macro side view",
-          "narration": "Me incliné sobre él y escuché un pequeño ruido metálico. Con cada espiración, la cremallera avanzaba un diente sin que nadie tirase de ella. Dejé de respirar.",
+          "narration": "Me incliné para mirar dentro. Con cada bocanada de aire que soltaba, la cremallera avanzaba un diente. Nadie tiraba de ella. Contuve la respiración.",
           "prompt": "A metal zip pull halfway along an empty sleeping bag, dark green sleeping bag with silver zipper, macro side view, narrow torch beam, vertical film photograph, no text"
         },
         {
@@ -2988,7 +2988,7 @@
             "object"
           ],
           "camera": "close overhead angle",
-          "narration": "La cremallera se detuvo. Solté el aire y avanzó de nuevo. Quise comprobar qué había dentro antes de guardar el saco lejos de mis cosas.",
+          "narration": "Se detuvo. Solté el aire por la nariz. Otro diente. Desde el fondo del saco oí a alguien decir mi nombre, muy bajito.",
           "prompt": "Narrow opening between the two zipper edges, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close overhead angle, cold directional light, realistic cinematic vertical illustration, no text"
         },
         {
@@ -2998,7 +2998,7 @@
             "object"
           ],
           "camera": "close detail",
-          "narration": "Deslicé mi linterna dentro del saco para iluminar el fondo. Al respirar, la cremallera se cerró sobre el cordón de la linterna y la dejó atrapada.",
+          "narration": "Metí la linterna para verle la cara. La cremallera se cerró sobre el cordón. Tiré de él para recuperar la linterna y la tela se movió.",
           "prompt": "Flashlight cord caught between closed zipper teeth, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close detail, cold directional light, realistic cinematic vertical illustration, no text"
         },
         {
@@ -3008,7 +3008,7 @@
             "object"
           ],
           "camera": "medium side angle",
-          "narration": "Tiré del cordón para recuperarla. La tela se deslizó hasta el borde del banco y la abertura rodeó mi muñeca. Contuve el aire otra vez.",
+          "narration": "Antes de que pudiera apartarme, la abertura me atrapó la muñeca. Aguanté el aire. Con la mano libre saqué mi navaja. Fuera se oían pasos.",
           "prompt": "Green fabric opening around a sleeve at the wrist, isolated mountain shelter at night, dark green sleeping bag with silver zipper, medium side angle, cold directional light, realistic cinematic vertical illustration, no text"
         },
         {
@@ -3018,7 +3018,7 @@
             "object"
           ],
           "camera": "tight side angle",
-          "narration": "La cremallera quedó inmóvil a medio cerrar. La puerta estaba abierta, pero tenía que soltar el aire para gritar. Y la linterna seguía brillando dentro del saco.",
+          "narration": "Podía gritar, pero el saco se cerraría del todo. Apoyé la hoja contra la tela. Desde dentro, una mano diminuta se apoyó justo en la punta.",
           "prompt": "Silver zipper stopped beside a trapped sleeve with light glowing through fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, tight side angle, cold directional light, realistic cinematic vertical illustration, no text"
         }
       ]
@@ -3026,7 +3026,16 @@
     "editorial_protocol": "scene-first-v1",
     "publish_date": "2026-12-21",
     "cover_scene_index": 1,
-    "image_seed_base": 2026622121
+    "image_seed_base": 2026622121,
+    "interactive": {
+      "id": "el-saco",
+      "parts": 3,
+      "path": "",
+      "options": [
+        "A · Gritar pidiendo ayuda",
+        "B · Cortar el saco"
+      ]
+    }
   },
   {
     "title": "La cortina del fotomatón",
@@ -3469,5 +3478,167 @@
     "publish_date": "2026-12-26",
     "editorial_protocol": "scene-first-v1",
     "image_seed_base": 2026622621
+  },
+  {
+    "title": "El silbido de un rayo",
+    "hook": "Hay rayos que silban en el espacio.",
+    "narration": "Hay rayos que silban en el espacio. Imagina que escuchas por unos auriculares una nota aguda que cae durante varios segundos hasta perderse en el ruido. La pista para explicar ese sonido está en una tormenta terrestre. Al caer un rayo se producen ondas electromagnéticas. Algunas de ellas pueden recorrer distancias enormes. En el plasma que rodea la Tierra, esas ondas pueden viajar siguiendo las líneas del campo magnético de un hemisferio al otro. Un receptor puede detectarlas. Al convertir la señal en sonido aparece un silbido descendente. Para estudiarlo se utiliza un espectrograma, una imagen que muestra cómo cambia la frecuencia con el tiempo. En marzo de mil novecientos noventa y seis, el instrumento de ondas de plasma del satélite Polar registró varios de estos silbidos en un intervalo de cuarenta y ocho segundos. En esa imagen, la marca de un relámpago lejano es un trazo que se precipita hacia abajo. Los investigadores llaman a esas señales whistlers.",
+    "caption": "Un rayo deja una señal que se puede escuchar como un silbido.\n\n¿Habrías reconocido una tormenta en esa nota descendente?\n\nSigue a @umbral.terror para descubrir otros sonidos extraños. Imágenes recreadas. Fuente NASA, Polar PWI.\n\n#ArchivoUmbral #MisteriosDelEspacio #Ciencia",
+    "scenes": [
+      "A single lightning bolt below the curved blue limb of Earth, illustrated Earth seen from space, orbital view, deep blue light, vertical cinematic illustration, no text",
+      "A white lightning fork among dense night clouds, illustrated Earth seen from space, top down view, deep blue light, vertical cinematic illustration, no text",
+      "Fine curved magnetic field lines beside Earth, illustrated Earth seen from space, scientific illustration, deep blue light, vertical cinematic illustration, no text",
+      "A glowing descending trace on dark graph paper, illustrated spectrogram monitor, detail view, deep blue light, vertical cinematic illustration, no text",
+      "Scientific spacecraft antenna against the dark limb of Earth, illustrated Earth seen from space, wide illustration, deep blue light, vertical cinematic illustration, no text",
+      "Thin falling lines on a dark blue spectrogram monitor, illustrated spectrogram monitor, close-up illustration, deep blue light, vertical cinematic illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "illustrated Earth seen from space",
+        "object": "illustrated spectrogram monitor"
+      },
+      "shots": [
+        {
+          "action": "A single lightning bolt below the curved blue limb of Earth",
+          "references": [
+            "place"
+          ],
+          "camera": "orbital view",
+          "narration": "Hay rayos que silban en el espacio. Imagina que escuchas por unos auriculares una nota aguda que cae durante varios segundos hasta perderse en el ruido.",
+          "prompt": "A single lightning bolt below the curved blue limb of Earth, illustrated Earth seen from space, orbital view, deep blue light, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "A white lightning fork among dense night clouds",
+          "references": [
+            "place"
+          ],
+          "camera": "top down view",
+          "narration": "La pista para explicar ese sonido está en una tormenta terrestre. Al caer un rayo se producen ondas electromagnéticas. Algunas de ellas pueden recorrer distancias enormes.",
+          "prompt": "A white lightning fork among dense night clouds, illustrated Earth seen from space, top down view, deep blue light, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "Fine curved magnetic field lines beside Earth",
+          "references": [
+            "place"
+          ],
+          "camera": "scientific illustration",
+          "narration": "En el plasma que rodea la Tierra, esas ondas pueden viajar siguiendo las líneas del campo magnético de un hemisferio al otro. Un receptor puede detectarlas.",
+          "prompt": "Fine curved magnetic field lines beside Earth, illustrated Earth seen from space, scientific illustration, deep blue light, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "A glowing descending trace on dark graph paper",
+          "references": [
+            "object"
+          ],
+          "camera": "detail view",
+          "narration": "Al convertir la señal en sonido aparece un silbido descendente. Para estudiarlo se utiliza un espectrograma, una imagen que muestra cómo cambia la frecuencia con el tiempo.",
+          "prompt": "A glowing descending trace on dark graph paper, illustrated spectrogram monitor, detail view, deep blue light, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "Scientific spacecraft antenna against the dark limb of Earth",
+          "references": [
+            "place"
+          ],
+          "camera": "wide illustration",
+          "narration": "En marzo de mil novecientos noventa y seis, el instrumento de ondas de plasma del satélite Polar registró varios de estos silbidos en un intervalo de cuarenta y ocho segundos.",
+          "prompt": "Scientific spacecraft antenna against the dark limb of Earth, illustrated Earth seen from space, wide illustration, deep blue light, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "Thin falling lines on a dark blue spectrogram monitor",
+          "references": [
+            "object"
+          ],
+          "camera": "close-up illustration",
+          "narration": "En esa imagen, la marca de un relámpago lejano es un trazo que se precipita hacia abajo. Los investigadores llaman a esas señales whistlers.",
+          "prompt": "Thin falling lines on a dark blue spectrogram monitor, illustrated spectrogram monitor, close-up illustration, deep blue light, vertical cinematic illustration, no text"
+        }
+      ]
+    },
+    "image_seed_base": 20612721,
+    "series": "archive",
+    "publish_date": "2026-12-27"
+  },
+  {
+    "title": "El último probador",
+    "hook": "El maniquí llevaba mi alianza.",
+    "narration": "El maniquí llevaba mi alianza. Me estaba probando un traje para la boda de mi hermano cuando vi el anillo en su mano de plástico. Acababa de quitármelo para no enganchar el forro. Lo había dejado sobre el taburete, junto a la cartera. Solo quedaba el círculo en el terciopelo. Abrí la cortina y llamé a la dependienta. Me pidió el número del probador. Lo busqué en la puerta. En su lugar había una etiqueta con mi talla. Me quité la chaqueta. El maniquí se la quitó también. Por debajo de su camisa le asomaba el mismo vendaje que yo llevaba en el costado. Volví a llamar. La dependienta entró con un alfiletero en la muñeca, me abrochó la camisa hasta el cuello y cortó un hilo con los dientes. Quise darle las gracias. No tenía boca. Al otro lado de la cortina, mi hermano pagaba el traje y le decía al maniquí que estaba guapísimo.",
+    "caption": "El maniquí de la tienda llevaba mi alianza. Luego se quitó la chaqueta a la vez que yo.\n\n¿Te atreverías a tocarle la mano?\n\nSigue a @umbral.terror para escuchar el próximo relato.\n\n#RelatoDeTerror #Maniquí #UmbralTerror",
+    "scenes": [
+      "Gold wedding band on a rigid plastic ring finger, white shop mannequin in a navy suit, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "Empty ring imprint beside a wallet on a velvet stool, narrow fitting room with a burgundy curtain, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "An unprinted paper clothing tag hanging on the fitting room door, narrow fitting room with a burgundy curtain, close view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A strip of white gauze beneath a tailored shirt, white shop mannequin in a navy suit, waist framing, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A tomato pincushion and a white shirt collar, narrow fitting room with a burgundy curtain, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A perfectly smooth faceless mannequin seen in a narrow mirror, narrow fitting room with a burgundy curtain, white shop mannequin in a navy suit, frontal view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "narrow fitting room with a burgundy curtain",
+        "object": "white shop mannequin in a navy suit"
+      },
+      "shots": [
+        {
+          "action": "Gold wedding band on a rigid plastic ring finger",
+          "references": [
+            "object"
+          ],
+          "camera": "macro detail",
+          "narration": "El maniquí llevaba mi alianza. Me estaba probando un traje para la boda de mi hermano cuando vi el anillo en su mano de plástico.",
+          "prompt": "Gold wedding band on a rigid plastic ring finger, white shop mannequin in a navy suit, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "Empty ring imprint beside a wallet on a velvet stool",
+          "references": [
+            "place"
+          ],
+          "camera": "overhead view",
+          "narration": "Acababa de quitármelo para no enganchar el forro. Lo había dejado sobre el taburete, junto a la cartera. Solo quedaba el círculo en el terciopelo.",
+          "prompt": "Empty ring imprint beside a wallet on a velvet stool, narrow fitting room with a burgundy curtain, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "An unprinted paper clothing tag hanging on the fitting room door",
+          "references": [
+            "place"
+          ],
+          "camera": "close view",
+          "narration": "Abrí la cortina y llamé a la dependienta. Me pidió el número del probador. Lo busqué en la puerta. En su lugar había una etiqueta con mi talla.",
+          "prompt": "An unprinted paper clothing tag hanging on the fitting room door, narrow fitting room with a burgundy curtain, close view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "A strip of white gauze beneath a tailored shirt",
+          "references": [
+            "object"
+          ],
+          "camera": "waist framing",
+          "narration": "Me quité la chaqueta. El maniquí se la quitó también. Por debajo de su camisa le asomaba el mismo vendaje que yo llevaba en el costado.",
+          "prompt": "A strip of white gauze beneath a tailored shirt, white shop mannequin in a navy suit, waist framing, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "A tomato pincushion and a white shirt collar",
+          "references": [
+            "place"
+          ],
+          "camera": "macro detail",
+          "narration": "Volví a llamar. La dependienta entró con un alfiletero en la muñeca, me abrochó la camisa hasta el cuello y cortó un hilo con los dientes.",
+          "prompt": "A tomato pincushion and a white shirt collar, narrow fitting room with a burgundy curtain, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "A perfectly smooth faceless mannequin seen in a narrow mirror",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "frontal view",
+          "narration": "Quise darle las gracias. No tenía boca. Al otro lado de la cortina, mi hermano pagaba el traje y le decía al maniquí que estaba guapísimo.",
+          "prompt": "A perfectly smooth faceless mannequin seen in a narrow mirror, narrow fitting room with a burgundy curtain, white shop mannequin in a navy suit, frontal view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        }
+      ]
+    },
+    "image_seed_base": 20612921,
+    "publish_date": "2026-12-29",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
   }
 ]

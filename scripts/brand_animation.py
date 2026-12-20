@@ -149,11 +149,21 @@ def frame(story, kind, t, duration):
         width = od.textbbox((0,0),text,font=f)[2]
         od.text(((W-width)/2,y),text,font=f,fill=(*color,int(255*alpha)),stroke_width=1,stroke_fill=(0,0,0,int(200*alpha)))
     center('UMBRAL', 165+int((1-alpha)*16), font(86), (233,224,218))
+    episode = story.get("interactive")
     if not closing:
+        if episode:
+            center(f"PARTE {len(episode['path'])+1} DE {episode['parts']}", 355, font(31), (230,215,196))
         center(('ARCHIVO ' if is_archive(story) else 'HISTORIA ')+str(story['episode_number']).zfill(2),290,font(27),(231,93,87))
         style, lines = fit_title(od, story['title'], max_width=610)
         for i,line in enumerate(lines):
             center(line,730+i*(style.size+12),style,(239,231,225))
+    elif episode and episode.get("options"):
+        alpha = min(1, t / .35)
+        center("¿Qué harías tú?", 396, font(52), (246, 232, 214))
+        for i, label in enumerate(episode["options"]):
+            center(label, 510 + i*76, font(35), (250, 220, 180))
+        center("Vota en la encuesta del Reel", 714, font(30,False), (255, 164, 151))
+        center("Sigue a @umbral.terror", 778, font(27,False), (239, 230, 219))
     elif scene_first.enabled(story):
         center("¿Has visto la pista?", 480, font(44), (244, 231, 220))
         center("Terror a las 9 y a las 21", 558, font(32, False), (247, 234, 224))
@@ -178,7 +188,11 @@ def render_brand(story, kind, duration, out):
     proc = subprocess.Popen(cmd,stdin=subprocess.PIPE)
     try:
         for i in range(math.ceil(duration*FPS)):
-            pic = frame(story,kind,i/FPS,duration)
+            if kind == "zipper":
+                from scripts.zipper import frame as zipper_frame
+                pic = zipper_frame(i/FPS, duration)
+            else:
+                pic = frame(story,kind,i/FPS,duration)
             proc.stdin.write(pic.tobytes())
         proc.stdin.close()
         if proc.wait() != 0:

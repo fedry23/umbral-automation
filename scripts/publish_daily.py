@@ -23,6 +23,14 @@ except ImportError:
     except ModuleNotFoundError:
         from series_identity import caption_heading, is_archive, receipt_marker_suffix, series_of
 
+try:
+    from . import ig_poll
+except ImportError:
+    try:
+        from scripts import ig_poll
+    except ModuleNotFoundError:
+        import ig_poll
+
 GRAPH = "https://graph.facebook.com/" + os.getenv("GRAPH_API_VERSION", "v25.0")
 TZ = ZoneInfo("Europe/Madrid")
 ACCOUNT = "17841465578937909"
@@ -282,6 +290,12 @@ def prepare(day, video_url, cover_url=None):
                "caption": full_caption(caption, day), "share_to_feed": "true"}
     if cover_url:
         payload["cover_url"] = cover_url
+    if "interactive" in story:
+        if test_release_allowed(day) or SLOT != "21":
+            raise ValueError("La serie interactiva está reservada al turno nocturno")
+        payload.update(ig_poll.attachment(story))
+        if "poll_attachment" in payload:
+            metadata["poll_requested"] = True
     res = create_container(day, payload)
     container = res["id"]
     print("Contenedor creado, esperando procesado")
@@ -358,6 +372,11 @@ def publish(day):
                 result = api("POST", f"{ACCOUNT}/media_publish",
                              {"creation_id": data["container"]})
                 media_id = result["id"]
+                if data.get("poll_requested") and (
+                        result.get("caption_add_on_attachment_status") == "POLL_CREATION_FAILURE"
+                        or result.get("config_issue") == "CAPTION_NOT_ATTACHED"):
+                    data["poll_failure"] = True
+                    print("::warning::Reel publicado sin encuesta. No se repite el envío.")
             except Exception:
                 found = already_published(day)
                 if not found:
@@ -486,6 +505,18 @@ def record_verified(day, media_id, data):
                 and media["permalink"].startswith("https://www.instagram.com/reel/")
                 and media.get("timestamp")):
             output.update(permalink=media["permalink"],verification="published_media_read_back")
+            if data.get("poll_requested"):
+                output["poll_status"] = "failed" if data.get("poll_failure") else "pending"
+                # Save the receipt independently of poll visibility or propagation.
+                path.write_text(json.dumps(output,indent=2,ensure_ascii=False))
+                try:
+                    row, _ = read_story(day)
+                    ig_poll.unpack(api("GET", media_id + "/poll_attachment"), ig_poll.options(row))
+                except (ValueError, RuntimeError, TypeError, OSError, KeyError):
+                    print("::warning::Encuesta sin confirmar. Revisar lectura, nunca reenviar.")
+                else:
+                    output["poll_status"] = "verified"
+                    print("Encuesta nativa de dos opciones verificada")
             if media.get("timestamp"):
                 output["published_at"] = media["timestamp"]
             if media.get("thumbnail_url") and (OUT/"cover.jpg").exists():
