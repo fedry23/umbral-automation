@@ -61,6 +61,7 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: |
           python - <<'PY'
+          import json
           import re
           from pathlib import Path
           from scripts import ig_poll, premiere, publish_daily, route_poll
@@ -85,13 +86,18 @@ jobs:
               stage = "fetch"
               response = publish_daily.api("GET", media + "/poll_attachment")
               data = response.get("data", response) if isinstance(response, dict) else response
-              if not data:
+              if not data or (isinstance(data, dict) and "poll_attachment" in data
+                              and not data["poll_attachment"]):
                   print("POLL_EMPTY • Meta todavía no devuelve la encuesta.")
                   raise SystemExit(2)
               stage = "options"
               sample = data[0] if isinstance(data, list) and len(data) == 1 else data
               expected = ig_poll.options(premiere.script(root))
               fields = ("option_a", "option_b", "option_c", "option_d", "expiration_timestamp", "total_votes", "poll_attachment", "poll", "id")
+              if isinstance(sample, dict) and "poll_attachment" in sample:
+                  sample = sample["poll_attachment"]
+                  if isinstance(sample, str) and len(sample) <= 4096:
+                      sample = json.loads(sample)
               if isinstance(sample, dict):
                   print("POLL_SHAPE", type(data).__name__, *(k for k in fields if k in sample),
                         "options_match", all(sample.get(k) == v for k, v in expected.items()),
