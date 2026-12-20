@@ -1,6 +1,6 @@
 # UMBRAL
 
-## Producción desde el 20 de diciembre de 2026
+## Producción desde el 21 de diciembre de 2026
 
 Las Historias que llevan `editorial_protocol: scene-first-v1` abren con la frase original, un plano elegido y el subtítulo desde el primer fotograma. Después se presentan número y título y continúa el guion sin repetir la frase. Se mantienen los seis planos, el relato de 140–170 palabras y el cierre. La portada usa el plano de apertura. Las fechas ya preparadas con otra versión siguen siendo válidas según su propio contrato. Archivo conserva su montaje y contador independientes. Horas oficiales de Madrid, 09:00 y 21:00.
 

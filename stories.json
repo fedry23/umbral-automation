@@ -2859,12 +2859,12 @@
   },
   {
     "title": "El muelle del colchón",
-    "hook": "El colchón se hundió a mi lado.",
-    "caption": "Dejé la caja de herramientas sobre la cama. Al otro lado se hundió el colchón, como si alguien acabara de sentarse.\n\n¿Levantarías la caja o mirarías debajo de la cama?\n\nSigue a @umbral.terror. Mañana, el peligro está en el suelo.\n\n#TerrorPsicológico #RelatosDeTerror #UmbralTerror",
-    "narration": "El colchón se hundió a mi lado. Había ido a vaciar una pensión cerrada y en la última habitación encontré un colchón roto con un muelle al descubierto. Dejé mi caja de herramientas sobre una esquina. Apareció otro hundimiento idéntico en el extremo opuesto del colchón, aunque allí no había puesto absolutamente nada. Retiré la caja y ambas marcas desaparecieron. Apreté un punto con el mango de un martillo. Otro punto se hundió al mismo tiempo, al otro lado. Quise comprobar si un muelle estaba enganchado al otro extremo. Levanté el colchón contra la pared y presioné el metal que sobresalía con el martillo. El colchón se dobló por la mitad y atrapó mi martillo. Intenté abrirlo apoyando ambas manos sobre la tela, pero las marcas opuestas me sujetaron los dedos. Tiré hacia atrás y conseguí liberar una mano. La otra seguía atrapada en el pliegue. Vi hundirse la tela a su lado, como si alguien más apretara.",
+    "hook": "El colchón se hundía sin nadie encima.",
+    "caption": "En una habitación vacía, un colchón repetía una presión que nadie podía explicar. ¿Habrías dormido allí? #UmbralTerror #RelatosDeTerror #TerrorPsicologico",
+    "narration": "El colchón se hundía sin nadie encima. Había ido a vaciar una pensión cerrada y en la última habitación encontré un colchón roto con un muelle al descubierto. Dejé mi caja de herramientas sobre una esquina. Apareció otro hundimiento idéntico en el extremo opuesto del colchón, aunque allí no había puesto absolutamente nada. Retiré la caja y ambas marcas desaparecieron. Apreté un punto con el mango de un martillo. Otro punto se hundió al mismo tiempo, al otro lado. Quise comprobar si un muelle estaba enganchado al otro extremo. Levanté el colchón contra la pared y presioné el metal que sobresalía con el martillo. El colchón se dobló por la mitad y atrapó mi martillo. Intenté abrirlo apoyando ambas manos sobre la tela, pero las marcas opuestas me sujetaron los dedos. Tiré hacia atrás y conseguí liberar una mano. La otra seguía atrapada en el pliegue. Vi hundirse la tela a su lado, como si alguien más apretara.",
     "scenes": [
       "Sunken striped mattress with a protruding spring, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, wide side angle, cold directional light, realistic cinematic vertical illustration, no text",
-      "Red metal toolbox and a matching deep empty dent on opposite sides of the bed, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, overhead close shot, hard window light, vertical film photograph, no text",
+      "Toolbox on mattress with a second empty indentation, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, high oblique angle, cold directional light, realistic cinematic vertical illustration, no text",
       "Two small matching depressions on the mattress surface, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, close overhead angle, cold directional light, realistic cinematic vertical illustration, no text",
       "Mattress tilted against wall showing exposed spring, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, medium side angle, cold directional light, realistic cinematic vertical illustration, no text",
       "Folded mattress trapping a hammer handle, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, close side angle, cold directional light, realistic cinematic vertical illustration, no text",
@@ -2884,18 +2884,18 @@
             "object"
           ],
           "camera": "wide side angle",
-          "narration": "El colchón se hundió a mi lado. Había ido a vaciar una pensión cerrada y en la última habitación encontré un colchón roto con un muelle al descubierto.",
+          "narration": "El colchón se hundía sin nadie encima. Había ido a vaciar una pensión cerrada y en la última habitación encontré un colchón roto con un muelle al descubierto.",
           "prompt": "Sunken striped mattress with a protruding spring, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, wide side angle, cold directional light, realistic cinematic vertical illustration, no text"
         },
         {
-          "action": "Red metal toolbox and a matching deep empty dent on opposite sides of the bed",
+          "action": "Toolbox on mattress with a second empty indentation",
           "references": [
             "place",
             "object"
           ],
-          "camera": "overhead close shot",
+          "camera": "high oblique angle",
           "narration": "Dejé mi caja de herramientas sobre una esquina. Apareció otro hundimiento idéntico en el extremo opuesto del colchón, aunque allí no había puesto absolutamente nada.",
-          "prompt": "Red metal toolbox and a matching deep empty dent on opposite sides of the bed, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, overhead close shot, hard window light, vertical film photograph, no text"
+          "prompt": "Toolbox on mattress with a second empty indentation, unoccupied bedroom in an old boarding house, striped mattress with exposed steel spring, high oblique angle, cold directional light, realistic cinematic vertical illustration, no text"
         },
         {
           "action": "Two small matching depressions on the mattress surface",
@@ -2939,10 +2939,8 @@
         }
       ]
     },
-    "editorial_protocol": "scene-first-v1",
-    "publish_date": "2026-12-20",
-    "cover_scene_index": 1,
-    "image_seed_base": 2026622021
+    "editorial_protocol": "fixed-v1",
+    "publish_date": "2026-12-20"
   },
   {
     "title": "El saco de dormir",

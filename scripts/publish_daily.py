@@ -84,7 +84,7 @@ def full_caption(text, day):
         marker += receipt_marker_suffix(story)
     if marker in text.splitlines():
         return text
-    if (not test_release_allowed(day) and day >= "2026-12-20"
+    if (not test_release_allowed(day) and day >= "2026-12-21"
             and os.getenv("UMBRAL_DYNAMIC_EPISODES") == "1"):
         try:
             from .caption_copy import public_copy

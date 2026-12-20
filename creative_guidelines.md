@@ -1,6 +1,6 @@
 # UMBRAL · Guía creativa basada en datos
 
-## Pauta vigente desde el 20 de diciembre de 2026
+## Pauta vigente desde el 21 de diciembre de 2026
 
 Para Historias nuevas usa `editorial_protocol` con valor `scene-first-v1`. Escribe primero una situación que se pueda ver y oír. La primera frase de la narración larga y de su primer plano coincide literalmente con `hook`, ocupa entre tres y diez palabras y acaba en punto. Deja al menos otra frase completa en ese plano. Prueba su lectura en dos líneas en móvil. El narrador dice la apertura una vez, presenta la Historia y retoma el resto. Mantén el cierre habitual.
 

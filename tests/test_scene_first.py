@@ -100,7 +100,7 @@ class SceneFirstTests(unittest.TestCase):
     def test_published_text_and_idempotency_both_slots(self):
         for slot, series in (("09", "archive"), ("21", "history")):
             row = dict(next(entries()), episode_number=8, series=series)
-            day = "2026-12-20"
+            day = "2026-12-21"
             heading = caption_heading(row)
             body = row["caption"]
             with patch.object(publish_daily, "SLOT", slot), patch.dict(
