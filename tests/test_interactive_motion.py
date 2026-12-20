@@ -49,7 +49,8 @@ class InteractiveMotionTests(unittest.TestCase):
             mask = speech_gain(len(score), cues) <= .48001
             rms = lambda y: np.sqrt(np.mean(y*y))
             self.assertGreater(rms(score[mask]), .0003)
-            self.assertLessEqual(rms(score[mask])/rms(original_voice[mask]), .090)
+            self.assertGreater(rms(score[mask])/rms(original_voice[mask]), .16)
+            self.assertLessEqual(rms(score[mask])/rms(original_voice[mask]), .213)
             profile = json.loads((out/"music_profile.json").read_text())
-            self.assertEqual(profile["score"], "umbral-interactive-dread-v1")
+            self.assertEqual(profile["score"], "umbral-interactive-dread-v2")
             self.assertLess(abs(score[-1]), .0001)
