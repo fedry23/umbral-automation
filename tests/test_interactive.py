@@ -73,7 +73,10 @@ class PollTests(unittest.TestCase):
     def test_majority_never_uses_draw(self):
         no=Mock(side_effect=AssertionError)
         for votes,letter in [(tally(),"B"), (tally(.6,.4),"A"),(tally(1,0,1),"A"),(tally(0,1,1),"B")]:
-            for shape in [votes,{"data":votes},{"data":[votes]}]:
+            for shape in [votes,{"data":votes},{"data":[votes]},
+                          {"poll_attachment":votes},
+                          {"poll_attachment":json.dumps(votes)},
+                          {"data":[{"poll_attachment":votes}]}]:
                 self.assertEqual(ig_poll.verdict(shape,PAIR,POSTED,NOW,no),(letter,"vote"))
 
     def test_ties_and_poll_not_expired(self):
@@ -85,7 +88,12 @@ class PollTests(unittest.TestCase):
                 pick.assert_called_once_with("AB")
 
     def test_invalid_is_not_a_tie(self):
-        invalid=[None,{},{"data":[]},{"error":{}},tally(n=None),tally(n=False),tally(n=-1),
+        invalid=[None,{},{"data":[]},{"error":{}},
+            {"poll_attachment":None},{"poll_attachment":"not-json"},
+            {"poll_attachment":{"error":{},**tally()}},
+            {"poll_attachment":tally(),"option_a":PAIR["option_a"]},
+            {"poll_attachment":{"option_a":PAIR["option_a"],"option_b":PAIR["option_b"]}},
+            tally(n=None),tally(n=False),tally(n=-1),
             tally(.5,.5,3),tally(.6,.6,2),tally(0,0,2),tally(1,1,0),tally(None,None,8),
             tally(expiration_timestamp=0),tally(option_b="otro"),tally(option_c="C"),
             tally(expiration_timestamp=None),tally(.3,float("nan"),4)]
