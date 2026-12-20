@@ -106,6 +106,14 @@ def validate_mp4(path, cinematic=False):
     video = next(x for x in info["streams"] if x["codec_type"] == "video")
     audio = next(x for x in info["streams"] if x["codec_type"] == "audio")
     duration = float(info["format"]["duration"])
+    try:
+        from .track_length import require_tracks
+    except ImportError:
+        try:
+            from scripts.track_length import require_tracks
+        except ModuleNotFoundError:
+            from track_length import require_tracks
+    require_tracks(video, audio, duration)
     if (video.get("codec_name") != "h264" or audio.get("codec_name") != "aac"
             or (video.get("width"), video.get("height")) != ((1080, 1920) if cinematic else (720, 1280))
             or not (24.7 <= duration <= 35.3 if cinematic else 15 <= duration <= 180)):
