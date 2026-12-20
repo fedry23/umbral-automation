@@ -47,7 +47,16 @@ def unpack(document, expected):
     data = document.get("data", document)
     if isinstance(data, list) and len(data) == 1:
         data = data[0]
-    if (not isinstance(data, dict) or any(data.get(k) != v for k, v in expected.items())
+    if isinstance(data, dict) and "poll_attachment" in data:
+        if "error" in data or any(k in data for k in expected):
+            raise ValueError("Encuesta ambigua")
+        data = data["poll_attachment"]
+        if isinstance(data, str):
+            if len(data) > 4096:
+                raise ValueError("Respuesta de encuesta demasiado larga")
+            data = json.loads(data)
+    if (not isinstance(data, dict) or "error" in data
+            or any(data.get(k) != v for k, v in expected.items())
             or data.get("option_c") or data.get("option_d")):
         raise ValueError("Encuesta ausente o de otro episodio")
     return data
