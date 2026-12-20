@@ -9,7 +9,7 @@ import unicodedata
 from zoneinfo import ZoneInfo
 
 from scripts.cinematic5 import validate as validate_cut
-from scripts import scene_first, caption_copy
+from scripts import scene_first, caption_copy, ig_poll
 from scripts.cinematic5_policy import enabled
 from scripts.series_identity import series_of
 from scripts.storyboard import cast_identity, validate_storyboard
@@ -56,6 +56,10 @@ def inspect(start, days, slots=("09", "21"), root=ROOT, *,
                 story = matches[0]
                 story_key(story)
                 series_of(story)
+                if "interactive" in story:
+                    if slot != "21":
+                        raise ValueError("La serie se emite por la noche")
+                    ig_poll.attachment(story)
                 if full_story_required(story, day):
                     validate_story_length(story)
                     shots = validate_storyboard(story)
@@ -80,7 +84,7 @@ def inspect(start, days, slots=("09", "21"), root=ROOT, *,
                         raise ValueError("Serie distinta entre corte y respaldo")
                     if cast_identity(cut) != cast_identity(story):
                         raise ValueError("Personajes distintos entre corte y respaldo")
-                    if any(cut.get(field) != story.get(field) for field in ("title", "caption", "visual_pack", "recreated_sounds")):
+                    if any(cut.get(field) != story.get(field) for field in ("title", "caption", "visual_pack", "recreated_sounds", "interactive")):
                         raise ValueError("El corte y el respaldo no tienen los mismos metadatos editoriales")
             except (ValueError, KeyError, TypeError, AttributeError) as error:
                 problems.append((offset, day, slot, str(error)))

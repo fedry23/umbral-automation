@@ -279,3 +279,13 @@ de madrugada del 17/11 y abortaron antes de Meta por falta del vídeo de ese dí
 La guarda admite ahora preparación solo de 17:00 a 20:40 Europe/Madrid y evita
 que un cron del día anterior intente preparar una publicación de madrugada.
 La hora objetivo permanece en 21:00 y los cron y respaldos no se alteran.
+
+## Historias con encuesta nativa
+
+«El saco de dormir» abre el 21 de diciembre de 2026 a las 21 h de Madrid. Sus siguientes turnos son el 25 y el 29 a la misma hora. Las dos primeras partes ofrecen opciones en la encuesta de la descripción del Reel. El cierre incluye la elección y el lugar donde votar. Cada continuación muestra la consecuencia, la opción y si hubo sorteo. El final ya no pide votos.
+
+El [publicador de Meta](https://developers.facebook.com/docs/instagram-platform/changelog/) usa Facebook Login. Se añade el parámetro `poll_attachment` únicamente a los capítulos con dos opciones. Tras registrar el ID publicado se vuelve a leer la encuesta. Un fallo del complemento o de la lectura nunca autoriza otro envío. Se conserva el bloqueo de la cuenta.
+
+El trabajo `select-chapter` del flujo técnico consulta por GET la encuesta del ID confirmado. Espera al vencimiento real más dos minutos, verifica las etiquetas en orden, el total y los porcentajes. Decide por mayoría. En un empate comprobado, incluso sin votos, elige con igual probabilidad entre A y B. La primera decisión guardada es definitiva. Solo persiste la ruta y el método junto al guion y al corte en el mismo commit. Ningún recuento privado ni votante se incorpora al repositorio.
+
+Antes de la generación de las 02:17 UTC hay un límite a las 01:55 UTC. Si no existen datos válidos o ha cambiado la reserva, se mantiene el relato independiente y se debe revisar la continuidad. Las franjas con intento o recibo están protegidas. Un fallo del servicio, una encuesta abierta o un total que falta jamás equivalen a cero votos. Las elecciones y los cuatro finales se comprueban sin red con `python -m unittest discover -s tests -p test_interactive.py`.

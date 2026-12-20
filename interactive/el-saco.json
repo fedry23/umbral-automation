@@ -1,0 +1,1122 @@
+{
+  "id": "el-saco",
+  "days": [
+    "2026-12-21",
+    "2026-12-25",
+    "2026-12-29"
+  ],
+  "reserve": {
+    "2026-12-25": "d4f8ca91661df767d7681ae4b9a2e974dd2f6d40a06560a72ad69bdc2932e0f0",
+    "2026-12-29": "c0d2d1bf6df84c3c136b53debb05b15115a388f9e21c935f42f366f8d0f44797"
+  },
+  "branches": {
+    "A": [
+      {
+        "title": "El grito del refugio",
+        "hook": "Mi grito salió del saco.",
+        "narration": "Mi grito salió del saco. Para pedir ayuda solté todo el aire que me quedaba. La cremallera se cerró de golpe y me dejó la mano libre. El guarda entró con una lámpara. Pasó a mi lado sin mirarme. Se arrodilló junto al banco y apoyó la oreja contra la tela verde. Desde dentro me oyó decir que estaba atrapado. Le describí mi chaqueta, la cicatriz de mi muñeca y el anillo que llevaba puesto. Miré mi mano. La cicatriz había desaparecido. Al otro lado de la tela, un anillo golpeó tres veces la madera del banco. Era el mío. El guarda acercó su navaja a la costura y me vio por primera vez en el reflejo de la hoja. Se quedó completamente quieto. En el saco, mi voz empezó a contar hacia atrás. El guarda me tendió la navaja. Quedaban tres segundos para abrirlo o echar el cerrojo y dejarlo dentro.",
+        "caption": "Grité y el guarda vino. El que pidió ayuda sigue dentro del saco. ¿Lo abres o lo dejas encerrado?\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "scenes": [
+          "Closed silver zipper on bulging green fabric, dark green sleeping bag with silver zipper, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A brass lantern over a wooden bench, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, low wide view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "Two small dents pressing against taut fabric, dark green sleeping bag with silver zipper, tight side view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A circular ring pressing through the fabric above wood, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A steel pocketknife reflecting a brass lamp, pine walls of a snowy mountain hut, eye level close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "Open pocketknife on a wooden bench beside the door bolt, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, first person view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        ],
+        "storyboard": {
+          "version": 1,
+          "continuity": {
+            "place": "pine walls of a snowy mountain hut",
+            "object": "dark green sleeping bag with silver zipper"
+          },
+          "shots": [
+            {
+              "action": "Closed silver zipper on bulging green fabric",
+              "references": [
+                "object"
+              ],
+              "camera": "macro view",
+              "narration": "Mi grito salió del saco. Para pedir ayuda solté todo el aire que me quedaba. La cremallera se cerró de golpe y me dejó la mano libre.",
+              "prompt": "Closed silver zipper on bulging green fabric, dark green sleeping bag with silver zipper, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A brass lantern over a wooden bench",
+              "references": [
+                "place",
+                "object"
+              ],
+              "camera": "low wide view",
+              "narration": "El guarda entró con una lámpara. Pasó a mi lado sin mirarme. Se arrodilló junto al banco y apoyó la oreja contra la tela verde.",
+              "prompt": "A brass lantern over a wooden bench, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, low wide view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "Two small dents pressing against taut fabric",
+              "references": [
+                "object"
+              ],
+              "camera": "tight side view",
+              "narration": "Desde dentro me oyó decir que estaba atrapado. Le describí mi chaqueta, la cicatriz de mi muñeca y el anillo que llevaba puesto.",
+              "prompt": "Two small dents pressing against taut fabric, dark green sleeping bag with silver zipper, tight side view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A circular ring pressing through the fabric above wood",
+              "references": [
+                "object"
+              ],
+              "camera": "extreme close-up",
+              "narration": "Miré mi mano. La cicatriz había desaparecido. Al otro lado de la tela, un anillo golpeó tres veces la madera del banco. Era el mío.",
+              "prompt": "A circular ring pressing through the fabric above wood, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A steel pocketknife reflecting a brass lamp",
+              "references": [
+                "place"
+              ],
+              "camera": "eye level close-up",
+              "narration": "El guarda acercó su navaja a la costura y me vio por primera vez en el reflejo de la hoja. Se quedó completamente quieto.",
+              "prompt": "A steel pocketknife reflecting a brass lamp, pine walls of a snowy mountain hut, eye level close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "Open pocketknife on a wooden bench beside the door bolt",
+              "references": [
+                "place",
+                "object"
+              ],
+              "camera": "first person view",
+              "narration": "En el saco, mi voz empezó a contar hacia atrás. El guarda me tendió la navaja. Quedaban tres segundos para abrirlo o echar el cerrojo y dejarlo dentro.",
+              "prompt": "Open pocketknife on a wooden bench beside the door bolt, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, first person view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            }
+          ]
+        },
+        "image_seed_base": 2061200000,
+        "publish_date": "2026-12-25",
+        "editorial_protocol": "scene-first-v1",
+        "cover_scene_index": 0,
+        "interactive": {
+          "id": "el-saco",
+          "parts": 3,
+          "path": "A",
+          "options": [
+            "A · Abrir el saco",
+            "B · Echar el cerrojo"
+          ]
+        }
+      },
+      {
+        "title": "El grito del refugio",
+        "hook": "Mi grito salió del saco.",
+        "narration": "Mi grito salió del saco. La cremallera se cerró y me soltó. El guarda entró y escuchó mi propia voz bajo la tela. Dentro sonaba mi anillo. La cicatriz de mi muñeca había desaparecido. Mi voz empezó a contar hacia atrás. El guarda me tendió su navaja. Solo quedaban tres segundos para abrir el saco o dejarlo encerrado.",
+        "caption": "Grité y el guarda vino. El que pidió ayuda sigue dentro del saco. ¿Lo abres o lo dejas encerrado?\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "scenes": [
+          "Closed silver zipper on bulging green fabric, dark green sleeping bag with silver zipper, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A brass lantern over a wooden bench, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, low wide view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A circular ring pressing through the fabric above wood, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "Open pocketknife on a wooden bench beside the door bolt, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, first person view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        ],
+        "storyboard": {
+          "version": 1,
+          "continuity": {
+            "place": "pine walls of a snowy mountain hut",
+            "object": "dark green sleeping bag with silver zipper"
+          },
+          "shots": [
+            {
+              "action": "Closed silver zipper on bulging green fabric",
+              "references": [
+                "object"
+              ],
+              "camera": "macro view",
+              "narration": "Mi grito salió del saco. La cremallera se cerró y me soltó.",
+              "prompt": "Closed silver zipper on bulging green fabric, dark green sleeping bag with silver zipper, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "pine walls of a snowy mountain hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "macro view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "dark green sleeping bag with silver zipper"
+            },
+            {
+              "action": "A brass lantern over a wooden bench",
+              "references": [
+                "place",
+                "object"
+              ],
+              "camera": "low wide view",
+              "narration": "El guarda entró y escuchó mi propia voz bajo la tela.",
+              "prompt": "A brass lantern over a wooden bench, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, low wide view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "pine walls of a snowy mountain hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "low wide view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper"
+            },
+            {
+              "action": "A circular ring pressing through the fabric above wood",
+              "references": [
+                "object"
+              ],
+              "camera": "extreme close-up",
+              "narration": "Dentro sonaba mi anillo. La cicatriz de mi muñeca había desaparecido.",
+              "prompt": "A circular ring pressing through the fabric above wood, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "pine walls of a snowy mountain hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "extreme close-up",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "dark green sleeping bag with silver zipper"
+            },
+            {
+              "action": "Open pocketknife on a wooden bench beside the door bolt",
+              "references": [
+                "place",
+                "object"
+              ],
+              "camera": "first person view",
+              "narration": "Mi voz empezó a contar hacia atrás. El guarda me tendió su navaja. Solo quedaban tres segundos para abrir el saco o dejarlo encerrado.",
+              "prompt": "Open pocketknife on a wooden bench beside the door bolt, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, first person view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "pine walls of a snowy mountain hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "first person view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper"
+            }
+          ]
+        },
+        "image_seed_base": 2061210000,
+        "format": "cinematic-5",
+        "episode_number": 0,
+        "interactive": {
+          "id": "el-saco",
+          "parts": 3,
+          "path": "A",
+          "options": [
+            "A · Abrir el saco",
+            "B · Echar el cerrojo"
+          ]
+        }
+      }
+    ],
+    "B": [
+      {
+        "title": "La nieve de agosto",
+        "hook": "Al cortar el saco, empezó a nevar dentro.",
+        "narration": "Al cortar el saco, empezó a nevar dentro. Abrí una pequeña raja lejos de los dedos que había sentido y saqué la muñeca sin soltar el aire. La nieve caía hacia arriba. Se pegaba a las vigas. Debajo del banco apareció un guante rojo de lana con un remiendo en el pulgar. Mi hermana tenía ocho años cuando se perdió en aquel monte. Yo le había remendado el guante la víspera. Era agosto. Entonces también nevó dentro del refugio. Una cuerda amarilla salió por el corte. Tenía dos nudos juntos y uno separado. De niños la usábamos para encontrarnos a oscuras por el pasillo. Tiré dos veces. Mi hermana me respondió con un tirón corto. La puerta se abrió y el otro extremo de la cuerda se tensó hacia el bosque. A través del corte vi nuestra habitación de pequeños. Fuera, entre los pinos, alguien agitaba el otro guante rojo. Solo podía seguir uno de los dos extremos.",
+        "caption": "Corté la tela y encontré el guante de mi hermana desaparecida. ¿Cruzas el corte o sigues la cuerda por el bosque?\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "scenes": [
+          "Snowflakes escaping a small slit in green nylon, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A small red wool mitten on the floor under a bench, pine walls of a snowy mountain hut, floor level view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A dark stitch on the thumb of a single red wool mitten, pine walls of a snowy mountain hut, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A yellow rope with three knots emerging through a narrow cut, dark green sleeping bag with silver zipper, overhead close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A taut yellow rope stretching through the open door into the snow, pine walls of a snowy mountain hut, wide view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A red mitten among dark pine trees beyond a rope at the doorway, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, over shoulder view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        ],
+        "storyboard": {
+          "version": 1,
+          "continuity": {
+            "place": "pine walls of a snowy mountain hut",
+            "object": "dark green sleeping bag with silver zipper"
+          },
+          "shots": [
+            {
+              "action": "Snowflakes escaping a small slit in green nylon",
+              "references": [
+                "object"
+              ],
+              "camera": "extreme close-up",
+              "narration": "Al cortar el saco, empezó a nevar dentro. Abrí una pequeña raja lejos de los dedos que había sentido y saqué la muñeca sin soltar el aire.",
+              "prompt": "Snowflakes escaping a small slit in green nylon, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A small red wool mitten on the floor under a bench",
+              "references": [
+                "place"
+              ],
+              "camera": "floor level view",
+              "narration": "La nieve caía hacia arriba. Se pegaba a las vigas. Debajo del banco apareció un guante rojo de lana con un remiendo en el pulgar.",
+              "prompt": "A small red wool mitten on the floor under a bench, pine walls of a snowy mountain hut, floor level view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A dark stitch on the thumb of a single red wool mitten",
+              "references": [
+                "place"
+              ],
+              "camera": "macro view",
+              "narration": "Mi hermana tenía ocho años cuando se perdió en aquel monte. Yo le había remendado el guante la víspera. Era agosto. Entonces también nevó dentro del refugio.",
+              "prompt": "A dark stitch on the thumb of a single red wool mitten, pine walls of a snowy mountain hut, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A yellow rope with three knots emerging through a narrow cut",
+              "references": [
+                "object"
+              ],
+              "camera": "overhead close-up",
+              "narration": "Una cuerda amarilla salió por el corte. Tenía dos nudos juntos y uno separado. De niños la usábamos para encontrarnos a oscuras por el pasillo.",
+              "prompt": "A yellow rope with three knots emerging through a narrow cut, dark green sleeping bag with silver zipper, overhead close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A taut yellow rope stretching through the open door into the snow",
+              "references": [
+                "place"
+              ],
+              "camera": "wide view",
+              "narration": "Tiré dos veces. Mi hermana me respondió con un tirón corto. La puerta se abrió y el otro extremo de la cuerda se tensó hacia el bosque.",
+              "prompt": "A taut yellow rope stretching through the open door into the snow, pine walls of a snowy mountain hut, wide view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A red mitten among dark pine trees beyond a rope at the doorway",
+              "references": [
+                "place",
+                "object"
+              ],
+              "camera": "over shoulder view",
+              "narration": "A través del corte vi nuestra habitación de pequeños. Fuera, entre los pinos, alguien agitaba el otro guante rojo. Solo podía seguir uno de los dos extremos.",
+              "prompt": "A red mitten among dark pine trees beyond a rope at the doorway, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, over shoulder view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            }
+          ]
+        },
+        "image_seed_base": 2061200100,
+        "publish_date": "2026-12-25",
+        "editorial_protocol": "scene-first-v1",
+        "cover_scene_index": 0,
+        "interactive": {
+          "id": "el-saco",
+          "parts": 3,
+          "path": "B",
+          "options": [
+            "A · Entrar en el saco",
+            "B · Seguir la cuerda"
+          ]
+        }
+      },
+      {
+        "title": "La nieve de agosto",
+        "hook": "Al cortar el saco, empezó a nevar dentro.",
+        "narration": "Al cortar el saco, empezó a nevar dentro. La nieve subía hasta el techo. Encontré el guante rojo de mi hermana. Desapareció aquí de pequeña. Por el corte salía una cuerda con nuestros nudos secretos. Un extremo llevaba a nuestra habitación de niños. El otro se perdía entre los pinos. Alguien agitaba allí el segundo guante.",
+        "caption": "Corté la tela y encontré el guante de mi hermana desaparecida. ¿Cruzas el corte o sigues la cuerda por el bosque?\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "scenes": [
+          "Snowflakes escaping a small slit in green nylon, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A small red wool mitten on the floor under a bench, pine walls of a snowy mountain hut, floor level view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A yellow rope with three knots emerging through a narrow cut, dark green sleeping bag with silver zipper, overhead close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A red mitten among dark pine trees beyond a rope at the doorway, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, over shoulder view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        ],
+        "storyboard": {
+          "version": 1,
+          "continuity": {
+            "place": "pine walls of a snowy mountain hut",
+            "object": "dark green sleeping bag with silver zipper"
+          },
+          "shots": [
+            {
+              "action": "Snowflakes escaping a small slit in green nylon",
+              "references": [
+                "object"
+              ],
+              "camera": "extreme close-up",
+              "narration": "Al cortar el saco, empezó a nevar dentro. La nieve subía hasta el techo.",
+              "prompt": "Snowflakes escaping a small slit in green nylon, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "pine walls of a snowy mountain hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "extreme close-up",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "dark green sleeping bag with silver zipper"
+            },
+            {
+              "action": "A small red wool mitten on the floor under a bench",
+              "references": [
+                "place"
+              ],
+              "camera": "floor level view",
+              "narration": "Encontré el guante rojo de mi hermana. Desapareció aquí de pequeña.",
+              "prompt": "A small red wool mitten on the floor under a bench, pine walls of a snowy mountain hut, floor level view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "pine walls of a snowy mountain hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "floor level view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "pine walls of a snowy mountain hut"
+            },
+            {
+              "action": "A yellow rope with three knots emerging through a narrow cut",
+              "references": [
+                "object"
+              ],
+              "camera": "overhead close-up",
+              "narration": "Por el corte salía una cuerda con nuestros nudos secretos.",
+              "prompt": "A yellow rope with three knots emerging through a narrow cut, dark green sleeping bag with silver zipper, overhead close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "pine walls of a snowy mountain hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "overhead close-up",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "dark green sleeping bag with silver zipper"
+            },
+            {
+              "action": "A red mitten among dark pine trees beyond a rope at the doorway",
+              "references": [
+                "place",
+                "object"
+              ],
+              "camera": "over shoulder view",
+              "narration": "Un extremo llevaba a nuestra habitación de niños. El otro se perdía entre los pinos. Alguien agitaba allí el segundo guante.",
+              "prompt": "A red mitten among dark pine trees beyond a rope at the doorway, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, over shoulder view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "pine walls of a snowy mountain hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "over shoulder view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper"
+            }
+          ]
+        },
+        "image_seed_base": 2061210100,
+        "format": "cinematic-5",
+        "episode_number": 0,
+        "interactive": {
+          "id": "el-saco",
+          "parts": 3,
+          "path": "B",
+          "options": [
+            "A · Entrar en el saco",
+            "B · Seguir la cuerda"
+          ]
+        }
+      }
+    ],
+    "AA": [
+      {
+        "title": "Al otro lado de la costura",
+        "hook": "Al abrir el saco, salí yo.",
+        "narration": "Al abrir el saco, salí yo. Llevaba la misma chaqueta que yo había dejado colgada al entrar. Tenía mi cicatriz y apretaba el anillo entre los dientes. El guarda le ayudó a levantarse. Le pregunté qué había visto dentro. Me miró como se mira a un niño que acaba de tener una pesadilla. Sacó la linterna del bolsillo y alumbró mis pies. Tenía los cordones atados el uno al otro con una puntada de hilo verde. Tiré del hilo. Se deshizo la costura de mi pantalón, luego la de la camisa. El guarda intentó sujetarme, pero entre sus dedos solo quedó tela. Mi doble extendió lo que quedaba de mí sobre el banco. Alisó las arrugas con cuidado y me cosió una cremallera nueva de arriba abajo. Esta noche ha llegado otro excursionista. Ha dejado su linterna a mi lado. Llevo horas intentando pedirle que no respire. Solo consigo mover un diente.",
+        "caption": "Abrí el saco. Ahora entiendo por qué la cremallera se movía sola. ¿A quién habrías dejado salir?\n\nEl saco de dormir · 3/3. Este es el final de la ruta elegida. Comparte la primera parte con quien habría tomado la otra decisión.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "scenes": [
+          "An open green sleeping bag with a lone gold ring inside, dark green sleeping bag with silver zipper, overhead close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A brass lantern casting two long identical shadows, pine walls of a snowy mountain hut, wide low view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "Two hiking boots stitched together with green thread, pine walls of a snowy mountain hut, floor level close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A trail of unravelling green thread across the wooden floor, pine walls of a snowy mountain hut, low tracking view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A silver needle beside freshly sewn green seams, dark green sleeping bag with silver zipper, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A flashlight beside a silver zipper slider on a bench, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        ],
+        "storyboard": {
+          "version": 1,
+          "continuity": {
+            "place": "pine walls of a snowy mountain hut",
+            "object": "dark green sleeping bag with silver zipper"
+          },
+          "shots": [
+            {
+              "action": "An open green sleeping bag with a lone gold ring inside",
+              "references": [
+                "object"
+              ],
+              "camera": "overhead close-up",
+              "narration": "Al abrir el saco, salí yo. Llevaba la misma chaqueta que yo había dejado colgada al entrar. Tenía mi cicatriz y apretaba el anillo entre los dientes.",
+              "prompt": "An open green sleeping bag with a lone gold ring inside, dark green sleeping bag with silver zipper, overhead close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A brass lantern casting two long identical shadows",
+              "references": [
+                "place"
+              ],
+              "camera": "wide low view",
+              "narration": "El guarda le ayudó a levantarse. Le pregunté qué había visto dentro. Me miró como se mira a un niño que acaba de tener una pesadilla.",
+              "prompt": "A brass lantern casting two long identical shadows, pine walls of a snowy mountain hut, wide low view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "Two hiking boots stitched together with green thread",
+              "references": [
+                "place"
+              ],
+              "camera": "floor level close-up",
+              "narration": "Sacó la linterna del bolsillo y alumbró mis pies. Tenía los cordones atados el uno al otro con una puntada de hilo verde.",
+              "prompt": "Two hiking boots stitched together with green thread, pine walls of a snowy mountain hut, floor level close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A trail of unravelling green thread across the wooden floor",
+              "references": [
+                "place"
+              ],
+              "camera": "low tracking view",
+              "narration": "Tiré del hilo. Se deshizo la costura de mi pantalón, luego la de la camisa. El guarda intentó sujetarme, pero entre sus dedos solo quedó tela.",
+              "prompt": "A trail of unravelling green thread across the wooden floor, pine walls of a snowy mountain hut, low tracking view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A silver needle beside freshly sewn green seams",
+              "references": [
+                "object"
+              ],
+              "camera": "macro view",
+              "narration": "Mi doble extendió lo que quedaba de mí sobre el banco. Alisó las arrugas con cuidado y me cosió una cremallera nueva de arriba abajo.",
+              "prompt": "A silver needle beside freshly sewn green seams, dark green sleeping bag with silver zipper, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A flashlight beside a silver zipper slider on a bench",
+              "references": [
+                "place",
+                "object"
+              ],
+              "camera": "extreme close-up",
+              "narration": "Esta noche ha llegado otro excursionista. Ha dejado su linterna a mi lado. Llevo horas intentando pedirle que no respire. Solo consigo mover un diente.",
+              "prompt": "A flashlight beside a silver zipper slider on a bench, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            }
+          ]
+        },
+        "image_seed_base": 2061200200,
+        "publish_date": "2026-12-29",
+        "editorial_protocol": "scene-first-v1",
+        "cover_scene_index": 0,
+        "interactive": {
+          "id": "el-saco",
+          "parts": 3,
+          "path": "AA"
+        }
+      },
+      {
+        "title": "Al otro lado de la costura",
+        "hook": "Al abrir el saco, salí yo.",
+        "narration": "Al abrir el saco, salí yo. Mi doble tenía la cicatriz y el anillo. Alumbró mis botas. Las unía una hebra verde. Tiré y me deshice por las costuras. Mi doble extendió la tela sobre el banco y me cosió una cremallera. Hoy ha entrado otro excursionista. Quiero decirle que no respire. Solo consigo mover un diente.",
+        "caption": "Abrí el saco. Ahora entiendo por qué la cremallera se movía sola. ¿A quién habrías dejado salir?\n\nEl saco de dormir · 3/3. Este es el final de la ruta elegida. Comparte la primera parte con quien habría tomado la otra decisión.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "scenes": [
+          "An open green sleeping bag with a lone gold ring inside, dark green sleeping bag with silver zipper, overhead close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A brass lantern casting two long identical shadows, pine walls of a snowy mountain hut, wide low view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A trail of unravelling green thread across the wooden floor, pine walls of a snowy mountain hut, low tracking view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A flashlight beside a silver zipper slider on a bench, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        ],
+        "storyboard": {
+          "version": 1,
+          "continuity": {
+            "place": "pine walls of a snowy mountain hut",
+            "object": "dark green sleeping bag with silver zipper"
+          },
+          "shots": [
+            {
+              "action": "An open green sleeping bag with a lone gold ring inside",
+              "references": [
+                "object"
+              ],
+              "camera": "overhead close-up",
+              "narration": "Al abrir el saco, salí yo. Mi doble tenía la cicatriz y el anillo.",
+              "prompt": "An open green sleeping bag with a lone gold ring inside, dark green sleeping bag with silver zipper, overhead close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "pine walls of a snowy mountain hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "overhead close-up",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "dark green sleeping bag with silver zipper"
+            },
+            {
+              "action": "A brass lantern casting two long identical shadows",
+              "references": [
+                "place"
+              ],
+              "camera": "wide low view",
+              "narration": "Alumbró mis botas. Las unía una hebra verde.",
+              "prompt": "A brass lantern casting two long identical shadows, pine walls of a snowy mountain hut, wide low view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "pine walls of a snowy mountain hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "wide low view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "pine walls of a snowy mountain hut"
+            },
+            {
+              "action": "A trail of unravelling green thread across the wooden floor",
+              "references": [
+                "place"
+              ],
+              "camera": "low tracking view",
+              "narration": "Tiré y me deshice por las costuras. Mi doble extendió la tela sobre el banco y me cosió una cremallera.",
+              "prompt": "A trail of unravelling green thread across the wooden floor, pine walls of a snowy mountain hut, low tracking view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "pine walls of a snowy mountain hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "low tracking view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "pine walls of a snowy mountain hut"
+            },
+            {
+              "action": "A flashlight beside a silver zipper slider on a bench",
+              "references": [
+                "place",
+                "object"
+              ],
+              "camera": "extreme close-up",
+              "narration": "Hoy ha entrado otro excursionista. Quiero decirle que no respire. Solo consigo mover un diente.",
+              "prompt": "A flashlight beside a silver zipper slider on a bench, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "pine walls of a snowy mountain hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "extreme close-up",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper"
+            }
+          ]
+        },
+        "image_seed_base": 2061210200,
+        "format": "cinematic-5",
+        "episode_number": 0,
+        "interactive": {
+          "id": "el-saco",
+          "parts": 3,
+          "path": "AA"
+        }
+      }
+    ],
+    "AB": [
+      {
+        "title": "La habitación que respiraba",
+        "hook": "El cerrojo se cerró por fuera.",
+        "narration": "El cerrojo se cerró por fuera. El guarda y yo habíamos salido juntos y acababa de dejar mi propia voz encerrada en el refugio. Desde la ventana vimos que el saco volvía a quedarse plano. El guarda abrió la boca para decir algo y una bisagra chirrió a nuestra espalda. Con cada bocanada de aire, los tablones de la fachada se acercaban entre sí. Del tejado colgaba una anilla de metal del tamaño de una rueda. El guarda me enseñó su muñeca. También le faltaba una cicatriz. Dijo que la primera noche había cerrado un saco pequeño, de los que se usan para niños. Bajamos corriendo hasta el pueblo. En la última curva me volví. Dos hileras de pinos se entrelazaban por encima del camino, diente a diente. Al amanecer, desde el helicóptero de rescate, encontraron un saco verde en mitad de la nieve. En el parte consta que dentro se oían las campanas del pueblo.",
+        "caption": "Eché el cerrojo. El primer diente de la cremallera medía diez metros. ¿Dónde habrías dejado de correr?\n\nEl saco de dormir · 3/3. Este es el final de la ruta elegida. Comparte la primera parte con quien habría tomado la otra decisión.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "scenes": [
+          "Iron bolt firmly closed on the outside of a timber cabin, timber hut in snowy forest, tight view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "An empty flattened bag behind a frosted cabin window, dark green sleeping bag with silver zipper, exterior view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "Huge silver pull ring hanging from the timber roof, timber hut in snowy forest, low angle view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A tiny empty green bedroll beneath a cabin window, timber hut in snowy forest, oblique view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "Two rows of snow covered pines interlocking over a narrow path, timber hut in snowy forest, deep perspective, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "One small green bedroll on an enormous unbroken white snowfield, dark green sleeping bag with silver zipper, high aerial view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        ],
+        "storyboard": {
+          "version": 1,
+          "continuity": {
+            "place": "timber hut in snowy forest",
+            "object": "dark green sleeping bag with silver zipper"
+          },
+          "shots": [
+            {
+              "action": "Iron bolt firmly closed on the outside of a timber cabin",
+              "references": [
+                "place"
+              ],
+              "camera": "tight view",
+              "narration": "El cerrojo se cerró por fuera. El guarda y yo habíamos salido juntos y acababa de dejar mi propia voz encerrada en el refugio.",
+              "prompt": "Iron bolt firmly closed on the outside of a timber cabin, timber hut in snowy forest, tight view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "An empty flattened bag behind a frosted cabin window",
+              "references": [
+                "object"
+              ],
+              "camera": "exterior view",
+              "narration": "Desde la ventana vimos que el saco volvía a quedarse plano. El guarda abrió la boca para decir algo y una bisagra chirrió a nuestra espalda.",
+              "prompt": "An empty flattened bag behind a frosted cabin window, dark green sleeping bag with silver zipper, exterior view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "Huge silver pull ring hanging from the timber roof",
+              "references": [
+                "place"
+              ],
+              "camera": "low angle view",
+              "narration": "Con cada bocanada de aire, los tablones de la fachada se acercaban entre sí. Del tejado colgaba una anilla de metal del tamaño de una rueda.",
+              "prompt": "Huge silver pull ring hanging from the timber roof, timber hut in snowy forest, low angle view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A tiny empty green bedroll beneath a cabin window",
+              "references": [
+                "place"
+              ],
+              "camera": "oblique view",
+              "narration": "El guarda me enseñó su muñeca. También le faltaba una cicatriz. Dijo que la primera noche había cerrado un saco pequeño, de los que se usan para niños.",
+              "prompt": "A tiny empty green bedroll beneath a cabin window, timber hut in snowy forest, oblique view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "Two rows of snow covered pines interlocking over a narrow path",
+              "references": [
+                "place"
+              ],
+              "camera": "deep perspective",
+              "narration": "Bajamos corriendo hasta el pueblo. En la última curva me volví. Dos hileras de pinos se entrelazaban por encima del camino, diente a diente.",
+              "prompt": "Two rows of snow covered pines interlocking over a narrow path, timber hut in snowy forest, deep perspective, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "One small green bedroll on an enormous unbroken white snowfield",
+              "references": [
+                "object"
+              ],
+              "camera": "high aerial view",
+              "narration": "Al amanecer, desde el helicóptero de rescate, encontraron un saco verde en mitad de la nieve. En el parte consta que dentro se oían las campanas del pueblo.",
+              "prompt": "One small green bedroll on an enormous unbroken white snowfield, dark green sleeping bag with silver zipper, high aerial view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            }
+          ]
+        },
+        "image_seed_base": 2061200300,
+        "publish_date": "2026-12-29",
+        "editorial_protocol": "scene-first-v1",
+        "cover_scene_index": 0,
+        "interactive": {
+          "id": "el-saco",
+          "parts": 3,
+          "path": "AB"
+        }
+      },
+      {
+        "title": "La habitación que respiraba",
+        "hook": "El cerrojo se cerró por fuera.",
+        "narration": "El cerrojo se cerró por fuera. Dejamos mi voz dentro del refugio. Al respirar, las paredes empezaron a juntarse. El guarda ya conocía esa cremallera. Corrimos hacia el pueblo mientras dos hileras de pinos se entrelazaban sobre el camino. El helicóptero solo encontró un saco en la nieve. Desde dentro se oían las campanas del pueblo.",
+        "caption": "Eché el cerrojo. El primer diente de la cremallera medía diez metros. ¿Dónde habrías dejado de correr?\n\nEl saco de dormir · 3/3. Este es el final de la ruta elegida. Comparte la primera parte con quien habría tomado la otra decisión.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "scenes": [
+          "Iron bolt firmly closed on the outside of a timber cabin, timber hut in snowy forest, tight view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "An empty flattened bag behind a frosted cabin window, dark green sleeping bag with silver zipper, exterior view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A tiny empty green bedroll beneath a cabin window, timber hut in snowy forest, oblique view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "One small green bedroll on an enormous unbroken white snowfield, dark green sleeping bag with silver zipper, high aerial view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        ],
+        "storyboard": {
+          "version": 1,
+          "continuity": {
+            "place": "timber hut in snowy forest",
+            "object": "dark green sleeping bag with silver zipper"
+          },
+          "shots": [
+            {
+              "action": "Iron bolt firmly closed on the outside of a timber cabin",
+              "references": [
+                "place"
+              ],
+              "camera": "tight view",
+              "narration": "El cerrojo se cerró por fuera. Dejamos mi voz dentro del refugio.",
+              "prompt": "Iron bolt firmly closed on the outside of a timber cabin, timber hut in snowy forest, tight view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "timber hut in snowy forest",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "tight view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "timber hut in snowy forest"
+            },
+            {
+              "action": "An empty flattened bag behind a frosted cabin window",
+              "references": [
+                "object"
+              ],
+              "camera": "exterior view",
+              "narration": "Al respirar, las paredes empezaron a juntarse.",
+              "prompt": "An empty flattened bag behind a frosted cabin window, dark green sleeping bag with silver zipper, exterior view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "timber hut in snowy forest",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "exterior view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "dark green sleeping bag with silver zipper"
+            },
+            {
+              "action": "A tiny empty green bedroll beneath a cabin window",
+              "references": [
+                "place"
+              ],
+              "camera": "oblique view",
+              "narration": "El guarda ya conocía esa cremallera. Corrimos hacia el pueblo mientras dos hileras de pinos se entrelazaban sobre el camino.",
+              "prompt": "A tiny empty green bedroll beneath a cabin window, timber hut in snowy forest, oblique view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "timber hut in snowy forest",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "oblique view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "timber hut in snowy forest"
+            },
+            {
+              "action": "One small green bedroll on an enormous unbroken white snowfield",
+              "references": [
+                "object"
+              ],
+              "camera": "high aerial view",
+              "narration": "El helicóptero solo encontró un saco en la nieve. Desde dentro se oían las campanas del pueblo.",
+              "prompt": "One small green bedroll on an enormous unbroken white snowfield, dark green sleeping bag with silver zipper, high aerial view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "timber hut in snowy forest",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "high aerial view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "dark green sleeping bag with silver zipper"
+            }
+          ]
+        },
+        "image_seed_base": 2061210300,
+        "format": "cinematic-5",
+        "episode_number": 0,
+        "interactive": {
+          "id": "el-saco",
+          "parts": 3,
+          "path": "AB"
+        }
+      }
+    ],
+    "BA": [
+      {
+        "title": "El hueco bajo la cama",
+        "hook": "Al cruzar el corte volví a ser un niño.",
+        "narration": "Al cruzar el corte volví a ser un niño. Caí sobre la alfombra de nuestra habitación. Llevaba puesto mi viejo pijama de rayas. Mi hermana estaba sentada al otro extremo de la cuerda, junto a la cama. Llevaba un guante rojo y tenía la mano desnuda metida debajo del colchón. Me pidió que sujetara la cuerda mientras ella cerraba el agujero. Al levantar la colcha vi el banco del refugio, mi linterna y la nieve que subía. Desde el pasillo, mamá nos llamó para cenar. Hacía veinte años que no oía su voz. Mi hermana me quitó la navaja y cortó la cuerda. Cenamos los cuatro aquella noche. Cuando pregunté si podíamos volver a la montaña, mi madre se levantó y cerró con llave la puerta de nuestra habitación. Antes de dormir la oí al teléfono. Decía que ya había recuperado a los dos niños. Ahora necesitaba saber qué hacer con el hombre que seguía debajo de la cama.",
+        "caption": "Entré por el corte para recuperar a mi hermana. Mi madre ya nos esperaba. ¿Qué edad tenía quien cruzó el corte?\n\nEl saco de dormir · 3/3. Este es el final de la ruta elegida. Comparte la primera parte con quien habría tomado la otra decisión.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "scenes": [
+          "A narrow slit in green nylon revealing a child's bedroom floor, dark green sleeping bag with silver zipper, first person close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A single red mitten next to a yellow rope on a striped rug, old family room with pine walls, floor level detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A view under a bed of a snowy wooden bench and a torch, dark green sleeping bag with silver zipper, ground level view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A severed yellow rope and a pocketknife on a striped rug, old family room with pine walls, still life detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "Four steaming bowls of soup on a small wooden table, old family room with pine walls, wide symmetric view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A telephone cord disappearing beneath a small wooden bed, old family room with pine walls, low doorway view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        ],
+        "storyboard": {
+          "version": 1,
+          "continuity": {
+            "place": "old family room with pine walls",
+            "object": "dark green sleeping bag with silver zipper"
+          },
+          "shots": [
+            {
+              "action": "A narrow slit in green nylon revealing a child's bedroom floor",
+              "references": [
+                "object"
+              ],
+              "camera": "first person close-up",
+              "narration": "Al cruzar el corte volví a ser un niño. Caí sobre la alfombra de nuestra habitación. Llevaba puesto mi viejo pijama de rayas.",
+              "prompt": "A narrow slit in green nylon revealing a child's bedroom floor, dark green sleeping bag with silver zipper, first person close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A single red mitten next to a yellow rope on a striped rug",
+              "references": [
+                "place"
+              ],
+              "camera": "floor level detail",
+              "narration": "Mi hermana estaba sentada al otro extremo de la cuerda, junto a la cama. Llevaba un guante rojo y tenía la mano desnuda metida debajo del colchón.",
+              "prompt": "A single red mitten next to a yellow rope on a striped rug, old family room with pine walls, floor level detail, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A view under a bed of a snowy wooden bench and a torch",
+              "references": [
+                "object"
+              ],
+              "camera": "ground level view",
+              "narration": "Me pidió que sujetara la cuerda mientras ella cerraba el agujero. Al levantar la colcha vi el banco del refugio, mi linterna y la nieve que subía.",
+              "prompt": "A view under a bed of a snowy wooden bench and a torch, dark green sleeping bag with silver zipper, ground level view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A severed yellow rope and a pocketknife on a striped rug",
+              "references": [
+                "place"
+              ],
+              "camera": "still life detail",
+              "narration": "Desde el pasillo, mamá nos llamó para cenar. Hacía veinte años que no oía su voz. Mi hermana me quitó la navaja y cortó la cuerda.",
+              "prompt": "A severed yellow rope and a pocketknife on a striped rug, old family room with pine walls, still life detail, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "Four steaming bowls of soup on a small wooden table",
+              "references": [
+                "place"
+              ],
+              "camera": "wide symmetric view",
+              "narration": "Cenamos los cuatro aquella noche. Cuando pregunté si podíamos volver a la montaña, mi madre se levantó y cerró con llave la puerta de nuestra habitación.",
+              "prompt": "Four steaming bowls of soup on a small wooden table, old family room with pine walls, wide symmetric view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A telephone cord disappearing beneath a small wooden bed",
+              "references": [
+                "place"
+              ],
+              "camera": "low doorway view",
+              "narration": "Antes de dormir la oí al teléfono. Decía que ya había recuperado a los dos niños. Ahora necesitaba saber qué hacer con el hombre que seguía debajo de la cama.",
+              "prompt": "A telephone cord disappearing beneath a small wooden bed, old family room with pine walls, low doorway view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            }
+          ]
+        },
+        "image_seed_base": 2061200400,
+        "publish_date": "2026-12-29",
+        "editorial_protocol": "scene-first-v1",
+        "cover_scene_index": 0,
+        "interactive": {
+          "id": "el-saco",
+          "parts": 3,
+          "path": "BA"
+        }
+      },
+      {
+        "title": "El hueco bajo la cama",
+        "hook": "Al cruzar el corte volví a ser un niño.",
+        "narration": "Al cruzar el corte volví a ser un niño. Caí en nuestra habitación. Mi hermana me esperaba con la cuerda amarilla. Mamá nos llamó a cenar y mi hermana cortó la cuerda. Volvimos a ser cuatro en la mesa. Esa noche mamá llamó por teléfono. Ya tenía a sus dos niños. Preguntó qué hacer con el hombre que seguía debajo de la cama.",
+        "caption": "Entré por el corte para recuperar a mi hermana. Mi madre ya nos esperaba. ¿Qué edad tenía quien cruzó el corte?\n\nEl saco de dormir · 3/3. Este es el final de la ruta elegida. Comparte la primera parte con quien habría tomado la otra decisión.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "scenes": [
+          "A narrow slit in green nylon revealing a child's bedroom floor, dark green sleeping bag with silver zipper, first person close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A single red mitten next to a yellow rope on a striped rug, old family room with pine walls, floor level detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A severed yellow rope and a pocketknife on a striped rug, old family room with pine walls, still life detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A telephone cord disappearing beneath a small wooden bed, old family room with pine walls, low doorway view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        ],
+        "storyboard": {
+          "version": 1,
+          "continuity": {
+            "place": "old family room with pine walls",
+            "object": "dark green sleeping bag with silver zipper"
+          },
+          "shots": [
+            {
+              "action": "A narrow slit in green nylon revealing a child's bedroom floor",
+              "references": [
+                "object"
+              ],
+              "camera": "first person close-up",
+              "narration": "Al cruzar el corte volví a ser un niño. Caí en nuestra habitación.",
+              "prompt": "A narrow slit in green nylon revealing a child's bedroom floor, dark green sleeping bag with silver zipper, first person close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "old family room with pine walls",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "first person close-up",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "dark green sleeping bag with silver zipper"
+            },
+            {
+              "action": "A single red mitten next to a yellow rope on a striped rug",
+              "references": [
+                "place"
+              ],
+              "camera": "floor level detail",
+              "narration": "Mi hermana me esperaba con la cuerda amarilla.",
+              "prompt": "A single red mitten next to a yellow rope on a striped rug, old family room with pine walls, floor level detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "old family room with pine walls",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "floor level detail",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "old family room with pine walls"
+            },
+            {
+              "action": "A severed yellow rope and a pocketknife on a striped rug",
+              "references": [
+                "place"
+              ],
+              "camera": "still life detail",
+              "narration": "Mamá nos llamó a cenar y mi hermana cortó la cuerda. Volvimos a ser cuatro en la mesa.",
+              "prompt": "A severed yellow rope and a pocketknife on a striped rug, old family room with pine walls, still life detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "old family room with pine walls",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "still life detail",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "old family room with pine walls"
+            },
+            {
+              "action": "A telephone cord disappearing beneath a small wooden bed",
+              "references": [
+                "place"
+              ],
+              "camera": "low doorway view",
+              "narration": "Esa noche mamá llamó por teléfono. Ya tenía a sus dos niños. Preguntó qué hacer con el hombre que seguía debajo de la cama.",
+              "prompt": "A telephone cord disappearing beneath a small wooden bed, old family room with pine walls, low doorway view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "old family room with pine walls",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "low doorway view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "old family room with pine walls"
+            }
+          ]
+        },
+        "image_seed_base": 2061210400,
+        "format": "cinematic-5",
+        "episode_number": 0,
+        "interactive": {
+          "id": "el-saco",
+          "parts": 3,
+          "path": "BA"
+        }
+      }
+    ],
+    "BB": [
+      {
+        "title": "El segundo guante",
+        "hook": "La cuerda terminaba en mi muñeca.",
+        "narration": "La cuerda terminaba en mi muñeca. Después de seguirla entre los pinos, regresé a la puerta del refugio. El guante rojo se movía bajo mi manga. Me lo quité despacio. En la palma había un trozo de papel cuadriculado. Reconocí la letra torcida de mi hermana. Era un plano de nuestra habitación. Bajo la cama había dibujado un círculo verde. A su lado, una flecha señalaba el armario. Sobre la nieve se alzaba la puerta de aquel armario. Tiré del pomo. Mi hermana salió de espaldas, mucho mayor que yo. Me abrazó tan fuerte que noté los dos nudos de la cuerda clavándose en el pecho. Dijo que llevaba cincuenta inviernos intentando sacarme del bosque. Le pregunté por qué seguía usando aquellos guantes si ya no le cabían ni en los dedos. Señaló el refugio. A través del cristal vi a dos niños jugando con una cuerda. Cada vez que uno tiraba, mi hermana y yo dábamos un paso hacia atrás.",
+        "caption": "Seguí la cuerda hasta el bosque. Mi hermana había envejecido cincuenta años. ¿Quién sujetaba el otro extremo?\n\nEl saco de dormir · 3/3. Este es el final de la ruta elegida. Comparte la primera parte con quien habría tomado la otra decisión.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "scenes": [
+          "A red mitten caught in the yellow rope at a cabin doorway, snowy pine forest beside a timber hut, close view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A folded piece of squared paper resting on a tiny red mitten, snowy pine forest beside a timber hut, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A single wooden wardrobe door upright in a snowy forest, snowy pine forest beside a timber hut, front view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "Two tight knots in yellow rope on the doorstep, snowy pine forest beside a timber hut, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "Two child sized red mittens on an old wooden windowsill, snowy pine forest beside a timber hut, side view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "Two small seated silhouettes holding a taut rope behind frosted glass, snowy pine forest beside a timber hut, exterior wide view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        ],
+        "storyboard": {
+          "version": 1,
+          "continuity": {
+            "place": "snowy pine forest beside a timber hut"
+          },
+          "shots": [
+            {
+              "action": "A red mitten caught in the yellow rope at a cabin doorway",
+              "references": [
+                "place"
+              ],
+              "camera": "close view",
+              "narration": "La cuerda terminaba en mi muñeca. Después de seguirla entre los pinos, regresé a la puerta del refugio. El guante rojo se movía bajo mi manga.",
+              "prompt": "A red mitten caught in the yellow rope at a cabin doorway, snowy pine forest beside a timber hut, close view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A folded piece of squared paper resting on a tiny red mitten",
+              "references": [
+                "place"
+              ],
+              "camera": "overhead view",
+              "narration": "Me lo quité despacio. En la palma había un trozo de papel cuadriculado. Reconocí la letra torcida de mi hermana. Era un plano de nuestra habitación.",
+              "prompt": "A folded piece of squared paper resting on a tiny red mitten, snowy pine forest beside a timber hut, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "A single wooden wardrobe door upright in a snowy forest",
+              "references": [
+                "place"
+              ],
+              "camera": "front view",
+              "narration": "Bajo la cama había dibujado un círculo verde. A su lado, una flecha señalaba el armario. Sobre la nieve se alzaba la puerta de aquel armario.",
+              "prompt": "A single wooden wardrobe door upright in a snowy forest, snowy pine forest beside a timber hut, front view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "Two tight knots in yellow rope on the doorstep",
+              "references": [
+                "place"
+              ],
+              "camera": "extreme close-up",
+              "narration": "Tiré del pomo. Mi hermana salió de espaldas, mucho mayor que yo. Me abrazó tan fuerte que noté los dos nudos de la cuerda clavándose en el pecho.",
+              "prompt": "Two tight knots in yellow rope on the doorstep, snowy pine forest beside a timber hut, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "Two child sized red mittens on an old wooden windowsill",
+              "references": [
+                "place"
+              ],
+              "camera": "side view",
+              "narration": "Dijo que llevaba cincuenta inviernos intentando sacarme del bosque. Le pregunté por qué seguía usando aquellos guantes si ya no le cabían ni en los dedos.",
+              "prompt": "Two child sized red mittens on an old wooden windowsill, snowy pine forest beside a timber hut, side view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            },
+            {
+              "action": "Two small seated silhouettes holding a taut rope behind frosted glass",
+              "references": [
+                "place"
+              ],
+              "camera": "exterior wide view",
+              "narration": "Señaló el refugio. A través del cristal vi a dos niños jugando con una cuerda. Cada vez que uno tiraba, mi hermana y yo dábamos un paso hacia atrás.",
+              "prompt": "Two small seated silhouettes holding a taut rope behind frosted glass, snowy pine forest beside a timber hut, exterior wide view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+            }
+          ]
+        },
+        "image_seed_base": 2061200500,
+        "publish_date": "2026-12-29",
+        "editorial_protocol": "scene-first-v1",
+        "cover_scene_index": 0,
+        "interactive": {
+          "id": "el-saco",
+          "parts": 3,
+          "path": "BB"
+        }
+      },
+      {
+        "title": "El segundo guante",
+        "hook": "La cuerda terminaba en mi muñeca.",
+        "narration": "La cuerda terminaba en mi muñeca. Bajo el guante encontré un plano. En la nieve apareció la puerta de nuestro armario. Mi hermana salió de espaldas. Llevaba cincuenta inviernos intentando rescatarme. En la ventana del refugio vi a dos niños jugando con una cuerda. Cada vez que tiraban, mi hermana y yo dábamos un paso hacia atrás.",
+        "caption": "Seguí la cuerda hasta el bosque. Mi hermana había envejecido cincuenta años. ¿Quién sujetaba el otro extremo?\n\nEl saco de dormir · 3/3. Este es el final de la ruta elegida. Comparte la primera parte con quien habría tomado la otra decisión.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "scenes": [
+          "A red mitten caught in the yellow rope at a cabin doorway, snowy pine forest beside a timber hut, close view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "A folded piece of squared paper resting on a tiny red mitten, snowy pine forest beside a timber hut, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "Two tight knots in yellow rope on the doorstep, snowy pine forest beside a timber hut, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "Two small seated silhouettes holding a taut rope behind frosted glass, snowy pine forest beside a timber hut, exterior wide view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        ],
+        "storyboard": {
+          "version": 1,
+          "continuity": {
+            "place": "snowy pine forest beside a timber hut"
+          },
+          "shots": [
+            {
+              "action": "A red mitten caught in the yellow rope at a cabin doorway",
+              "references": [
+                "place"
+              ],
+              "camera": "close view",
+              "narration": "La cuerda terminaba en mi muñeca. Bajo el guante encontré un plano.",
+              "prompt": "A red mitten caught in the yellow rope at a cabin doorway, snowy pine forest beside a timber hut, close view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "snowy pine forest beside a timber hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "close view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "snowy pine forest beside a timber hut"
+            },
+            {
+              "action": "A folded piece of squared paper resting on a tiny red mitten",
+              "references": [
+                "place"
+              ],
+              "camera": "overhead view",
+              "narration": "En la nieve apareció la puerta de nuestro armario.",
+              "prompt": "A folded piece of squared paper resting on a tiny red mitten, snowy pine forest beside a timber hut, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "snowy pine forest beside a timber hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "overhead view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "snowy pine forest beside a timber hut"
+            },
+            {
+              "action": "Two tight knots in yellow rope on the doorstep",
+              "references": [
+                "place"
+              ],
+              "camera": "extreme close-up",
+              "narration": "Mi hermana salió de espaldas. Llevaba cincuenta inviernos intentando rescatarme.",
+              "prompt": "Two tight knots in yellow rope on the doorstep, snowy pine forest beside a timber hut, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "snowy pine forest beside a timber hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "extreme close-up",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "snowy pine forest beside a timber hut"
+            },
+            {
+              "action": "Two small seated silhouettes holding a taut rope behind frosted glass",
+              "references": [
+                "place"
+              ],
+              "camera": "exterior wide view",
+              "narration": "En la ventana del refugio vi a dos niños jugando con una cuerda. Cada vez que tiraban, mi hermana y yo dábamos un paso hacia atrás.",
+              "prompt": "Two small seated silhouettes holding a taut rope behind frosted glass, snowy pine forest beside a timber hut, exterior wide view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+              "location": "snowy pine forest beside a timber hut",
+              "lighting": "cold blue light and amber reflections",
+              "emotion": "unease",
+              "framing": "exterior wide view",
+              "wardrobe": "not applicable",
+              "characters": "no featured face",
+              "objects": "snowy pine forest beside a timber hut"
+            }
+          ]
+        },
+        "image_seed_base": 2061210500,
+        "format": "cinematic-5",
+        "episode_number": 0,
+        "interactive": {
+          "id": "el-saco",
+          "parts": 3,
+          "path": "BB"
+        }
+      }
+    ]
+  }
+}

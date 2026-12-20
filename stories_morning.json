@@ -3173,5 +3173,87 @@
     "publish_date": "2026-12-26",
     "editorial_protocol": "scene-first-v1",
     "image_seed_base": 2026622609
+  },
+  {
+    "title": "El molde de escayola",
+    "hook": "La escayola empezó a sudar.",
+    "narration": "La escayola empezó a sudar. Llevaba media hora solo en el taller de mi padre, sacando de sus cajas los moldes que ya no usaba. Casi todos eran manos abiertas. Los hacía para que los aprendices practicaran con las sombras entre los dedos. Había uno distinto, un puño cerrado. De la muñeca caían gotas sobre la mesa. Pasé el dedo por una de ellas. Estaba caliente. Fui a por un trapo y oí un chasquido. El meñique acababa de enderezarse. Después se abrió el anular. Pensé que se estaba rompiendo la escayola y puse debajo un plato para recoger los trozos. Al abrirse el último dedo, cayó la llave del taller. Reconocí la muesca que le hice de pequeño intentando abrir una lata de pintura. Me llevé la mano al bolsillo. La llave seguía allí. Al intentar sacarla, mis dedos se cerraron de golpe. Ahora oigo a mi hijo buscar un plato.",
+    "caption": "Una mano de escayola está sudando. Los dedos se abren uno a uno.\n\n¿Esperarías a ver qué guarda en el puño?\n\nPásaselo a quien aún guarda las llaves de casa de sus padres.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
+    "scenes": [
+      "Droplets running down a white plaster fist, life size plaster fist, tight macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "Rows of open plaster hands beside a single closed fist, dusty sculpture workshop with wooden benches, wide view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "Warm droplets on a dust covered wooden workbench, dusty sculpture workshop with wooden benches, low side view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "Plaster fist with one straight little finger above a plate, life size plaster fist, close shot, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "An old iron key on a chipped enamel plate, dusty sculpture workshop with wooden benches, top view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A small white plate at the edge of a dusty bench, dusty sculpture workshop with wooden benches, life size plaster fist, low view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "dusty sculpture workshop with wooden benches",
+        "object": "life size plaster fist"
+      },
+      "shots": [
+        {
+          "action": "Droplets running down a white plaster fist",
+          "references": [
+            "object"
+          ],
+          "camera": "tight macro view",
+          "narration": "La escayola empezó a sudar. Llevaba media hora solo en el taller de mi padre, sacando de sus cajas los moldes que ya no usaba.",
+          "prompt": "Droplets running down a white plaster fist, life size plaster fist, tight macro view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "Rows of open plaster hands beside a single closed fist",
+          "references": [
+            "place"
+          ],
+          "camera": "wide view",
+          "narration": "Casi todos eran manos abiertas. Los hacía para que los aprendices practicaran con las sombras entre los dedos. Había uno distinto, un puño cerrado.",
+          "prompt": "Rows of open plaster hands beside a single closed fist, dusty sculpture workshop with wooden benches, wide view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "Warm droplets on a dust covered wooden workbench",
+          "references": [
+            "place"
+          ],
+          "camera": "low side view",
+          "narration": "De la muñeca caían gotas sobre la mesa. Pasé el dedo por una de ellas. Estaba caliente. Fui a por un trapo y oí un chasquido.",
+          "prompt": "Warm droplets on a dust covered wooden workbench, dusty sculpture workshop with wooden benches, low side view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "Plaster fist with one straight little finger above a plate",
+          "references": [
+            "object"
+          ],
+          "camera": "close shot",
+          "narration": "El meñique acababa de enderezarse. Después se abrió el anular. Pensé que se estaba rompiendo la escayola y puse debajo un plato para recoger los trozos.",
+          "prompt": "Plaster fist with one straight little finger above a plate, life size plaster fist, close shot, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "An old iron key on a chipped enamel plate",
+          "references": [
+            "place"
+          ],
+          "camera": "top view",
+          "narration": "Al abrirse el último dedo, cayó la llave del taller. Reconocí la muesca que le hice de pequeño intentando abrir una lata de pintura.",
+          "prompt": "An old iron key on a chipped enamel plate, dusty sculpture workshop with wooden benches, top view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "A small white plate at the edge of a dusty bench",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low view",
+          "narration": "Me llevé la mano al bolsillo. La llave seguía allí. Al intentar sacarla, mis dedos se cerraron de golpe. Ahora oigo a mi hijo buscar un plato.",
+          "prompt": "A small white plate at the edge of a dusty bench, dusty sculpture workshop with wooden benches, life size plaster fist, low view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        }
+      ]
+    },
+    "image_seed_base": 20612709,
+    "publish_date": "2026-12-27",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
   }
 ]

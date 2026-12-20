@@ -86,8 +86,11 @@ def generate_branded_voice(story, out):
     text = story['narration']
     if scene_first.enabled(story):
         options['cold_open'], text, _ = scene_first.split(story)
+    ending = OUTRO_PHRASE
+    if story.get('interactive', {}).get('options'):
+        ending = "¿Qué harías tú? Vota en la encuesta de este reel. Tú decides cómo sigue."
     return generate_branded_narration(
-        episode_intro(story), text, OUTRO_PHRASE, out, phrases, **options)
+        episode_intro(story), text, ending, out, phrases, **options)
 
 
 def ass_time(seconds):
@@ -503,6 +506,7 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
                     + [(img, bounds[i + 1] - bounds[i]) for i, img in enumerate(images)]
                     + [(outro, duration - outro_start)])
     animated_inputs = []
+    zipper = False
     if branding is not None:
         from scripts.brand_animation import render_brand
         story = json.loads((out / 'brand_story.json').read_text())
@@ -511,6 +515,11 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
         for kind, seconds in [('intro', intro_end-lead), ('outro', duration-outro_start)]:
             clip = render_brand(story, kind, seconds, brand_dir)
             animated_inputs.extend(['-i', str(clip.resolve())])
+        arc = story.get('interactive', {})
+        if lead and arc.get('id') == 'el-saco' and arc.get('path') == '':
+            insert = render_brand(story, 'zipper', lead, brand_dir)
+            animated_inputs.extend(['-i', str(insert.resolve())])
+            zipper = True
     lines = []
     for image, seconds in timeline:
         if (image.parent.resolve() != out.resolve() or "'" in image.name
@@ -533,6 +542,10 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
                f"[4:v]setpts=PTS-STARTPTS+{outro_start}/TB[outro];"
                f"[base][intro]overlay=eof_action=pass:enable='gte(t,{lead})*lt(t,{intro_end})'[opened];"
                f"[opened][outro]overlay=eof_action=pass:enable='gte(t,{outro_start})',"
+               "ass=subtitles.ass[v]")
+    if zipper:
+        vf = vf.replace("ass=subtitles.ass[v]", "null[story]")
+        vf += (f";[story][5:v]overlay=eof_action=pass:enable='lt(t,{lead})',"
                "ass=subtitles.ass[v]")
     af = (f"[1:a]volume=1[voice];[2:a]volume={music_gain:g}[music];"
           "[voice][music]amix=inputs=2:duration=first:normalize=0,"

@@ -2,9 +2,11 @@ name: UMBRAL - Technical evidence (read-only Meta)
 on:
   schedule:
     - cron: '20 7,8,19,20 * * *'
+    - cron: '35 22 24,28 12 *'  # Poll recovery before overnight generation
+    - cron: '20 0 25,29 12 *'
   push:
-    branches: ['integration/av-learning-v2']
-    paths: ['.github/workflows/technical_evidence.yml']
+    branches: ['integration/av-learning-v2', 'main']
+    paths: ['.github/workflows/technical_evidence.yml', 'interactive/el-saco.json']
   workflow_dispatch:
 permissions:
   contents: read
@@ -24,7 +26,7 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - run: python -m scripts.technical_evidence
   collect:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    if: github.ref == 'refs/heads/main' && (github.event.schedule == '20 7,8,19,20 * * *' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -43,3 +45,47 @@ jobs:
         run: python -m scripts.collect_technical_insights
       - name: Evaluate observations without changing publication policy
         run: python -m scripts.technical_evidence
+
+  poll-read:
+    if: github.repository == 'fedry23/umbral-automation' && github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check native poll read support on a verified non-poll Reel
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python -m scripts.route_poll --probe
+
+  select-chapter:
+    if: github.repository == 'fedry23/umbral-automation' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 7
+    concurrency:
+      group: umbral-closed-poll
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Read the native poll and prepare the selected route
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python -m scripts.route_poll
+      - name: Save only the selected future script, cut and decision together
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- stories.json; then exit 0; fi
+          git add -- stories.json cinematic5/scheduled.json interactive/decisions/
+          test "$(git diff --cached --name-only | wc -l)" -eq 3
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'UMBRAL | Fijar continuación de la encuesta cerrada'
+          git push origin HEAD:main
