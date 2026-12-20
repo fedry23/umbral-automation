@@ -67,6 +67,7 @@ jobs:
 
           root = Path(".")
           receipt = root / "docs" / "published" / (premiere.KEY + ".json")
+          stage = "receipt"
           try:
               if not receipt.exists():
                   route_poll.probe(root, publish_daily.api)
@@ -79,19 +80,32 @@ jobs:
                       or row.get("date") != premiere.DAY
                       or not re.fullmatch(r"[0-9]+", media)):
                   raise ValueError("Unexpected premiere receipt")
+              stage = "account"
               route_poll.authorize(publish_daily.api)
+              stage = "fetch"
               response = publish_daily.api("GET", media + "/poll_attachment")
               data = response.get("data", response) if isinstance(response, dict) else response
               if not data:
                   print("POLL_EMPTY • Meta todavía no devuelve la encuesta.")
                   raise SystemExit(2)
-              data = ig_poll.unpack(response, ig_poll.options(premiere.script(root)))
+              stage = "options"
+              sample = data[0] if isinstance(data, list) and len(data) == 1 else data
+              expected = ig_poll.options(premiere.script(root))
+              fields = ("option_a", "option_b", "option_c", "option_d", "expiration_timestamp", "total_votes", "poll_attachment", "poll", "id")
+              if isinstance(sample, dict):
+                  print("POLL_SHAPE", type(data).__name__, *(k for k in fields if k in sample),
+                        "options_match", all(sample.get(k) == v for k, v in expected.items()),
+                        "expiry_type", type(sample.get("expiration_timestamp")).__name__)
+              else:
+                  print("POLL_SHAPE", type(data).__name__, len(data) if isinstance(data, list) else "-")
+              data = ig_poll.unpack(response, expected)
+              stage = "expiry"
               expires = ig_poll.expiration(data.get("expiration_timestamp"))
               if expires <= ig_poll.expiration(row["published_at"]):
                   raise ValueError("Unexpected poll expiration")
               print("POLL_PREMIERE_VERIFIED • Opciones A/B verificadas. Caduca:", expires.isoformat())
           except (ValueError, KeyError, TypeError, OSError, RuntimeError, OverflowError) as error:
-              print("POLL_UNVERIFIED • Sin voto ni reenvío:", type(error).__name__)
+              print("POLL_UNVERIFIED • Sin voto ni reenvío:", stage, type(error).__name__)
               raise SystemExit(1) from None
           PY
 
