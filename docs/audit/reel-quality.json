@@ -1,18 +1,7 @@
 {
   "status": "READ_ONLY_AUDIT",
-  "reels_checked": 68,
-  "issues": [
-    {
-      "id": "18113016677238522",
-      "issue": "duplicate_daily_marker",
-      "other": "18497985145109554"
-    },
-    {
-      "id": "18096307043444916",
-      "issue": "duplicate_daily_marker",
-      "other": "18120436877062076"
-    }
-  ],
+  "reels_checked": 71,
+  "issues": [],
   "auto_delete": false,
   "auto_publish": false,
   "note": "Subjective audio, story and image quality requires source-artifact validation and review."
