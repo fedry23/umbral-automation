@@ -9,7 +9,7 @@ import unittest
 from unittest.mock import Mock, patch
 
 import yaml
-from scripts import ig_poll, publish_daily as pub, route_poll as route
+from scripts import premiere, ig_poll, publish_daily as pub, route_poll as route
 from scripts.editorial_preflight import inspect
 from scripts.cinematic5 import validate
 from scripts.storyboard import validate_storyboard
@@ -19,7 +19,8 @@ DATES = [DAY, "2026-12-25", "2026-12-29"]
 UTC = timezone.utc
 POSTED = datetime(2026, 12, 21, 20, tzinfo=UTC)
 NOW = POSTED + timedelta(days=3, hours=1)
-FIRST = route.scheduled(route.load(Path("stories.json")), DAY)
+FIRST = premiere.script()
+FIRST = {**FIRST, "publish_date":DAY, "interactive":{**FIRST["interactive"],"premiere":False}}
 PAIR = ig_poll.options(FIRST)
 
 
@@ -115,6 +116,8 @@ class Simulation(unittest.TestCase):
         # Later production checkouts already contain a winner. Isolate that
         # evolving input so tomorrow's tests still start from an undecided state.
         plan=route.load(root/"interactive/el-saco.json")
+        # Simulate the special launch followed by two ordinary December slots.
+        shutil.copyfile("interactive/estreno.json",root/"interactive/estreno.json")
         stories=route.load(root/"stories.json")
         cuts=route.load(root/"cinematic5/scheduled.json")
         for day in DATES[1:]:
@@ -127,11 +130,15 @@ class Simulation(unittest.TestCase):
 
     def response(self, root, i, letter=None):
         day=DATES[i]
-        story=route.scheduled(route.load(root/"stories.json"),day)
-        row=dict(verification="published_media_read_back", title=story["title"], slot="21",
-                 instagram_media_id=str(40+i),date=day, published_at=(POSTED+timedelta(days=i*4)).isoformat(),
+        if i==0:
+            day=premiere.DAY
+            story=premiere.script(root)
+        else:
+            story=route.scheduled(route.load(root/"stories.json"),day)
+        row=dict(verification="published_media_read_back", title=story["title"], slot="especial" if not i else "21",
+                 instagram_media_id=str(40+i),date=day, published_at=((POSTED+timedelta(days=i*4)) if i else datetime(2026,12,20,22,44,tzinfo=UTC)).isoformat(),
                  permalink="https://www.instagram.com/reel/fixture/")
-        route.dump(root/("docs/published/"+day+".json"),row)
+        route.dump(root/("docs/published/"+(day if i else premiere.KEY)+".json"),row)
         vote=tally(0,0,0) if not letter else tally(int(letter=="A"),int(letter=="B"),1)
         vote["expiration_timestamp"]+=i*4*86400
         return Mock(side_effect=[dict(id=pub.ACCOUNT,username="umbral.terror"),{**vote,**ig_poll.options(story)}])
@@ -148,7 +155,7 @@ class Simulation(unittest.TestCase):
                 self.assertEqual(choose.call_count,0 if i else 1)
                 self.assertTrue(all(a.args[0]=='GET' for a in read.call_args_list))
                 self.assertFalse(route.resolve(root,now,Mock(side_effect=AssertionError),Mock(side_effect=AssertionError)))
-                record=route.load(root/("interactive/decisions/"+DATES[i]+".json"))
+                record=route.load(root/("interactive/decisions/"+(DATES[i] if i else premiere.DAY)+".json"))
                 self.assertEqual(set(record),{"source","target","path","method"})
                 self.assertEqual(record["path"],path[:i+1])
                 target=DATES[i+1]

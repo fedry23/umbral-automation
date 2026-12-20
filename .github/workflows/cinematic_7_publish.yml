@@ -1,9 +1,9 @@
-name: UMBRAL - Publicar unica prueba cinematografica 7
+name: UMBRAL - Publicaciones especiales autorizadas
 
 on:
   push:
     branches: [main]
-    paths: ['ops/cinematic-7-publish.json']
+    paths: ['ops/cinematic-7-publish.json', 'ops/saco-estreno-publicar.json']
 
 permissions:
   contents: write
@@ -11,14 +11,14 @@ permissions:
   pages: write
 
 concurrency:
-  group: umbral-instagram-21
+  group: umbral-instagram-official
   cancel-in-progress: false
 
 jobs:
   publicar:
     # Publicación programada autorizada. La tarea antigua de ChatGPT está desactivada.
     # Bloqueo manual de emergencia: UMBRAL_META_PUBLISH_ENABLED=false en Variables.
-    if: ${{ github.event_name == 'push' && vars.UMBRAL_META_PUBLISH_ENABLED != 'false' }}
+    if: ${{ github.event_name == 'push' && !startsWith(github.event.head_commit.message, 'UMBRAL | Estrenar El saco de dormir') && vars.UMBRAL_META_PUBLISH_ENABLED != 'false' }}
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -173,3 +173,83 @@ jobs:
       - name: Aviso visible de fallo
         if: failure()
         run: echo '::error::UMBRAL fallo. Revisar pasos y recibo; no repetir publicaciones inciertas.'
+
+  estreno:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'fedry23/umbral-automation' && startsWith(github.event.head_commit.message, 'UMBRAL | Estrenar El saco de dormir') && vars.UMBRAL_META_PUBLISH_ENABLED != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      UMBRAL_PREMIERE: estreno-el-saco-1
+      UMBRAL_DURABLE_GUARD: '1'
+      UMBRAL_SLOT: '21'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Confirmar solicitud única y ausencia de un envío anterior
+        run: |
+          set -euo pipefail
+          test ! -f docs/published/estreno-el-saco-1.json
+          test ! -f docs/pending/estreno-el-saco-1.json
+          test -f ops/saco-estreno-publicar.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - uses: ./.github/actions/setup-render
+        with:
+          models: 'false'
+      - name: Descargar solo el montaje revisado y verificar voz, texto, vídeo y portada
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m scripts.premiere
+      - name: Servir el MP4 y la portada desde el sitio de UMBRAL
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p docs/reels
+          cp staged/estreno.mp4 docs/reels/estreno-el-saco-1.mp4
+          cp staged/cover.jpg docs/reels/estreno-el-saco-1.jpg
+          git add docs/reels/estreno-el-saco-1.mp4 docs/reels/estreno-el-saco-1.jpg
+          if ! git diff --cached --quiet; then
+            git commit -m 'UMBRAL | Vídeo y portada de la primera historia interactiva'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+      - name: Verificar los dos archivos exactos en HTTPS
+        env:
+          UMBRAL_COVER_REQUIRED: '1'
+          UMBRAL_VIDEO_FILE: docs/reels/estreno-el-saco-1.mp4
+          UMBRAL_VIDEO_URL: https://fedry23.github.io/umbral-automation/reels/estreno-el-saco-1.mp4
+          UMBRAL_COVER_FILE: docs/reels/estreno-el-saco-1.jpg
+          UMBRAL_COVER_URL: https://fedry23.github.io/umbral-automation/reels/estreno-el-saco-1.jpg
+        run: python scripts/wait_public_video.py
+      - name: Comprobar la cuenta y preparar el Reel con su encuesta nativa
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          python -m scripts.publish_daily prepare --date 2026-12-20 \
+            --video-url "$(cat staged/public_video_url.txt)" \
+            --cover-url "$(cat staged/public_cover_url.txt)"
+      - name: Registrar intención, enviar una sola vez y leer el resultado
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python -m scripts.publish_daily publish --date 2026-12-20
+      - name: Guardar el recibo de la edición especial por separado
+        if: always() && hashFiles('staged/published.json') != ''
+        run: |
+          set -euo pipefail
+          file=docs/published/estreno-el-saco-1.json
+          test ! -e "$file"
+          cp staged/published.json "$file"
+          git add "$file"
+          git commit -m 'UMBRAL | Registrar la entrega del primer capítulo interactivo'
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recibo-estreno-el-saco
+          path: staged/published.json
+          if-no-files-found: ignore

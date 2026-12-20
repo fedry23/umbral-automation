@@ -24,12 +24,12 @@ except ImportError:
         from series_identity import caption_heading, is_archive, receipt_marker_suffix, series_of
 
 try:
-    from . import ig_poll
+    from . import ig_poll, premiere
 except ImportError:
     try:
-        from scripts import ig_poll
+        from scripts import ig_poll, premiere
     except ModuleNotFoundError:
-        import ig_poll
+        import ig_poll, premiere
 
 GRAPH = "https://graph.facebook.com/" + os.getenv("GRAPH_API_VERSION", "v25.0")
 TZ = ZoneInfo("Europe/Madrid")
@@ -39,7 +39,19 @@ SLOT = os.getenv("UMBRAL_SLOT", "21")
 if SLOT not in ("09", "21"):
     raise ValueError("UMBRAL_SLOT debe ser 09 o 21")
 
+def special():
+    value = os.getenv("UMBRAL_PREMIERE")
+    if not value:
+        return False
+    if (value != premiere.KEY or SLOT != "21" or os.getenv("UMBRAL_TEST_MODE")
+            or os.getenv("UMBRAL_DYNAMIC_EPISODES") == "1"):
+        raise RuntimeError("Modo especial no válido")
+    return True
+
+
 def receipt_key(day):
+    if special():
+        return premiere.KEY
     return day + ("_09" if SLOT == "09" else "")
 
 
@@ -50,6 +62,8 @@ def now_local():
 
 def publication_date_allowed(day):
     """Only the owner-requested night recovery may cross midnight."""
+    if special():
+        return premiere.in_window(day, now_local())
     today = now_local().date().isoformat()
     return today == day or (
         SLOT == "21" and day == "2026-11-23" and today == "2026-11-24"
@@ -69,6 +83,8 @@ def test_release_allowed(day):
 
 
 def daily_marker(day):
+    if special():
+        return premiere.MARKER
     if test_release_allowed(day):
         episode = "7" if os.getenv("UMBRAL_TEST_MODE") == "cinematic-episode-7" else "6"
         return "🩸 UMBRAL · PRUEBA " + episode + " · " + day
@@ -87,6 +103,10 @@ def one_time_late_allowed(day):
 def full_caption(text, day):
     text = text.strip()
     marker = daily_marker(day)
+    if special():
+        if text != premiere.script()["caption"].strip():
+            raise ValueError("Descripción de estreno inesperada")
+        return text + "\n\n" + marker
     if not test_release_allowed(day):
         story = json.loads((OUT / "story_used.json").read_text(encoding="utf-8"))
         marker += receipt_marker_suffix(story)
@@ -110,6 +130,8 @@ class ContainerRejected(RuntimeError):
 
 def slot_open(day, *, release=False):
     clock = now_local()
+    if special():
+        return premiere.in_window(day, clock)
     # Do not let a long wait or an API call leak past the civil window.
     if test_release_allowed(day) or one_time_late_allowed(day):
         return publication_date_allowed(day)
@@ -197,7 +219,7 @@ def already_published(day):
     """
     story, _ = read_story(day)
     marker = daily_marker(day)
-    if test_release_allowed(day):
+    if special() or test_release_allowed(day):
         expected = marker
     else:
         expected = marker + receipt_marker_suffix(story)
@@ -208,6 +230,8 @@ def already_published(day):
         lines = (item.get("caption") or "").splitlines()
         if expected in lines:
             return item
+        if special() and "EL SACO DE DORMIR · 1/3" in lines:
+            raise RuntimeError("Posible estreno anterior. Conciliar antes de publicar")
         if not test_release_allowed(day) and any(line.startswith(prefixes) for line in lines):
             raise RuntimeError("Official slot already published with a different number; reconcile, do not POST")
     return None
@@ -275,6 +299,11 @@ def prepare(day, video_url, cover_url=None):
     token_preflight()
     story, caption = read_story(day)
     metadata = render_metadata(day, story)
+    if special():
+        prefix = "https://fedry23.github.io/umbral-automation/reels/" + premiere.KEY
+        if (video_url.split("?")[0] != prefix+".mp4" or not cover_url
+                or cover_url.split("?")[0] != prefix+".jpg"):
+            raise ValueError("Dirección del estreno incorrecta")
     previous = already_published(day)
     if previous:
         status = {"status": "already_published", "media_id": previous["id"], "date": day,
@@ -386,12 +415,18 @@ def publish(day):
 
 
 def intent_path(day):
+    if special():
+        return Path("docs/pending") / (premiere.KEY + ".json")
     key = ("test-cinematic-episode-7" if os.getenv("UMBRAL_TEST_MODE") == "cinematic-episode-7"
            else "test-cinematic-episode-6") if test_release_allowed(day) else day
     return Path("docs/pending") / (key + ("_09" if SLOT == "09" else "") + ".json")
 
 
 def render_metadata(day, story):
+    if special():
+        return premiere.metadata(story, OUT)
+    if story.get("interactive", {}).get("premiere"):
+        raise ValueError("El estreno no puede ocupar una franja regular")
     if os.getenv("UMBRAL_DYNAMIC_EPISODES") != "1" or test_release_allowed(day):
         return {}
     try:
@@ -474,7 +509,7 @@ def persist_intent(day, data):
         raise RuntimeError("Expired publication date")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({"date": day, "container": data["container"],
-                               "status": "publish_intent", "episode_number": data.get("episode_number"), "slot": SLOT,
+                               "status": "publish_intent", "episode_number": data.get("episode_number"), "slot": data.get("slot", SLOT),
                                "title": data.get("title"), "technical_profile": data.get("technical_profile"),
                                "duration_seconds": data.get("duration_seconds"), "editorial_protocol": data.get("editorial_protocol"),
                                "cover_url": data.get("cover_url")}, indent=2))

@@ -42,5 +42,7 @@ def caption_heading(row):
 
 
 def badge(row):
+    if row.get("interactive", {}).get("premiere"):
+        return "TÚ DECIDES   ·   1/3"
     label = "ARCHIVO" if is_archive(row) else "HISTORIA"
     return f"{label} N.º {row['episode_number']:02d}"

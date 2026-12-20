@@ -2943,99 +2943,86 @@
     "publish_date": "2026-12-20"
   },
   {
-    "title": "El saco de dormir",
-    "hook": "La cremallera seguía mi respiración.",
-    "caption": "La cremallera se cierra con cada respiración. ¿Gritas pidiendo ayuda o cortas el saco sin saber qué hay dentro?\n\nEl saco de dormir · 1/3. Vota en la encuesta. La opción más votada cambia la segunda parte. Si hay empate, lo decide el azar.\n\nSigue a @umbral.terror para ver qué le pasa cuando suelte el aire.\n\n#TerrorDeMontaña #TerrorInteractivo #UmbralTerror",
-    "narration": "La cremallera seguía mi respiración. Llegué al refugio poco antes de que empezara a nevar. Alguien había dejado un saco de dormir abierto sobre el banco. Me incliné para mirar dentro. Con cada bocanada de aire que soltaba, la cremallera avanzaba un diente. Nadie tiraba de ella. Contuve la respiración. Se detuvo. Solté el aire por la nariz. Otro diente. Desde el fondo del saco oí a alguien decir mi nombre, muy bajito. Metí la linterna para verle la cara. La cremallera se cerró sobre el cordón. Tiré de él para recuperar la linterna y la tela se movió. Antes de que pudiera apartarme, la abertura me atrapó la muñeca. Aguanté el aire. Con la mano libre saqué mi navaja. Fuera se oían pasos. Podía gritar, pero el saco se cerraría del todo. Apoyé la hoja contra la tela. Desde dentro, una mano diminuta se apoyó justo en la punta.",
+    "title": "El botón de nácar",
+    "hook": "La lavadora me devolvió un botón de mi madre.",
+    "narration": "La lavadora me devolvió un botón de mi madre. Estaba recogiendo las sábanas en la lavandería del barrio cuando lo oí rebotar dentro del tambor. Era de nácar y tenía una esquina rota. Se lo había cosido yo mismo a su bata la mañana en que la enterramos. Miré por el cristal. Entre las sábanas asomaba una manga azul. Paré la máquina y tiré de ella hasta sacar la bata entera. Aún estaba caliente. En el bolsillo encontré un puñado de monedas y una nota de mi puño y letra. Me pedía que pagara otro lavado y me sentara a esperar. Metí una moneda. El agua empezó a subir por el cristal. Una mano limpió el vaho desde dentro y dibujó un corazón torcido. Así firmaba ella. Quise abrir la puerta. Al acercarme vi a mi madre sentada en el banco de la lavandería, al otro lado del cristal. En mi boca empezaba a entrar agua.",
+    "caption": "La lavadora me devolvió el botón de la bata con la que enterramos a mi madre. Después apareció la manga.\n\n¿Habrías pagado otro lavado para volver a verla?\n\nSigue a @umbral.terror para escuchar la próxima historia.\n\n#TerrorCotidiano #RelatosDeTerror #UmbralTerror",
     "scenes": [
-      "Open green sleeping bag spread across a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide side angle, cold directional light, realistic cinematic vertical illustration, no text",
-      "A metal zip pull halfway along an empty sleeping bag, dark green sleeping bag with silver zipper, macro side view, narrow torch beam, vertical film photograph, no text",
-      "Narrow opening between the two zipper edges, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close overhead angle, cold directional light, realistic cinematic vertical illustration, no text",
-      "Flashlight cord caught between closed zipper teeth, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close detail, cold directional light, realistic cinematic vertical illustration, no text",
-      "Green fabric opening around a sleeve at the wrist, isolated mountain shelter at night, dark green sleeping bag with silver zipper, medium side angle, cold directional light, realistic cinematic vertical illustration, no text",
-      "Silver zipper stopped beside a trapped sleeve with light glowing through fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, tight side angle, cold directional light, realistic cinematic vertical illustration, no text"
+      "Pearl button on a polished perforated steel drum, round chrome washing machine door, close-up view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A pale shell button with a small chip beside folded blue fabric, empty tiled laundromat at midnight, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A pale blue cotton sleeve between twisted wet white sheets, round chrome washing machine door, tight side view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "Three coins and a folded slip of paper on a blue robe, empty tiled laundromat at midnight, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A crooked heart traced in condensation on the round glass door, round chrome washing machine door, frontal close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "An older woman in silhouette seated on a wooden bench beyond a flooded porthole, empty tiled laundromat at midnight, round chrome washing machine door, view from inside drum, cold blue light and amber reflections, vertical cinematic illustration, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "place": "isolated mountain shelter at night",
-        "object": "dark green sleeping bag with silver zipper"
+        "place": "empty tiled laundromat at midnight",
+        "object": "round chrome washing machine door"
       },
       "shots": [
         {
-          "action": "Open green sleeping bag spread across a wooden bench",
+          "action": "Pearl button on a polished perforated steel drum",
+          "references": [
+            "object"
+          ],
+          "camera": "close-up view",
+          "narration": "La lavadora me devolvió un botón de mi madre. Estaba recogiendo las sábanas en la lavandería del barrio cuando lo oí rebotar dentro del tambor.",
+          "prompt": "Pearl button on a polished perforated steel drum, round chrome washing machine door, close-up view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "A pale shell button with a small chip beside folded blue fabric",
+          "references": [
+            "place"
+          ],
+          "camera": "macro view",
+          "narration": "Era de nácar y tenía una esquina rota. Se lo había cosido yo mismo a su bata la mañana en que la enterramos.",
+          "prompt": "A pale shell button with a small chip beside folded blue fabric, empty tiled laundromat at midnight, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "A pale blue cotton sleeve between twisted wet white sheets",
+          "references": [
+            "object"
+          ],
+          "camera": "tight side view",
+          "narration": "Miré por el cristal. Entre las sábanas asomaba una manga azul. Paré la máquina y tiré de ella hasta sacar la bata entera. Aún estaba caliente.",
+          "prompt": "A pale blue cotton sleeve between twisted wet white sheets, round chrome washing machine door, tight side view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "Three coins and a folded slip of paper on a blue robe",
+          "references": [
+            "place"
+          ],
+          "camera": "overhead view",
+          "narration": "En el bolsillo encontré un puñado de monedas y una nota de mi puño y letra. Me pedía que pagara otro lavado y me sentara a esperar.",
+          "prompt": "Three coins and a folded slip of paper on a blue robe, empty tiled laundromat at midnight, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "A crooked heart traced in condensation on the round glass door",
+          "references": [
+            "object"
+          ],
+          "camera": "frontal close-up",
+          "narration": "Metí una moneda. El agua empezó a subir por el cristal. Una mano limpió el vaho desde dentro y dibujó un corazón torcido. Así firmaba ella.",
+          "prompt": "A crooked heart traced in condensation on the round glass door, round chrome washing machine door, frontal close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "An older woman in silhouette seated on a wooden bench beyond a flooded porthole",
           "references": [
             "place",
             "object"
           ],
-          "camera": "wide side angle",
-          "narration": "La cremallera seguía mi respiración. Llegué al refugio poco antes de que empezara a nevar. Alguien había dejado un saco de dormir abierto sobre el banco.",
-          "prompt": "Open green sleeping bag spread across a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide side angle, cold directional light, realistic cinematic vertical illustration, no text"
-        },
-        {
-          "action": "A metal zip pull halfway along an empty sleeping bag",
-          "references": [
-            "object"
-          ],
-          "camera": "macro side view",
-          "narration": "Me incliné para mirar dentro. Con cada bocanada de aire que soltaba, la cremallera avanzaba un diente. Nadie tiraba de ella. Contuve la respiración.",
-          "prompt": "A metal zip pull halfway along an empty sleeping bag, dark green sleeping bag with silver zipper, macro side view, narrow torch beam, vertical film photograph, no text"
-        },
-        {
-          "action": "Narrow opening between the two zipper edges",
-          "references": [
-            "place",
-            "object"
-          ],
-          "camera": "close overhead angle",
-          "narration": "Se detuvo. Solté el aire por la nariz. Otro diente. Desde el fondo del saco oí a alguien decir mi nombre, muy bajito.",
-          "prompt": "Narrow opening between the two zipper edges, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close overhead angle, cold directional light, realistic cinematic vertical illustration, no text"
-        },
-        {
-          "action": "Flashlight cord caught between closed zipper teeth",
-          "references": [
-            "place",
-            "object"
-          ],
-          "camera": "close detail",
-          "narration": "Metí la linterna para verle la cara. La cremallera se cerró sobre el cordón. Tiré de él para recuperar la linterna y la tela se movió.",
-          "prompt": "Flashlight cord caught between closed zipper teeth, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close detail, cold directional light, realistic cinematic vertical illustration, no text"
-        },
-        {
-          "action": "Green fabric opening around a sleeve at the wrist",
-          "references": [
-            "place",
-            "object"
-          ],
-          "camera": "medium side angle",
-          "narration": "Antes de que pudiera apartarme, la abertura me atrapó la muñeca. Aguanté el aire. Con la mano libre saqué mi navaja. Fuera se oían pasos.",
-          "prompt": "Green fabric opening around a sleeve at the wrist, isolated mountain shelter at night, dark green sleeping bag with silver zipper, medium side angle, cold directional light, realistic cinematic vertical illustration, no text"
-        },
-        {
-          "action": "Silver zipper stopped beside a trapped sleeve with light glowing through fabric",
-          "references": [
-            "place",
-            "object"
-          ],
-          "camera": "tight side angle",
-          "narration": "Podía gritar, pero el saco se cerraría del todo. Apoyé la hoja contra la tela. Desde dentro, una mano diminuta se apoyó justo en la punta.",
-          "prompt": "Silver zipper stopped beside a trapped sleeve with light glowing through fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, tight side angle, cold directional light, realistic cinematic vertical illustration, no text"
+          "camera": "view from inside drum",
+          "narration": "Quise abrir la puerta. Al acercarme vi a mi madre sentada en el banco de la lavandería, al otro lado del cristal. En mi boca empezaba a entrar agua.",
+          "prompt": "An older woman in silhouette seated on a wooden bench beyond a flooded porthole, empty tiled laundromat at midnight, round chrome washing machine door, view from inside drum, cold blue light and amber reflections, vertical cinematic illustration, no text"
         }
       ]
     },
-    "editorial_protocol": "scene-first-v1",
+    "image_seed_base": 2061200921,
     "publish_date": "2026-12-21",
-    "cover_scene_index": 1,
-    "image_seed_base": 2026622121,
-    "interactive": {
-      "id": "el-saco",
-      "parts": 3,
-      "path": "",
-      "options": [
-        "A · Gritar pidiendo ayuda",
-        "B · Cortar el saco"
-      ]
-    }
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
   },
   {
     "title": "La cortina del fotomatón",
