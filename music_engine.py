@@ -85,6 +85,16 @@ def generate_ambient_score(duration, cues, out, seed=7300, *, interactive=False)
         if sample_rate != RATE or abs(len(voice)-n) > .3*RATE or not np.isfinite(voice).all():
             raise ValueError("No se puede medir la voz para la mezcla interactiva")
         gain = speech_gain(n, cues)
+        # Add an unresolved midrange chord that small speakers can reproduce.
+        # Let the viewer hear it at the start; fade away instead of jumping.
+        mid = (.61*np.sin(2*np.pi*196*t + .16*np.sin(2*np.pi*.17*t))
+               + .35*np.sin(2*np.pi*207.65*t + .45)
+               + .20*np.sin(2*np.pi*293.66*t + .8)
+               + .10*np.sin(2*np.pi*392*t))
+        pulse = .68 + .32*np.sin(2*np.pi*t/5.6)**2
+        fade = np.minimum(1, t/.13) * np.minimum(1, np.maximum(0,duration-t)/.62)
+        score += .052 * mid * pulse * fade * gain
+        score[-1] = 0
         speaking = gain <= .48001
         limit = min(len(voice), n)
         voice_active = voice[:limit][speaking[:limit]]
@@ -95,8 +105,11 @@ def generate_ambient_score(duration, cues, out, seed=7300, *, interactive=False)
         bed_rms = float(np.sqrt(np.mean(bed_active**2)))
         if min(voice_rms, bed_rms) < 1e-7:
             raise ValueError("Locución o ambiente sin señal medible")
-        score *= min(.84, voice_rms * 10**(-21/20) / bed_rms)
-        profile = "umbral-interactive-dread-v1"
+        score *= min(2.2, voice_rms * 10**(-13.5/20) / bed_rms)
+        peak = float(np.max(np.abs(score)))
+        if peak > .20:
+            score *= .20 / peak
+        profile = "umbral-interactive-dread-v2"
     sf.write(dest, score.astype(np.float32), RATE)
     (folder/'music_profile.json').write_text(json.dumps({
         "score": profile, "ducking": True, "samples": n,
