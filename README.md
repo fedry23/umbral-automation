@@ -282,7 +282,7 @@ La hora objetivo permanece en 21:00 y los cron y respaldos no se alteran.
 
 ## Historias con encuesta nativa
 
-«El saco de dormir» abre el 21 de diciembre de 2026 a las 21 h de Madrid. Sus siguientes turnos son el 25 y el 29 a la misma hora. Las dos primeras partes ofrecen opciones en la encuesta de la descripción del Reel. El cierre incluye la elección y el lugar donde votar. Cada continuación muestra la consecuencia, la opción y si hubo sorteo. El final ya no pide votos.
+El estreno de «El saco de dormir» se adelanta a la noche del 20 de diciembre de 2026 como edición especial. La entrega usa el mismo bloqueo de cuenta y publicador, con el registro independiente estreno-el-saco-1. El primer capítulo explica el voto en voz, pantalla y descripción. En los capítulos interactivos la intro lleva la voz grave y la narración lleva la voz natural, incluida la primera frase. El cierre conserva su voz. Los capítulos segundo y tercero mantienen los días 25 y 29 a las 21 h de Madrid. El 21 por la noche queda «El botón de nácar» en el catálogo ordinario. Las dos primeras partes ofrecen opciones en la encuesta de la descripción del Reel. El cierre incluye la elección y el lugar donde votar. Cada continuación muestra la consecuencia, la opción y si hubo sorteo. El final ya no pide votos.
 
 El [publicador de Meta](https://developers.facebook.com/docs/instagram-platform/changelog/) usa Facebook Login. Se añade el parámetro `poll_attachment` únicamente a los capítulos con dos opciones. Tras registrar el ID publicado se vuelve a leer la encuesta. Un fallo del complemento o de la lectura nunca autoriza otro envío. Se conserva el bloqueo de la cuenta.
 

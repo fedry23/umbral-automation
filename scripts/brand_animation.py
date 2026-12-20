@@ -148,12 +148,17 @@ def frame(story, kind, t, duration):
     def center(text,y,f,color):
         width = od.textbbox((0,0),text,font=f)[2]
         od.text(((W-width)/2,y),text,font=f,fill=(*color,int(255*alpha)),stroke_width=1,stroke_fill=(0,0,0,int(200*alpha)))
+    if closing and story.get('interactive',{}).get('options'):
+        alpha = min(1, t / .35)
     center('UMBRAL', 165+int((1-alpha)*16), font(86), (233,224,218))
     episode = story.get("interactive")
     if not closing:
         if episode:
             center(f"PARTE {len(episode['path'])+1} DE {episode['parts']}", 355, font(31), (230,215,196))
-        center(('ARCHIVO ' if is_archive(story) else 'HISTORIA ')+str(story['episode_number']).zfill(2),290,font(27),(231,93,87))
+        if episode and episode.get("premiere"):
+            center("TÚ DECIDES", 286, font(42), (255, 143, 105))
+        else:
+            center(('ARCHIVO ' if is_archive(story) else 'HISTORIA ')+str(story['episode_number']).zfill(2),290,font(27),(231,93,87))
         style, lines = fit_title(od, story['title'], max_width=610)
         for i,line in enumerate(lines):
             center(line,730+i*(style.size+12),style,(239,231,225))
@@ -164,6 +169,8 @@ def frame(story, kind, t, duration):
             center(label, 510 + i*76, font(35), (250, 220, 180))
         center("Vota en la encuesta del Reel", 714, font(30,False), (255, 164, 151))
         center("Sigue a @umbral.terror", 778, font(27,False), (239, 230, 219))
+        if episode.get("premiere"):
+            center("PARTE 2   /   25 DIC    21:00", 835, font(23), (246, 202, 163))
     elif scene_first.enabled(story):
         center("¿Has visto la pista?", 480, font(44), (244, 231, 220))
         center("Terror a las 9 y a las 21", 558, font(32, False), (247, 234, 224))

@@ -33,6 +33,14 @@ def verify(path, allow_audio_fix=True):
     if not d or not 23 <= n / d <= 60:
         raise ValueError('Los Reels deben tener 23–60 fps')
     seconds = float(info['format'].get('duration', 0))
+    try:
+        from .track_length import require_tracks
+    except ImportError:
+        try:
+            from scripts.track_length import require_tracks
+        except ModuleNotFoundError:
+            from track_length import require_tracks
+    require_tracks(video, audio, seconds)
     if not 3 <= seconds <= 180:
         raise ValueError('Duración del Reel fuera del rango operativo 3–180 segundos')
     if path.stat().st_size > 300 * 1024 * 1024:

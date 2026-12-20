@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 import re
 from zoneinfo import ZoneInfo
-from . import ig_poll, publish_daily, editorial_preflight
+from . import ig_poll, publish_daily, editorial_preflight, premiere
 
 MADRID = ZoneInfo("Europe/Madrid")
 UTC = dt.timezone.utc
@@ -83,22 +83,28 @@ def resolve(root, now, api, choose=None):
             if scheduled(stories, target).get("interactive", {}).get("path") != path:
                 raise ValueError("Se ha alterado el camino ya elegido")
             continue
-        receipt = root / "docs/published" / (day + ".json")
+        special = i == 0 and plan.get("premiere") == premiere.KEY
+        if special and day != premiere.DAY:
+            raise ValueError("Fecha de estreno incorrecta")
+        receipt = root / "docs/published" / ((premiere.KEY if special else day) + ".json")
         if not receipt.is_file():
             if now.astimezone(MADRID).date().isoformat() > day:
                 raise ValueError("Falta el recibo del capítulo")
             return False
-        row, live = scheduled(stories, day), load(receipt)
+        row = premiere.script(root) if special else scheduled(stories, day)
+        live = load(receipt)
         episode = row["interactive"]
         media = live["instagram_media_id"]
         if (episode["path"] != path or episode["id"] != plan["id"] or episode["parts"] != len(days)
                 or live.get("verification") != "published_media_read_back"
-                or live["title"] != row["title"] or live.get("slot") != "21"
+                or live["title"] != row["title"] or live.get("slot") != ("especial" if special else "21")
                 or live["date"] != day or not re.fullmatch(r"[0-9]+", media)
                 or not live.get("permalink", "").startswith("https://www.instagram.com/reel/")):
             raise ValueError("No corresponde al Reel confirmado")
         published = ig_poll.expiration(live["published_at"])
-        if published.astimezone(MADRID).date().isoformat() != day or published > now:
+        date_ok = (premiere.in_window(day,published) if special else
+                   published.astimezone(MADRID).date().isoformat() == day)
+        if not date_ok or published > now:
             raise ValueError("Fecha de publicación incoherente")
         key = target + "_21"
         old = scheduled(stories, target)

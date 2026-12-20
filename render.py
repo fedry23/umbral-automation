@@ -70,6 +70,8 @@ def episode_intro(story):
     number = story.get('episode_number')
     if not isinstance(number, int) or isinstance(number, bool) or number < 1:
         raise ValueError('La historia necesita un episode_number fijo y positivo')
+    if story.get('interactive',{}).get('premiere'):
+        return story['interactive']['intro']
     if is_archive(story):
         return f"Archivo UMBRAL número {number}: {story['title']}."
     if scene_first.enabled(story):
@@ -86,9 +88,13 @@ def generate_branded_voice(story, out):
     text = story['narration']
     if scene_first.enabled(story):
         options['cold_open'], text, _ = scene_first.split(story)
+    if story.get('interactive'):
+        options['interactive'] = True
     ending = OUTRO_PHRASE
     if story.get('interactive', {}).get('options'):
         ending = "¿Qué harías tú? Vota en la encuesta de este reel. Tú decides cómo sigue."
+    if story.get("interactive", {}).get("premiere"):
+        ending = story["interactive"]["outro"]
     return generate_branded_narration(
         episode_intro(story), text, ending, out, phrases, **options)
 
@@ -520,13 +526,29 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
             insert = render_brand(story, 'zipper', lead, brand_dir)
             animated_inputs.extend(['-i', str(insert.resolve())])
             zipper = True
+    # ffconcat can restart the filter clock when a 512x896 card interrupts
+    # 720x1280 scenes. Decode each distinct input into one fixed RGB format.
+    from PIL import Image
+    normalized = {}
     lines = []
     for image, seconds in timeline:
         if (image.parent.resolve() != out.resolve() or "'" in image.name
                 or seconds <= 0):
             raise ValueError('Tarjeta o escena fuera del directorio de render')
-        lines.extend([f"file '{image.name}'", f'duration {seconds:.6f}'])
-    lines.append(f"file '{timeline[-1][0].name}'")
+        if image not in normalized:
+            with Image.open(image) as picture:
+                canonical = (picture.size == (WIDTH,HEIGHT) and picture.mode == "RGB"
+                             and picture.format == "PNG")
+            if canonical:
+                normalized[image] = image
+            else:
+                fixed = out / f"normalized_{len(normalized):02}.png"
+                run('ffmpeg', '-v', 'error', '-y', '-i', image,
+                    '-vf', 'scale=720:1280:force_original_aspect_ratio=increase:flags=lanczos,crop=720:1280,setsar=1,format=rgb24',
+                    '-frames:v','1','-threads','1', fixed)
+                normalized[image] = fixed
+        lines.extend([f"file '{normalized[image].name}'", f'duration {seconds:.6f}'])
+    lines.append(f"file '{normalized[timeline[-1][0]].name}'")
     (out / 'scenes.txt').write_text('\n'.join(lines) + '\n')
     # Movimiento lento de cámara Ken Burns y ambiente original sintetizado con FFmpeg.
     # Sin bibliotecas de música, material de terceros ni servicios de pago.
@@ -566,6 +588,8 @@ def validate_video(path, expected):
         'ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', str(path)]))
     video = next(s for s in info['streams'] if s['codec_type'] == 'video')
     audio = next(s for s in info['streams'] if s['codec_type'] == 'audio')
+    from scripts.track_length import require_tracks
+    require_tracks(video, audio, expected)
     assert (video['width'], video['height']) == (WIDTH, HEIGHT)
     assert video['codec_name'] == 'h264' and audio['codec_name'] == 'aac'
     assert audio.get('sample_rate') == '48000', 'Audio AAC debe salir a 48 kHz para Meta'
@@ -756,6 +780,9 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
             'story_sha256': prepared_images['story_sha256'],
             'visual_approved': prepared_images['visual_approved'],
         }), encoding='utf-8')
+    elif story.get('interactive', {}).get('premiere'):
+        from scripts.premiere_render import film_frames
+        images = film_frames(story, out)
     elif reserve_store is None:
         images = generate_images(story, out)
     else:

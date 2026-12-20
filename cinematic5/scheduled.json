@@ -5582,105 +5582,93 @@
     "image_seed_base": 2026122100
   },
   "2026-12-21_21": {
-    "title": "El saco de dormir",
-    "hook": "La cremallera seguía mi respiración.",
-    "caption": "La cremallera se cierra con cada respiración. ¿Gritas pidiendo ayuda o cortas el saco sin saber qué hay dentro?\n\nEl saco de dormir · 1/3. Vota en la encuesta. La opción más votada cambia la segunda parte. Si hay empate, lo decide el azar.\n\nSigue a @umbral.terror para ver qué le pasa cuando suelte el aire.\n\n#TerrorDeMontaña #TerrorInteractivo #UmbralTerror",
-    "narration": "La cremallera seguía mi respiración. Encontré un saco abierto en el refugio. Cada vez que soltaba aire, se cerraba un diente. Alguien susurró mi nombre. Al meter la linterna, el saco me atrapó la muñeca. Saqué la navaja. Oí pasos fuera. Gritar cerraría la cremallera. Apoyé la hoja en la tela. Una mano diminuta la tocó desde dentro.",
+    "title": "El botón de nácar",
+    "hook": "La lavadora me devolvió un botón de mi madre.",
+    "narration": "La lavadora me devolvió un botón de mi madre. Lo oí rebotar en el tambor. Se lo cosí a la bata con la que la enterramos. Encontré también la bata, aún caliente. En el bolsillo había monedas para otro lavado. Metí una. Alguien dibujó un corazón desde dentro. Vi a mi madre sentada en la lavandería. El agua me llegaba a la boca.",
+    "caption": "La lavadora me devolvió el botón de la bata con la que enterramos a mi madre. Después apareció la manga.\n\n¿Habrías pagado otro lavado para volver a verla?\n\nSigue a @umbral.terror para escuchar la próxima historia.\n\n#TerrorCotidiano #RelatosDeTerror #UmbralTerror",
     "scenes": [
-      "Open green sleeping bag on a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide view, cold directional light, realistic cinematic vertical illustration, no text",
-      "Silver zipper slider on green fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, macro view, cold directional light, realistic cinematic vertical illustration, no text",
-      "Flashlight cord trapped in zipper near sleeve, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close view, cold directional light, realistic cinematic vertical illustration, no text",
-      "Zipper stopped beside a sleeve with light glowing through fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, tight view, cold directional light, realistic cinematic vertical illustration, no text"
+      "Pearl button on a polished perforated steel drum, round chrome washing machine door, close-up view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A pale shell button with a small chip beside folded blue fabric, empty tiled laundromat at midnight, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "Three coins and a folded slip of paper on a blue robe, empty tiled laundromat at midnight, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "An older woman in silhouette seated on a wooden bench beyond a flooded porthole, empty tiled laundromat at midnight, round chrome washing machine door, view from inside drum, cold blue light and amber reflections, vertical cinematic illustration, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "place": "isolated mountain shelter at night",
-        "object": "dark green sleeping bag with silver zipper"
+        "place": "empty tiled laundromat at midnight",
+        "object": "round chrome washing machine door"
       },
       "shots": [
         {
-          "action": "Open green sleeping bag on a wooden bench",
+          "action": "Pearl button on a polished perforated steel drum",
           "references": [
-            "place",
             "object"
           ],
-          "camera": "wide view",
-          "narration": "La cremallera seguía mi respiración. Encontré un saco abierto en el refugio.",
-          "prompt": "Open green sleeping bag on a wooden bench, isolated mountain shelter at night, dark green sleeping bag with silver zipper, wide view, cold directional light, realistic cinematic vertical illustration, no text",
-          "location": "isolated mountain shelter at night",
-          "lighting": "cold directional light",
+          "camera": "close-up view",
+          "narration": "La lavadora me devolvió un botón de mi madre. Lo oí rebotar en el tambor.",
+          "prompt": "Pearl button on a polished perforated steel drum, round chrome washing machine door, close-up view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "empty tiled laundromat at midnight",
+          "lighting": "cold blue light and amber reflections",
           "emotion": "unease",
-          "framing": "wide view",
+          "framing": "close-up view",
           "wardrobe": "not applicable",
           "characters": "no featured face",
-          "objects": "dark green sleeping bag with silver zipper"
+          "objects": "round chrome washing machine door"
         },
         {
-          "action": "Silver zipper slider on green fabric",
+          "action": "A pale shell button with a small chip beside folded blue fabric",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "macro view",
-          "narration": "Cada vez que soltaba aire, se cerraba un diente. Alguien susurró mi nombre.",
-          "prompt": "Silver zipper slider on green fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, macro view, cold directional light, realistic cinematic vertical illustration, no text",
-          "location": "isolated mountain shelter at night",
-          "lighting": "cold directional light",
+          "narration": "Se lo cosí a la bata con la que la enterramos. Encontré también la bata, aún caliente.",
+          "prompt": "A pale shell button with a small chip beside folded blue fabric, empty tiled laundromat at midnight, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "empty tiled laundromat at midnight",
+          "lighting": "cold blue light and amber reflections",
           "emotion": "unease",
           "framing": "macro view",
           "wardrobe": "not applicable",
           "characters": "no featured face",
-          "objects": "dark green sleeping bag with silver zipper"
+          "objects": "empty tiled laundromat at midnight"
         },
         {
-          "action": "Flashlight cord trapped in zipper near sleeve",
+          "action": "Three coins and a folded slip of paper on a blue robe",
+          "references": [
+            "place"
+          ],
+          "camera": "overhead view",
+          "narration": "En el bolsillo había monedas para otro lavado. Metí una. Alguien dibujó un corazón desde dentro.",
+          "prompt": "Three coins and a folded slip of paper on a blue robe, empty tiled laundromat at midnight, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "empty tiled laundromat at midnight",
+          "lighting": "cold blue light and amber reflections",
+          "emotion": "unease",
+          "framing": "overhead view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "empty tiled laundromat at midnight"
+        },
+        {
+          "action": "An older woman in silhouette seated on a wooden bench beyond a flooded porthole",
           "references": [
             "place",
             "object"
           ],
-          "camera": "close view",
-          "narration": "Al meter la linterna, el saco me atrapó la muñeca. Saqué la navaja. Oí pasos fuera.",
-          "prompt": "Flashlight cord trapped in zipper near sleeve, isolated mountain shelter at night, dark green sleeping bag with silver zipper, close view, cold directional light, realistic cinematic vertical illustration, no text",
-          "location": "isolated mountain shelter at night",
-          "lighting": "cold directional light",
+          "camera": "view from inside drum",
+          "narration": "Vi a mi madre sentada en la lavandería. El agua me llegaba a la boca.",
+          "prompt": "An older woman in silhouette seated on a wooden bench beyond a flooded porthole, empty tiled laundromat at midnight, round chrome washing machine door, view from inside drum, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "empty tiled laundromat at midnight",
+          "lighting": "cold blue light and amber reflections",
           "emotion": "unease",
-          "framing": "close view",
+          "framing": "view from inside drum",
           "wardrobe": "not applicable",
           "characters": "no featured face",
-          "objects": "dark green sleeping bag with silver zipper"
-        },
-        {
-          "action": "Zipper stopped beside a sleeve with light glowing through fabric",
-          "references": [
-            "place",
-            "object"
-          ],
-          "camera": "tight view",
-          "narration": "Gritar cerraría la cremallera. Apoyé la hoja en la tela. Una mano diminuta la tocó desde dentro.",
-          "prompt": "Zipper stopped beside a sleeve with light glowing through fabric, isolated mountain shelter at night, dark green sleeping bag with silver zipper, tight view, cold directional light, realistic cinematic vertical illustration, no text",
-          "location": "isolated mountain shelter at night",
-          "lighting": "cold directional light",
-          "emotion": "unease",
-          "framing": "tight view",
-          "wardrobe": "not applicable",
-          "characters": "no featured face",
-          "objects": "dark green sleeping bag with silver zipper"
+          "objects": "empty tiled laundromat at midnight, round chrome washing machine door"
         }
       ]
     },
+    "image_seed_base": 2061210921,
     "format": "cinematic-5",
-    "episode_number": 0,
-    "image_seed_base": 2026122101,
-    "interactive": {
-      "id": "el-saco",
-      "parts": 3,
-      "path": "",
-      "options": [
-        "A · Gritar pidiendo ayuda",
-        "B · Cortar el saco"
-      ]
-    }
+    "episode_number": 0
   },
   "2026-12-22_09": {
     "title": "El reloj de las setas",
