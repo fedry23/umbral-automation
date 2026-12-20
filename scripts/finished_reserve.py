@@ -87,8 +87,13 @@ def spec(root, day, slot, number, story=None):
     if series_of(story) == ARCHIVE and cut is None:
         raise ValueError("Archivo sin corte oficial inequívoco")
     profile = load_profile(day, slot, root)
-    return dict(version=VERSION, date=day, slot=slot, number=number, story=story,
+    from scripts import story_motion
+    plan = dict(version=VERSION, date=day, slot=slot, number=number, story=story,
                 profile=profile, cut=cut)
+    motion = story_motion.identities(story, root)
+    if motion:
+        plan["motion_3d"] = motion
+    return plan
 
 def key(plan):
     return _digest(["finished-media", plan]) + ".zip"
@@ -133,6 +138,8 @@ def validate_media(folder, plan, *, decode=False):
     if (folder / "music.wav").stat().st_size < 20000:
         raise ValueError("Falta música")
     video = folder / video_name(plan)
+    from scripts import story_motion
+    story_motion.verify(got, video.name, lambda name: (folder / name).read_bytes())
     duration = validate_mp4(video, cinematic=plan["cut"] is not None)
     if plan["cut"] is not None:
         if not (marks.get("format") == "cinematic-5" and marks.get("intro_end") == 0
@@ -152,7 +159,8 @@ def validate_media(folder, plan, *, decode=False):
 
 def pack(folder, plan):
     duration = validate_media(folder, plan, decode=True)
-    names = (*FILES, video_name(plan))
+    from scripts import story_motion
+    names = (*FILES, video_name(plan), *story_motion.extra_names(plan.get("motion_3d")))
     paths = [folder / name for name in names]
     if (any(p.is_symlink() or not p.is_file() or p.stat().st_size == 0 for p in paths)
             or sum(p.stat().st_size for p in paths) > LIMIT - 100_000):
@@ -171,7 +179,8 @@ def pack(folder, plan):
     return raw
 
 def unpack(raw, plan, destination=None):
-    names = (*FILES, video_name(plan))
+    from scripts import story_motion
+    names = (*FILES, video_name(plan), *story_motion.extra_names(plan.get("motion_3d")))
     if not 0 < len(raw) <= LIMIT:
         raise ValueError("Paquete audiovisual demasiado grande o vacío")
     with zipfile.ZipFile(io.BytesIO(raw)) as archive:

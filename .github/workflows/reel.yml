@@ -69,6 +69,8 @@ jobs:
           name: umbral-reel
           path: |
             output/*.mp4
+            output/story-motion-*.gif
+            output/story_motion.json
             output/timings.json
             output/music.wav
             output/branding_timing.json

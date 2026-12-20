@@ -1,0 +1,14 @@
+# Animación 3D dentro de las Historias
+
+Cada entrada aprobada liga una acción física original a un título, un plano y una frase del relato. Un objeto se desplaza, cambia de estado o interactúa con su entorno. No cuentan el zoom de cámara, parpadeos sobre una foto ni una textura deformada sin acción reconocible. El montaje conserva el resto de los seis planos, la voz, los subtítulos y la numeración. Las Historias con inserto usan la mezcla de suspense más audible ya comprobada en el ejemplo 3D.
+
+Los clips silenciosos en `assets/` tienen modelos e iluminación originales. Se insertan en el momento en que se oye la frase, dentro del plano aprobado. El render también exporta de cada toma un GIF independiente, sin sonido, y un registro con los hashes del MP4 final, de sus GIFs y de los originales 3D. Si falta o no coincide un elemento en el artefacto, el publicador normal lo descarta y usa sus mecanismos de regeneración existentes. Las reservas exactas incorporan las mismas piezas. No se toca Instagram directamente ni se añade un publicador o cron.
+
+## Ampliar la siguiente reserva
+
+1. Escoge al menos una acción decisiva, visible y narrada que se pueda animar para cada nueva Historia; una segunda cuando aporte algo distinto. No alteres un capítulo ya publicado ni el resultado de una encuesta.
+2. Fabrica el plano con herramientas gratuitas, idealmente Blender (modelos/poses/luz reales) o una animación procedural original. Renderiza a 720×1280 H.264, yuv420p, no audio, entre 1,5 y 4 s. Comprueba visualmente el inicio, el movimiento y el final. El GIF se exporta automáticamente.
+3. En `index.json` registra `version: 1` y la lista `clips` por título: índice de plano del 1 al 6, texto exacto de `action`, `cue` literal narrado después de la cabecera, `asset` y `sha256`. No asignes la misma animación a dos guiones. Mantén los casos A/B y finales como rutas propias.
+4. Ejecuta `python -m scripts.story_motion --from AAAA-MM-DD --to AAAA-MM-DD` y los tests. Comprueba el MP4 y los GIFs de la generación real; la cobertura del índice no es una publicación confirmada. Si el calendario prevé una ruta reservada pendiente de votos, mantén las variantes listas y deja decidir únicamente al flujo existente.
+
+El índice 3D no modifica Archivo UMBRAL ni convierte sus cortes de 25–35 segundos en Historias. El Reel de estreno ya publicado no se remonta.

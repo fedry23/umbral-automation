@@ -544,6 +544,12 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
                 'shots': [{'action': shot['action'], 'effect': effect, 'start': bounds[i], 'end': bounds[i+1]}
                           for i, (shot, effect) in enumerate(zip(storyboard, effects))]
             }, ensure_ascii=False))
+        from scripts import story_motion
+        physical = story_motion.find_plan(story, story.get("storyboard", {}).get("shots", storyboard))
+        if physical:
+            for _, clip, begin, end, _ in story_motion.prepare(story, storyboard, cues, bounds, out, lead=lead):
+                motion_clips.append((3+len(animated_inputs)//2, begin, end))
+                animated_inputs.extend(['-i', str(clip.resolve())])
     # ffconcat can restart the filter clock when a 512x896 card interrupts
     # 720x1280 scenes. Decode each distinct input into one fixed RGB format.
     from PIL import Image
@@ -766,9 +772,11 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
     if story.get('publish_date') == str(date):
         validate_full_story(story, date, timing, duration)
     from music_engine import generate_ambient_score
+    from scripts import story_motion
     interactive_sound = story.get('interactive', {}).get('id') == 'el-saco' and bool(story['interactive'].get('path'))
+    audible_dread = interactive_sound or bool(story_motion.identities(story))
     generate_ambient_score(duration, cues, out, seed=7300 + date.toordinal() % 10000,
-                           interactive=interactive_sound)
+                           interactive=audible_dread)
     voiced = time.monotonic()
     from scripts.technical_learning import parameters_for, DEFAULT_PARAMETERS
     params = parameters_for(active_profile) if active_profile is not None else DEFAULT_PARAMETERS
@@ -853,6 +861,7 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
     else:
         encode(out, images, duration, outfile, branding=timing, cues=cues,
                music_gain=params['music_gain'], zoom_step=params['zoom_step'], **shot_options)
+    story_motion.seal(story, out, outfile)
     timings = {'voice_seconds': voiced - started, 'images_seconds': illustrated - voiced,
                'encoding_seconds': time.monotonic() - illustrated,
                'total_seconds': time.monotonic() - started}
