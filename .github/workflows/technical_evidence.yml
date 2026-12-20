@@ -56,10 +56,44 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Check native poll read support on a verified non-poll Reel
+      - name: Verify the native poll on the confirmed premiere (GET only)
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-        run: python -m scripts.route_poll --probe
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          from scripts import ig_poll, premiere, publish_daily, route_poll
+
+          root = Path(".")
+          receipt = root / "docs" / "published" / (premiere.KEY + ".json")
+          try:
+              if not receipt.exists():
+                  route_poll.probe(root, publish_daily.api)
+                  raise SystemExit(0)
+              row = route_poll.load(receipt)
+              media = row.get("instagram_media_id", "")
+              if (row.get("verification") != "published_media_read_back"
+                      or row.get("title") != "El saco de dormir"
+                      or row.get("slot") != "especial"
+                      or row.get("date") != premiere.DAY
+                      or not re.fullmatch(r"[0-9]+", media)):
+                  raise ValueError("Unexpected premiere receipt")
+              route_poll.authorize(publish_daily.api)
+              response = publish_daily.api("GET", media + "/poll_attachment")
+              data = response.get("data", response) if isinstance(response, dict) else response
+              if not data:
+                  print("POLL_EMPTY • Meta todavía no devuelve la encuesta.")
+                  raise SystemExit(2)
+              data = ig_poll.unpack(response, ig_poll.options(premiere.script(root)))
+              expires = ig_poll.expiration(data.get("expiration_timestamp"))
+              if expires <= ig_poll.expiration(row["published_at"]):
+                  raise ValueError("Unexpected poll expiration")
+              print("POLL_PREMIERE_VERIFIED • Opciones A/B verificadas. Caduca:", expires.isoformat())
+          except (ValueError, KeyError, TypeError, OSError, RuntimeError, OverflowError) as error:
+              print("POLL_UNVERIFIED • Sin voto ni reenvío:", type(error).__name__)
+              raise SystemExit(1) from None
+          PY
 
   select-chapter:
     if: github.repository == 'fedry23/umbral-automation' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
