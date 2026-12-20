@@ -1,8 +1,8 @@
-name: UMBRAL - Render cinematografico episodio 7 sin publicar
+name: UMBRAL - Montaje especial sin publicar
 on:
   push:
-    branches: [main]
-    paths: ['ops/cinematic-7-render.txt']
+    branches: [main, 'integration/umbral-estreno-saco-20261220']
+    paths: ['ops/cinematic-7-render.txt', 'ops/saco-estreno-render.txt']
 permissions:
   contents: read
 concurrency:
@@ -10,6 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   render:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
@@ -32,5 +33,40 @@ jobs:
         with:
           name: umbral-cinematic-7
           path: output/
+          retention-days: 7
+          if-no-files-found: error
+
+  estreno:
+    if: github.ref == 'refs/heads/integration/umbral-estreno-saco-20261220'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      UMBRAL_SPEED: '1.08'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup-render
+        with:
+          models: 'true'
+      - name: Narración, seis planos, cremallera animada y elección
+        run: python -u -m scripts.premiere_render
+      - name: Validar vídeo y comprobar subtítulos
+        run: |
+          python scripts/ensure_meta_compatible.py output/estreno.mp4
+          sha256sum output/estreno.mp4 output/cover.jpg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: el-saco-estreno
+          path: |
+            output/estreno.mp4
+            output/cover.jpg
+            output/branding_timing.json
+            output/story_used.json
+            output/subtitles.ass
+            output/shot_timeline.json
+            output/scene_contact_sheet.jpg
           retention-days: 7
           if-no-files-found: error

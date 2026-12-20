@@ -70,6 +70,8 @@ def episode_intro(story):
     number = story.get('episode_number')
     if not isinstance(number, int) or isinstance(number, bool) or number < 1:
         raise ValueError('La historia necesita un episode_number fijo y positivo')
+    if story.get('interactive',{}).get('premiere'):
+        return story['interactive']['intro']
     if is_archive(story):
         return f"Archivo UMBRAL número {number}: {story['title']}."
     if scene_first.enabled(story):
@@ -89,6 +91,8 @@ def generate_branded_voice(story, out):
     ending = OUTRO_PHRASE
     if story.get('interactive', {}).get('options'):
         ending = "¿Qué harías tú? Vota en la encuesta de este reel. Tú decides cómo sigue."
+    if story.get("interactive", {}).get("premiere"):
+        ending = story["interactive"]["outro"]
     return generate_branded_narration(
         episode_intro(story), text, ending, out, phrases, **options)
 
@@ -756,6 +760,9 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
             'story_sha256': prepared_images['story_sha256'],
             'visual_approved': prepared_images['visual_approved'],
         }), encoding='utf-8')
+    elif story.get('interactive', {}).get('premiere'):
+        from scripts.premiere_render import film_frames
+        images = film_frames(story, out)
     elif reserve_store is None:
         images = generate_images(story, out)
     else:
