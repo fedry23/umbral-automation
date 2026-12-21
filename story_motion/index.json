@@ -7,7 +7,16 @@
         "cue": "había desaparecido una fila de baldosas",
         "action": "Checkerboard floor with a missing row between aligned walls",
         "asset": "baldosa-vestibulo.mp4",
-        "sha256": "f15cb0522a912fc191cd2b2fbdd143eae6c25b51e12766642b5225affb50cad9"
+        "sha256": "11f8625da6364bb0af7d16425c7c2dfc2af1569926309ef775b189908071ee8c",
+        "anchor": 0.25
+      },
+      {
+        "shot": 3,
+        "cue": "La pared del fondo avanzó",
+        "action": "Desk pressed unusually close to the back wall",
+        "asset": "pared-vestibulo.mp4",
+        "sha256": "70e93d07dde3813d19e4f1e0b816641d157e7f58b0f91cb49e5f732cded2159b",
+        "anchor": 0.29
       }
     ]
   },
@@ -19,7 +28,16 @@
         "cue": "rebotar dentro del tambor",
         "action": "Pearl button on a polished perforated steel drum",
         "asset": "boton-nacar.mp4",
-        "sha256": "4cc23dddf7d09bcb1c4f3fc522b79a5436e7b700dadc2b4b1757eaaf0c3f0991"
+        "sha256": "0eb8b47bbbbe9193669f12a755dfeb9306d0b07124934071de6403a039e75efe",
+        "anchor": 0.26
+      },
+      {
+        "shot": 5,
+        "cue": "dibujó un corazón torcido",
+        "action": "A crooked heart traced in condensation on the round glass door",
+        "asset": "corazon-lavadora.mp4",
+        "sha256": "ce268c2c975d2d2bb8857d87cd70fe875f5d7f20c15ad5509ae23e7ee53433df",
+        "anchor": 0.43
       }
     ]
   },
@@ -31,7 +49,16 @@
         "cue": "me dio las fotos",
         "action": "A photo strip protruding from the metal dispenser",
         "asset": "cortina-fotomaton.mp4",
-        "sha256": "9c5cf215396f7c8fb4038c44daf4382404ab880687cb28ae6e7093e6808ea910"
+        "sha256": "7d51885d140e4aec361912a60ee291456827564397a9611ccc61f4b99be78873",
+        "anchor": 0.14
+      },
+      {
+        "shot": 3,
+        "cue": "se me cayeron las monedas",
+        "action": "Silver coins scattered under a round metal stool",
+        "asset": "monedas-fotomaton.mp4",
+        "sha256": "c7c083b816d50c804e91d2fc5d98239b74dc9e2cf94db5ef94aa685024b2e50f",
+        "anchor": 0.25
       }
     ]
   },
@@ -43,7 +70,8 @@
         "cue": "El animal avanzó por el zócalo",
         "action": "A painted greyhound running along the tiled skirting",
         "asset": "perro-azulejos.mp4",
-        "sha256": "e7953ad9b1023cb5b5d1f61f1462fd0fb0cf9cec2657e59ed057ee55f785a633"
+        "sha256": "781570761af65fa15978aec22e5c2ef739d6e127f07cf49c8cedfb2a598c0323",
+        "anchor": 0.13
       }
     ]
   },
@@ -68,6 +96,14 @@
         "action": "A woman holds the detached star below an identical hanging reflection",
         "asset": "ventosa-estrella.mp4",
         "sha256": "42fb38e297e8aa7e7fea5476886a55696943029319d06602a3d5752d05cc0b94"
+      },
+      {
+        "shot": 5,
+        "cue": "La llave giró sin mover la cerradura",
+        "action": "A key turns in the closed shop door as a woman walks away inside",
+        "asset": "llave-escaparate.mp4",
+        "sha256": "c618b3b1877adb6360dcec9c5c825f1298f7a51b9458d3e0bdb780b56e5d4797",
+        "anchor": 0.19
       }
     ]
   },
@@ -80,6 +116,14 @@
         "action": "A worker lifts a paper cup beside an open chair with the red foot cap",
         "asset": "silla-plegable.mp4",
         "sha256": "5f38e9a76e10a4236d9eb534a46a7f2391a2f6b382f55cdc6b04c82f2cbfed6a"
+      },
+      {
+        "shot": 5,
+        "cue": "deslizó la goma roja",
+        "action": "A red rubber cap sticks out under a closed wooden door",
+        "asset": "goma-roja.mp4",
+        "sha256": "759151c72a9462a82a25594821964aa3c5ba2da535826a3838bac1815e70d795",
+        "anchor": 0.19
       }
     ]
   },
@@ -91,7 +135,8 @@
         "cue": "mi bayeta amarilla se movía sola",
         "action": "A yellow cloth held flat against the inside of a high window with no hand visible",
         "asset": "bayeta-marcas.mp4",
-        "sha256": "0347f591a92014c2394500d7b35856df9e84bf3f1545cd63512cf1088af1b203"
+        "sha256": "d5b965a03ad0ff3cc67fb5cdd331be38f211425cd005d63a82e5b6ebc6bf0fe7",
+        "anchor": 0.2
       }
     ]
   },
@@ -115,7 +160,8 @@
         "cue": "Sonó mi móvil",
         "action": "A ringing mobile phone on the worn seat beside the handbrake",
         "asset": "telefono-curva.mp4",
-        "sha256": "53dc17a0a6c53b1a5463fced921fd3d6a5035525f4dea93c7f92741eeee28e4e"
+        "sha256": "04d1d72f5faad029dd124118665ab46bf242ec0952b019c8051702c71534e390",
+        "anchor": 0.16
       }
     ]
   },
@@ -127,13 +173,22 @@
         "cue": "la colgué del espejo",
         "action": "A wooden moon hanging by a leather cord from the rearview mirror",
         "asset": "tres-golpes-cristal.mp4",
-        "sha256": "1c7859622ad0c1602bd4486d66432323df8f6b8a3af1d04e246d726a5bf0c468"
+        "sha256": "0006ba86965dc264941bc0ef87abe87d382812a5e083074c27b588e8573c8fdb",
+        "anchor": 0.13
       }
     ]
   },
   "El molde de escayola": {
     "version": 1,
     "clips": [
+      {
+        "shot": 3,
+        "cue": "De la muñeca caían gotas",
+        "action": "Warm droplets on a dust covered wooden workbench",
+        "asset": "gotas-escayola.mp4",
+        "sha256": "0e2083073c50c5313aa6274843ac4887718d2d88522035601021f77c1c085959",
+        "anchor": 0.17
+      },
       {
         "shot": 5,
         "cue": "cayó la llave del taller",
@@ -163,7 +218,8 @@
         "cue": "un anillo golpeó tres veces",
         "action": "A circular ring pressing through the fabric above wood",
         "asset": "grito-refugio.mp4",
-        "sha256": "b813b1dab9c85c322eca3f148e268490b0751d1d8c46f3db81769bd82ed9f608"
+        "sha256": "e9e05269662eab774fd2a13542ad394cc07722e83c98dfbb000cdb63fbfd3a4c",
+        "anchor": 0.24
       }
     ]
   },
@@ -171,11 +227,20 @@
     "version": 1,
     "clips": [
       {
+        "shot": 1,
+        "cue": "empezó a nevar dentro",
+        "action": "Snowflakes escaping a small slit in green nylon",
+        "asset": "nieve-corte.mp4",
+        "sha256": "09fdf9ed132650939eaf937ec52328fe0620ecf6f43a5d15d61c7d090430d3ac",
+        "anchor": 0.25
+      },
+      {
         "shot": 5,
         "cue": "la cuerda se tensó hacia el bosque",
         "action": "A taut yellow rope stretching through the open door into the snow",
         "asset": "nieve-agosto.mp4",
-        "sha256": "465ed9d7d6809a3dbdb23866bf96174bd584858163cc3dc731a615f4dae454c4"
+        "sha256": "465ed9d7d6809a3dbdb23866bf96174bd584858163cc3dc731a615f4dae454c4",
+        "anchor": 0.27
       }
     ]
   },
@@ -183,11 +248,20 @@
     "version": 1,
     "clips": [
       {
+        "shot": 4,
+        "cue": "Se deshizo la costura",
+        "action": "A trail of unravelling green thread across the wooden floor",
+        "asset": "hilo-costura.mp4",
+        "sha256": "e9649da48c4b5fae782c88fc09185b2fa8ae4cbecc337846c9f4998845b8d43d",
+        "anchor": 0.15
+      },
+      {
         "shot": 6,
         "cue": "Solo consigo mover un diente",
         "action": "A flashlight beside a silver zipper slider on a bench",
         "asset": "otro-lado-costura.mp4",
-        "sha256": "910e0e37c80245095253ca0c31cb1e30f971d52ed231d970901a2c6cdc1fa069"
+        "sha256": "910e0e37c80245095253ca0c31cb1e30f971d52ed231d970901a2c6cdc1fa069",
+        "anchor": 0.28
       }
     ]
   },
@@ -199,7 +273,8 @@
         "cue": "El cerrojo se cerró por fuera",
         "action": "Iron bolt firmly closed on the outside of a timber cabin",
         "asset": "habitacion-respiraba.mp4",
-        "sha256": "ee0383a5df9e59a5a5fdd715752be3c65113f25c7847c57aadd343c90602c738"
+        "sha256": "ee0383a5df9e59a5a5fdd715752be3c65113f25c7847c57aadd343c90602c738",
+        "anchor": 0.23
       }
     ]
   },
@@ -211,7 +286,8 @@
         "cue": "cortó la cuerda",
         "action": "A severed yellow rope and a pocketknife on a striped rug",
         "asset": "hueco-bajo-cama.mp4",
-        "sha256": "5440ba2a117173b3c350c2a77e3b772a897099620e0886b93be26ec097a6d439"
+        "sha256": "978550f0578cd6fade3f8e61583c668ea01ff663d0baac3b91d0662d14dd11b6",
+        "anchor": 0.39
       }
     ]
   },
@@ -223,7 +299,8 @@
         "cue": "Tiré del pomo",
         "action": "Two tight knots in yellow rope on the doorstep",
         "asset": "segundo-guante.mp4",
-        "sha256": "2e56d4b23549b0f7253922c120d3cd11dc6ab58ca7f9f1ab41cd481736c83d9d"
+        "sha256": "2f542c022b340ad22b865b143defc2ecee943e8d95f27ea6387f85e9f50cf5f5",
+        "anchor": 0.2
       }
     ]
   }

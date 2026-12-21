@@ -151,17 +151,22 @@ copper=surf('Cobre oxidado',(.12,.044,.014),(.52,.22,.062),.43,.68,10)
 
 if kind=="photo":
  frame_room(steel)
- cube('Frente de fotomatón',(0,.8,-.012),(2.4,1.3,.14),dull,.06)
+ cube('Frente de fotomatón',(0,1.42,.203),(2.4,2.13,.08),dull,.024)
+ for x in (-.58,.58):
+  bar('Tornillo',(x,.58,.235),(x,.58,.262),.04,iron)
+  cube('Ranura',(x,.58,.264),(.052,.009,.005),dark,.001)
  cube('Boca negra',(0,.33,.079),(1.2,.19,.075),dark,.026)
- cube('Labio de metal',(0,.436,.139),(1.31,.10,.060),iron,.028)
+ cube('Labio de metal',(0,.398,.198),(1.31,.10,.079),iron,.028)
  roll=empty('Tira de fotos que sale')
  cube('Papel',(0,0,.13),(.65,1.74,.026),paper,.012,roll)
- for i in range(3):
-  y=.54-i*.5
-  cube('Marco fotográfico',(0,y,.147),(.55,.41,.004),black,.01,roll)
-  sphere('Silueta en el papel',(0,y+.024,.154),.105,paper,roll).scale.z=.028
-  cube('Bufanda en el papel',(.045,y-.09,.154),(.25,.073,.004),red,.007,roll).rotation_euler.z=.22
- for f,y in [(1,.95),(3,.95),(11,.19),(15,.08),(22,-.32),(30,-.42)]:freq(roll,f,(0,y,0))
+ for i in range(4):
+  y=.621-i*.41
+  cube('Marco fotográfico',(0,y,.147),(.55,.38,.004),black,.01,roll)
+  sphere('Cabello',(0,y+.045,.150),1,wood[0],roll).scale=(.124,.142,.002)
+  sphere('Retrato',(0,y+.027-.018*(i==2),.153),1,paper,roll).scale=(.081,.105,.002)
+  sphere('Hombros',(0,y-.139,.154),1,blue,roll).scale=(.195,.049,.002)
+  cube('Bufanda en el papel',(.022,y-.09,.157),(.233,.058,.004),red,.007,roll).rotation_euler.z=.22
+ for f,y in [(1,1.13),(4,1.13),(11,.56),(15,.49),(22,-.13),(27,-.41)]:freq(roll,f,(0,y,0))
 elif kind in ("chairs","fold"):
  frame_room('tiles')
  # A real hinge/pivot on a square stool/metal chair. Rotation is independent of the set.
@@ -183,20 +188,158 @@ elif kind in ("chairs","fold"):
   else:
    for f,z in [(1,0),(7,0),(13,.08),(20,.26),(26,.29),(30,.29)]:rot(body,f,(0,0,z))
 elif kind=="dog":
- # The art remains painted on the plane; no floating model, camera or photo motion.
+ # Glazed cobalt relief. Articulated limbs stay flush to the wall, with
+ # separate depth planes to prevent the old coplanar black patches.
  frame_room('tiles')
- dog=empty('Galgo pintado que cruza el azulejo')
- def ink(points):
-  polygon('Motivo de pintura',points,.016,cobalt,.004,dog)
- ink([(-.52,.04),(-.39,.17),(-.10,.14),(.20,.18),(.37,.08),(.30,-.06),(.17,-.10),(-.08,-.06),(-.34,-.13),(-.52,-.05)])
- ink([(.16,.05),(.26,.32),(.39,.30),(.48,.24),(.64,.20),(.57,.13),(.36,.14),(.28,.03)])
- ink([(.25,.28),(.21,.44),(.38,.32)])
- ink([(-.47,.10),(-.72,.23),(-.84,.46),(-.78,.44),(-.65,.24),(-.46,.14)])
- for x in (-.40,.17):
-  for shift in (-.048,.053):
-   ink([(x+shift,.0),(x+shift+.08,-.19),(x+shift+.19,-.32),(x+shift+.13,-.37),
-            (x+shift+.02,-.31),(x+shift-.08,-.14),(x+shift-.065,-.01)])
- for f,x in [(1,-.60),(5,-.60),(13,-.25),(22,.40),(30,.61)]:freq(dog,f,(x,.05,0))
+ dog=empty('Galgo pintado')
+ def ink(points,z=.022):
+  return polygon('Esmalte',points,z,cobalt,.002,dog)
+ ink([(-.43,.04),(-.39,.12),(-.21,.17),(.03,.16),(.23,.18),(.31,.09),
+      (.24,-.05),(.12,-.09),(-.11,.005),(-.29,.018),(-.39,-.07)])
+ ink([(.13,.12),(.25,.33),(.37,.32),(.46,.26),(.60,.23),(.57,.18),
+      (.36,.18),(.28,.025)],.026)
+ ink([(.28,.29),(.15,.37),(.22,.27)],.03)
+ ink([(-.37,.12),(-.52,.045),(-.62,-.09),(-.73,-.125),(-.64,-.14),
+      (-.58,-.12),(-.47,.012),(-.34,.04)],.025)
+ sphere('Ojo',(.39,.256,.035),.016,paper,dog).scale.z=.09
+ for side in (-1,1):
+  for back in (False,True):
+   z=.033+.006*side+.003*back
+   leg=empty('Cadera' if back else 'Hombro')
+   leg.parent=dog;leg.location=(-.33 if back else .203,.052,z)
+   bar('Muslo',(0,0,0),(.04 if back else -.04,-.16,0),.044,cobalt,leg).scale.x=.16
+   calf=empty('Corvejón')
+   calf.parent=leg;calf.location=(.04 if back else -.04,-.16,0)
+   bar('Caña',(0,0,0),(-.057 if back else .037,-.20,0),.024,cobalt,calf).scale.x=.21
+   sphere('Pata',(-.02 if back else .068,-.21,0),1,cobalt,calf).scale=(.061,.026,.004)
+   for f in range(1,28):
+    a=2*pi*(max(f-4,0)/12+(.55 if back else 0)+side*.12)
+    stride=min(1,(27-f)/3)
+    rot(leg,f,(0,0,.81*sin(a)*stride))
+    rot(calf,f,(0,0,max(0,cos(a))*stride*(1.12 if back else -1.31)))
+ for f in range(1,28):
+  u=max(0,(f-4)/23)
+  freq(dog,f,(-.391+.778*u,.012+.058*sin(4*pi*u)**2,.011))
+  dog.scale=(.72,.85,.82)
+elif kind=="porthole":
+ # A rising waterline behind a fixed chrome rim. The track is wiped into
+ # condensation in two lobes, with a droplet following the low point.
+ frame_room(steel)
+ cam((0,-.01,4.35),(0,0,.02),47)
+ mist=surf('Vaho',(.071,.115,.144),(.46,.53,.54),.35,.2,9,None,.04)
+ clear=surf('Vidrio mojado',(.005,.017,.024),(.019,.062,.08),.18,.19,7,None,.025)
+ wet=surf('Agua',(.008,.045,.086),(.072,.18,.235),.2,.39,12,(1,4,1),.064)
+ bar('Goma',(0,0,.006),(0,0,.072),1.04,black,verts=120)
+ bar('Cristal',(0,0,.071),(0,0,.091),.895,mist,verts=120)
+ for r,depth,z,mat in [(1,.114,.135,steel),(.895,.034,.127,black),(.861,.013,.124,iron)]:
+  bpy.ops.mesh.primitive_torus_add(major_radius=r,minor_radius=depth,major_segments=128,minor_segments=20,location=(0,0,z))
+  rim=bpy.context.object;rim.data.materials.append(mat)
+  for face in rim.data.polygons:face.use_smooth=True
+ for i in range(42):
+  x,y=rng.uniform(-.84,.84),rng.uniform(-.76,.78)
+  if x*x+y*y<.69:
+   sphere('Gota',(x,y,.094),rng.uniform(.005,.018),steel).scale=(1,1.42,.27)
+ # Circular segment of water. Its ends track the inside of the porthole.
+ vertices=[(.867*cos(pi+i*pi/96),.867*sin(pi+i*pi/96)) for i in range(97)]
+ water=polygon('Agua tras el cristal',vertices,.1,wet,.004)
+ for index in range(2):
+  key=water.shape_key_add(name='Nivel')
+  for side in (0,1):
+   for j in range(97):
+    a=pi+(.99 if not index else .152)+(pi-2*(.99 if not index else .152))*j/96
+    key.data[side*97+j].co.xy=(.867*cos(a),.867*sin(a))
+ for f,v in [(1,0),(4,0),(16,1),(30,1)]:
+  key.value=v;key.keyframe_insert(data_path='value',frame=f)
+ curve=bpy.data.curves.new('Trazo en el cristal','CURVE')
+ curve.dimensions='3D';curve.bevel_depth=.039;curve.bevel_resolution=4
+ path=curve.splines.new('POLY');path.points.add(100)
+ for i,pt in enumerate(path.points):
+  a=i*pi/50
+  x=.46*sin(a)**3
+  y=.24+.024*(13*cos(a)-5*cos(2*a)-2*cos(3*a)-cos(4*a))
+  pt.co=(x+.17*y,y-.21*x,.109,1);pt.radius=1+.09*sin(i*.27)
+ trace=bpy.data.objects.new('Corazón torcido',curve)
+ s.collection.objects.link(trace);curve.materials.append(clear)
+ for f,v in [(1,0),(11,0),(26,1),(30,1)]:
+  curve.bevel_factor_end=v;curve.keyframe_insert(data_path='bevel_factor_end',frame=f)
+ dribble=sphere('Lágrima',(-.03,-.16,.116),.023,steel)
+ dribble.scale=(.7,1.45,.54)
+ for f,y in [(1,-.16),(19,-.16),(27,-.63)]:freq(dribble,f,(-.03,y,.116))
+elif kind=="coins":
+ frame_room('tiles')
+ # Three coins strike at different times under a fixed circular stool.
+ bar('Taburete',(0,1.08,.004),(0,1.08,.065),.56,iron,verts=80)
+ bar('Pie',(0,1.08,.046),(0,1.08,.72),.13,steel,verts=40)
+ bar('Asiento',(0,1.08,.72),(0,1.08,.86),.48,red,verts=80)
+ for j,(x,y) in enumerate([(-.48,-.31),(.28,-.48),(.56,.07)]):
+  coin=empty('Moneda')
+  bar('Canto',(0,0,-.021),(0,0,.021),.148,steel,coin,48)
+  bar('Relieve',(0,0,.019),(0,0,.027),.111,dull,coin,48)
+  for k in range(10):
+   a=2*pi*k/10
+   sphere('Punto',(.086*cos(a),.086*sin(a),.026),.009,paper,coin).scale.z=.3
+  for f in range(1,28):
+   t=max(0,min(1,(f-3-j*3)/17))
+   a=(1-t)*1.62*cos(t*12)
+   z=.025+.148*abs(sin(a))
+   for lo,hi,h in [(0,.45,.75),(.45,.77,.24),(.77,1,.081)]:
+    if lo<=t<=hi:
+     u=(t-lo)/(hi-lo)
+     z+=h*(1-u*u if not lo else 4*u*(1-u))
+   freq(coin,f,(.083*j+(x-.083*j)*t,.38+(y-.38)*t,z))
+   rot(coin,f,(a,0,4*t))
+elif kind=="cap":
+ frame_room(black)
+ for j in range(-4,5):
+  cube('Lama',(j*.47,0,-.034),(.466,5,.078),wood[(j+7)%5],.005)
+ cube('Base de la puerta',(0,1.53,.29),(3.1,2.38,.21),wood[1],.015)
+ cube('Umbral de metal',(0,.39,.232),(3.11,.104,.089),iron,.01)
+ cube('Sombra',(0,.44,.063),(2.96,.14,.118),dark,.01)
+ part=empty('Taco rojo')
+ rubber=surf('Goma roja',(.17,.002,.003),(.62,.018,.012),.56,0,21)
+ bar('Taco',(0,0,-.088),(0,0,.088),.166,rubber,part,48)
+ bar('Alojamiento',(0,0,.088),(0,0,.091),.114,dark,part,48)
+ for j in range(12):
+  a=j*pi/6
+  bar('Estría',(.164*cos(a),.164*sin(a),-.061),(.164*cos(a),.164*sin(a),.066),.009,red,part,10)
+ for f,y in [(1,.58),(6,.58),(14,-.33),(19,-.68),(24,-.72)]:
+  freq(part,f,(.07+.19*y,y,.097));rot(part,f,(0,0,.47*y))
+ lamp('Luz del suelo',(.51,-.99,1.37),(0,-.5,0),62,(1,.57,.37),1.01)
+elif kind=="lock":
+ frame_room(wood[2])
+ cube('Escudo',(.026,.09,.028),(.83,1.72,.071),iron,.035)
+ for y in (-.591,.769):screws(-.29,.34,y,.064,brass)
+ bar('Bombín',(0,0,.042),(0,0,.143),.318,brass,verts=60)
+ bar('Rotor',(0,0,.141),(0,0,.164),.187,iron,verts=60)
+ key=empty('Llave que gira en vacío')
+ bar('Tija',(0,.02,.165),(0,.02,.555),.061,steel,key)
+ bpy.ops.mesh.primitive_torus_add(major_radius=.183,minor_radius=.041,major_segments=48,minor_segments=12,location=(0,-.30,.553))
+ grip=bpy.context.object;grip.parent=key;grip.data.materials.append(brass)
+ cube('Cuello',(0,-.06,.556),(.108,.20,.067),brass,.012,key)
+ cube('Muesca',(0,.034,.165),(.054,.223,.009),dark,.004,key)
+ for f,a in [(1,-.12),(6,-.12),(14,1.4),(17,1.54),(23,.95),(26,1.43)]:rot(key,f,(0,0,a))
+elif kind=="drops":
+ frame_room('wood')
+ # Water collecting below the mould. The trailing drop separates from
+ # the plaster and hits the dusty bench, sending out concentric ripples.
+ porcelain=surf('Escayola',(.36,.34,.29),(.82,.78,.70),.62,0,29)
+ bar('Muñeca',(-.18,1.77,.249),(-.18,.68,.249),.337,porcelain,verts=40)
+ sphere('Talón de la mano',(-.18,.66,.242),1,porcelain).scale=(.352,.24,.319)
+ wet=surf('Agua sobre pino',(.03,.017,.007),(.11,.055,.024),.08,.42,27,None,.045)
+ sphere('Charco',(-.144,-.41,.006),1,wet).scale=(.53,.329,.024)
+ for f0,x in [(4,-.23),(13,.01)]:
+  drop=sphere('Gota',(0,0,0),1,steel)
+  bpy.ops.mesh.primitive_torus_add(major_radius=.16,minor_radius=.009,major_segments=56,minor_segments=8,location=(x,-.39,.031))
+  ripple=bpy.context.object;ripple.data.materials.append(steel)
+  for f in range(1,29):
+   u=min(1,max(0,(f-f0)/6));r=min(1,max(0,(f-f0-6)/8))
+   freq(drop,f,(x,.41-.80*u*u,.396-.36*u*u))
+   scale=max(.001,min(1,(f-f0+3)/4)) if u<1 else .001
+   drop.scale=(.059*scale,.09*scale,.057*scale);drop.keyframe_insert(data_path='scale',frame=f)
+   # Sink the edge back into the water as each wave dissipates.
+   freq(ripple,f,(x,-.39,.031-.047*r**6))
+   ripple.scale=(max(.001,r*1.68),max(.001,r*1.12),max(.01,1-r))
+   ripple.keyframe_insert(data_path='scale',frame=f)
 elif kind=="star":
  frame_room('wall')
  for x in (-1.09,1.09):cube('Marco de escaparate',(x,0,.032),(.10,6,.12),iron)
@@ -213,15 +356,44 @@ elif kind=="star":
 elif kind=="cloth":
  frame_room(wall)
  cube('Alero interior',(0,-1.5,.015),(4,.32,.13),white)
- cube('Cristal empañado',(0,0,.014),(2.02,3.8,.028),steel)
+ glass=surf('Vaho',(.032,.068,.093),(.31,.41,.42),.34,.28,5,(2,6,1),.05)
+ cube('Cristal empañado',(0,0,.014),(2.02,3.8,.028),glass)
  for x in (-1.045,1.04):cube('Marco viejo',(x,0,.058),(.12,4,.13),wood[1])
+ for j in range(75):
+  x=rng.uniform(-.90,.90);y=rng.uniform(-1.35,1.26)
+  if -.82<y<.56:continue
+  r=rng.uniform(.004,.016)
+  sphere('Condensación',(x,y,.032),r,steel).scale=(1,1.5,.45)
  rag=empty('Bayeta que seca sin mano')
- for j in range(8):
-  y=(j-4)*.060
-  w=cube('Pliegue húmedo',(0,y,.073+sin(j)*.007),(.60+.024*sin(j),.073,.04),yellow,.021,rag)
-  w.rotation_euler.z=.026*sin(j*2.7)
- for f,x,y,theta in [(1,-.48,-.41,-.09),(6,-.48,-.41,-.09),(17,.32,-.12,.1),(23,.47,.02,.15),(30,.47,.02,.15)]:
+ # A continuous woven surface with a darker double hem. The trailing corner
+ # lags the centre on the diagonal stroke and settles flat against the glass.
+ hem=surf('Dobladillo',(.11,.05,.007),(.36,.17,.03),.86,0,66)
+ vs=[];faces=[]
+ for j in range(41):
+  for i in range(49):
+   u=i/48;v=j/40
+   x=.69*(u-.5)+.018*sin(v*8+u*5)+.025*sin(9*v)
+   y=.50*(v-.5)+.017*sin(11*u+v)+.02*sin(6*u*v)
+   z=.044+.032*(1+sin(25*u+6*v))*(.62-.48*cos(4*v+3*u))+.005*cos(16*v-19*u)
+   vs.append((x,y,z))
+   if i*j:
+    b=j*49+i;faces.append((b-50,b-49,b,b-1))
+ data=bpy.data.meshes.new('Microfibra');data.from_pydata(vs,[],faces);data.update()
+ fabric=bpy.data.objects.new('Bayeta',data);s.collection.objects.link(fabric);fabric.parent=rag
+ data.materials.append(yellow);data.materials.append(hem)
+ for face in data.polygons:
+  face.use_smooth=True
+  if face.index%48 in (1,46) or face.index//48 in (1,38):face.material_index=1
+ fabric.modifiers.new('Grosor','SOLIDIFY').thickness=.009
+ fabric.shape_key_add(name='Reposo')
+ fold=fabric.shape_key_add(name='Arrastre')
+ for v in fold.data:
+  w=max(0,-v.co.x*2.7)*max(0,-v.co.y*4)
+  v.co.x-=.081*w;v.co.y-=.036*w;v.co.z+=.041*w
+ for f,x,y,theta,lag in [(1,-.48,-.41,-.09,0),(6,-.48,-.41,-.09,0),(14,.12,-.12,.02,1),
+                          (21,.43,.09,.19,.3),(26,.40,.09,.15,0),(30,.40,.09,.15,0)]:
   freq(rag,f,(x,y,0));rot(rag,f,(0,0,theta))
+  fold.value=lag;fold.keyframe_insert(data_path='value',frame=f)
 elif kind=="hook":
  frame_room(steel)
  # Empty cabinet hook sways past a bright scrape on gray sheet metal.
@@ -238,15 +410,32 @@ elif kind=="hook":
 elif kind=="phone":
  frame_room(black)
  cube('Tapicería',(0,0,-.02),(1.85,4,.21),blue,.16)
- for x in (-.59,.59):cube('Costura',(x,.12,.101),(.031,3.95,.016),steel,.003)
+ for x in (-.59,.59):
+  cube('Costura',(x,.12,.087),(.031,3.95,.016),dull,.003)
+  for j in range(-10,11):
+   cube('Pespunte',(x,j*.16,.096),(.006,.078,.004),white,.002)
+ bar('Palanca del freno',(.77,-1.47,.15),(.77,.48,.28),.103,black)
+ bar('Pulsador',(.77,.43,.28),(.77,.59,.29),.058,steel)
  cell=empty('Móvil que vibra en el asiento')
- cube('Móvil gastado',(0,0,.157),(.68,1.21,.09),iron,.052,cell)
- cube('Pantalla encendida',(0,0,.209),(.60,1.06,.02),cobalt,.047,cell)
- bar('Símbolo de llamada',(-.104,0,.232),(.11,0,.232),.031,yellow,cell)
- for f in range(1,31):
-  grow=1. if 7<=f<=20 else 0
-  freq(cell,f,(grow*.040*sin(2.0*f),grow*.029*cos(1.82*f),0))
-  rot(cell,f,(0.,0.,grow*.083*sin(1.76*f)))
+ cube('Borde',(0,0,.135),(.69,1.27,.1),steel,.049,cell)
+ cube('Bisel',(0,0,.174),(.67,1.24,.05),black,.024,cell)
+ cube('Pantalla',(0,0,.198),(.62,1.11,.009),cobalt,.004,cell)
+ bar('Auricular',(-.077,.586,.199),(.077,.586,.199),.01,dull,cell)
+ for cy,r in ((.215,.105),):
+  bar('Contacto',(0,cy,.204),(0,cy,.21),r,paper,cell)
+ sphere('Perfil',(0,.042,.206),1,paper,cell).scale=(.165,.069,.004)
+ for x,mat in [(-.153,red),(.153,nylon)]:
+  bar('Responder',(x,-.35,.203),(x,-.35,.21),.09,mat,cell)
+  arc=[(x+.052*cos(a*pi/12),-.35+.022*sin(a*pi/12),.217) for a in range(13)]
+  for a,b in zip(arc,arc[1:]):bar('Teléfono',a,b,.009,paper,cell,10)
+  for a in (arc[0],arc[-1]):sphere('Terminal',a,.017,paper,cell)
+ lamp('Luz de pantalla',(-.15,.42,1.47),(.01,.06,0),32,(.33,.68,1),.85)
+ # First burst dislodges it, second carries it up against the lever.
+ for f in range(1,29):
+  progress=min(1,max(0,(f-5)/18))
+  jog=(1 if f%2 else -1) if 6<=f<=12 or 16<=f<=23 else 0
+  freq(cell,f,(-.195+.482*progress+.033*jog,.145-.32*progress+.024*jog,abs(jog)*.009))
+  rot(cell,f,(0,.022*jog,-.18+.235*progress+.065*jog))
 elif kind=="key":
  frame_room('wood')
  # The key drops onto a chipped enamel plate in the workshop.
@@ -265,10 +454,16 @@ elif kind=="moon":
  frame_room(black)
  cube('Retrovisor gastado',(0,1.06,.04),(1.42,.39,.2),iron,.075)
  cube('Espejo azulado',(0,1.062,.153),(1.29,.317,.032),steel,.055)
- pivot=empty('Colgante de madera en su cordón');pivot.location=(0,.82,.117)
- bar('Cordón de cuero',(0,0,0),(0,-.62,.02),.026,brass,pivot)
- crescent(pivot,(0,-.77,.05),wood[2])
- for f,a in [(1,-.44),(7,-.15),(14,.38),(20,.15),(26,-.24),(30,-.18)]:rot(pivot,f,(0,0,a))
+ pivot=empty('Colgante de madera en su cordón');pivot.location=(0,.88,.17)
+ bar('Cordón de cuero',(0,0,0),(0,-.61,.02),.019,wood[0],pivot)
+ # Both arcs have common end points. No overlapping polygons across the hollow.
+ outer=[(.29*cos(a*pi/180),.29*sin(a*pi/180)) for a in range(57,304,3)]
+ inner=[(.158-.269*sin(a*pi/80),-.243*cos(a*pi/80)) for a in range(1,80)]
+ moon=polygon('Media luna',[(x+.031,y-.89) for x,y in outer+inner],.043,wood[4],.084,pivot)
+ mod=moon.modifiers.new('Canto pulido','BEVEL');mod.width=.013;mod.segments=3
+ bar('Remache',(0,-.645,.035),(0,-.645,.102),.033,brass,pivot)
+ lamp('Farola',(-.37,.1,1.31),(0,-.1,0),67,(1,.71,.44),.6)
+ for f,a in [(1,-.53),(8,0),(14,.44),(21,0),(28,-.34)]:rot(pivot,f,(0,.32*sin(f/4),a))
 elif kind=="curtain":
  frame_room(wall)
  cube('Puerta de probador',(0,.14,-.024),(1.84,4.8,.17),wood[0])
@@ -289,3 +484,7 @@ if mode=='test':
  s.frame_set(12);s.render.filepath=os.path.join(folder,kind+'_test.png');bpy.ops.render.render(write_still=True)
 elif mode=='full':
  bpy.ops.render.render(animation=True)
+elif mode=='layers':
+ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+ from plates import capture
+ capture(s,kind,folder)
