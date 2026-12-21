@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-21",
+  "container": "17945776554185965",
+  "status": "publish_intent",
+  "episode_number": 68,
+  "slot": "21",
+  "title": "El bot\u00f3n de n\u00e1car",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 64.06866666666667,
+  "editorial_protocol": "scene-first-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-21.jpg",
+  "opening_hook_version": "scene-first-v1"
+}
