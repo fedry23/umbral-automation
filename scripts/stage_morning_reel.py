@@ -12,11 +12,14 @@ import zipfile
 from zoneinfo import ZoneInfo
 
 try:
+    from . import story_motion
     from .series_identity import caption_heading, series_of
 except ImportError:
     try:
+        from scripts import story_motion
         from scripts.series_identity import caption_heading, series_of
     except ModuleNotFoundError:
+        import story_motion
         from series_identity import caption_heading, series_of
 
 try:
@@ -211,10 +214,6 @@ def extract_run_zip(raw, date):
             raise ValueError("Artefacto obsoleto: no coincide con episodio oficial vigente")
         if z.getinfo("music.wav").file_size < 20000:
             raise ValueError("La música original está vacía")
-        try:
-            from . import story_motion
-        except ImportError:
-            from scripts import story_motion
         motion_files = story_motion.verify(story, expected, z.read)
         for filename in [expected, "story_used.json", "caption.txt",
                          "cover.jpg", "branding_timing.json", *motion_files]:
@@ -258,12 +257,14 @@ def main():
             os.environ.pop(name, None)
         subprocess.run([sys.executable, "render.py"], check=True)
         source = Path("output")
+        story = json.loads((source / "story_used.json").read_text(encoding="utf-8"))
+        extras = story_motion.extra_names(story_motion.identities(story))
         buffer = io.BytesIO()
         with zipfile.ZipFile(buffer, "w") as archive:
             for file in source.iterdir():
                 if file.is_file() and (file.suffix == ".mp4" or file.name in (
                     "story_used.json", "caption.txt", "music.wav", "cover.jpg",
-                    "intro_card.png", "outro_card.png", "branding_timing.json")):
+                    "intro_card.png", "outro_card.png", "branding_timing.json", *extras)):
                     archive.write(file, file.name)
         result = extract_run_zip(buffer.getvalue(), date)
         print("Local recovery validated:", result)
