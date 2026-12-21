@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-21",
+  "title": "El botón de nácar",
+  "episode_number": 68,
+  "instagram_media_id": "18138960643667789",
+  "published_at": "2026-12-21T20:00:06+0000",
+  "verification": "published_media_read_back",
+  "cover_url_sent": "https://fedry23.github.io/umbral-automation/reels/2026-12-21.jpg",
+  "slot": "21",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 64.06866666666667,
+  "editorial_protocol": "scene-first-v1",
+  "opening_hook_version": "scene-first-v1",
+  "permalink": "https://www.instagram.com/reel/DhON5qnBgFT/",
+  "cover_verification": {
+    "matched": true,
+    "mean_pixel_error": 0.0,
+    "method": "center-crop resize mean absolute RGB error <18/255"
+  }
+}
