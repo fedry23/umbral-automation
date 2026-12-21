@@ -1,1 +1,1 @@
-2026-12-21 | 09:20 recovery check | slot 09 | Respect durable lock, reconciliation and deduplication.
+2026-12-21 | 12:28:55 Madrid | slot 09 | Recovery after #55. Verify existing artifact, account lock, intent and receipt before release.
