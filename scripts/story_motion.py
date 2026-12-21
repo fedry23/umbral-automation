@@ -13,6 +13,11 @@ import subprocess
 ROOT = Path(__file__).resolve().parents[1]
 ASSET_DIR = "story_motion"
 MAX_BYTES = 5 * 1024 * 1024
+CONTINUOUS_SET = frozenset({"baldosa-vestibulo.mp4", "pared-vestibulo.mp4"})
+# These compositions use the lower third for the action or its final resting
+# position. Move entire body shots, never individual subtitle fragments.
+UPPER_CAPTIONS = frozenset({"boton-nacar.mp4", "goma-roja.mp4", "cortina-fotomaton.mp4",
+                            "hilo-costura.mp4", "telefono-curva.mp4"})
 
 
 def normalize(text):
@@ -20,6 +25,10 @@ def normalize(text):
 
 
 def find_plan(story, shots, root=ROOT):
+    return tuple((i, phrase, path) for i, phrase, path, _ in _plan(story, shots, root))
+
+
+def _plan(story, shots, root):
     if story.get("series") == "archive":
         return ()
     base = root / ASSET_DIR
@@ -51,7 +60,10 @@ def find_plan(story, shots, root=ROOT):
         if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
             raise ValueError("El clip 3D cambió tras la revisión")
         used.add(i)
-        verified.append((i, entry["cue"], path))
+        anchor = entry.get("anchor", .22)
+        if type(anchor) not in (int, float) or not 0 <= anchor <= .8:
+            raise ValueError("Marca de acción inválida")
+        verified.append((i, entry["cue"], path, anchor))
     return tuple(verified)
 
 
@@ -71,62 +83,91 @@ def _duration(path):
 
 
 def cue_start(cue, cues, lo, hi):
-    frames = [(float(a), normalize(s)) for a, b, s in cues
-              if a >= lo-.02 and b <= hi+.02 and normalize(s)]
-    full = " ".join(text for _, text in frames)
-    phrase = normalize(cue)
-    location = (" " + full + " ").find(" " + phrase + " ")
-    if location < 0:
-        raise ValueError("No se encontró la acción 3D en subtítulos sincronizados")
-    offset = 0
-    for start, chunk in frames:
-        if location < offset + len(chunk) + 1:
-            return start
-        offset += len(chunk) + 1
-    raise ValueError("Marca 3D fuera de los tiempos narrados")
+    """Estimate the word onset inside an actual subtitle, not its first word.
+
+    Use the same length weighting as audio_engine.text_cues. Re-anchor at
+    every subtitle, preserving real pauses, including phrases split in two.
+    """
+    words, times = [], []
+    for a, b, text in cues:
+        if a < lo-.02 or b > hi+.02:
+            continue
+        chunk = normalize(text).split()
+        if not chunk:
+            continue
+        if not (math.isfinite(a) and math.isfinite(b) and a < b):
+            raise ValueError("Tiempo de voz inválido")
+        total = sum(len(word)+1 for word in chunk)
+        offset = 0
+        for word in chunk:
+            words.append(word)
+            times.append(a + (b-a)*offset/total)
+            offset += len(word)+1
+    phrase = normalize(cue).split()
+    matches = [i for i in range(len(words)) if words[i:i+len(phrase)] == phrase]
+    if not phrase or len(matches) != 1:
+        raise ValueError("La acción 3D necesita una única frase en los subtítulos del plano")
+    return times[matches[0]]
+
+
+def window(first, last, voice, duration, anchor):
+    """Quantise on the Reel clock. Never let a movement run into a title card."""
+    lo, hi = math.ceil(first*24-1e-6), math.floor(last*24+1e-6)
+    if not lo < hi or not first-.02 <= voice <= last+.02:
+        raise ValueError("Tiempo 3D fuera del plano")
+    # At the end of a shot, shorten the whole clip proportionately. Merely
+    # pushing the start backwards makes e.g. the knife cut before the verb.
+    frames = round(duration*24)
+    available = round((hi-voice*24) / (1-anchor))
+    count = min(frames, hi-lo, max(math.ceil(frames*.6), available))
+    if count < 17:
+        raise ValueError("El plano narrado es demasiado corto para la animación 3D")
+    start = min(hi-count, max(lo, round(voice*24-anchor*count)))
+    return start/24, (start+count)/24, count
+
+
+def _loop(source, gif):
+    # Use the *conformed* shot. The contact frames and playback speed must
+    # match the Reel even for a short opening before the title.
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-threads", "1",
+                    "-filter_threads", "2", "-i", str(source),
+                    "-vf", "fps=12,scale=288:512:flags=lanczos,split[a][b];"
+                    "[a]palettegen=max_colors=160[p];[b][p]paletteuse=dither=bayer:bayer_scale=3",
+                    "-loop", "0", str(gif)], check=True)
+    if not gif.is_file() or not 0 < gif.stat().st_size <= 2_500_000:
+        raise RuntimeError("GIF de la acción 3D ausente o demasiado grande")
 
 
 def prepare(story, shots, cues, bounds, out, *, lead=0, root=ROOT):
-    result = []
+    result, report = [], []
     original = story.get("storyboard", {}).get("shots", shots)
-    for i, phrase, source in find_plan(story, original, root):
+    for i, phrase, source, anchor in _plan(story, original, root):
         duration = _duration(source)
         first, last = bounds[i:i+2]
         hook = " " + normalize(story.get("hook", "")) + " "
         if i == 0 and lead and (" " + normalize(phrase) + " ") in hook:
             first, last = 0., float(lead)
         voice = cue_start(phrase, cues, first, last)
-        if last-first+.001 < duration:
-            target = last-first
-            if target < .70:
-                raise ValueError("El plano narrado es demasiado corto para la animación 3D")
-            # A very short cold open can play the complete movement faster.
-            # Keep the canonical GIF and its identity; never crop off the action.
-            temporary = out / "branding" / f"retimed-3d-{i+1:02}.mp4"
-            temporary.parent.mkdir(exist_ok=True)
-            subprocess.run(["ffmpeg","-v","error","-y","-i",str(source),"-an",
-                           "-vf",f"setpts={target/duration:.8f}*PTS,fps=24",
-                           "-threads","2","-c:v","libx264","-pix_fmt","yuv420p",
-                           "-t",f"{target:.6f}",str(temporary)],check=True)
-            end_source = temporary
-            duration = target
-        else:
-            end_source = source
-        start = min(last-duration, max(first, voice-.55))
+        start, end, count = window(first, last, voice, duration, anchor)
+        clip = source
+        if count != round(24*duration):
+            clip = out / "branding" / f"retimed-3d-{i+1:02}.mp4"
+            clip.parent.mkdir(exist_ok=True)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-threads", "1", "-i", str(source),
+                            "-an", "-vf", f"settb=AVTB,setpts=(PTS-STARTPTS)*{count/(24*duration):.9f},"
+                            "fps=24,tpad=stop_mode=clone:stop=1", "-frames:v", str(count),
+                            "-threads", "2", "-c:v", "libx264", "-crf", "16",
+                            "-pix_fmt", "yuv420p", str(clip)], check=True)
         gif = out / f"story-motion-{i+1:02}.gif"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-threads", "1", "-i", str(source),
-                        "-vf", "fps=10,scale=250:-2:flags=lanczos,split[a][b];"
-                        "[a]palettegen=max_colors=96[p];[b][p]paletteuse=dither=bayer:bayer_scale=3",
-                        "-loop", "0", str(gif)], check=True)
-        if not gif.is_file() or gif.stat().st_size == 0:
-            raise RuntimeError("GIF de la acción 3D ausente")
-        result.append((i, end_source, start, start+duration, gif))
+        _loop(clip, gif)
+        result.append((i, clip, start, end, gif))
+        report.append({"shot":i+1, "clip":source.name, "start":start, "end":end,
+                       "gif":gif.name, "cue":phrase, "cue_estimate":voice,
+                       "animation_anchor":start+anchor*(end-start)})
     if result:
         (out/"story_motion.json").write_text(json.dumps({
-            "version":"in-frame-3d-v1", "title":story["title"],
-            "clips":[{"shot":i+1,"clip":p.name,"start":a,"end":b,"gif":g.name}
-                     for i,p,a,b,g in result]
-        }, ensure_ascii=False))
+            "version":"in-frame-3d-v1", "title":story["title"], "clips":report
+        }, ensure_ascii=False), encoding="utf-8")
     return result
 
 
@@ -134,10 +175,10 @@ def identities(story, root=ROOT):
     shots = story.get("storyboard", {}).get("shots")
     # prepare uses the post-cold-open shots; identity checks are also safe on the
     # original full narration, which contains that same selected cue.
-    return [{"shot":i+1, "clip":path.name,
+    return [{"shot":i+1, "clip":path.name, "cue":cue, "anchor":anchor,
              "clip_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),
              "gif":f"story-motion-{i+1:02}.gif"}
-            for i,_,path in find_plan(story, shots, root)]
+            for i,cue,path,anchor in _plan(story, shots, root)]
 
 
 def seal(story, out, video):
@@ -166,9 +207,18 @@ def verify(story, movie, read, root=ROOT):
                 or meta["identity"] != wanted or meta["video_sha256"] != hashlib.sha256(read(movie)).hexdigest()
                 or len(meta["clips"]) != len(wanted)):
             raise ValueError("El MP4 no corresponde al montaje 3D vigente")
-        for spec in wanted:
+        last = 0.
+        for spec, event in zip(wanted, meta["clips"]):
+            if (any(event[key] != spec[key] for key in ("shot", "clip", "gif", "cue"))
+                    or not last <= event["start"] <= event["animation_anchor"] < event["end"]
+                    or not .69 <= event["end"] - event["start"] <= 4.01
+                    or not math.isfinite(event["cue_estimate"])):
+                raise ValueError("Registro de animación incompatible con el guion")
+            last = event["end"]
             raw = read(spec["gif"])
-            if not raw.startswith((b"GIF87a", b"GIF89a")) or not 0 < len(raw) <= 2_500_000:
+            if (not raw.startswith(b"GIF89a") or not raw.endswith(b";")
+                    or b"NETSCAPE2.0\x03\x01\0\0\0" not in raw[:1024]
+                    or len(raw) > 2_500_000):
                 raise ValueError("GIF de animación vacío o inválido")
             if hashlib.sha256(raw).hexdigest() != meta["gifs"][spec["gif"]]:
                 raise ValueError("GIF incompatible con el montaje 3D")
