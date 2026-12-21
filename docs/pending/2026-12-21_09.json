@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-21",
+  "container": "17945701431185965",
+  "status": "publish_intent",
+  "episode_number": 67,
+  "slot": "09",
+  "title": "La baldosa del vest\u00edbulo",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 68.90254166666666,
+  "editorial_protocol": "scene-first-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-21_09.jpg",
+  "opening_hook_version": "scene-first-v1"
+}
