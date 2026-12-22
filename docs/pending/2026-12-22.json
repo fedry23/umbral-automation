@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-22",
+  "container": "17945961582185965",
+  "status": "publish_intent",
+  "episode_number": 69,
+  "slot": "21",
+  "title": "La cortina del fotomat\u00f3n",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 69.36025,
+  "editorial_protocol": "fixed-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-22.jpg"
+}
