@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-23",
+  "container": "17946175947185965",
+  "status": "publish_intent",
+  "episode_number": 71,
+  "slot": "21",
+  "title": "El asiento del velatorio",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 72.04770833333333,
+  "editorial_protocol": "scene-first-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-23.jpg",
+  "opening_hook_version": "scene-first-v1"
+}
