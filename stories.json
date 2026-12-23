@@ -3296,92 +3296,95 @@
     "image_seed_base": 2026622421
   },
   {
-    "title": "La arandela de cobre",
-    "hook": "El columpio sonó dentro del armario.",
-    "narration": "El columpio sonó dentro del armario. Esa tarde había desmontado su cadena en el parque municipal. Una arandela de cobre, más antigua que las demás, se me quedó pegada al guante. La guardé para buscar una de la misma medida. En el almacén, la dejé junto al tornillo de banco. Volvió a sonar el chirrido que había oído tantas veces en el parque, una vez al ir y otra al volver. Venía del armario de repuestos. Abrí una puerta y vi que un gancho vacío oscilaba despacio. Cada vez que volvía hacia mí, rozaba un arañazo brillante en la chapa. Puse la arandela sobre el gancho. El ruido paró, pero el armario se inclinó hacia delante como si alguien se hubiera sentado dentro. Cogí la pieza y regresé al parque. Metí la arandela en el tornillo del columpio y apreté la tuerca hasta el fondo. Entonces vi el asiento. Ya no colgaba vacío: llevaba encima la puerta del armario, con el arañazo brillante mirando hacia arriba.",
-    "caption": "Desmonté un columpio y me guardé una arandela. En el almacén, el chirrido sonó otra vez.\n\n¿Abrirías el armario o devolverías la pieza al parque?\n\nSigue a @umbral.terror para escuchar el próximo relato con los ojos cerrados.\n\n#TerrorSonoro #HistoriasDeMiedo #UmbralTerror",
+    "title": "La nieve de agosto",
+    "hook": "Al cortar el saco, empezó a nevar dentro.",
+    "narration": "Al cortar el saco, empezó a nevar dentro. Abrí una pequeña raja lejos de los dedos que había sentido y saqué la muñeca sin soltar el aire. La nieve caía hacia arriba. Se pegaba a las vigas. Debajo del banco apareció un guante rojo de lana con un remiendo en el pulgar. Mi hermana tenía ocho años cuando se perdió en aquel monte. Yo le había remendado el guante la víspera. Era agosto. Entonces también nevó dentro del refugio. Una cuerda amarilla salió por el corte. Tenía dos nudos juntos y uno separado. De niños la usábamos para encontrarnos a oscuras por el pasillo. Tiré dos veces. Mi hermana me respondió con un tirón corto. La puerta se abrió y el otro extremo de la cuerda se tensó hacia el bosque. A través del corte vi nuestra habitación de pequeños. Fuera, entre los pinos, alguien agitaba el otro guante rojo. Solo podía seguir uno de los dos extremos.",
+    "caption": "Corté la tela y encontré el guante de mi hermana desaparecida. ¿Cruzas el corte o sigues la cuerda por el bosque?\n\nGanó la votación · B · Cortar el saco.\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
     "scenes": [
-      "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text",
-      "A lone copper washer next to an old vise on a workbench, municipal workshop with a steel locker, one tarnished copper washer, detail view, yellow work lamp, vertical film photograph, no text",
-      "A bare crooked metal hook beside a bright fresh scratch inside a locker, dented gray steel locker, macro close-up, oblique side lighting, vertical film photograph, no text",
-      "A copper washer hangs from the hook of a cabinet tilted away from the wall, municipal workshop with a steel locker, one tarnished copper washer, dented gray steel locker, low wide view, yellow work lamp, vertical film photograph, no text",
-      "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text",
-      "A scratched gray locker door rests across a black rubber swing seat, quiet municipal playground at dusk, low medium shot, blue hour, vertical film photograph, no text"
+      "Snowflakes escaping a small slit in green nylon, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A small red wool mitten on the floor under a bench, pine walls of a snowy mountain hut, floor level view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A dark stitch on the thumb of a single red wool mitten, pine walls of a snowy mountain hut, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A yellow rope with three knots emerging through a narrow cut, dark green sleeping bag with silver zipper, overhead close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A taut yellow rope stretching through the open door into the snow, pine walls of a snowy mountain hut, wide view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A red mitten among dark pine trees beyond a rope at the doorway, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, over shoulder view, cold blue light and amber reflections, vertical cinematic illustration, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "place": "quiet municipal playground at dusk",
-        "object": "one tarnished copper washer",
-        "store": "municipal workshop with a steel locker",
-        "cabinet": "dented gray steel locker"
+        "place": "pine walls of a snowy mountain hut",
+        "object": "dark green sleeping bag with silver zipper"
       },
       "shots": [
         {
-          "action": "A worker holds one tarnished copper washer beneath an empty swing bracket",
+          "action": "Snowflakes escaping a small slit in green nylon",
           "references": [
-            "place",
             "object"
           ],
-          "camera": "medium close view",
-          "narration": "El columpio sonó dentro del armario. Esa tarde había desmontado su cadena en el parque municipal. Una arandela de cobre, más antigua que las demás, se me quedó pegada al guante. La guardé para buscar una de la misma medida.",
-          "prompt": "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text"
+          "camera": "extreme close-up",
+          "narration": "Al cortar el saco, empezó a nevar dentro. Abrí una pequeña raja lejos de los dedos que había sentido y saqué la muñeca sin soltar el aire.",
+          "prompt": "Snowflakes escaping a small slit in green nylon, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
         },
         {
-          "action": "A lone copper washer next to an old vise on a workbench",
-          "references": [
-            "store",
-            "object"
-          ],
-          "camera": "detail view",
-          "narration": "En el almacén, la dejé junto al tornillo de banco. Volvió a sonar el chirrido que había oído tantas veces en el parque, una vez al ir y otra al volver.",
-          "prompt": "A lone copper washer next to an old vise on a workbench, municipal workshop with a steel locker, one tarnished copper washer, detail view, yellow work lamp, vertical film photograph, no text"
-        },
-        {
-          "action": "A bare crooked metal hook beside a bright fresh scratch inside a locker",
-          "references": [
-            "cabinet"
-          ],
-          "camera": "macro close-up",
-          "narration": "Venía del armario de repuestos. Abrí una puerta y vi que un gancho vacío oscilaba despacio. Cada vez que volvía hacia mí, rozaba un arañazo brillante en la chapa.",
-          "prompt": "A bare crooked metal hook beside a bright fresh scratch inside a locker, dented gray steel locker, macro close-up, oblique side lighting, vertical film photograph, no text"
-        },
-        {
-          "action": "A copper washer hangs from the hook of a cabinet tilted away from the wall",
-          "references": [
-            "store",
-            "object",
-            "cabinet"
-          ],
-          "camera": "low wide view",
-          "narration": "Puse la arandela sobre el gancho. El ruido paró, pero el armario se inclinó hacia delante como si alguien se hubiera sentado dentro.",
-          "prompt": "A copper washer hangs from the hook of a cabinet tilted away from the wall, municipal workshop with a steel locker, one tarnished copper washer, dented gray steel locker, low wide view, yellow work lamp, vertical film photograph, no text"
-        },
-        {
-          "action": "A gloved hand tightens a nut next to one copper washer on a swing bracket",
-          "references": [
-            "place",
-            "object"
-          ],
-          "camera": "close-up from below",
-          "narration": "Cogí la pieza y regresé al parque. Metí la arandela en el tornillo del columpio y apreté la tuerca hasta el fondo.",
-          "prompt": "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text"
-        },
-        {
-          "action": "A scratched gray locker door rests across a black rubber swing seat",
+          "action": "A small red wool mitten on the floor under a bench",
           "references": [
             "place"
           ],
-          "camera": "low medium shot",
-          "narration": "Entonces vi el asiento. Ya no colgaba vacío: llevaba encima la puerta del armario, con el arañazo brillante mirando hacia arriba.",
-          "prompt": "A scratched gray locker door rests across a black rubber swing seat, quiet municipal playground at dusk, low medium shot, blue hour, vertical film photograph, no text"
+          "camera": "floor level view",
+          "narration": "La nieve caía hacia arriba. Se pegaba a las vigas. Debajo del banco apareció un guante rojo de lana con un remiendo en el pulgar.",
+          "prompt": "A small red wool mitten on the floor under a bench, pine walls of a snowy mountain hut, floor level view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "A dark stitch on the thumb of a single red wool mitten",
+          "references": [
+            "place"
+          ],
+          "camera": "macro view",
+          "narration": "Mi hermana tenía ocho años cuando se perdió en aquel monte. Yo le había remendado el guante la víspera. Era agosto. Entonces también nevó dentro del refugio.",
+          "prompt": "A dark stitch on the thumb of a single red wool mitten, pine walls of a snowy mountain hut, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "A yellow rope with three knots emerging through a narrow cut",
+          "references": [
+            "object"
+          ],
+          "camera": "overhead close-up",
+          "narration": "Una cuerda amarilla salió por el corte. Tenía dos nudos juntos y uno separado. De niños la usábamos para encontrarnos a oscuras por el pasillo.",
+          "prompt": "A yellow rope with three knots emerging through a narrow cut, dark green sleeping bag with silver zipper, overhead close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "A taut yellow rope stretching through the open door into the snow",
+          "references": [
+            "place"
+          ],
+          "camera": "wide view",
+          "narration": "Tiré dos veces. Mi hermana me respondió con un tirón corto. La puerta se abrió y el otro extremo de la cuerda se tensó hacia el bosque.",
+          "prompt": "A taut yellow rope stretching through the open door into the snow, pine walls of a snowy mountain hut, wide view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "A red mitten among dark pine trees beyond a rope at the doorway",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "over shoulder view",
+          "narration": "A través del corte vi nuestra habitación de pequeños. Fuera, entre los pinos, alguien agitaba el otro guante rojo. Solo podía seguir uno de los dos extremos.",
+          "prompt": "A red mitten among dark pine trees beyond a rope at the doorway, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, over shoulder view, cold blue light and amber reflections, vertical cinematic illustration, no text"
         }
       ]
     },
-    "editorial_protocol": "scene-first-v1",
+    "image_seed_base": 2061200100,
     "publish_date": "2026-12-25",
-    "cover_scene_index": 2,
-    "image_seed_base": 2026622521
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0,
+    "interactive": {
+      "id": "el-saco",
+      "parts": 3,
+      "path": "B",
+      "options": [
+        "A · Entrar en el saco",
+        "B · Seguir la cuerda"
+      ]
+    }
   },
   {
     "title": "Tres golpes en el cristal",

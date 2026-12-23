@@ -6576,132 +6576,102 @@
     "image_seed_base": 2026122509
   },
   "2026-12-25_21": {
-    "title": "La arandela de cobre",
-    "hook": "El columpio sonó desde dentro del armario.",
-    "narration": "El columpio sonó desde dentro del armario. Había guardado su arandela de cobre. Dejé la pieza en el banco. Sonó el chirrido de ida y vuelta. En el armario, un gancho vacío rozaba la chapa. Colgué la arandela. El armario se inclinó hacia mí. Devolví la arandela al columpio y apreté la tuerca. La puerta del armario estaba sobre el asiento, con el mismo arañazo.",
-    "caption": "Desmonté un columpio y me guardé una arandela. En el almacén, el chirrido sonó otra vez.\n\n¿Abrirías el armario o devolverías la pieza al parque?\n\nSigue a @umbral.terror para escuchar el próximo relato con los ojos cerrados.\n\n#TerrorSonoro #HistoriasDeMiedo #UmbralTerror",
+    "title": "La nieve de agosto",
+    "hook": "Al cortar el saco, empezó a nevar dentro.",
+    "narration": "Al cortar el saco, empezó a nevar dentro. La nieve subía hasta el techo. Encontré el guante rojo de mi hermana. Desapareció aquí de pequeña. Por el corte salía una cuerda con nuestros nudos secretos. Un extremo llevaba a nuestra habitación de niños. El otro se perdía entre los pinos. Alguien agitaba allí el segundo guante.",
+    "caption": "Corté la tela y encontré el guante de mi hermana desaparecida. ¿Cruzas el corte o sigues la cuerda por el bosque?\n\nGanó la votación · B · Cortar el saco.\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
     "scenes": [
-      "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text",
-      "One washer lies beside a bench vise under a work light, quiet municipal playground at dusk, one tarnished copper washer, workbench close-up, dim practical light, vertical cinematic photograph, no text",
-      "One bare metal hook angles toward a fresh scratch inside a cabinet, quiet municipal playground at dusk, one tarnished copper washer, cabinet side detail, dim practical light, vertical cinematic photograph, no text",
-      "A copper washer hangs from the hook of a tilted metal cabinet, quiet municipal playground at dusk, one tarnished copper washer, medium low-angle view, dim practical light, vertical cinematic photograph, no text",
-      "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text",
-      "A scratched metal cabinet door rests across one empty black swing seat, quiet municipal playground at dusk, one tarnished copper washer, ground-level medium shot, dim practical light, vertical cinematic photograph, no text"
+      "Snowflakes escaping a small slit in green nylon, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A small red wool mitten on the floor under a bench, pine walls of a snowy mountain hut, floor level view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A yellow rope with three knots emerging through a narrow cut, dark green sleeping bag with silver zipper, overhead close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A red mitten among dark pine trees beyond a rope at the doorway, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, over shoulder view, cold blue light and amber reflections, vertical cinematic illustration, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "place": "quiet municipal playground at dusk",
-        "object": "one tarnished copper washer"
+        "place": "pine walls of a snowy mountain hut",
+        "object": "dark green sleeping bag with silver zipper"
       },
       "shots": [
         {
-          "action": "A worker holds one tarnished copper washer beneath an empty swing bracket",
+          "action": "Snowflakes escaping a small slit in green nylon",
           "references": [
-            "place",
             "object"
           ],
-          "camera": "medium close view",
-          "narration": "El columpio sonó desde dentro del armario. Había guardado su arandela de cobre.",
-          "prompt": "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text",
-          "location": "quiet municipal playground at dusk",
-          "lighting": "dim practical light",
-          "emotion": "suspense",
-          "framing": "medium close view",
-          "wardrobe": "olive maintenance jacket",
-          "characters": "fictional adult or no one visible as required by the shot",
-          "objects": "one tarnished copper washer"
+          "camera": "extreme close-up",
+          "narration": "Al cortar el saco, empezó a nevar dentro. La nieve subía hasta el techo.",
+          "prompt": "Snowflakes escaping a small slit in green nylon, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "pine walls of a snowy mountain hut",
+          "lighting": "cold blue light and amber reflections",
+          "emotion": "unease",
+          "framing": "extreme close-up",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "dark green sleeping bag with silver zipper"
         },
         {
-          "action": "One washer lies beside a bench vise under a work light",
+          "action": "A small red wool mitten on the floor under a bench",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
-          "camera": "workbench close-up",
-          "narration": "Dejé la pieza en el banco. Sonó el chirrido de ida y vuelta.",
-          "prompt": "One washer lies beside a bench vise under a work light, quiet municipal playground at dusk, one tarnished copper washer, workbench close-up, dim practical light, vertical cinematic photograph, no text",
-          "location": "quiet municipal playground at dusk",
-          "lighting": "dim practical light",
-          "emotion": "suspense",
-          "framing": "workbench close-up",
-          "wardrobe": "olive maintenance jacket",
-          "characters": "fictional adult or no one visible as required by the shot",
-          "objects": "one tarnished copper washer"
+          "camera": "floor level view",
+          "narration": "Encontré el guante rojo de mi hermana. Desapareció aquí de pequeña.",
+          "prompt": "A small red wool mitten on the floor under a bench, pine walls of a snowy mountain hut, floor level view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "pine walls of a snowy mountain hut",
+          "lighting": "cold blue light and amber reflections",
+          "emotion": "unease",
+          "framing": "floor level view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "pine walls of a snowy mountain hut"
         },
         {
-          "action": "One bare metal hook angles toward a fresh scratch inside a cabinet",
+          "action": "A yellow rope with three knots emerging through a narrow cut",
           "references": [
-            "place",
             "object"
           ],
-          "camera": "cabinet side detail",
-          "narration": "En el armario, un gancho vacío rozaba la chapa.",
-          "prompt": "One bare metal hook angles toward a fresh scratch inside a cabinet, quiet municipal playground at dusk, one tarnished copper washer, cabinet side detail, dim practical light, vertical cinematic photograph, no text",
-          "location": "quiet municipal playground at dusk",
-          "lighting": "dim practical light",
-          "emotion": "suspense",
-          "framing": "cabinet side detail",
-          "wardrobe": "olive maintenance jacket",
-          "characters": "fictional adult or no one visible as required by the shot",
-          "objects": "one tarnished copper washer"
+          "camera": "overhead close-up",
+          "narration": "Por el corte salía una cuerda con nuestros nudos secretos.",
+          "prompt": "A yellow rope with three knots emerging through a narrow cut, dark green sleeping bag with silver zipper, overhead close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "pine walls of a snowy mountain hut",
+          "lighting": "cold blue light and amber reflections",
+          "emotion": "unease",
+          "framing": "overhead close-up",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "dark green sleeping bag with silver zipper"
         },
         {
-          "action": "A copper washer hangs from the hook of a tilted metal cabinet",
+          "action": "A red mitten among dark pine trees beyond a rope at the doorway",
           "references": [
             "place",
             "object"
           ],
-          "camera": "medium low-angle view",
-          "narration": "Colgué la arandela. El armario se inclinó hacia mí.",
-          "prompt": "A copper washer hangs from the hook of a tilted metal cabinet, quiet municipal playground at dusk, one tarnished copper washer, medium low-angle view, dim practical light, vertical cinematic photograph, no text",
-          "location": "quiet municipal playground at dusk",
-          "lighting": "dim practical light",
-          "emotion": "suspense",
-          "framing": "medium low-angle view",
-          "wardrobe": "olive maintenance jacket",
-          "characters": "fictional adult or no one visible as required by the shot",
-          "objects": "one tarnished copper washer"
-        },
-        {
-          "action": "A gloved hand tightens a nut next to one copper washer on a swing bracket",
-          "references": [
-            "place",
-            "object"
-          ],
-          "camera": "close-up from below",
-          "narration": "Devolví la arandela al columpio y apreté la tuerca.",
-          "prompt": "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text",
-          "location": "quiet municipal playground at dusk",
-          "lighting": "dim practical light",
-          "emotion": "suspense",
-          "framing": "close-up from below",
-          "wardrobe": "olive maintenance jacket",
-          "characters": "fictional adult or no one visible as required by the shot",
-          "objects": "one tarnished copper washer"
-        },
-        {
-          "action": "A scratched metal cabinet door rests across one empty black swing seat",
-          "references": [
-            "place",
-            "object"
-          ],
-          "camera": "ground-level medium shot",
-          "narration": "La puerta del armario estaba sobre el asiento, con el mismo arañazo.",
-          "prompt": "A scratched metal cabinet door rests across one empty black swing seat, quiet municipal playground at dusk, one tarnished copper washer, ground-level medium shot, dim practical light, vertical cinematic photograph, no text",
-          "location": "quiet municipal playground at dusk",
-          "lighting": "dim practical light",
-          "emotion": "suspense",
-          "framing": "ground-level medium shot",
-          "wardrobe": "olive maintenance jacket",
-          "characters": "fictional adult or no one visible as required by the shot",
-          "objects": "one tarnished copper washer"
+          "camera": "over shoulder view",
+          "narration": "Un extremo llevaba a nuestra habitación de niños. El otro se perdía entre los pinos. Alguien agitaba allí el segundo guante.",
+          "prompt": "A red mitten among dark pine trees beyond a rope at the doorway, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, over shoulder view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+          "location": "pine walls of a snowy mountain hut",
+          "lighting": "cold blue light and amber reflections",
+          "emotion": "unease",
+          "framing": "over shoulder view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper"
         }
       ]
     },
+    "image_seed_base": 2061210100,
     "format": "cinematic-5",
     "episode_number": 0,
-    "image_seed_base": 2026122521
+    "interactive": {
+      "id": "el-saco",
+      "parts": 3,
+      "path": "B",
+      "options": [
+        "A · Entrar en el saco",
+        "B · Seguir la cuerda"
+      ]
+    }
   },
   "2026-12-26_09": {
     "title": "El teléfono de la curva",
