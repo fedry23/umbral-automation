@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-24",
+  "container": "17946248325185965",
+  "status": "publish_intent",
+  "episode_number": 72,
+  "slot": "09",
+  "title": "La ventosa de la estrella",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 67.666875,
+  "editorial_protocol": "scene-first-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-24_09.jpg",
+  "opening_hook_version": "scene-first-v1"
+}
