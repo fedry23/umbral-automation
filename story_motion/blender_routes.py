@@ -151,16 +151,30 @@ copper=surf('Cobre oxidado',(.12,.044,.014),(.52,.22,.062),.43,.68,10)
 
 if kind=="ring":
  frame_room(nylon)
- cube('Banco de pino',(0,-.64,.01),(3.8,1.05,.14),wood[1],.035)
- cube('Dobladillo del saco',(0,.20,.034),(2.3,.24,.14),nylon,.061)
- bpy.ops.mesh.primitive_torus_add(major_radius=.241,minor_radius=.034,major_segments=38,minor_segments=11)
- ring=bpy.context.object;ring.name='Anillo que golpea el banco';ring.data.materials.append(brass)
- for i, f in enumerate((1,5,8,11,14,18,21,25,28)):
-  y=(.12,-.19,-.28,-.20,-.28,-.20,-.28,-.23,-.27)[i]
-  z=(.14,.28,.10,.23,.10,.21,.10,.12,.10)[i]
-  freq(ring,f,(.19,y,z));rot(ring,f,(.48 if i%2==0 else .60,-.11+.056*i,i*.10))
+ # The lower edge of the ring always rests above the plane of the wood.
+ # A cuff behind the ring follows it. Three separate contacts, no clipping.
+ cube('Banco de pino',(0,-.64,.01),(3.8,1.05,.14),wood[2],.035)
+ cube('Dobladillo del saco',(0,.32,.034),(2.3,.24,.14),nylon,.061)
+ cuff=empty('Pliegue del saco')
+ top=surf('Sarga verde',(.009,.051,.035),(.064,.19,.107),.82,0,45,None,.20)
+ for side in (-1,1):
+  bar('Costura',(-1,side*.039+.33,.109),(1,side*.039+.33,.109),.007,fibers[0])
+ bpy.ops.mesh.primitive_torus_add(major_radius=.241,minor_radius=.041,major_segments=64,minor_segments=16)
+ ring=bpy.context.object;ring.name='Anillo sobre el pliegue';ring.data.materials.append(brass)
+ ring.parent=cuff
+ for face in ring.data.polygons:face.use_smooth=True
+ for j in range(6):
+  fold=sphere('Tela en tensión',((j-2.5)*.083,.315,-.059),1,top,cuff)
+  fold.scale=(.091,.49-.009*abs(j-2),.043+.012*cos(5*j))
+ lamp('Ribete del anillo',(.7,.47,1.09),(0,-.19,.13),37,(1,.78,.51),.46)
+ for f,y,angle in [(1,.09,.38),(5,.09,.38),(8,-.25,.04),(11,.01,.37),
+                   (14,-.25,.04),(17,.01,.37),(20,-.25,.04),(23,-.07,.27),(26,-.20,.12)]:
+  freq(cuff,f,(.15,y,.133+.241*sin(angle)+.35*(y+.25)))
+  rot(cuff,f,(angle,.02,0))
 elif kind=="cut-rope":
  frame_room(red)
+ for j in range(-5,6):
+  cube('Raya de la alfombra',(0,j*.36,.003),(5,.051,.009),wood[1],.004)
  # Show only the pre-frayed join and the cut ends pulling apart; no person.
  left=empty('Extremo izquierdo');right=empty('Extremo derecho')
  for k,m in enumerate(fibers):
@@ -169,14 +183,60 @@ elif kind=="cut-rope":
    datum=d.copy();spl=datum.splines.new('POLY');spl.points.add(63);datum.materials.append(m)
    for i,pt in enumerate(spl.points):
     u=i/63;q=2*pi*(8*u+k/3)
-    pt.co=(side*(.015+1.63*u), -side*.74*u+.032*cos(q),.13+.033*sin(q),1)
+    pt.co=(side*(.002+1.63*u), -side*.74*u+.032*cos(q),.069+.033*sin(q),1)
    o=bpy.data.objects.new('Fibra trenzada',datum);s.collection.objects.link(o);o.parent=parent
- for f,delta in [(1,0),(7,0),(12,.07),(17,.27),(22,.41),(28,.39)]:
-  freq(left,f,(-delta,.15*delta,.06*sin(delta*9)));freq(right,f,(delta,-.14*delta,.04*sin(delta*9)))
- blade=cube('Navaja de acero',(.17,.57,.17),(.11,.70,.03),iron,.009)
- blade.rotation_euler.z=-.37
- for f,y in [(1,.81),(5,.50),(9,.29),(13,.08),(20,-.01),(28,-.01)]:
-  freq(blade,f,(.14,y,.18))
+ # The halves meet until the blade reaches the twist.
+ for f,delta in [(1,0),(11,0),(13,.05),(17,.39),(21,.34),(25,.37)]:
+  freq(left,f,(-delta,.32*delta,.047*sin(delta*7)));freq(right,f,(delta,-.33*delta,.036*sin(delta*7)))
+ for side,part in ((-1,left),(1,right)):
+  for k in range(8):
+   bar('Fibra suelta',(side*.053,.012*(k-4),.065),(-side*rng.uniform(.016,.09),rng.uniform(-.041,.041),rng.uniform(.035,.099)),.004,fibers[k%3],part,10)
+ pivot=empty('Navaja del guarda');pivot.rotation_euler.z=-.42
+ polygon('Hoja',[(-.068,.15),(-.068,-.49),(-.036,-.62),(.058,-.71),(.066,.15)],0,steel,.033,pivot)
+ polygon('Filo',[(-.069,.14),(-.069,-.49),(-.036,-.62),(.058,-.71),(-.043,-.48),(-.039,.14)],.018,white,.004,pivot)
+ cube('Mango',(0,.43,.01),(.208,.76,.116),wood[4],.045,pivot)
+ cube('Virola',(0,.098,.01),(.217,.116,.135),brass,.019,pivot)
+ for y in (.22,.67):
+  bar('Remache',(0,y,.054),(0,y,.085),.036,steel,pivot)
+ for f,y,z in [(1,.98,.28),(5,.98,.28),(10,.56,.14),(12,.33,.083),(15,.02,.061),(23,-.03,.057)]:
+  freq(pivot,f,(.43*y,y,z))
+ lamp('Luz de la hoja',(-.42,.6,1.9),(0,0,0),69,(.66,.82,1),.7)
+elif kind=="seam":
+ frame_room('wood')
+ thread=surf('Hilo verde',(.009,.058,.032),(.085,.56,.178),.53,0,53)
+ cube('Bajo del pantalón',(-.31,.84,.025),(1.96,1.19,.093),nylon,.052)
+ cube('Dobladillo',(-.31,.29,.105),(1.96,.144,.084),nylon,.034)
+ # As each stitch slips out of the hem, another length of thread falls to the floor.
+ for i in range(11):
+  x=-.82+i*.131
+  stitch=bar('Puntada',(x,.23,.153),(x+.104,.33,.149),.015,thread)
+  for f,z in [(4+i*2,.15),(6+i*2,.04)]:
+   freq(stitch,f,(x+.052,.28,z))
+ d=bpy.data.curves.new('Hebra','CURVE');d.dimensions='3D';d.bevel_depth=.019;d.bevel_resolution=4
+ path=d.splines.new('POLY');path.points.add(149)
+ for j,pt in enumerate(path.points):
+  u=j/149
+  pt.co=(-.81+1.35*u+.226*sin(17*u),.226-1.11*u-.096*sin(13*u),.029+.128*max(0,1-7*u),1)
+ thread_obj=bpy.data.objects.new('Costura que se deshace',d)
+ s.collection.objects.link(thread_obj);d.materials.append(thread)
+ for f,v in [(1,.015),(4,.015),(26,1)]:
+  d.bevel_factor_end=v;d.keyframe_insert(data_path='bevel_factor_end',frame=f)
+ lamp('Luz sobre el hilo',(.08,-.5,1.2),(0,0,0),65,(.72,1,.91),1)
+elif kind=="snow":
+ frame_room(nylon)
+ cube('Raja en la tela',(.02,-.64,.008),(.89,.095,.013),dark,.033)
+ for side in (-1,1):
+  cube('Nailon cortado',(.02,-.64+side*.072,.03),(.93,.078,.075),nylon,.024)
+ for i in range(56):
+  flake=sphere('Copo de nieve',(0,0,0),rng.uniform(.009,.043),paper)
+  start=rng.uniform(-2,24);x=rng.uniform(-.346,.346)
+  height=rng.uniform(.67,1.74);wind=rng.uniform(-.45,.45)
+  for f in range(1,31):
+   u=max(0,min(1,(f-start)/16))
+   flake.scale=(min(1,u*7,(1-u)*7),)*3
+   flake.keyframe_insert(data_path='scale',frame=f)
+   freq(flake,f,(x+u*wind+.047*sin(u*8+i),-.64+u*height,.035+.28*u))
+ lamp('Corte de luz',(.67,-.31,1.63),(0,0,0),71,(.42,.66,1),.64)
 elif kind=="wardrobe":
  frame_room('wall')
  # A free-standing timber door opens on its hinge in a snowy setting.
@@ -190,7 +250,24 @@ elif kind=="wardrobe":
  for x in (.32,1.39):cube('Listón de puerta',(x,0,.062),(.10,3.20,.04),wood[1],.016,pivot)
  bar('Base del pomo',(1.47,.05,.05),(1.47,.05,.16),.090,brass,pivot)
  sphere('Pomo',(1.47,.05,.175),.115,brass,pivot)
- for f,y in [(1,0),(6,0),(14,-.27),(21,-.54),(28,-.68)]:rot(pivot,f,(0,y,0))
+ # The hinge still opens in the same direction. Two real knots on the
+ # threshold come into view along the moving edge, not just a black gap.
+ for f,y in [(1,0),(6,0),(13,-.39),(21,-.78),(26,-1.02)]:rot(pivot,f,(0,y,0))
+ for k in range(3):
+  d=bpy.data.curves.new('Amarre','CURVE');d.dimensions='3D';d.bevel_depth=.023;d.bevel_resolution=2
+  d.materials.append(fibers[k])
+  line=d.splines.new('POLY');line.points.add(119)
+  for j,pt in enumerate(line.points):
+   t=j/119
+   a=2*pi*(8*t+k/3)
+   pt.co=(-.15+1.47*t,-1.09+.032*cos(a),.093+.026*sin(a),1)
+  for x in (.38,.72):
+   spline=d.splines.new('POLY');spline.points.add(139);spline.use_cyclic_u=True
+   for j,pt in enumerate(spline.points):
+    t=j*pi/70; a=2*pi*(j/13+k/3)
+    pt.co=(x+.051*(sin(t)+2*sin(2*t))+.021*cos(a),-1.09+.054*(cos(t)-2*cos(2*t)),.1+.043*sin(3*t)+.024*sin(a),1)
+  o=bpy.data.objects.new('Cuerda amarilla con dos nudos',d);s.collection.objects.link(o)
+ lamp('Umbral helado',(.71,-1.36,.63),(.61,-1.09,.05),11,(.68,.82,1),.55)
 else:raise ValueError(kind)
 
 os.makedirs(folder,exist_ok=True)
@@ -199,3 +276,7 @@ if mode=='test':
  s.frame_set(12);s.render.filepath=os.path.join(folder,kind+'_test.png');bpy.ops.render.render(write_still=True)
 elif mode=='full':
  bpy.ops.render.render(animation=True)
+elif mode=='layers':
+ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+ from plates import capture
+ capture(s,kind,folder)

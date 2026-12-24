@@ -105,60 +105,165 @@ def rot(o,f,angles):
 def material_cube(n,p,d,m,b=.018):
  return cube(n,p,d,m,b)
 
-if kind=="tile":
- # The contiguous row moves down while neighboring tiles are physically fixed.
- cube('Base oscura',(0,0,-.67),(7,12,.2),dark,0)
- row=bpy.data.objects.new('Fila que desaparece',None);s.collection.objects.link(row)
- for j in range(-5,7):
-  for i in range(-4,5):
-   tile=cube('Damero',(i*.76,j*.76,-.04),(.737,.737,.09),white if (i+j)%2==0 else black,.012,
-              parent=row if j==0 else None)
- for i in (-1,1):
-  cube('Pared de entrada',(i*2.35,.8,1.20),(.29,8,2.50),wall)
-  cube('Rodapié',(i*2.17,.8,.084),(.082,8,.16),black,.014)
- cube('Pared del fondo',(0,3.8,1.15),(4.5,.20,2.37),wall)
- cube('Puerta al fondo',(.1,3.66,1.08),(1.54,.11,2.10),wood[1])
- cube('Mostrador',(-1.32,2.42,.49),(1.55,.62,.97),wood[2],.03)
- for i,z in [(1,0),(6,0),(8,-.028),(12,-.22),(18,-.77),(30,-.90)]:freq(row,i,(0,0,z))
- cam((.27,-3.18,2.16),(0,.48,.26),36)
- lamp('Luz de tubo',(.0,-1.7,2.88),(0,.6,0),205,(.79,.88,1),2.75)
- lamp('Retorno de salida',(.2,2.78,2.14),(0,.41,0),50,(1,.69,.48),1.25)
+def empty(name):
+ o=bpy.data.objects.new(name,None)
+ s.collection.objects.link(o)
+ return o
+
+def lobby():
+ # The reference camera and the pitch of the checkerboard stay fixed.
+ # Leave the shaft open below the grout. One row of separate rigid pieces falls.
+ cube('Fondo del hueco',(0,0,-1.15),(7,12,.2),dark,0)
+ for y in (-2.4,2.4):
+  cube('Forjado',(0,y,-.55),(6,4.03,.96),dull,.006)
+ for j in range(-4,6):
+  for i in range(-3,4):
+   tile=cube('Damero',(i*.76,j*.76,-.04),(.746,.746,.09),white if (i+j)%2==0 else black,.010)
+   if j==0 and kind=='tile':
+    delay=(i+1)%3*3
+    for f,drop,pitch in [(1,0,0),(7+delay,0,0),(11+delay,.048,-.079),
+                         (15+delay,.198,-.23),(19+delay,.532,-.38),(23+delay,1.35,-.65)]:
+     freq(tile,f,(i*.76,0,-.04-drop))
+     rot(tile,f,(pitch,0,0))
+ for side in (-1,1):
+  cube('Pared de entrada',(side*2.35,.8,1.20),(.29,8,2.50),wall)
+  cube('Rodapié',(side*2.17,.8,.084),(.082,8,.16),black,.014)
+  for y in (-1.8,0,1.8,3.6):
+   cube('Pilastra',(side*2.13,y,1.4),(.17,.18,2.8),wall,.012)
+ back=empty('Tabique y puerta')
+ cube('Pared del fondo',(0,3.8,1.3),(4.5,.20,2.68),wall,.012,back)
+ cube('Zócalo de granito',(0,3.655,.089),(4.5,.10,.175),black,.006,back)
+ cube('Cerco',(.1,3.63,1.11),(1.67,.17,2.24),wood[0],.017,back)
+ cube('Puerta al fondo',(.1,3.515,1.08),(1.50,.075,2.10),wood[1],.008,back)
+ for z in (.48,1.49):
+  cube('Panel rehundido',(.10,3.467,z),(1.21,.028,.76),wood[0],.022,back)
+  cube('Cuarterón',(.10,3.446,z),(1.15,.026,.70),wood[2],.021,back)
+ cube('Placa del picaporte',(.68,3.43,1.01),(.102,.054,.23),brass,.012,back)
+ bar('Manilla',(.51,3.353,1.05),(.71,3.353,1.05),.032,brass,back)
+ bar('Eje',(.68,3.36,1.05),(.68,3.45,1.05),.031,brass,back)
+ cube('Protector',(.10,3.46,.17),(1.43,.04,.22),dull,.01,back)
+ cube('Luz de emergencia',(.1,3.565,2.37),(.64,.138,.115),white,.012,back)
+ cube('Mostrador',(-1.32,2.29,.49),(1.48,.57,.97),wood[1],.021)
+ cube('Encimera',(-1.32,2.29,.99),(1.57,.65,.062),black,.012)
+ for z in (.11,.82):
+  cube('Junquillo',(-1.32,1.997,z),(1.45,.025,.023),brass,.005)
+ for x in (-1.91,-1.45,-.99):
+  cube('Listón',(x,1.997,.465),(.025,.025,.68),wood[4],.005)
+ for k in range(3):
+  cube('Carpetas',(-.95,2.32,1.034+.029*k),(.45,.32,.029),white if k==1 else dull,.005).rotation_euler.z=.12*k
+ if kind=='wall':
+  # One full tile of travel. The near desk and jamb shadows give scale.
+  for f,y in [(1,0),(7,0),(12,-.075),(22,-.705),(25,-.76),(30,-.76)]:
+   freq(back,f,(0,y,0))
+  cam((0,-1.25,1.52),(0,2.49,.94),32)
+ else:
+  cam((.27,-3.18,2.16),(0,.48,.26),36)
+ lamp('Luz de tubo',(-1.6,-1.52,2.78),(0,.6,0),184,(.55,.76,1),1.9)
+ lamp('Luz del pasillo',(1.83,1.26,2.48),(.34,2.42,.51),116,(1,.72,.48),.82)
+ lamp('Retorno sobre la junta',(-1,2.33,1.49),(0,-.12,0),32,(.55,.74,1),.85)
+
+if kind in ('tile','wall'):
+ lobby()
 elif kind=="button":
- # Drum dimples, blue cotton and a chipped 4-hole button. The button travels
- # in X/Y and bounces in Z; it is not an animated camera over a photograph.
+ # Drum dimples are recessed, with a bright rolled lip and a dark floor.
+ # A continuous fluted fabric mesh ends to the left of the trajectory.
+ steel=surf('Acero satinado',(.085,.108,.13),(.44,.55,.65),.29,.82,8,(1,36,1),.033)
+ pearl=surf('Concha',(.37,.45,.48),(.94,.82,.62),.19,.18,4,(1,2.4,1),.035)
+ shader=pearl.node_tree.nodes.get('Principled BSDF')
+ shader.inputs['Coat Weight'].default_value=.48
+ if 'Iridescence Weight' in shader.inputs:shader.inputs['Iridescence Weight'].default_value=.72
  cube('Tambor metal',(0,0,-.082),(7,9,.16),steel,.018)
- for j in range(-14,15):
-  for i in range(-9,10):
-   x=i*.29+(.10 if j%2 else 0);y=j*.31
-   bar('Perforación hundida',(x,y,-.002),(x,y,.005),.043,dark,verts=12)
- for x in (-1.6,1.68):
-  bar('Nervio del tambor',(x,-3,.03),(x,3,.03),.095,steel)
- for n in range(5):
-  o=cube('Pliegue azul',(-1.36+n*.15,1.40-n*.10,.11+n*.007),(.28,1.84,.13),blue,.049)
-  o.rotation_euler.z=.30
- pivot=bpy.data.objects.new('Botón de nácar',None);s.collection.objects.link(pivot)
- ring=bar('Disco de nácar',(0,0,-.047),(0,0,.053),.294,pearl,pivot,64)
- # Four small recessed holes and a notch selected by its visible position.
- for x in (-.072,.072):
-  for y in (-.072,.072):
-   bar('Ojal',(x,y,.050),(x,y,.057),.026,dark,pivot,18)
- bpy.ops.mesh.primitive_torus_add(major_radius=.247,minor_radius=.017,major_segments=36,minor_segments=8,location=(0,0,.052))
- o=bpy.context.object;o.name='Reborde nacarado';o.parent=pivot;o.data.materials.append(pearl)
- nick=cube('Muesca oscura',(.234,-.107,.046),(.145,.065,.028),iron,.006,pivot)
- nick.rotation_euler.z=.62
- for f,loc,ang in [(1,(-.57,.79,.19),(.52,.72,.10)),(5,(-.38,.49,.32),(.34,1.28,.6)),
-                    (8,(-.22,.25,.23),(.44,1.78,1.0)),(10,(-.096,.07,.07),(.18,.2,1.2)),
-                    (14,(.08,-.18,.27),(.40,-.66,1.49)),(17,(.218,-.35,.06),(.02,.08,1.78)),
-                    (24,(.42,-.57,.056),(0.,0.,2.8)),(30,(.45,-.60,.056),(0.,0.,3.12))]:
-  freq(pivot,f,loc);rot(pivot,f,ang)
+ def mesh(name,verts,faces,mat):
+  data=bpy.data.meshes.new(name)
+  data.from_pydata(verts,[],faces)
+  data.update()
+  obj=bpy.data.objects.new(name,data)
+  s.collection.objects.link(obj)
+  data.materials.append(mat)
+  return obj
+ vs=[];fs=[];holes=[]
+ for j in range(-6,7):
+  for i in range(-5,6):
+   x=i*.29+(.135 if j%2 else 0);y=j*.31
+   start=len(vs)
+   for radius,z in ((.066,-.002),(.051,.008),(.045,.009),(.041,.002)):
+    for n in range(24):
+     a=n*pi/12
+     vs.append((x+radius*cos(a),y+radius*sin(a),z))
+   for k in range(3):
+    off=start+k*24
+    for n in range(24):
+     a=off+n;b=off+(n+1)%24
+     fs.append((a,b,b+24,a+24))
+   holes.append(tuple(range(start+72,start+96)))
+ plate=mesh('Embuticiones',vs,fs+holes,steel)
+ plate.data.materials.append(dark)
+ for face in plate.data.polygons:
+  if face.index>=len(fs):face.material_index=1
+  else:face.use_smooth=True
+ vs=[];fs=[]
+ for j in range(28):
+  for i in range(81):
+   u=i/80;v=j/27
+   vs.append((-1.63+u-.31*v, .04+1.91*v+.047*sin(12*u),
+              .089+.068*sin(22*u+1.8*v)+.013*sin(53*u+v)))
+   if i*j:
+    b=j*81+i
+    fs.append((b-82,b-81,b,b-1))
+ fabric=mesh('Manga azul',vs,fs,blue)
+ for face in fabric.data.polygons:face.use_smooth=True
+ fabric.modifiers.new('Dobladillo','SOLIDIFY').thickness=.015
+ # A real broken edge and four bores. No black stickers on the shell.
+ pivot=empty('Botón de nácar')
+ bpy.ops.mesh.primitive_cylinder_add(vertices=96,radius=.294,depth=.086)
+ disc=bpy.context.object;disc.name='Botón mellado';disc.data.materials.append(pearl)
+ for x,y,r in [(x,y,.031) for x in (-.072,.072) for y in (-.072,.072)]+[(.302,-.064,.079),(0,0,.219)]:
+  bpy.ops.mesh.primitive_cylinder_add(vertices=48,radius=r,depth=.26,location=(x,y,.152 if not x else 0))
+  drill=bpy.context.object
+  mod=disc.modifiers.new('Tallado','BOOLEAN');mod.operation='DIFFERENCE';mod.object=drill
+  bpy.context.view_layer.objects.active=disc
+  bpy.ops.object.modifier_apply(modifier=mod.name)
+  bpy.data.objects.remove(drill,do_unlink=True)
+ bevel=disc.modifiers.new('Pulido','BEVEL');bevel.width=.009;bevel.segments=3
+ disc.modifiers.new('Normales','WEIGHTED_NORMAL')
+ disc.parent=pivot
+ # Ballistic flights, damped impacts. Solve for support after each rotation.
+ # The lower edge may touch the rolled lip but never crosses the steel.
+ for f in range(1,31):
+  t=min((f-1)/24,1)
+  travel=1-(1-t)**1.55
+  x=-.275+.69*travel;y=.81-1.30*travel
+  pitch=.52*(1-t)*cos(14*t)
+  tilt=1.44*(1-t)**1.16*sin(10.3*t+.47)
+  rot(pivot,f,(pitch,tilt,.25+4.85*travel))
+  lift=0
+  for a,b,h in ((1,9,.53),(9,16,.255),(16,21,.11),(21,25,.038)):
+   if a<=f<=b:
+    u=(f-a)/(b-a)
+    lift=4*h*u*(1-u)
+  low=min((pivot.rotation_euler.to_matrix()@v.co).z for v in disc.data.vertices)
+  freq(pivot,f,(x,y,.009-low+lift))
  cam((.28,-1.32,3.95),(.04,.04,.05),54)
- lamp('Ventana fría',(1.0,-.8,2.55),(0,0,0),112,(.52,.71,1),1.85)
- lamp('Luz de lavandería',(-1.55,1.27,1.78),(0,0,0),137,(1,.70,.40),1.5)
+ lamp('Ventana fría',(1.50,-.76,2.15),(0,0,0),109,(.45,.73,1),1.04)
+ lamp('Luz de lavandería',(-1.28,1.44,1.72),(0,0,0),161,(1,.69,.36),.84)
+ lamp('Tubo reflejado',(.55,.36,3.23),(0,0,0),31,(.81,.91,1),1.02)
 else:
  raise ValueError(f'Escena no registrada: {kind}')
 os.makedirs(folder,exist_ok=True)
+s.render.threads=7
+s.render.fps=12
+s.render.use_persistent_data=True
+s.cycles.samples=5 if kind=='wall' else 6
+s.cycles.max_bounces=2
+s.cycles.diffuse_bounces=1
+s.render.image_settings.compression=8
+s.render.resolution_x,s.render.resolution_y=360,640
 s.render.filepath=os.path.join(folder,kind+"_");s.frame_start=1;s.frame_end=30
 if mode=='test':
- s.frame_set(12);s.render.filepath=os.path.join(folder,kind+'_test.png');bpy.ops.render.render(write_still=True)
+ s.frame_set(14);s.render.filepath=os.path.join(folder,kind+'_test.png');bpy.ops.render.render(write_still=True)
 elif mode=='full':
  bpy.ops.render.render(animation=True)
+elif mode=='layers':
+ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+ from plates import capture
+ capture(s,kind,folder,pivot if kind=='button' else None)

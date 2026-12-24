@@ -104,7 +104,7 @@ def ass_time(seconds):
     return f'{ticks // 360000}:{ticks // 6000 % 60:02}:{ticks // 100 % 60:02}.{ticks % 100:02}'
 
 
-def write_subtitles(cues, dest, outline=3, opening=False):
+def write_subtitles(cues, dest, outline=3, opening=False, upper_ranges=()):
     if type(outline) is not int or outline not in (3, 4):
         raise ValueError('Invalid subtitle outline')
     header = '''[Script Info]
@@ -127,6 +127,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         if opening and not events:
             # Fixed local ASS markup after sanitising all author text.
             text = r'{\fs40\bord4\shad1}' + text
+        if any(lo-.02 <= start and end <= hi+.02 for lo, hi in upper_ranges):
+            # Keep the landing, the thread and the dispensing slot visible.
+            text = r'{\an8\pos(355,150)}' + text
         events.append(f'Dialogue: 0,{ass_time(start)},{ass_time(end)},Default,,0,0,0,,{text}')
     dest.write_text(header + '\n'.join(events) + '\n', encoding='utf-8')
 
@@ -474,6 +477,31 @@ def scene_boundaries_from_cues(cues, branding, count):
     return boundaries + [end]
 
 
+def motion_filters(clips, continuity=None):
+    """Composite on the 24 fps scene clock, then burn in captions once."""
+    import math
+    previous = 'pre_motion'
+    filters = []
+    for index, (source, start, end) in enumerate(clips):
+        # A rounded decimal timestamp could skip the first sample, or leave
+        # one frame of the underlying still exposed before the cut.
+        first, stop = (math.ceil(t*24 - 1e-6) for t in (start, end))
+        padding = ''
+        if continuity and source in continuity:
+            # Sustain the actual set between consecutive angles. Cutting back
+            # to a separately generated floor can bring the missing row back.
+            lo, hi = (math.ceil(t*24 - 1e-6) for t in continuity[source])
+            if not lo <= first < stop <= hi:
+                raise ValueError("Acción fuera de los límites del plano")
+            padding = f"tpad=start_mode=clone:start={first-lo}:stop_mode=clone:stop={hi-stop},"
+            first, stop = lo, hi
+        filters.append(f";[{source}:v]fps=24,{padding}setpts=PTS-STARTPTS+{first}[action{index}];"
+                       f"[{previous}][action{index}]overlay=eof_action=pass:"
+                       f"enable='gte(n,{first})*lt(n,{stop})'[motion{index}]")
+        previous = f"motion{index}"
+    return ''.join(filters) + f";[{previous}]ass=subtitles.ass[v]"
+
+
 def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=1.0, zoom_step=0.000055, storyboard=None):
     if type(zoom_step) is not float or zoom_step not in (0.000055, 0.00012):
         raise ValueError('Perfil de cámara no autorizado')
@@ -513,6 +541,7 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
                     + [(outro, duration - outro_start)])
     animated_inputs = []
     motion_clips = []
+    continuity = {}
     zipper = False
     if branding is not None:
         from scripts.brand_animation import render_brand
@@ -547,8 +576,12 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
         from scripts import story_motion
         physical = story_motion.find_plan(story, story.get("storyboard", {}).get("shots", storyboard))
         if physical:
-            for _, clip, begin, end, _ in story_motion.prepare(story, storyboard, cues, bounds, out, lead=lead):
-                motion_clips.append((3+len(animated_inputs)//2, begin, end))
+            masters = {i: path.name for i, _, path in physical}
+            for i, clip, begin, end, _ in story_motion.prepare(story, storyboard, cues, bounds, out, lead=lead):
+                source = 3 + len(animated_inputs)//2
+                if masters[i] in story_motion.CONTINUOUS_SET:
+                    continuity[source] = (bounds[i], bounds[i+1])
+                motion_clips.append((source, begin, end))
                 animated_inputs.extend(['-i', str(clip.resolve())])
     # ffconcat can restart the filter clock when a 512x896 card interrupts
     # 720x1280 scenes. Decode each distinct input into one fixed RGB format.
@@ -595,13 +628,7 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
                "ass=subtitles.ass[v]")
     if motion_clips:
         vf = vf.replace("ass=subtitles.ass[v]", "null[pre_motion]")
-        previous = "pre_motion"
-        for index, (source, start, end) in enumerate(motion_clips):
-            vf += (f";[{source}:v]fps=24,setpts=PTS-STARTPTS+{start:.6f}/TB[action{index}];"
-                   f"[{previous}][action{index}]overlay=eof_action=pass:"
-                   f"enable='gte(t,{start:.6f})*lt(t,{end:.6f})'[motion{index}]")
-            previous = f"motion{index}"
-        vf += f";[{previous}]ass=subtitles.ass[v]"
+        vf += motion_filters(motion_clips, continuity)
     af = (f"[1:a]volume=1[voice];[2:a]volume={music_gain:g}[music];"
           "[voice][music]amix=inputs=2:duration=first:normalize=0,"
           "alimiter=limit=0.92[mixed]")
@@ -774,7 +801,8 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
     from music_engine import generate_ambient_score
     from scripts import story_motion
     interactive_sound = story.get('interactive', {}).get('id') == 'el-saco' and bool(story['interactive'].get('path'))
-    audible_dread = interactive_sound or bool(story_motion.identities(story))
+    inserts = story_motion.identities(story)
+    audible_dread = interactive_sound or bool(inserts)
     generate_ambient_score(duration, cues, out, seed=7300 + date.toordinal() % 10000,
                            interactive=audible_dread)
     voiced = time.monotonic()
@@ -794,11 +822,12 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
             subtitles[0] = (0, cues[0][1], cues[0][2])
         else:
             subtitles = [(0, lead, story['hook']), *cues[len(opening):]]
-    write_subtitles(subtitles, out / 'subtitles.ass', outline=params['subtitle_outline'],
-                    opening=scene_first.enabled(story))
+    upper_ranges = []
     if storyboard is not None:
         from scripts.storyboard import shot_boundaries
         bounds = shot_boundaries(storyboard, cues, timing)
+        upper_ranges = [(bounds[x["shot"]-1], bounds[x["shot"]]) for x in inserts
+                        if x["clip"] in story_motion.UPPER_CAPTIONS]
         from scripts.archive_sound import add_archive_foley
         add_archive_foley(story, bounds, out)
         (out / 'shot_timeline.json').write_text(json.dumps([
@@ -806,6 +835,8 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
              'narration': shot['narration']}
             for i, shot in enumerate(storyboard)
         ], ensure_ascii=False, indent=2), encoding='utf-8')
+    write_subtitles(subtitles, out / 'subtitles.ass', outline=params['subtitle_outline'],
+                    opening=scene_first.enabled(story), upper_ranges=upper_ranges)
     if prepared_images is not None:
         if reserve_store is not None or reserve_slot not in ('09', '21'):
             raise ValueError("Prepared scenes need an exclusive trusted civil slot")
