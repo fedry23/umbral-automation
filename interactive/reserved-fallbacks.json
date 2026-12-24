@@ -1,0 +1,393 @@
+{
+  "2026-12-25": [
+    {
+      "title": "La arandela de cobre",
+      "hook": "El columpio sonó dentro del armario.",
+      "narration": "El columpio sonó dentro del armario. Esa tarde había desmontado su cadena en el parque municipal. Una arandela de cobre, más antigua que las demás, se me quedó pegada al guante. La guardé para buscar una de la misma medida. En el almacén, la dejé junto al tornillo de banco. Volvió a sonar el chirrido que había oído tantas veces en el parque, una vez al ir y otra al volver. Venía del armario de repuestos. Abrí una puerta y vi que un gancho vacío oscilaba despacio. Cada vez que volvía hacia mí, rozaba un arañazo brillante en la chapa. Puse la arandela sobre el gancho. El ruido paró, pero el armario se inclinó hacia delante como si alguien se hubiera sentado dentro. Cogí la pieza y regresé al parque. Metí la arandela en el tornillo del columpio y apreté la tuerca hasta el fondo. Entonces vi el asiento. Ya no colgaba vacío: llevaba encima la puerta del armario, con el arañazo brillante mirando hacia arriba.",
+      "caption": "Desmonté un columpio y me guardé una arandela. En el almacén, el chirrido sonó otra vez.\n\n¿Abrirías el armario o devolverías la pieza al parque?\n\nSigue a @umbral.terror para escuchar el próximo relato con los ojos cerrados.\n\n#TerrorSonoro #HistoriasDeMiedo #UmbralTerror",
+      "scenes": [
+        "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text",
+        "A lone copper washer next to an old vise on a workbench, municipal workshop with a steel locker, one tarnished copper washer, detail view, yellow work lamp, vertical film photograph, no text",
+        "A bare crooked metal hook beside a bright fresh scratch inside a locker, dented gray steel locker, macro close-up, oblique side lighting, vertical film photograph, no text",
+        "A copper washer hangs from the hook of a cabinet tilted away from the wall, municipal workshop with a steel locker, one tarnished copper washer, dented gray steel locker, low wide view, yellow work lamp, vertical film photograph, no text",
+        "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text",
+        "A scratched gray locker door rests across a black rubber swing seat, quiet municipal playground at dusk, low medium shot, blue hour, vertical film photograph, no text"
+      ],
+      "storyboard": {
+        "version": 1,
+        "continuity": {
+          "place": "quiet municipal playground at dusk",
+          "object": "one tarnished copper washer",
+          "store": "municipal workshop with a steel locker",
+          "cabinet": "dented gray steel locker"
+        },
+        "shots": [
+          {
+            "action": "A worker holds one tarnished copper washer beneath an empty swing bracket",
+            "references": [
+              "place",
+              "object"
+            ],
+            "camera": "medium close view",
+            "narration": "El columpio sonó dentro del armario. Esa tarde había desmontado su cadena en el parque municipal. Una arandela de cobre, más antigua que las demás, se me quedó pegada al guante. La guardé para buscar una de la misma medida.",
+            "prompt": "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text"
+          },
+          {
+            "action": "A lone copper washer next to an old vise on a workbench",
+            "references": [
+              "store",
+              "object"
+            ],
+            "camera": "detail view",
+            "narration": "En el almacén, la dejé junto al tornillo de banco. Volvió a sonar el chirrido que había oído tantas veces en el parque, una vez al ir y otra al volver.",
+            "prompt": "A lone copper washer next to an old vise on a workbench, municipal workshop with a steel locker, one tarnished copper washer, detail view, yellow work lamp, vertical film photograph, no text"
+          },
+          {
+            "action": "A bare crooked metal hook beside a bright fresh scratch inside a locker",
+            "references": [
+              "cabinet"
+            ],
+            "camera": "macro close-up",
+            "narration": "Venía del armario de repuestos. Abrí una puerta y vi que un gancho vacío oscilaba despacio. Cada vez que volvía hacia mí, rozaba un arañazo brillante en la chapa.",
+            "prompt": "A bare crooked metal hook beside a bright fresh scratch inside a locker, dented gray steel locker, macro close-up, oblique side lighting, vertical film photograph, no text"
+          },
+          {
+            "action": "A copper washer hangs from the hook of a cabinet tilted away from the wall",
+            "references": [
+              "store",
+              "object",
+              "cabinet"
+            ],
+            "camera": "low wide view",
+            "narration": "Puse la arandela sobre el gancho. El ruido paró, pero el armario se inclinó hacia delante como si alguien se hubiera sentado dentro.",
+            "prompt": "A copper washer hangs from the hook of a cabinet tilted away from the wall, municipal workshop with a steel locker, one tarnished copper washer, dented gray steel locker, low wide view, yellow work lamp, vertical film photograph, no text"
+          },
+          {
+            "action": "A gloved hand tightens a nut next to one copper washer on a swing bracket",
+            "references": [
+              "place",
+              "object"
+            ],
+            "camera": "close-up from below",
+            "narration": "Cogí la pieza y regresé al parque. Metí la arandela en el tornillo del columpio y apreté la tuerca hasta el fondo.",
+            "prompt": "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text"
+          },
+          {
+            "action": "A scratched gray locker door rests across a black rubber swing seat",
+            "references": [
+              "place"
+            ],
+            "camera": "low medium shot",
+            "narration": "Entonces vi el asiento. Ya no colgaba vacío: llevaba encima la puerta del armario, con el arañazo brillante mirando hacia arriba.",
+            "prompt": "A scratched gray locker door rests across a black rubber swing seat, quiet municipal playground at dusk, low medium shot, blue hour, vertical film photograph, no text"
+          }
+        ]
+      },
+      "editorial_protocol": "scene-first-v1",
+      "publish_date": "2026-12-25",
+      "cover_scene_index": 2,
+      "image_seed_base": 2026622521
+    },
+    {
+      "title": "La arandela de cobre",
+      "hook": "El columpio sonó desde dentro del armario.",
+      "narration": "El columpio sonó desde dentro del armario. Había guardado su arandela de cobre. Dejé la pieza en el banco. Sonó el chirrido de ida y vuelta. En el armario, un gancho vacío rozaba la chapa. Colgué la arandela. El armario se inclinó hacia mí. Devolví la arandela al columpio y apreté la tuerca. La puerta del armario estaba sobre el asiento, con el mismo arañazo.",
+      "caption": "Desmonté un columpio y me guardé una arandela. En el almacén, el chirrido sonó otra vez.\n\n¿Abrirías el armario o devolverías la pieza al parque?\n\nSigue a @umbral.terror para escuchar el próximo relato con los ojos cerrados.\n\n#TerrorSonoro #HistoriasDeMiedo #UmbralTerror",
+      "scenes": [
+        "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text",
+        "One washer lies beside a bench vise under a work light, quiet municipal playground at dusk, one tarnished copper washer, workbench close-up, dim practical light, vertical cinematic photograph, no text",
+        "One bare metal hook angles toward a fresh scratch inside a cabinet, quiet municipal playground at dusk, one tarnished copper washer, cabinet side detail, dim practical light, vertical cinematic photograph, no text",
+        "A copper washer hangs from the hook of a tilted metal cabinet, quiet municipal playground at dusk, one tarnished copper washer, medium low-angle view, dim practical light, vertical cinematic photograph, no text",
+        "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text",
+        "A scratched metal cabinet door rests across one empty black swing seat, quiet municipal playground at dusk, one tarnished copper washer, ground-level medium shot, dim practical light, vertical cinematic photograph, no text"
+      ],
+      "storyboard": {
+        "version": 1,
+        "continuity": {
+          "place": "quiet municipal playground at dusk",
+          "object": "one tarnished copper washer"
+        },
+        "shots": [
+          {
+            "action": "A worker holds one tarnished copper washer beneath an empty swing bracket",
+            "references": [
+              "place",
+              "object"
+            ],
+            "camera": "medium close view",
+            "narration": "El columpio sonó desde dentro del armario. Había guardado su arandela de cobre.",
+            "prompt": "A worker holds one tarnished copper washer beneath an empty swing bracket, quiet municipal playground at dusk, one tarnished copper washer, medium close view, dim practical light, vertical cinematic photograph, no text",
+            "location": "quiet municipal playground at dusk",
+            "lighting": "dim practical light",
+            "emotion": "suspense",
+            "framing": "medium close view",
+            "wardrobe": "olive maintenance jacket",
+            "characters": "fictional adult or no one visible as required by the shot",
+            "objects": "one tarnished copper washer"
+          },
+          {
+            "action": "One washer lies beside a bench vise under a work light",
+            "references": [
+              "place",
+              "object"
+            ],
+            "camera": "workbench close-up",
+            "narration": "Dejé la pieza en el banco. Sonó el chirrido de ida y vuelta.",
+            "prompt": "One washer lies beside a bench vise under a work light, quiet municipal playground at dusk, one tarnished copper washer, workbench close-up, dim practical light, vertical cinematic photograph, no text",
+            "location": "quiet municipal playground at dusk",
+            "lighting": "dim practical light",
+            "emotion": "suspense",
+            "framing": "workbench close-up",
+            "wardrobe": "olive maintenance jacket",
+            "characters": "fictional adult or no one visible as required by the shot",
+            "objects": "one tarnished copper washer"
+          },
+          {
+            "action": "One bare metal hook angles toward a fresh scratch inside a cabinet",
+            "references": [
+              "place",
+              "object"
+            ],
+            "camera": "cabinet side detail",
+            "narration": "En el armario, un gancho vacío rozaba la chapa.",
+            "prompt": "One bare metal hook angles toward a fresh scratch inside a cabinet, quiet municipal playground at dusk, one tarnished copper washer, cabinet side detail, dim practical light, vertical cinematic photograph, no text",
+            "location": "quiet municipal playground at dusk",
+            "lighting": "dim practical light",
+            "emotion": "suspense",
+            "framing": "cabinet side detail",
+            "wardrobe": "olive maintenance jacket",
+            "characters": "fictional adult or no one visible as required by the shot",
+            "objects": "one tarnished copper washer"
+          },
+          {
+            "action": "A copper washer hangs from the hook of a tilted metal cabinet",
+            "references": [
+              "place",
+              "object"
+            ],
+            "camera": "medium low-angle view",
+            "narration": "Colgué la arandela. El armario se inclinó hacia mí.",
+            "prompt": "A copper washer hangs from the hook of a tilted metal cabinet, quiet municipal playground at dusk, one tarnished copper washer, medium low-angle view, dim practical light, vertical cinematic photograph, no text",
+            "location": "quiet municipal playground at dusk",
+            "lighting": "dim practical light",
+            "emotion": "suspense",
+            "framing": "medium low-angle view",
+            "wardrobe": "olive maintenance jacket",
+            "characters": "fictional adult or no one visible as required by the shot",
+            "objects": "one tarnished copper washer"
+          },
+          {
+            "action": "A gloved hand tightens a nut next to one copper washer on a swing bracket",
+            "references": [
+              "place",
+              "object"
+            ],
+            "camera": "close-up from below",
+            "narration": "Devolví la arandela al columpio y apreté la tuerca.",
+            "prompt": "A gloved hand tightens a nut next to one copper washer on a swing bracket, quiet municipal playground at dusk, one tarnished copper washer, close-up from below, dim practical light, vertical cinematic photograph, no text",
+            "location": "quiet municipal playground at dusk",
+            "lighting": "dim practical light",
+            "emotion": "suspense",
+            "framing": "close-up from below",
+            "wardrobe": "olive maintenance jacket",
+            "characters": "fictional adult or no one visible as required by the shot",
+            "objects": "one tarnished copper washer"
+          },
+          {
+            "action": "A scratched metal cabinet door rests across one empty black swing seat",
+            "references": [
+              "place",
+              "object"
+            ],
+            "camera": "ground-level medium shot",
+            "narration": "La puerta del armario estaba sobre el asiento, con el mismo arañazo.",
+            "prompt": "A scratched metal cabinet door rests across one empty black swing seat, quiet municipal playground at dusk, one tarnished copper washer, ground-level medium shot, dim practical light, vertical cinematic photograph, no text",
+            "location": "quiet municipal playground at dusk",
+            "lighting": "dim practical light",
+            "emotion": "suspense",
+            "framing": "ground-level medium shot",
+            "wardrobe": "olive maintenance jacket",
+            "characters": "fictional adult or no one visible as required by the shot",
+            "objects": "one tarnished copper washer"
+          }
+        ]
+      },
+      "format": "cinematic-5",
+      "episode_number": 0,
+      "image_seed_base": 2026122521
+    }
+  ],
+  "2026-12-28": [
+    {
+      "title": "El último probador",
+      "hook": "El maniquí llevaba mi alianza.",
+      "narration": "El maniquí llevaba mi alianza. Me estaba probando un traje para la boda de mi hermano cuando vi el anillo en su mano de plástico. Acababa de quitármelo para no enganchar el forro. Lo había dejado sobre el taburete, junto a la cartera. Solo quedaba el círculo en el terciopelo. Abrí la cortina y llamé a la dependienta. Me pidió el número del probador. Lo busqué en la puerta. En su lugar había una etiqueta con mi talla. Me quité la chaqueta. El maniquí se la quitó también. Por debajo de su camisa le asomaba el mismo vendaje que yo llevaba en el costado. Volví a llamar. La dependienta entró con un alfiletero en la muñeca, me abrochó la camisa hasta el cuello y cortó un hilo con los dientes. Quise darle las gracias. No tenía boca. Al otro lado de la cortina, mi hermano pagaba el traje y le decía al maniquí que estaba guapísimo.",
+      "caption": "El maniquí de la tienda llevaba mi alianza. Luego se quitó la chaqueta a la vez que yo.\n\n¿Te atreverías a tocarle la mano?\n\nSigue a @umbral.terror para escuchar el próximo relato.\n\n#RelatoDeTerror #Maniquí #UmbralTerror",
+      "scenes": [
+        "Gold wedding band on a rigid plastic ring finger, white shop mannequin in a navy suit, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+        "Empty ring imprint beside a wallet on a velvet stool, narrow fitting room with a burgundy curtain, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+        "An unprinted paper clothing tag hanging on the fitting room door, narrow fitting room with a burgundy curtain, close view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+        "A strip of white gauze beneath a tailored shirt, white shop mannequin in a navy suit, waist framing, cold blue light and amber reflections, vertical cinematic illustration, no text",
+        "A tomato pincushion and a white shirt collar, narrow fitting room with a burgundy curtain, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+        "A perfectly smooth faceless mannequin seen in a narrow mirror, narrow fitting room with a burgundy curtain, white shop mannequin in a navy suit, frontal view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+      ],
+      "storyboard": {
+        "version": 1,
+        "continuity": {
+          "place": "narrow fitting room with a burgundy curtain",
+          "object": "white shop mannequin in a navy suit"
+        },
+        "shots": [
+          {
+            "action": "Gold wedding band on a rigid plastic ring finger",
+            "references": [
+              "object"
+            ],
+            "camera": "macro detail",
+            "narration": "El maniquí llevaba mi alianza. Me estaba probando un traje para la boda de mi hermano cuando vi el anillo en su mano de plástico.",
+            "prompt": "Gold wedding band on a rigid plastic ring finger, white shop mannequin in a navy suit, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text"
+          },
+          {
+            "action": "Empty ring imprint beside a wallet on a velvet stool",
+            "references": [
+              "place"
+            ],
+            "camera": "overhead view",
+            "narration": "Acababa de quitármelo para no enganchar el forro. Lo había dejado sobre el taburete, junto a la cartera. Solo quedaba el círculo en el terciopelo.",
+            "prompt": "Empty ring imprint beside a wallet on a velvet stool, narrow fitting room with a burgundy curtain, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+          },
+          {
+            "action": "An unprinted paper clothing tag hanging on the fitting room door",
+            "references": [
+              "place"
+            ],
+            "camera": "close view",
+            "narration": "Abrí la cortina y llamé a la dependienta. Me pidió el número del probador. Lo busqué en la puerta. En su lugar había una etiqueta con mi talla.",
+            "prompt": "An unprinted paper clothing tag hanging on the fitting room door, narrow fitting room with a burgundy curtain, close view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+          },
+          {
+            "action": "A strip of white gauze beneath a tailored shirt",
+            "references": [
+              "object"
+            ],
+            "camera": "waist framing",
+            "narration": "Me quité la chaqueta. El maniquí se la quitó también. Por debajo de su camisa le asomaba el mismo vendaje que yo llevaba en el costado.",
+            "prompt": "A strip of white gauze beneath a tailored shirt, white shop mannequin in a navy suit, waist framing, cold blue light and amber reflections, vertical cinematic illustration, no text"
+          },
+          {
+            "action": "A tomato pincushion and a white shirt collar",
+            "references": [
+              "place"
+            ],
+            "camera": "macro detail",
+            "narration": "Volví a llamar. La dependienta entró con un alfiletero en la muñeca, me abrochó la camisa hasta el cuello y cortó un hilo con los dientes.",
+            "prompt": "A tomato pincushion and a white shirt collar, narrow fitting room with a burgundy curtain, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text"
+          },
+          {
+            "action": "A perfectly smooth faceless mannequin seen in a narrow mirror",
+            "references": [
+              "place",
+              "object"
+            ],
+            "camera": "frontal view",
+            "narration": "Quise darle las gracias. No tenía boca. Al otro lado de la cortina, mi hermano pagaba el traje y le decía al maniquí que estaba guapísimo.",
+            "prompt": "A perfectly smooth faceless mannequin seen in a narrow mirror, narrow fitting room with a burgundy curtain, white shop mannequin in a navy suit, frontal view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+          }
+        ]
+      },
+      "image_seed_base": 20612921,
+      "publish_date": "2026-12-28",
+      "editorial_protocol": "scene-first-v1",
+      "cover_scene_index": 0
+    },
+    {
+      "title": "El último probador",
+      "hook": "El maniquí llevaba mi alianza.",
+      "narration": "El maniquí llevaba mi alianza. Me la había quitado para probarme un traje. Solo quedaba la marca sobre el taburete. Llamé a la dependienta. Me quité la chaqueta. El maniquí hizo lo mismo. La dependienta entró y me abrochó la camisa hasta el cuello. Intenté darle las gracias. No tenía boca. Fuera, mi hermano pagaba el traje del maniquí.",
+      "caption": "El maniquí de la tienda llevaba mi alianza. Luego se quitó la chaqueta a la vez que yo.\n\n¿Te atreverías a tocarle la mano?\n\nSigue a @umbral.terror para escuchar el próximo relato.\n\n#RelatoDeTerror #Maniquí #UmbralTerror",
+      "scenes": [
+        "Gold wedding band on a rigid plastic ring finger, white shop mannequin in a navy suit, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+        "Empty ring imprint beside a wallet on a velvet stool, narrow fitting room with a burgundy curtain, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+        "A strip of white gauze beneath a tailored shirt, white shop mannequin in a navy suit, waist framing, cold blue light and amber reflections, vertical cinematic illustration, no text",
+        "A perfectly smooth faceless mannequin seen in a narrow mirror, narrow fitting room with a burgundy curtain, white shop mannequin in a navy suit, frontal view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+      ],
+      "storyboard": {
+        "version": 1,
+        "continuity": {
+          "place": "narrow fitting room with a burgundy curtain",
+          "object": "white shop mannequin in a navy suit"
+        },
+        "shots": [
+          {
+            "action": "Gold wedding band on a rigid plastic ring finger",
+            "references": [
+              "object"
+            ],
+            "camera": "macro detail",
+            "narration": "El maniquí llevaba mi alianza. Me la había quitado para probarme un traje.",
+            "prompt": "Gold wedding band on a rigid plastic ring finger, white shop mannequin in a navy suit, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
+            "location": "narrow fitting room with a burgundy curtain",
+            "lighting": "cold blue light and amber reflections",
+            "emotion": "unease",
+            "framing": "macro detail",
+            "wardrobe": "not applicable",
+            "characters": "no featured face",
+            "objects": "white shop mannequin in a navy suit"
+          },
+          {
+            "action": "Empty ring imprint beside a wallet on a velvet stool",
+            "references": [
+              "place"
+            ],
+            "camera": "overhead view",
+            "narration": "Solo quedaba la marca sobre el taburete. Llamé a la dependienta.",
+            "prompt": "Empty ring imprint beside a wallet on a velvet stool, narrow fitting room with a burgundy curtain, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+            "location": "narrow fitting room with a burgundy curtain",
+            "lighting": "cold blue light and amber reflections",
+            "emotion": "unease",
+            "framing": "overhead view",
+            "wardrobe": "not applicable",
+            "characters": "no featured face",
+            "objects": "narrow fitting room with a burgundy curtain"
+          },
+          {
+            "action": "A strip of white gauze beneath a tailored shirt",
+            "references": [
+              "object"
+            ],
+            "camera": "waist framing",
+            "narration": "Me quité la chaqueta. El maniquí hizo lo mismo. La dependienta entró y me abrochó la camisa hasta el cuello.",
+            "prompt": "A strip of white gauze beneath a tailored shirt, white shop mannequin in a navy suit, waist framing, cold blue light and amber reflections, vertical cinematic illustration, no text",
+            "location": "narrow fitting room with a burgundy curtain",
+            "lighting": "cold blue light and amber reflections",
+            "emotion": "unease",
+            "framing": "waist framing",
+            "wardrobe": "not applicable",
+            "characters": "no featured face",
+            "objects": "white shop mannequin in a navy suit"
+          },
+          {
+            "action": "A perfectly smooth faceless mannequin seen in a narrow mirror",
+            "references": [
+              "place",
+              "object"
+            ],
+            "camera": "frontal view",
+            "narration": "Intenté darle las gracias. No tenía boca. Fuera, mi hermano pagaba el traje del maniquí.",
+            "prompt": "A perfectly smooth faceless mannequin seen in a narrow mirror, narrow fitting room with a burgundy curtain, white shop mannequin in a navy suit, frontal view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+            "location": "narrow fitting room with a burgundy curtain",
+            "lighting": "cold blue light and amber reflections",
+            "emotion": "unease",
+            "framing": "frontal view",
+            "wardrobe": "not applicable",
+            "characters": "no featured face",
+            "objects": "narrow fitting room with a burgundy curtain, white shop mannequin in a navy suit"
+          }
+        ]
+      },
+      "image_seed_base": 20622921,
+      "format": "cinematic-5",
+      "episode_number": 0
+    }
+  ]
+}

@@ -2,8 +2,8 @@ name: UMBRAL - Technical evidence (read-only Meta)
 on:
   schedule:
     - cron: '20 7,8,19,20 * * *'
-    - cron: '35 22 24,28 12 *'  # Poll recovery before overnight generation
-    - cron: '20 0 25,29 12 *'
+    - cron: '35 22 24,27 12 *'  # Poll recovery before overnight generation
+    - cron: '20 0 25,28 12 *'
   push:
     branches: ['integration/av-learning-v2', 'main']
     paths: ['.github/workflows/technical_evidence.yml', 'interactive/el-saco.json']

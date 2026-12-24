@@ -15,7 +15,7 @@ from scripts.cinematic5 import validate
 from scripts.storyboard import validate_storyboard
 
 DAY = "2026-12-21"
-DATES = [DAY, "2026-12-25", "2026-12-29"]
+DATES = ["2026-12-20", "2026-12-25", "2026-12-28"]
 UTC = timezone.utc
 POSTED = datetime(2026, 12, 21, 20, tzinfo=UTC)
 NOW = POSTED + timedelta(days=3, hours=1)
@@ -87,6 +87,27 @@ class PollTests(unittest.TestCase):
                 self.assertEqual(ig_poll.verdict(votes,PAIR,POSTED,NOW,pick),(letter,"draw"))
                 pick.assert_called_once_with("AB")
 
+    def test_announced_snapshot_while_native_poll_is_open(self):
+        count = POSTED + timedelta(days=2,minutes=20)
+        no = Mock(side_effect=AssertionError)
+        self.assertIsNone(ig_poll.verdict(tally(),PAIR,POSTED,count-timedelta(seconds=1),no,count_from=count))
+        self.assertEqual(ig_poll.verdict(tally(),PAIR,POSTED,count,no,count_from=count),("B","vote"))
+        with self.assertRaises(ValueError):
+            ig_poll.verdict(tally(n=None),PAIR,POSTED,count,no,count_from=count)
+        self.assertEqual(ig_poll.verdict(tally(0,0,0),PAIR,POSTED,count,lambda _: "A",count_from=count),("A","draw"))
+        with self.assertRaises(ValueError):
+            ig_poll.verdict(tally(),PAIR,POSTED,count,no,count_from=POSTED)
+
+    def test_three_day_window_and_deadline(self):
+        plan = route.load(Path("interactive/el-saco.json"))
+        count = route.count_window(plan,DATES[1],DATES[2])
+        self.assertEqual(count,datetime(2026,12,27,20,20,tzinfo=UTC))
+        for target in ("2026-12-29","2026-12-26"):
+            with self.assertRaises(ValueError):
+                route.count_window(plan,DATES[1],target)
+        with self.assertRaises(ValueError):
+            route.count_window(dict(plan,count_after={}),DATES[1],DATES[2])
+
     def test_invalid_is_not_a_tie(self):
         invalid=[None,{},{"data":[]},{"error":{}},
             {"poll_attachment":None},{"poll_attachment":"not-json"},
@@ -143,12 +164,13 @@ class Simulation(unittest.TestCase):
             story=premiere.script(root)
         else:
             story=route.scheduled(route.load(root/"stories.json"),day)
+        posted = datetime(2026,12,25,20,tzinfo=UTC) if i else datetime(2026,12,20,22,44,tzinfo=UTC)
         row=dict(verification="published_media_read_back", title=story["title"], slot="especial" if not i else "21",
-                 instagram_media_id=str(40+i),date=day, published_at=((POSTED+timedelta(days=i*4)) if i else datetime(2026,12,20,22,44,tzinfo=UTC)).isoformat(),
+                 instagram_media_id=str(40+i),date=day, published_at=posted.isoformat(),
                  permalink="https://www.instagram.com/reel/fixture/")
         route.dump(root/("docs/published/"+(day if i else premiere.KEY)+".json"),row)
         vote=tally(0,0,0) if not letter else tally(int(letter=="A"),int(letter=="B"),1)
-        vote["expiration_timestamp"]+=i*4*86400
+        vote["expiration_timestamp"]=int((posted+timedelta(days=3)).timestamp())
         return Mock(side_effect=[dict(id=pub.ACCOUNT,username="umbral.terror"),{**vote,**ig_poll.options(story)}])
 
     def test_all_paths_and_once_only(self):
@@ -156,7 +178,7 @@ class Simulation(unittest.TestCase):
         for path in ("AA","AB","BA","BB"):
             root=self.clone()
             for i,letter in enumerate(path):
-                now=NOW+timedelta(days=i*4)
+                now=NOW if not i else datetime(2026,12,27,20,20,tzinfo=UTC)
                 read=self.response(root,i,letter if i else None)
                 choose=Mock(return_value=letter)
                 self.assertTrue(route.resolve(root,now,read,choose))
@@ -164,7 +186,11 @@ class Simulation(unittest.TestCase):
                 self.assertTrue(all(a.args[0]=='GET' for a in read.call_args_list))
                 self.assertFalse(route.resolve(root,now,Mock(side_effect=AssertionError),Mock(side_effect=AssertionError)))
                 record=route.load(root/("interactive/decisions/"+(DATES[i] if i else premiere.DAY)+".json"))
-                self.assertEqual(set(record),{"source","target","path","method"})
+                expected_keys={"source","target","path","method"}
+                if i:
+                    expected_keys.update({"count_policy","counted_at"})
+                    self.assertEqual(record["count_policy"],"announced_snapshot")
+                self.assertEqual(set(record),expected_keys)
                 self.assertEqual(record["path"],path[:i+1])
                 target=DATES[i+1]
                 story=route.scheduled(route.load(root/"stories.json"),target)

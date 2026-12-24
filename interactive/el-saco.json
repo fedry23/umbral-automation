@@ -3,11 +3,11 @@
   "days": [
     "2026-12-20",
     "2026-12-25",
-    "2026-12-29"
+    "2026-12-28"
   ],
   "reserve": {
     "2026-12-25": "d4f8ca91661df767d7681ae4b9a2e974dd2f6d40a06560a72ad69bdc2932e0f0",
-    "2026-12-29": "c0d2d1bf6df84c3c136b53debb05b15115a388f9e21c935f42f366f8d0f44797"
+    "2026-12-28": "abcec9398a2d63f3b7cf736bb12d062a40e29fd33949dd07112de5d975ac4595"
   },
   "branches": {
     "A": [
@@ -15,7 +15,7 @@
         "title": "El grito del refugio",
         "hook": "Mi grito salió del saco.",
         "narration": "Mi grito salió del saco. Para pedir ayuda solté todo el aire que me quedaba. La cremallera se cerró de golpe y me dejó la mano libre. El guarda entró con una lámpara. Pasó a mi lado sin mirarme. Se arrodilló junto al banco y apoyó la oreja contra la tela verde. Desde dentro me oyó decir que estaba atrapado. Le describí mi chaqueta, la cicatriz de mi muñeca y el anillo que llevaba puesto. Miré mi mano. La cicatriz había desaparecido. Al otro lado de la tela, un anillo golpeó tres veces la madera del banco. Era el mío. El guarda acercó su navaja a la costura y me vio por primera vez en el reflejo de la hoja. Se quedó completamente quieto. En el saco, mi voz empezó a contar hacia atrás. El guarda me tendió la navaja. Quedaban tres segundos para abrirlo o echar el cerrojo y dejarlo dentro.",
-        "caption": "Grité y el guarda vino. El que pidió ayuda sigue dentro del saco. ¿Lo abres o lo dejas encerrado?\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "caption": "Grité y el guarda vino. El que pidió ayuda sigue dentro del saco. ¿Lo abres o lo dejas encerrado?\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo. El recuento empieza el 27/12 a las 21:20 (hora peninsular). Los votos posteriores al recuento no cambian el final. Desenlace: 28/12 a las 21:00.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
         "scenes": [
           "Closed silver zipper on bulging green fabric, dark green sleeping bag with silver zipper, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
           "A brass lantern over a wooden bench, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, low wide view, cold blue light and amber reflections, vertical cinematic illustration, no text",
@@ -107,7 +107,7 @@
         "title": "El grito del refugio",
         "hook": "Mi grito salió del saco.",
         "narration": "Mi grito salió del saco. La cremallera se cerró y me soltó. El guarda entró y escuchó mi propia voz bajo la tela. Dentro sonaba mi anillo. La cicatriz de mi muñeca había desaparecido. Mi voz empezó a contar hacia atrás. El guarda me tendió su navaja. Solo quedaban tres segundos para abrir el saco o dejarlo encerrado.",
-        "caption": "Grité y el guarda vino. El que pidió ayuda sigue dentro del saco. ¿Lo abres o lo dejas encerrado?\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "caption": "Grité y el guarda vino. El que pidió ayuda sigue dentro del saco. ¿Lo abres o lo dejas encerrado?\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo. El recuento empieza el 27/12 a las 21:20 (hora peninsular). Los votos posteriores al recuento no cambian el final. Desenlace: 28/12 a las 21:00.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
         "scenes": [
           "Closed silver zipper on bulging green fabric, dark green sleeping bag with silver zipper, macro view, cold blue light and amber reflections, vertical cinematic illustration, no text",
           "A brass lantern over a wooden bench, pine walls of a snowy mountain hut, dark green sleeping bag with silver zipper, low wide view, cold blue light and amber reflections, vertical cinematic illustration, no text",
@@ -208,7 +208,7 @@
         "title": "La nieve de agosto",
         "hook": "Al cortar el saco, empezó a nevar dentro.",
         "narration": "Al cortar el saco, empezó a nevar dentro. Abrí una pequeña raja lejos de los dedos que había sentido y saqué la muñeca sin soltar el aire. La nieve caía hacia arriba. Se pegaba a las vigas. Debajo del banco apareció un guante rojo de lana con un remiendo en el pulgar. Mi hermana tenía ocho años cuando se perdió en aquel monte. Yo le había remendado el guante la víspera. Era agosto. Entonces también nevó dentro del refugio. Una cuerda amarilla salió por el corte. Tenía dos nudos juntos y uno separado. De niños la usábamos para encontrarnos a oscuras por el pasillo. Tiré dos veces. Mi hermana me respondió con un tirón corto. La puerta se abrió y el otro extremo de la cuerda se tensó hacia el bosque. A través del corte vi nuestra habitación de pequeños. Fuera, entre los pinos, alguien agitaba el otro guante rojo. Solo podía seguir uno de los dos extremos.",
-        "caption": "Corté la tela y encontré el guante de mi hermana desaparecida. ¿Cruzas el corte o sigues la cuerda por el bosque?\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "caption": "Corté la tela y encontré el guante de mi hermana desaparecida. ¿Cruzas el corte o sigues la cuerda por el bosque?\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo. El recuento empieza el 27/12 a las 21:20 (hora peninsular). Los votos posteriores al recuento no cambian el final. Desenlace: 28/12 a las 21:00.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
         "scenes": [
           "Snowflakes escaping a small slit in green nylon, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
           "A small red wool mitten on the floor under a bench, pine walls of a snowy mountain hut, floor level view, cold blue light and amber reflections, vertical cinematic illustration, no text",
@@ -299,7 +299,7 @@
         "title": "La nieve de agosto",
         "hook": "Al cortar el saco, empezó a nevar dentro.",
         "narration": "Al cortar el saco, empezó a nevar dentro. La nieve subía hasta el techo. Encontré el guante rojo de mi hermana. Desapareció aquí de pequeña. Por el corte salía una cuerda con nuestros nudos secretos. Un extremo llevaba a nuestra habitación de niños. El otro se perdía entre los pinos. Alguien agitaba allí el segundo guante.",
-        "caption": "Corté la tela y encontré el guante de mi hermana desaparecida. ¿Cruzas el corte o sigues la cuerda por el bosque?\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
+        "caption": "Corté la tela y encontré el guante de mi hermana desaparecida. ¿Cruzas el corte o sigues la cuerda por el bosque?\n\nEl saco de dormir · 2/3. Vota en la encuesta para decidir el final. Si hay empate, lo decide el azar. Sigue a @umbral.terror para verlo. El recuento empieza el 27/12 a las 21:20 (hora peninsular). Los votos posteriores al recuento no cambian el final. Desenlace: 28/12 a las 21:00.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
         "scenes": [
           "Snowflakes escaping a small slit in green nylon, dark green sleeping bag with silver zipper, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
           "A small red wool mitten on the floor under a bench, pine walls of a snowy mountain hut, floor level view, cold blue light and amber reflections, vertical cinematic illustration, no text",
@@ -473,7 +473,7 @@
           ]
         },
         "image_seed_base": 2061200200,
-        "publish_date": "2026-12-29",
+        "publish_date": "2026-12-28",
         "editorial_protocol": "scene-first-v1",
         "cover_scene_index": 0,
         "interactive": {
@@ -655,7 +655,7 @@
           ]
         },
         "image_seed_base": 2061200300,
-        "publish_date": "2026-12-29",
+        "publish_date": "2026-12-28",
         "editorial_protocol": "scene-first-v1",
         "cover_scene_index": 0,
         "interactive": {
@@ -836,7 +836,7 @@
           ]
         },
         "image_seed_base": 2061200400,
-        "publish_date": "2026-12-29",
+        "publish_date": "2026-12-28",
         "editorial_protocol": "scene-first-v1",
         "cover_scene_index": 0,
         "interactive": {
@@ -1016,7 +1016,7 @@
           ]
         },
         "image_seed_base": 2061200500,
-        "publish_date": "2026-12-29",
+        "publish_date": "2026-12-28",
         "editorial_protocol": "scene-first-v1",
         "cover_scene_index": 0,
         "interactive": {
@@ -1119,5 +1119,8 @@
       }
     ]
   },
-  "premiere": "estreno-el-saco-1"
+  "premiere": "estreno-el-saco-1",
+  "count_after": {
+    "2026-12-25": "2026-12-27T20:20:00+00:00"
+  }
 }
