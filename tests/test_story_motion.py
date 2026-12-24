@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
-from scripts import story_motion
+from scripts import story_motion, route_poll
 
 
 class MotionTest(unittest.TestCase):
@@ -50,6 +50,17 @@ class MotionTest(unittest.TestCase):
                 if row.get('storyboard'):rows[row['title']]=row
         arc=json.loads((root/'interactive/el-saco.json').read_text())
         for row,_ in arc["branches"].values():rows[row['title']]=row
+        # A voted continuation may displace a planned standalone title. The
+        # immutable reserved pair still proves its approved 3D action.
+        archived=json.loads((root/"interactive/reserved-fallbacks.json").read_text())
+        self.assertEqual(set(archived),set(arc["reserve"]))
+        for day,(row,cut) in archived.items():
+            self.assertEqual(row["publish_date"],day)
+            self.assertEqual(row["title"],cut["title"])
+            self.assertEqual(route_poll.fingerprint(row,cut),arc["reserve"][day])
+            if row["title"] in index:
+                self.assertTrue(story_motion.find_plan(row,row["storyboard"]["shots"]))
+            rows.setdefault(row["title"],row)
         for title in index:
             with self.subTest(title=title):
                 row=rows[title]

@@ -12,3 +12,7 @@ Los clips silenciosos en `assets/` tienen modelos e iluminación originales. Se 
 4. Ejecuta `python -m scripts.story_motion --from AAAA-MM-DD --to AAAA-MM-DD` y los tests. Comprueba el MP4 y los GIFs de la generación real; la cobertura del índice no es una publicación confirmada. Si el calendario prevé una ruta reservada pendiente de votos, mantén las variantes listas y deja decidir únicamente al flujo existente.
 
 El índice 3D no modifica Archivo UMBRAL ni convierte sus cortes de 25–35 segundos en Historias. El Reel de estreno ya publicado no se remonta.
+
+## Reservas que desplaza una votación
+
+`interactive/reserved-fallbacks.json` conserva íntegramente los relatos y cortes independientes previstos como respaldo de las continuaciones. No es un catálogo de publicación. La prueba verifica sus huellas contra el plan y sus clips contra el storyboard, también cuando el título ya no está en la cola. Las nuevas series deben guardar sus pares de reserva antes de aceptar votos.

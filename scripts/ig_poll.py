@@ -74,13 +74,18 @@ def expiration(value):
     raise ValueError("Caducidad no verificable")
 
 
-def verdict(response, expected, published, now, choose=secrets.choice):
-    """Return no result while open. A confirmed zero is distinct from missing data."""
+def verdict(response, expected, published, now, choose=secrets.choice, *, count_from=None):
+    """Resolve after native expiry or an explicitly announced snapshot window."""
     data = unpack(response, expected)
     expires = expiration(data.get("expiration_timestamp"))
     if not published.tzinfo or not now.tzinfo or expires <= published:
         raise ValueError("Reloj incoherente")
-    if now < expires + dt.timedelta(minutes=2):
+    if count_from is not None:
+        if not count_from.tzinfo or count_from <= published:
+            raise ValueError("Ventana de recuento incoherente")
+        if now < count_from:
+            return None
+    elif now < expires + dt.timedelta(minutes=2):
         return None
     n = data.get("total_votes")
     if type(n) is not int or n < 0:

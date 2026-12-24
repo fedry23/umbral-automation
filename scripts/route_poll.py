@@ -51,6 +51,27 @@ def scheduled(entries, date):
     return found[0]
 
 
+def count_window(plan, day, target):
+    """Bound the chapter gap and require a declared count before overnight prep."""
+    start, end = map(dt.date.fromisoformat, (day, target))
+    gap = (end - start).days
+    # The first premiere was published under an older, already-announced window.
+    legacy = day == premiere.DAY and target == "2026-12-25" and plan.get("premiere") == premiere.KEY
+    if not legacy and not 1 <= gap <= 3:
+        raise ValueError("La continuación debe programarse en un máximo de tres días")
+    raw = plan.get("count_after", {}).get(day)
+    if raw is None:
+        if legacy:
+            return None
+        raise ValueError("Falta ventana de recuento anunciada")
+    count_from = ig_poll.expiration(raw)
+    deadline = dt.datetime.combine(end, dt.time(1, 55), UTC)
+    source_slot = dt.datetime.combine(start, dt.time(21), MADRID)
+    if not source_slot < count_from < deadline:
+        raise ValueError("Recuento fuera de la ventana de preparación")
+    return count_from
+
+
 def check_target(root, target, now, current, cut, plan):
     # Stop before the regular 02:17 UTC generation, even on a delayed runner.
     deadline = dt.datetime.combine(dt.date.fromisoformat(target), dt.time(1, 55), UTC)
@@ -73,6 +94,7 @@ def resolve(root, now, api, choose=None):
     cuts = load(root / "cinematic5/scheduled.json")
     path = ""
     for i, (day, target) in enumerate(zip(days, days[1:])):
+        count_from = count_window(plan, day, target)
         record = root / "interactive/decisions" / (day + ".json")
         if record.exists():
             locked = load(record)
@@ -112,7 +134,7 @@ def resolve(root, now, api, choose=None):
         authorize(api)
         poll = api("GET", media + "/poll_attachment")
         args = {} if choose is None else {"choose": choose}
-        result = ig_poll.verdict(poll, ig_poll.options(row), published, now, **args)
+        result = ig_poll.verdict(poll, ig_poll.options(row), published, now, count_from=count_from, **args)
         if result is None:
             print("POLL_OPEN • Encuesta abierta. Se conserva la reserva.")
             return False
@@ -138,7 +160,10 @@ def resolve(root, now, api, choose=None):
             raise ValueError("No se puede preparar el capítulo")
         record.parent.mkdir(exist_ok=True)
         with record.open("x", encoding="utf-8") as file:
-            json.dump(dict(source=day, target=target, path=branch, method=reason), file, indent=2)
+            decision = dict(source=day, target=target, path=branch, method=reason)
+            if count_from is not None:
+                decision.update(count_policy="announced_snapshot", counted_at=now.isoformat())
+            json.dump(decision, file, indent=2)
             file.write("\n")
         print("POLL_RESOLVED • Guion verificado. Pendiente de guardar en main.")
         return True
