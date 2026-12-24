@@ -61,3 +61,5 @@
 2026-12-22T20:18+01:00 | comprobación preventiva 20:20, slot oficial 21:00; reconciliar, bloqueo compartido, reutilizar artefacto vigente, no publicar antes de hora.
 
 2026-12-23T22:19+01:00 | rescate 22:20, slot oficial 21:00; El asiento del velatorio; reconciliar, bloqueo compartido, reutilizar artefacto vigente o regenerar si procede; no duplicar.
+
+2026-12-24T18:23+01:00 | comprobación preventiva 18:20, slot oficial 21:00; La silla plegable; reconciliar, bloqueo compartido, reutilizar artefacto vigente o regenerar si procede; no publicar antes de hora.
