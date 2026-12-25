@@ -7020,8 +7020,8 @@
     "scenes": [
       "A single lightning bolt below the curved blue limb of Earth, illustrated Earth seen from space, orbital view, deep blue light, vertical cinematic illustration, no text",
       "A white lightning fork among dense night clouds, illustrated Earth seen from space, top down view, deep blue light, vertical cinematic illustration, no text",
-      "A glowing descending trace on dark graph paper, illustrated spectrogram monitor, detail view, deep blue light, vertical cinematic illustration, no text",
-      "Thin falling lines on a dark blue spectrogram monitor, illustrated spectrogram monitor, close-up illustration, deep blue light, vertical cinematic illustration, no text"
+      "A glowing descending trace on dark graph paper, illustrated spectrogram monitor with dark rectangular bezel, dark laboratory receiver display, detail view, deep blue light, vertical cinematic illustration, no text",
+      "Thin falling lines on a dark blue spectrogram monitor, illustrated spectrogram monitor with dark rectangular bezel, dark laboratory receiver display, close-up illustration, deep blue light, vertical cinematic illustration, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -7069,8 +7069,8 @@
           ],
           "camera": "detail view",
           "narration": "Un receptor permite convertir la señal en sonido.",
-          "prompt": "A glowing descending trace on dark graph paper, illustrated spectrogram monitor, detail view, deep blue light, vertical cinematic illustration, no text",
-          "location": "illustrated Earth seen from space",
+          "prompt": "A glowing descending trace on dark graph paper, illustrated spectrogram monitor with dark rectangular bezel, dark laboratory receiver display, detail view, deep blue light, vertical cinematic illustration, no text",
+          "location": "dark laboratory receiver display",
           "lighting": "deep blue light",
           "emotion": "unease",
           "framing": "detail view",
@@ -7085,8 +7085,8 @@
           ],
           "camera": "close-up illustration",
           "narration": "El satélite Polar captó varios de estos silbidos en cuarenta y ocho segundos. En el espectrograma parecen arañazos que caen.",
-          "prompt": "Thin falling lines on a dark blue spectrogram monitor, illustrated spectrogram monitor, close-up illustration, deep blue light, vertical cinematic illustration, no text",
-          "location": "illustrated Earth seen from space",
+          "prompt": "Thin falling lines on a dark blue spectrogram monitor, illustrated spectrogram monitor with dark rectangular bezel, dark laboratory receiver display, close-up illustration, deep blue light, vertical cinematic illustration, no text",
+          "location": "dark laboratory receiver display",
           "lighting": "deep blue light",
           "emotion": "unease",
           "framing": "close-up illustration",
@@ -7317,5 +7317,734 @@
     "format": "cinematic-5",
     "episode_number": 0,
     "image_seed_base": 2026122521
+  },
+  "2026-12-28_09": {
+    "title": "El tapón del termo",
+    "hook": "El tapón empezó a girar solo.",
+    "caption": "Dentro de un termo helado hay vapor y tres golpes.\n\n¿Volverías a cerrar el termo?\n\nComparte el relato con quien aún conserva objetos de un refugio.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
+    "narration": "El tapón empezó a girar solo. Encontré el termo de mi padre en el refugio. Lo cerré. El tapón subió un centímetro y siguió desenroscándose. Salió vapor con olor a su café. Oí tres golpes desde dentro. Lo cerré otra vez. Los golpes continuaron en mi mochila, donde no había termo. La tela estaba empapada formando un círculo.",
+    "scenes": [
+      "Black screw cap turning on a dented green flask, close shot, narrow mountain refuge kitchen, dented green steel flask with black screw cap, pale winter daylight and warm tungsten shadows, single cinematic vertical frame, realistic materials, no text",
+      "Black screw cap rises as it unscrews, macro side view, narrow mountain refuge kitchen, dented green steel flask with black screw cap, pale winter daylight and warm tungsten shadows, single cinematic vertical frame, realistic materials, no text",
+      "White steam escaping the cold flask neck, tight side view, narrow mountain refuge kitchen, dented green steel flask with black screw cap, pale winter daylight and warm tungsten shadows, single cinematic vertical frame, realistic materials, no text",
+      "Open canvas backpack with a round wet patch beside flask, wide table view, narrow mountain refuge kitchen, dented green steel flask with black screw cap, pale winter daylight and warm tungsten shadows, single cinematic vertical frame, realistic materials, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "narrow mountain refuge kitchen",
+        "object": "dented green steel flask with black screw cap"
+      },
+      "shots": [
+        {
+          "action": "Black screw cap turning on a dented green flask",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close shot",
+          "narration": "El tapón empezó a girar solo. Encontré el termo de mi padre en el refugio.",
+          "prompt": "Black screw cap turning on a dented green flask, close shot, narrow mountain refuge kitchen, dented green steel flask with black screw cap, pale winter daylight and warm tungsten shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "narrow mountain refuge kitchen",
+          "lighting": "pale winter daylight and warm tungsten shadows",
+          "emotion": "unease",
+          "framing": "close shot",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "dented green steel flask with black screw cap"
+        },
+        {
+          "action": "Black screw cap rises as it unscrews",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro side view",
+          "narration": "Lo cerré. El tapón subió un centímetro y siguió desenroscándose.",
+          "prompt": "Black screw cap rises as it unscrews, macro side view, narrow mountain refuge kitchen, dented green steel flask with black screw cap, pale winter daylight and warm tungsten shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "narrow mountain refuge kitchen",
+          "lighting": "pale winter daylight and warm tungsten shadows",
+          "emotion": "unease",
+          "framing": "macro side view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "dented green steel flask with black screw cap"
+        },
+        {
+          "action": "White steam escaping the cold flask neck",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight side view",
+          "narration": "Salió vapor con olor a su café. Oí tres golpes desde dentro.",
+          "prompt": "White steam escaping the cold flask neck, tight side view, narrow mountain refuge kitchen, dented green steel flask with black screw cap, pale winter daylight and warm tungsten shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "narrow mountain refuge kitchen",
+          "lighting": "pale winter daylight and warm tungsten shadows",
+          "emotion": "unease",
+          "framing": "tight side view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "dented green steel flask with black screw cap"
+        },
+        {
+          "action": "Open canvas backpack with a round wet patch beside flask",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "wide table view",
+          "narration": "Lo cerré otra vez. Los golpes continuaron en mi mochila, donde no había termo. La tela estaba empapada formando un círculo.",
+          "prompt": "Open canvas backpack with a round wet patch beside flask, wide table view, narrow mountain refuge kitchen, dented green steel flask with black screw cap, pale winter daylight and warm tungsten shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "narrow mountain refuge kitchen",
+          "lighting": "pale winter daylight and warm tungsten shadows",
+          "emotion": "unease",
+          "framing": "wide table view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "dented green steel flask with black screw cap"
+        }
+      ]
+    },
+    "image_seed_base": 2026222809,
+    "format": "cinematic-5",
+    "episode_number": 0
+  },
+  "2026-12-29_09": {
+    "title": "El carrete de la persiana",
+    "hook": "La cinta de la persiana se recogía sola.",
+    "caption": "En una taquilla cerrada, la cinta mueve algo que no es la persiana.\n\n¿Tirarías una última vez de la cinta?\n\nSigue la cuenta si te inquietan las cosas que siguen funcionando solas.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
+    "narration": "La cinta de la persiana se recogía sola. Vaciaba una taquilla abandonada. Tiré para bajarla. La polea giró al revés, pero las lamas no se movieron. En cambio, la raya negra del cristal subió. Al soltar, bajó. Salí al andén. La marca quedó a la altura de mi cabeza. Cuando giró la polea, me siguió.",
+    "scenes": [
+      "Frayed strap sliding into an ivory pulley, macro front view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
+      "Ivory pulley reels in the dark strap backwards, tight side view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
+      "Black scratch higher on the stationary ticket glass, medium frontal view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
+      "Dark horizontal line on glass aligned with the platform, wide oblique view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "abandoned station ticket booth",
+        "object": "small ivory plastic pulley with a dark frayed strap"
+      },
+      "shots": [
+        {
+          "action": "Frayed strap sliding into an ivory pulley",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro front view",
+          "narration": "La cinta de la persiana se recogía sola. Vaciaba una taquilla abandonada.",
+          "prompt": "Frayed strap sliding into an ivory pulley, macro front view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "abandoned station ticket booth",
+          "lighting": "grey dawn through dusty glass with muted rust shadows",
+          "emotion": "unease",
+          "framing": "macro front view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "small ivory plastic pulley with a dark frayed strap"
+        },
+        {
+          "action": "Ivory pulley reels in the dark strap backwards",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight side view",
+          "narration": "Tiré para bajarla. La polea giró al revés, pero las lamas no se movieron.",
+          "prompt": "Ivory pulley reels in the dark strap backwards, tight side view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "abandoned station ticket booth",
+          "lighting": "grey dawn through dusty glass with muted rust shadows",
+          "emotion": "unease",
+          "framing": "tight side view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "small ivory plastic pulley with a dark frayed strap"
+        },
+        {
+          "action": "Black scratch higher on the stationary ticket glass",
+          "references": [
+            "place"
+          ],
+          "camera": "medium frontal view",
+          "narration": "En cambio, la raya negra del cristal subió. Al soltar, bajó.",
+          "prompt": "Black scratch higher on the stationary ticket glass, medium frontal view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "abandoned station ticket booth",
+          "lighting": "grey dawn through dusty glass with muted rust shadows",
+          "emotion": "unease",
+          "framing": "medium frontal view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "Black scratch higher on the stationary ticket glass"
+        },
+        {
+          "action": "Dark horizontal line on glass aligned with the platform",
+          "references": [
+            "place"
+          ],
+          "camera": "wide oblique view",
+          "narration": "Salí al andén. La marca quedó a la altura de mi cabeza. Cuando giró la polea, me siguió.",
+          "prompt": "Dark horizontal line on glass aligned with the platform, wide oblique view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "abandoned station ticket booth",
+          "lighting": "grey dawn through dusty glass with muted rust shadows",
+          "emotion": "unease",
+          "framing": "wide oblique view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "Dark horizontal line on glass aligned with the platform"
+        }
+      ]
+    },
+    "image_seed_base": 2026222909,
+    "format": "cinematic-5",
+    "episode_number": 0
+  },
+  "2026-12-30_09": {
+    "title": "La ficha mordida",
+    "hook": "La ficha saltó fuera de la ranura.",
+    "caption": "Un borde mordido identifica una ficha que se niega a quedarse en su taquilla.\n\n¿Dejarías la ficha en la ranura?\n\nComparte esto con alguien que recuerde las viejas taquillas de piscina.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
+    "narration": "La ficha saltó fuera de la ranura. Cerraba la piscina para siempre. Era azul, con el borde mordido. La metí otra vez y rebotó dos veces en el banco. Reconocí la marca que mi hermano hizo antes de desaparecer. Al regresar, la ficha estaba en nuestra taquilla. Dentro había una bolsa de natación seca con mi nombre.",
+    "scenes": [
+      "Blue locker token emerging from a metal slot, macro close view, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
+      "Chipped blue token bounces twice on the bench, side close shot, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
+      "Metal locker slot with matching small notch, frontal macro, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
+      "Open locker with an old dry swimming bag inside, medium close view, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "empty municipal swimming pool changing room",
+        "object": "round blue plastic locker token with one chipped edge"
+      },
+      "shots": [
+        {
+          "action": "Blue locker token emerging from a metal slot",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro close view",
+          "narration": "La ficha saltó fuera de la ranura. Cerraba la piscina para siempre.",
+          "prompt": "Blue locker token emerging from a metal slot, macro close view, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "empty municipal swimming pool changing room",
+          "lighting": "overcast daylight and beige ceramic tile shadows",
+          "emotion": "unease",
+          "framing": "macro close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "round blue plastic locker token with one chipped edge"
+        },
+        {
+          "action": "Chipped blue token bounces twice on the bench",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "side close shot",
+          "narration": "Era azul, con el borde mordido. La metí otra vez y rebotó dos veces en el banco.",
+          "prompt": "Chipped blue token bounces twice on the bench, side close shot, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "empty municipal swimming pool changing room",
+          "lighting": "overcast daylight and beige ceramic tile shadows",
+          "emotion": "unease",
+          "framing": "side close shot",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "round blue plastic locker token with one chipped edge"
+        },
+        {
+          "action": "Metal locker slot with matching small notch",
+          "references": [
+            "place"
+          ],
+          "camera": "frontal macro",
+          "narration": "Reconocí la marca que mi hermano hizo antes de desaparecer.",
+          "prompt": "Metal locker slot with matching small notch, frontal macro, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "empty municipal swimming pool changing room",
+          "lighting": "overcast daylight and beige ceramic tile shadows",
+          "emotion": "unease",
+          "framing": "frontal macro",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "Metal locker slot with matching small notch"
+        },
+        {
+          "action": "Open locker with an old dry swimming bag inside",
+          "references": [
+            "place"
+          ],
+          "camera": "medium close view",
+          "narration": "Al regresar, la ficha estaba en nuestra taquilla. Dentro había una bolsa de natación seca con mi nombre.",
+          "prompt": "Open locker with an old dry swimming bag inside, medium close view, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "empty municipal swimming pool changing room",
+          "lighting": "overcast daylight and beige ceramic tile shadows",
+          "emotion": "unease",
+          "framing": "medium close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "Open locker with an old dry swimming bag inside"
+        }
+      ]
+    },
+    "image_seed_base": 2026223009,
+    "format": "cinematic-5",
+    "episode_number": 0
+  },
+  "2026-12-30_21": {
+    "title": "El reloj de arena vacío",
+    "hook": "La arena subía en vez de caer.",
+    "caption": "Un reloj antiguo devuelve al mostrador el aspecto que tenía hace años.\n\n¿Le darías la vuelta para detenerlo?\n\nSigue a Umbral para descubrir otra historia de objetos imposibles.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
+    "narration": "La arena subía en vez de caer. Encontré el reloj en una tienda cerrada. Los granos ascendieron hasta formar un montículo arriba. El polvo del mostrador desapareció en una franja. La grieta del reloj se cerró. Miré la foto del dueño: ya no estaba. En su lugar aparecía yo, sujetando el reloj completamente vacío en el mismo mostrador.",
+    "scenes": [
+      "Red grains climbing through a brass hourglass neck, macro close view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+      "Red sand streams upwards through the hourglass, side macro view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+      "A clean strip across a dusty dark counter, table level, forgotten antique shop counter, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+      "Faded photograph showing hands holding an empty hourglass, overhead close view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "forgotten antique shop counter",
+        "object": "small brass hourglass with dark red sand"
+      },
+      "shots": [
+        {
+          "action": "Red grains climbing through a brass hourglass neck",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro close view",
+          "narration": "La arena subía en vez de caer. Encontré el reloj en una tienda cerrada.",
+          "prompt": "Red grains climbing through a brass hourglass neck, macro close view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "forgotten antique shop counter",
+          "lighting": "amber shop lamp and deep burgundy shadows",
+          "emotion": "unease",
+          "framing": "macro close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "small brass hourglass with dark red sand"
+        },
+        {
+          "action": "Red sand streams upwards through the hourglass",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "side macro view",
+          "narration": "Los granos ascendieron hasta formar un montículo arriba.",
+          "prompt": "Red sand streams upwards through the hourglass, side macro view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "forgotten antique shop counter",
+          "lighting": "amber shop lamp and deep burgundy shadows",
+          "emotion": "unease",
+          "framing": "side macro view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "small brass hourglass with dark red sand"
+        },
+        {
+          "action": "A clean strip across a dusty dark counter",
+          "references": [
+            "place"
+          ],
+          "camera": "table level",
+          "narration": "El polvo del mostrador desapareció en una franja.",
+          "prompt": "A clean strip across a dusty dark counter, table level, forgotten antique shop counter, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "forgotten antique shop counter",
+          "lighting": "amber shop lamp and deep burgundy shadows",
+          "emotion": "unease",
+          "framing": "table level",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "A clean strip across a dusty dark counter"
+        },
+        {
+          "action": "Faded photograph showing hands holding an empty hourglass",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "overhead close view",
+          "narration": "La grieta del reloj se cerró. Miré la foto del dueño: ya no estaba. En su lugar aparecía yo, sujetando el reloj completamente vacío en el mismo mostrador.",
+          "prompt": "Faded photograph showing hands holding an empty hourglass, overhead close view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "forgotten antique shop counter",
+          "lighting": "amber shop lamp and deep burgundy shadows",
+          "emotion": "unease",
+          "framing": "overhead close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "small brass hourglass with dark red sand"
+        }
+      ]
+    },
+    "image_seed_base": 2026223021,
+    "format": "cinematic-5",
+    "episode_number": 0
+  },
+  "2026-12-31_09": {
+    "title": "La esponja seca",
+    "hook": "La esponja seca volvió a hincharse.",
+    "caption": "Sin una sola gota en el grifo, una esponja vieja empieza a hincharse.\n\n¿Apartarías la esponja del lavabo?\n\nEnvíalo a quien haya vaciado alguna vez un taller abandonado.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
+    "narration": "La esponja seca volvió a hincharse. Limpiaba el taller de mi tía sin agua. La dejé en el borde y dobló su altura. Soltó un hilo oscuro. Entre los poros vi el anillo que mi tía dejaba en el grifo. Apreté para sacarlo. La esponja se encogió y la alianza desapareció. Quedó una marca circular en la loza. Sentí otra igual apretándome el dedo.",
+    "scenes": [
+      "Yellow dry sponge swelling on a white sink, macro side view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text",
+      "Yellow sponge expands and releases dark water, side close view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text",
+      "Brass ring lodged in the yellow sponge pores, macro detail, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text",
+      "Shrunken yellow sponge beside a faint ring impression on the sink, tight table view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "old ceramic workshop washbasin",
+        "object": "rectangular yellow sponge on a cracked white sink"
+      },
+      "shots": [
+        {
+          "action": "Yellow dry sponge swelling on a white sink",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro side view",
+          "narration": "La esponja seca volvió a hincharse. Limpiaba el taller de mi tía sin agua.",
+          "prompt": "Yellow dry sponge swelling on a white sink, macro side view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text",
+          "location": "old ceramic workshop washbasin",
+          "lighting": "soft peach morning light with charcoal reflections",
+          "emotion": "unease",
+          "framing": "macro side view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "rectangular yellow sponge on a cracked white sink"
+        },
+        {
+          "action": "Yellow sponge expands and releases dark water",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "side close view",
+          "narration": "La dejé en el borde y dobló su altura. Soltó un hilo oscuro.",
+          "prompt": "Yellow sponge expands and releases dark water, side close view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text",
+          "location": "old ceramic workshop washbasin",
+          "lighting": "soft peach morning light with charcoal reflections",
+          "emotion": "unease",
+          "framing": "side close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "rectangular yellow sponge on a cracked white sink"
+        },
+        {
+          "action": "Brass ring lodged in the yellow sponge pores",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro detail",
+          "narration": "Entre los poros vi el anillo que mi tía dejaba en el grifo.",
+          "prompt": "Brass ring lodged in the yellow sponge pores, macro detail, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text",
+          "location": "old ceramic workshop washbasin",
+          "lighting": "soft peach morning light with charcoal reflections",
+          "emotion": "unease",
+          "framing": "macro detail",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "rectangular yellow sponge on a cracked white sink"
+        },
+        {
+          "action": "Shrunken yellow sponge beside a faint ring impression on the sink",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight table view",
+          "narration": "Apreté para sacarlo. La esponja se encogió y la alianza desapareció. Quedó una marca circular en la loza. Sentí otra igual apretándome el dedo.",
+          "prompt": "Shrunken yellow sponge beside a faint ring impression on the sink, tight table view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text",
+          "location": "old ceramic workshop washbasin",
+          "lighting": "soft peach morning light with charcoal reflections",
+          "emotion": "unease",
+          "framing": "tight table view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "rectangular yellow sponge on a cracked white sink"
+        }
+      ]
+    },
+    "image_seed_base": 2026223109,
+    "format": "cinematic-5",
+    "episode_number": 0
+  },
+  "2026-12-31_21": {
+    "title": "El péndulo del escaparate",
+    "hook": "El péndulo se movía sin dar la hora.",
+    "caption": "Un reloj parado vuelve a oscilar sin que sus agujas avancen.\n\n¿Mirarías cuánto tiempo te queda?\n\nComparte la historia antes de que vuelva a moverse el reloj.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
+    "narration": "El péndulo se movía sin dar la hora. El reloj de mi abuelo llevaba años parado. Oscilaba sin que avanzaran las agujas. Cada vez regresaba más rápido. Al frenarlo aparecieron dos huellas en el cristal, donde él lo tocaba. El péndulo se inclinó hacia mí. Las agujas avanzaron de nuevo. Las huellas eran de mis propios dedos.",
+    "scenes": [
+      "Brass pendulum hanging under a dusty glass clock case, frontal close view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+      "Brass pendulum swings while clock hands remain fixed, frontal medium view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+      "Two fresh fingerprints on the glass case above old marks, close frontal view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+      "Still brass pendulum leaning forward behind ticking clock hands, frontal close view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "closed watch repair shop",
+        "object": "small brass pendulum under a glass clock case"
+      },
+      "shots": [
+        {
+          "action": "Brass pendulum hanging under a dusty glass clock case",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "frontal close view",
+          "narration": "El péndulo se movía sin dar la hora. El reloj de mi abuelo llevaba años parado.",
+          "prompt": "Brass pendulum hanging under a dusty glass clock case, frontal close view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+          "location": "closed watch repair shop",
+          "lighting": "dim amber clockmaker lamp and cool grey glass",
+          "emotion": "unease",
+          "framing": "frontal close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "small brass pendulum under a glass clock case"
+        },
+        {
+          "action": "Brass pendulum swings while clock hands remain fixed",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "frontal medium view",
+          "narration": "Oscilaba sin que avanzaran las agujas. Cada vez regresaba más rápido.",
+          "prompt": "Brass pendulum swings while clock hands remain fixed, frontal medium view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+          "location": "closed watch repair shop",
+          "lighting": "dim amber clockmaker lamp and cool grey glass",
+          "emotion": "unease",
+          "framing": "frontal medium view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "small brass pendulum under a glass clock case"
+        },
+        {
+          "action": "Two fresh fingerprints on the glass case above old marks",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close frontal view",
+          "narration": "Al frenarlo aparecieron dos huellas en el cristal, donde él lo tocaba.",
+          "prompt": "Two fresh fingerprints on the glass case above old marks, close frontal view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+          "location": "closed watch repair shop",
+          "lighting": "dim amber clockmaker lamp and cool grey glass",
+          "emotion": "unease",
+          "framing": "close frontal view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "small brass pendulum under a glass clock case"
+        },
+        {
+          "action": "Still brass pendulum leaning forward behind ticking clock hands",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "frontal close view",
+          "narration": "El péndulo se inclinó hacia mí. Las agujas avanzaron de nuevo. Las huellas eran de mis propios dedos.",
+          "prompt": "Still brass pendulum leaning forward behind ticking clock hands, frontal close view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+          "location": "closed watch repair shop",
+          "lighting": "dim amber clockmaker lamp and cool grey glass",
+          "emotion": "unease",
+          "framing": "frontal close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "small brass pendulum under a glass clock case"
+        }
+      ]
+    },
+    "image_seed_base": 2026223121,
+    "format": "cinematic-5",
+    "episode_number": 0
+  },
+  "2027-01-01_09": {
+    "title": "El nudo del titiritero",
+    "hook": "El carrete rodó sin que nadie tirara.",
+    "caption": "Un hilo verde se desenrolla hacia una marioneta guardada en el almacén.\n\n¿Cortarías el hilo o seguirías su recorrido?\n\nVuelve para escuchar más relatos que empiezan con una cosa corriente.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
+    "narration": "El carrete rodó sin que nadie tirara. Recogía cajas de un teatro infantil. Giró y soltó varias vueltas de hilo verde. Al tensarse, giró la cabeza de una marioneta. Corté el hilo. El carrete siguió girando. Salí y sentí un tirón. El mismo nudo doble estaba apretado alrededor de la correa de mi reloj, sin que nadie lo hubiera atado.",
+    "scenes": [
+      "Wooden spool rolling across a worn table, low angle close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
+      "Spool turns and unwinds green thread across cardboard, side close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
+      "Wooden puppet head turned towards taut green cotton thread, medium view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
+      "Green double knot looped around a wristwatch on a table, macro close view, small abandoned puppet storage room, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "small abandoned puppet storage room",
+        "object": "wooden spool with dark green cotton thread"
+      },
+      "shots": [
+        {
+          "action": "Wooden spool rolling across a worn table",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "low angle close view",
+          "narration": "El carrete rodó sin que nadie tirara. Recogía cajas de un teatro infantil.",
+          "prompt": "Wooden spool rolling across a worn table, low angle close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
+          "location": "small abandoned puppet storage room",
+          "lighting": "soft yellow light through dusty fabric curtains",
+          "emotion": "unease",
+          "framing": "low angle close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "wooden spool with dark green cotton thread"
+        },
+        {
+          "action": "Spool turns and unwinds green thread across cardboard",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "side close view",
+          "narration": "Giró y soltó varias vueltas de hilo verde.",
+          "prompt": "Spool turns and unwinds green thread across cardboard, side close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
+          "location": "small abandoned puppet storage room",
+          "lighting": "soft yellow light through dusty fabric curtains",
+          "emotion": "unease",
+          "framing": "side close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "wooden spool with dark green cotton thread"
+        },
+        {
+          "action": "Wooden puppet head turned towards taut green cotton thread",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium view",
+          "narration": "Al tensarse, giró la cabeza de una marioneta. Corté el hilo.",
+          "prompt": "Wooden puppet head turned towards taut green cotton thread, medium view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
+          "location": "small abandoned puppet storage room",
+          "lighting": "soft yellow light through dusty fabric curtains",
+          "emotion": "unease",
+          "framing": "medium view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "wooden spool with dark green cotton thread"
+        },
+        {
+          "action": "Green double knot looped around a wristwatch on a table",
+          "references": [
+            "place"
+          ],
+          "camera": "macro close view",
+          "narration": "El carrete siguió girando. Salí y sentí un tirón. El mismo nudo doble estaba apretado alrededor de la correa de mi reloj, sin que nadie lo hubiera atado.",
+          "prompt": "Green double knot looped around a wristwatch on a table, macro close view, small abandoned puppet storage room, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
+          "location": "small abandoned puppet storage room",
+          "lighting": "soft yellow light through dusty fabric curtains",
+          "emotion": "unease",
+          "framing": "macro close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "Green double knot looped around a wristwatch on a table"
+        }
+      ]
+    },
+    "image_seed_base": 2027110109,
+    "format": "cinematic-5",
+    "episode_number": 0
+  },
+  "2027-01-01_21": {
+    "title": "La plomada de latón",
+    "hook": "La plomada apuntaba hacia la pared.",
+    "caption": "La plomada se inclina y la cuerda queda tensa en dirección al muro.\n\n¿Cortarías la cuerda para liberarte?\n\nSigue a Umbral si una casa vacía ya no te parece tan vacía.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
+    "narration": "La plomada apuntaba hacia la pared. Revisaba las vigas de una casa antigua. Esperé. Se inclinó más y quedó suspendida con la cuerda tensa. La solté. Apareció otro círculo de lápiz donde había apoyado el pie. Al salir, el suelo se inclinó. La cuerda vacía apuntaba directamente hacia mi pecho, como si mi cuerpo fuera ahora el peso.",
+    "scenes": [
+      "Brass plumb bob suspended at a strange sideways angle, medium low view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+      "Brass plumb bob swings sideways beyond a pencilled circle, fixed wide close view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+      "Brass weight on floor beside two pencilled circles, overhead view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+      "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "unfinished attic with exposed timber beams",
+        "object": "brass plumb bob hanging from a thin beige cord"
+      },
+      "shots": [
+        {
+          "action": "Brass plumb bob suspended at a strange sideways angle",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium low view",
+          "narration": "La plomada apuntaba hacia la pared. Revisaba las vigas de una casa antigua.",
+          "prompt": "Brass plumb bob suspended at a strange sideways angle, medium low view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "unfinished attic with exposed timber beams",
+          "lighting": "dusty rose sunset with deep brown timber shadows",
+          "emotion": "unease",
+          "framing": "medium low view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "brass plumb bob hanging from a thin beige cord"
+        },
+        {
+          "action": "Brass plumb bob swings sideways beyond a pencilled circle",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "fixed wide close view",
+          "narration": "Esperé. Se inclinó más y quedó suspendida con la cuerda tensa.",
+          "prompt": "Brass plumb bob swings sideways beyond a pencilled circle, fixed wide close view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "unfinished attic with exposed timber beams",
+          "lighting": "dusty rose sunset with deep brown timber shadows",
+          "emotion": "unease",
+          "framing": "fixed wide close view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "brass plumb bob hanging from a thin beige cord"
+        },
+        {
+          "action": "Brass weight on floor beside two pencilled circles",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "overhead view",
+          "narration": "La solté. Apareció otro círculo de lápiz donde había apoyado el pie.",
+          "prompt": "Brass weight on floor beside two pencilled circles, overhead view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "unfinished attic with exposed timber beams",
+          "lighting": "dusty rose sunset with deep brown timber shadows",
+          "emotion": "unease",
+          "framing": "overhead view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "brass plumb bob hanging from a thin beige cord"
+        },
+        {
+          "action": "Empty beige cord stretched sideways towards the attic stairs",
+          "references": [
+            "place"
+          ],
+          "camera": "wide low view",
+          "narration": "Al salir, el suelo se inclinó. La cuerda vacía apuntaba directamente hacia mi pecho, como si mi cuerpo fuera ahora el peso.",
+          "prompt": "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+          "location": "unfinished attic with exposed timber beams",
+          "lighting": "dusty rose sunset with deep brown timber shadows",
+          "emotion": "unease",
+          "framing": "wide low view",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "Empty beige cord stretched sideways towards the attic stairs"
+        }
+      ]
+    },
+    "image_seed_base": 2027110121,
+    "format": "cinematic-5",
+    "episode_number": 0
   }
 }

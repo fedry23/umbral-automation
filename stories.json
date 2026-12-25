@@ -3718,5 +3718,262 @@
     "publish_date": "2026-12-29",
     "cover_scene_index": 2,
     "image_seed_base": 2026622521
+  },
+  {
+    "title": "El reloj de arena vacío",
+    "hook": "La arena subía en vez de caer.",
+    "caption": "Un reloj antiguo devuelve al mostrador el aspecto que tenía hace años.\n\n¿Le darías la vuelta para detenerlo?\n\nSigue a Umbral para descubrir otra historia de objetos imposibles.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
+    "narration": "La arena subía en vez de caer. Estaba tasando los objetos de una tienda cerrada cuando encontré un reloj de arena pequeño, junto a la caja. Tenía una grieta fina en la base. Al lado había una foto del dueño apoyado en el mostrador, con el mismo reloj entre las manos. Lo puse de pie. Los granos ascendieron desde el bulbo inferior, uno detrás de otro, hasta formar un montículo en la parte de arriba. De repente el polvo del mostrador desapareció en una franja. Bajo aquella franja quedó la madera limpia, igual que en la foto que acababa de mirar. Le di la vuelta para detenerlo. La arena volvió a subir. La grieta del cristal se cerró lentamente y el marco de latón empezó a brillar. La foto había cambiado. El dueño ya no estaba en ella. En su lugar distinguí mi camisa y mis manos sosteniendo un reloj completamente vacío.",
+    "scenes": [
+      "Red grains climbing through a brass hourglass neck, macro close view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+      "Brass hourglass beside a faded shopkeeper photograph, overhead view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+      "Red sand streams upwards through the hourglass, side macro view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+      "A clean strip across a dusty dark counter, table level, forgotten antique shop counter, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+      "Hourglass base with a hairline crack closing, tight side view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+      "Faded photograph showing hands holding an empty hourglass, overhead close view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "forgotten antique shop counter",
+        "object": "small brass hourglass with dark red sand"
+      },
+      "shots": [
+        {
+          "action": "Red grains climbing through a brass hourglass neck",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro close view",
+          "narration": "La arena subía en vez de caer. Estaba tasando los objetos de una tienda cerrada cuando encontré un reloj de arena pequeño, junto a la caja.",
+          "prompt": "Red grains climbing through a brass hourglass neck, macro close view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Brass hourglass beside a faded shopkeeper photograph",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "overhead view",
+          "narration": "Tenía una grieta fina en la base. Al lado había una foto del dueño apoyado en el mostrador, con el mismo reloj entre las manos.",
+          "prompt": "Brass hourglass beside a faded shopkeeper photograph, overhead view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Red sand streams upwards through the hourglass",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "side macro view",
+          "narration": "Lo puse de pie. Los granos ascendieron desde el bulbo inferior, uno detrás de otro, hasta formar un montículo en la parte de arriba.",
+          "prompt": "Red sand streams upwards through the hourglass, side macro view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "A clean strip across a dusty dark counter",
+          "references": [
+            "place"
+          ],
+          "camera": "table level",
+          "narration": "De repente el polvo del mostrador desapareció en una franja. Bajo aquella franja quedó la madera limpia, igual que en la foto que acababa de mirar.",
+          "prompt": "A clean strip across a dusty dark counter, table level, forgotten antique shop counter, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Hourglass base with a hairline crack closing",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "tight side view",
+          "narration": "Le di la vuelta para detenerlo. La arena volvió a subir. La grieta del cristal se cerró lentamente y el marco de latón empezó a brillar.",
+          "prompt": "Hourglass base with a hairline crack closing, tight side view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Faded photograph showing hands holding an empty hourglass",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "overhead close view",
+          "narration": "La foto había cambiado. El dueño ya no estaba en ella. En su lugar distinguí mi camisa y mis manos sosteniendo un reloj completamente vacío.",
+          "prompt": "Faded photograph showing hands holding an empty hourglass, overhead close view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text"
+        }
+      ]
+    },
+    "image_seed_base": 2026123021,
+    "publish_date": "2026-12-30",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
+  },
+  {
+    "title": "El péndulo del escaparate",
+    "hook": "El péndulo se movía sin dar la hora.",
+    "caption": "Un reloj parado vuelve a oscilar sin que sus agujas avancen.\n\n¿Mirarías cuánto tiempo te queda?\n\nComparte la historia antes de que vuelva a moverse el reloj.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
+    "narration": "El péndulo se movía sin dar la hora. Fui al taller de relojería de mi abuelo para retirar el último reloj que no habíamos vendido. El reloj estaba parado desde su muerte. En la madera había dos pequeñas marcas, donde mi abuelo apoyaba los dedos al darle cuerda cada mañana. Apenas toqué el cristal, el péndulo empezó a oscilar sin que avanzaran las agujas. Cada vez que llegaba al extremo, regresaba más rápido. Intenté frenarlo con un lápiz. El péndulo se paró, pero el lápiz continuó vibrando entre mis dedos. La madera de las dos marcas se oscureció. Busqué un trapo para cubrir el reloj. En el cristal quedaron dos huellas frescas a la misma altura de las marcas de la madera. Saqué el lápiz. El péndulo se inclinó hacia mí y quedó inmóvil. Las agujas empezaron a avanzar. Las dos huellas tenían ahora mis propios dedos.",
+    "scenes": [
+      "Brass pendulum hanging under a dusty glass clock case, frontal close view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+      "Two dark finger marks on the wood below the case, macro detail, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+      "Brass pendulum swings while clock hands remain fixed, frontal medium view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+      "Pencil touching the stopped brass pendulum, close side view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+      "Two fresh fingerprints on the glass case above old marks, close frontal view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+      "Still brass pendulum leaning forward behind ticking clock hands, frontal close view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "closed watch repair shop",
+        "object": "small brass pendulum under a glass clock case"
+      },
+      "shots": [
+        {
+          "action": "Brass pendulum hanging under a dusty glass clock case",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "frontal close view",
+          "narration": "El péndulo se movía sin dar la hora. Fui al taller de relojería de mi abuelo para retirar el último reloj que no habíamos vendido.",
+          "prompt": "Brass pendulum hanging under a dusty glass clock case, frontal close view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Two dark finger marks on the wood below the case",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "macro detail",
+          "narration": "El reloj estaba parado desde su muerte. En la madera había dos pequeñas marcas, donde mi abuelo apoyaba los dedos al darle cuerda cada mañana.",
+          "prompt": "Two dark finger marks on the wood below the case, macro detail, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Brass pendulum swings while clock hands remain fixed",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "frontal medium view",
+          "narration": "Apenas toqué el cristal, el péndulo empezó a oscilar sin que avanzaran las agujas. Cada vez que llegaba al extremo, regresaba más rápido.",
+          "prompt": "Brass pendulum swings while clock hands remain fixed, frontal medium view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Pencil touching the stopped brass pendulum",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close side view",
+          "narration": "Intenté frenarlo con un lápiz. El péndulo se paró, pero el lápiz continuó vibrando entre mis dedos. La madera de las dos marcas se oscureció.",
+          "prompt": "Pencil touching the stopped brass pendulum, close side view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Two fresh fingerprints on the glass case above old marks",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "close frontal view",
+          "narration": "Busqué un trapo para cubrir el reloj. En el cristal quedaron dos huellas frescas a la misma altura de las marcas de la madera.",
+          "prompt": "Two fresh fingerprints on the glass case above old marks, close frontal view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Still brass pendulum leaning forward behind ticking clock hands",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "frontal close view",
+          "narration": "Saqué el lápiz. El péndulo se inclinó hacia mí y quedó inmóvil. Las agujas empezaron a avanzar. Las dos huellas tenían ahora mis propios dedos.",
+          "prompt": "Still brass pendulum leaning forward behind ticking clock hands, frontal close view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
+        }
+      ]
+    },
+    "image_seed_base": 2026123121,
+    "publish_date": "2026-12-31",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
+  },
+  {
+    "title": "La plomada de latón",
+    "hook": "La plomada apuntaba hacia la pared.",
+    "caption": "La plomada se inclina y la cuerda queda tensa en dirección al muro.\n\n¿Cortarías la cuerda para liberarte?\n\nSigue a Umbral si una casa vacía ya no te parece tan vacía.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
+    "narration": "La plomada apuntaba hacia la pared. Revisaba las vigas del desván de una casa antigua para comprobar si se habían movido tras una tormenta. La cuerda estaba atada a una viga. En el suelo había una marca circular de lápiz, justo debajo del lugar donde debía descansar la punta. Sujetando el extremo, esperé a que se estabilizara. La plomada se inclinó más, cruzó el círculo del suelo y quedó suspendida con la cuerda tensa. Puse un listón detrás para marcar la nueva dirección. Al acercarlo, el listón se desplazó hacia el muro sin que la punta llegara a tocarlo. Solté la cuerda. El peso cayó de golpe. En el suelo vi otro círculo de lápiz, donde había estado apoyado mi pie mientras esperaba. Quise salir por la escalera. Noté que el suelo se inclinaba bajo mis botas. Miré arriba: la cuerda vacía apuntaba directamente hacia mi pecho.",
+    "scenes": [
+      "Brass plumb bob suspended at a strange sideways angle, medium low view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+      "Small pencilled circle below a hanging beige cord, overhead view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+      "Brass plumb bob swings sideways beyond a pencilled circle, fixed wide close view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+      "Wooden strip sliding towards a plaster wall below taut cord, low side view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+      "Brass weight on floor beside two pencilled circles, overhead view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+      "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "unfinished attic with exposed timber beams",
+        "object": "brass plumb bob hanging from a thin beige cord"
+      },
+      "shots": [
+        {
+          "action": "Brass plumb bob suspended at a strange sideways angle",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "medium low view",
+          "narration": "La plomada apuntaba hacia la pared. Revisaba las vigas del desván de una casa antigua para comprobar si se habían movido tras una tormenta.",
+          "prompt": "Brass plumb bob suspended at a strange sideways angle, medium low view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Small pencilled circle below a hanging beige cord",
+          "references": [
+            "place"
+          ],
+          "camera": "overhead view",
+          "narration": "La cuerda estaba atada a una viga. En el suelo había una marca circular de lápiz, justo debajo del lugar donde debía descansar la punta.",
+          "prompt": "Small pencilled circle below a hanging beige cord, overhead view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Brass plumb bob swings sideways beyond a pencilled circle",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "fixed wide close view",
+          "narration": "Sujetando el extremo, esperé a que se estabilizara. La plomada se inclinó más, cruzó el círculo del suelo y quedó suspendida con la cuerda tensa.",
+          "prompt": "Brass plumb bob swings sideways beyond a pencilled circle, fixed wide close view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Wooden strip sliding towards a plaster wall below taut cord",
+          "references": [
+            "place"
+          ],
+          "camera": "low side view",
+          "narration": "Puse un listón detrás para marcar la nueva dirección. Al acercarlo, el listón se desplazó hacia el muro sin que la punta llegara a tocarlo.",
+          "prompt": "Wooden strip sliding towards a plaster wall below taut cord, low side view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Brass weight on floor beside two pencilled circles",
+          "references": [
+            "place",
+            "object"
+          ],
+          "camera": "overhead view",
+          "narration": "Solté la cuerda. El peso cayó de golpe. En el suelo vi otro círculo de lápiz, donde había estado apoyado mi pie mientras esperaba.",
+          "prompt": "Brass weight on floor beside two pencilled circles, overhead view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+        },
+        {
+          "action": "Empty beige cord stretched sideways towards the attic stairs",
+          "references": [
+            "place"
+          ],
+          "camera": "wide low view",
+          "narration": "Quise salir por la escalera. Noté que el suelo se inclinaba bajo mis botas. Miré arriba: la cuerda vacía apuntaba directamente hacia mi pecho.",
+          "prompt": "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+        }
+      ]
+    },
+    "image_seed_base": 2027010121,
+    "publish_date": "2027-01-01",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
   }
 ]
