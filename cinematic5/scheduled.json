@@ -7418,8 +7418,8 @@
     "scenes": [
       "Frayed strap sliding into an ivory pulley, macro front view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
       "Ivory pulley reels in the dark strap backwards, tight side view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
-      "Black scratch higher on the stationary ticket glass, medium frontal view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
-      "Dark horizontal line on glass aligned with the platform, wide oblique view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text"
+      "Black scratch higher on the stationary ticket glass, medium frontal view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
+      "Dark horizontal line on glass aligned with the platform, wide oblique view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -7465,36 +7465,34 @@
         {
           "action": "Black scratch higher on the stationary ticket glass",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "medium frontal view",
           "narration": "En cambio, la raya negra del cristal subió. Al soltar, bajó.",
-          "prompt": "Black scratch higher on the stationary ticket glass, medium frontal view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
+          "prompt": "Black scratch higher on the stationary ticket glass, medium frontal view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
           "location": "abandoned station ticket booth",
           "lighting": "grey dawn through dusty glass with muted rust shadows",
           "emotion": "unease",
           "framing": "medium frontal view",
           "wardrobe": "not applicable",
           "characters": "no featured face",
-          "objects": "small ivory plastic pulley with a dark frayed strap"
+          "objects": "Black scratch higher on the stationary ticket glass"
         },
         {
           "action": "Dark horizontal line on glass aligned with the platform",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "wide oblique view",
           "narration": "Salí al andén. La marca quedó a la altura de mi cabeza. Cuando giró la polea, me siguió.",
-          "prompt": "Dark horizontal line on glass aligned with the platform, wide oblique view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
+          "prompt": "Dark horizontal line on glass aligned with the platform, wide oblique view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
           "location": "abandoned station ticket booth",
           "lighting": "grey dawn through dusty glass with muted rust shadows",
           "emotion": "unease",
           "framing": "wide oblique view",
           "wardrobe": "not applicable",
           "characters": "no featured face",
-          "objects": "small ivory plastic pulley with a dark frayed strap"
+          "objects": "Dark horizontal line on glass aligned with the platform"
         }
       ]
     },
@@ -7510,8 +7508,8 @@
     "scenes": [
       "Blue locker token emerging from a metal slot, macro close view, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
       "Chipped blue token bounces twice on the bench, side close shot, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
-      "Metal locker slot with matching small notch, frontal macro, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
-      "Open locker with an old dry swimming bag inside, medium close view, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text"
+      "Metal locker slot with matching small notch, frontal macro, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
+      "Open locker with an old dry swimming bag inside, medium close view, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -7557,36 +7555,34 @@
         {
           "action": "Metal locker slot with matching small notch",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "frontal macro",
           "narration": "Reconocí la marca que mi hermano hizo antes de desaparecer.",
-          "prompt": "Metal locker slot with matching small notch, frontal macro, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
+          "prompt": "Metal locker slot with matching small notch, frontal macro, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
           "location": "empty municipal swimming pool changing room",
           "lighting": "overcast daylight and beige ceramic tile shadows",
           "emotion": "unease",
           "framing": "frontal macro",
           "wardrobe": "not applicable",
           "characters": "no featured face",
-          "objects": "round blue plastic locker token with one chipped edge"
+          "objects": "Metal locker slot with matching small notch"
         },
         {
           "action": "Open locker with an old dry swimming bag inside",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "medium close view",
           "narration": "Al regresar, la ficha estaba en nuestra taquilla. Dentro había una bolsa de natación seca con mi nombre.",
-          "prompt": "Open locker with an old dry swimming bag inside, medium close view, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
+          "prompt": "Open locker with an old dry swimming bag inside, medium close view, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
           "location": "empty municipal swimming pool changing room",
           "lighting": "overcast daylight and beige ceramic tile shadows",
           "emotion": "unease",
           "framing": "medium close view",
           "wardrobe": "not applicable",
           "characters": "no featured face",
-          "objects": "round blue plastic locker token with one chipped edge"
+          "objects": "Open locker with an old dry swimming bag inside"
         }
       ]
     },
@@ -7602,7 +7598,7 @@
     "scenes": [
       "Red grains climbing through a brass hourglass neck, macro close view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
       "Red sand streams upwards through the hourglass, side macro view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
-      "A clean strip across a dusty dark counter, table level, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+      "A clean strip across a dusty dark counter, table level, forgotten antique shop counter, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
       "Faded photograph showing hands holding an empty hourglass, overhead close view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text"
     ],
     "storyboard": {
@@ -7649,19 +7645,18 @@
         {
           "action": "A clean strip across a dusty dark counter",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "table level",
           "narration": "El polvo del mostrador desapareció en una franja.",
-          "prompt": "A clean strip across a dusty dark counter, table level, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+          "prompt": "A clean strip across a dusty dark counter, table level, forgotten antique shop counter, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
           "location": "forgotten antique shop counter",
           "lighting": "amber shop lamp and deep burgundy shadows",
           "emotion": "unease",
           "framing": "table level",
           "wardrobe": "not applicable",
           "characters": "no featured face",
-          "objects": "small brass hourglass with dark red sand"
+          "objects": "A clean strip across a dusty dark counter"
         },
         {
           "action": "Faded photograph showing hands holding an empty hourglass",
@@ -7879,7 +7874,7 @@
       "Wooden spool rolling across a worn table, low angle close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
       "Spool turns and unwinds green thread across cardboard, side close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
       "Wooden puppet head turned towards taut green cotton thread, medium view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
-      "Green double knot looped around a wristwatch on a table, macro close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
+      "Green double knot looped around a wristwatch on a table, macro close view, small abandoned puppet storage room, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -7942,19 +7937,18 @@
         {
           "action": "Green double knot looped around a wristwatch on a table",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "macro close view",
           "narration": "El carrete siguió girando. Salí y sentí un tirón. El mismo nudo doble estaba apretado alrededor de la correa de mi reloj, sin que nadie lo hubiera atado.",
-          "prompt": "Green double knot looped around a wristwatch on a table, macro close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
+          "prompt": "Green double knot looped around a wristwatch on a table, macro close view, small abandoned puppet storage room, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
           "location": "small abandoned puppet storage room",
           "lighting": "soft yellow light through dusty fabric curtains",
           "emotion": "unease",
           "framing": "macro close view",
           "wardrobe": "not applicable",
           "characters": "no featured face",
-          "objects": "wooden spool with dark green cotton thread"
+          "objects": "Green double knot looped around a wristwatch on a table"
         }
       ]
     },
@@ -7971,7 +7965,7 @@
       "Brass plumb bob suspended at a strange sideways angle, medium low view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
       "Brass plumb bob swings sideways beyond a pencilled circle, fixed wide close view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
       "Brass weight on floor beside two pencilled circles, overhead view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
-      "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+      "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -8034,19 +8028,18 @@
         {
           "action": "Empty beige cord stretched sideways towards the attic stairs",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "wide low view",
           "narration": "Al salir, el suelo se inclinó. La cuerda vacía apuntaba directamente hacia mi pecho, como si mi cuerpo fuera ahora el peso.",
-          "prompt": "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+          "prompt": "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
           "location": "unfinished attic with exposed timber beams",
           "lighting": "dusty rose sunset with deep brown timber shadows",
           "emotion": "unease",
           "framing": "wide low view",
           "wardrobe": "not applicable",
           "characters": "no featured face",
-          "objects": "brass plumb bob hanging from a thin beige cord"
+          "objects": "Empty beige cord stretched sideways towards the attic stairs"
         }
       ]
     },

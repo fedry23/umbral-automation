@@ -3728,7 +3728,7 @@
       "Red grains climbing through a brass hourglass neck, macro close view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
       "Brass hourglass beside a faded shopkeeper photograph, overhead view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
       "Red sand streams upwards through the hourglass, side macro view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
-      "A clean strip across a dusty dark counter, table level, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
+      "A clean strip across a dusty dark counter, table level, forgotten antique shop counter, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
       "Hourglass base with a hairline crack closing, tight side view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text",
       "Faded photograph showing hands holding an empty hourglass, overhead close view, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text"
     ],
@@ -3772,12 +3772,11 @@
         {
           "action": "A clean strip across a dusty dark counter",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "table level",
           "narration": "De repente el polvo del mostrador desapareció en una franja. Bajo aquella franja quedó la madera limpia, igual que en la foto que acababa de mirar.",
-          "prompt": "A clean strip across a dusty dark counter, table level, forgotten antique shop counter, small brass hourglass with dark red sand, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "A clean strip across a dusty dark counter, table level, forgotten antique shop counter, amber shop lamp and deep burgundy shadows, single cinematic vertical frame, realistic materials, no text"
         },
         {
           "action": "Hourglass base with a hairline crack closing",
@@ -3900,11 +3899,11 @@
     "narration": "La plomada apuntaba hacia la pared. Revisaba las vigas del desván de una casa antigua para comprobar si se habían movido tras una tormenta. La cuerda estaba atada a una viga. En el suelo había una marca circular de lápiz, justo debajo del lugar donde debía descansar la punta. Sujetando el extremo, esperé a que se estabilizara. La plomada se inclinó más, cruzó el círculo del suelo y quedó suspendida con la cuerda tensa. Puse un listón detrás para marcar la nueva dirección. Al acercarlo, el listón se desplazó hacia el muro sin que la punta llegara a tocarlo. Solté la cuerda. El peso cayó de golpe. En el suelo vi otro círculo de lápiz, donde había estado apoyado mi pie mientras esperaba. Quise salir por la escalera. Noté que el suelo se inclinaba bajo mis botas. Miré arriba: la cuerda vacía apuntaba directamente hacia mi pecho.",
     "scenes": [
       "Brass plumb bob suspended at a strange sideways angle, medium low view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
-      "Small pencilled circle below a hanging beige cord, overhead view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+      "Small pencilled circle below a hanging beige cord, overhead view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
       "Brass plumb bob swings sideways beyond a pencilled circle, fixed wide close view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
-      "Wooden strip sliding towards a plaster wall below taut cord, low side view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+      "Wooden strip sliding towards a plaster wall below taut cord, low side view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
       "Brass weight on floor beside two pencilled circles, overhead view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
-      "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+      "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -3926,12 +3925,11 @@
         {
           "action": "Small pencilled circle below a hanging beige cord",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "overhead view",
           "narration": "La cuerda estaba atada a una viga. En el suelo había una marca circular de lápiz, justo debajo del lugar donde debía descansar la punta.",
-          "prompt": "Small pencilled circle below a hanging beige cord, overhead view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Small pencilled circle below a hanging beige cord, overhead view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
         },
         {
           "action": "Brass plumb bob swings sideways beyond a pencilled circle",
@@ -3946,12 +3944,11 @@
         {
           "action": "Wooden strip sliding towards a plaster wall below taut cord",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "low side view",
           "narration": "Puse un listón detrás para marcar la nueva dirección. Al acercarlo, el listón se desplazó hacia el muro sin que la punta llegara a tocarlo.",
-          "prompt": "Wooden strip sliding towards a plaster wall below taut cord, low side view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Wooden strip sliding towards a plaster wall below taut cord, low side view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
         },
         {
           "action": "Brass weight on floor beside two pencilled circles",
@@ -3966,12 +3963,11 @@
         {
           "action": "Empty beige cord stretched sideways towards the attic stairs",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "wide low view",
           "narration": "Quise salir por la escalera. Noté que el suelo se inclinaba bajo mis botas. Miré arriba: la cuerda vacía apuntaba directamente hacia mi pecho.",
-          "prompt": "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
         }
       ]
     },

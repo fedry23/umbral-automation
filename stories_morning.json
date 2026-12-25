@@ -3350,11 +3350,11 @@
     "narration": "La cinta de la persiana se recogía sola. Me habían encargado vaciar la antigua taquilla antes del derribo. Todo estaba desconectado desde hacía años. En el cristal había una raya negra, a la altura de mis ojos. Creí que la había dejado alguien al cerrar la ventanilla por última vez. Tiré de la cinta para bajar la persiana. La polea giró al revés y recogió varios centímetros mientras las lamas permanecían exactamente en su sitio. Volví a tirar. La raya del cristal subió un poco. Al soltar la cinta, bajó hasta su posición inicial. Comprendí que movía algo distinto. Probé a arrancar la polea de su soporte. Detrás había otro extremo de la cinta, que atravesaba una grieta del cristal sin romperlo. Solté todo y salí al andén. Desde fuera vi la raya a la altura de mi cabeza. Giró la polea. La raya me siguió.",
     "scenes": [
       "Frayed strap sliding into an ivory pulley, macro front view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
-      "Black horizontal scratch across dusty ticket glass, wide frontal view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
+      "Black horizontal scratch across dusty ticket glass, wide frontal view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
       "Ivory pulley reels in the dark strap backwards, tight side view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
-      "Black scratch higher on the stationary ticket glass, medium frontal view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
+      "Black scratch higher on the stationary ticket glass, medium frontal view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
       "Frayed strap passing through a narrow glass crack, oblique close view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text",
-      "Dark horizontal line on glass aligned with the platform, wide oblique view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text"
+      "Dark horizontal line on glass aligned with the platform, wide oblique view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -3376,12 +3376,11 @@
         {
           "action": "Black horizontal scratch across dusty ticket glass",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "wide frontal view",
           "narration": "En el cristal había una raya negra, a la altura de mis ojos. Creí que la había dejado alguien al cerrar la ventanilla por última vez.",
-          "prompt": "Black horizontal scratch across dusty ticket glass, wide frontal view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Black horizontal scratch across dusty ticket glass, wide frontal view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text"
         },
         {
           "action": "Ivory pulley reels in the dark strap backwards",
@@ -3396,12 +3395,11 @@
         {
           "action": "Black scratch higher on the stationary ticket glass",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "medium frontal view",
           "narration": "Volví a tirar. La raya del cristal subió un poco. Al soltar la cinta, bajó hasta su posición inicial. Comprendí que movía algo distinto.",
-          "prompt": "Black scratch higher on the stationary ticket glass, medium frontal view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Black scratch higher on the stationary ticket glass, medium frontal view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text"
         },
         {
           "action": "Frayed strap passing through a narrow glass crack",
@@ -3416,12 +3414,11 @@
         {
           "action": "Dark horizontal line on glass aligned with the platform",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "wide oblique view",
           "narration": "Solté todo y salí al andén. Desde fuera vi la raya a la altura de mi cabeza. Giró la polea. La raya me siguió.",
-          "prompt": "Dark horizontal line on glass aligned with the platform, wide oblique view, abandoned station ticket booth, small ivory plastic pulley with a dark frayed strap, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Dark horizontal line on glass aligned with the platform, wide oblique view, abandoned station ticket booth, grey dawn through dusty glass with muted rust shadows, single cinematic vertical frame, realistic materials, no text"
         }
       ]
     },
@@ -3439,9 +3436,9 @@
       "Blue locker token emerging from a metal slot, macro close view, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
       "Chipped blue token lying beside a pale wooden bench, low view, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
       "Chipped blue token bounces twice on the bench, side close shot, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
-      "Metal locker slot with matching small notch, frontal macro, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
-      "Row of old locker doors vibrating above empty bench, wide view, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
-      "Open locker with an old dry swimming bag inside, medium close view, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text"
+      "Metal locker slot with matching small notch, frontal macro, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
+      "Row of old locker doors vibrating above empty bench, wide view, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text",
+      "Open locker with an old dry swimming bag inside, medium close view, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -3483,32 +3480,29 @@
         {
           "action": "Metal locker slot with matching small notch",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "frontal macro",
           "narration": "En el metal de la ranura vi una segunda muesca, igual a la del borde. Mi hermano había marcado así la ficha antes de desaparecer.",
-          "prompt": "Metal locker slot with matching small notch, frontal macro, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Metal locker slot with matching small notch, frontal macro, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text"
         },
         {
           "action": "Row of old locker doors vibrating above empty bench",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "wide view",
           "narration": "Fui a buscar la llave maestra y oí otra vez los dos golpes. El banco estaba vacío, pero las puertas de todas las taquillas vibraban.",
-          "prompt": "Row of old locker doors vibrating above empty bench, wide view, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Row of old locker doors vibrating above empty bench, wide view, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text"
         },
         {
           "action": "Open locker with an old dry swimming bag inside",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "medium close view",
           "narration": "Al volver, la ficha estaba en la cerradura correcta. La puerta se abrió. Dentro había una bolsa de natación seca con mi nombre cosido.",
-          "prompt": "Open locker with an old dry swimming bag inside, medium close view, empty municipal swimming pool changing room, round blue plastic locker token with one chipped edge, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Open locker with an old dry swimming bag inside, medium close view, empty municipal swimming pool changing room, overcast daylight and beige ceramic tile shadows, single cinematic vertical frame, realistic materials, no text"
         }
       ]
     },
@@ -3615,7 +3609,7 @@
       "Spool turns and unwinds green thread across cardboard, side close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
       "Wooden puppet head turned towards taut green cotton thread, medium view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
       "Cut green thread trailing from the turning spool, table level, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
-      "Green double knot looped around a wristwatch on a table, macro close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
+      "Green double knot looped around a wristwatch on a table, macro close view, small abandoned puppet storage room, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -3677,12 +3671,11 @@
         {
           "action": "Green double knot looped around a wristwatch on a table",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
           "camera": "macro close view",
           "narration": "Salí al pasillo y cerré la caja. Sentí un tirón en la muñeca. El extremo verde tenía el mismo nudo doble, apretado alrededor de mi reloj.",
-          "prompt": "Green double knot looped around a wristwatch on a table, macro close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Green double knot looped around a wristwatch on a table, macro close view, small abandoned puppet storage room, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
         }
       ]
     },
