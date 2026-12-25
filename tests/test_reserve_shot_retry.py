@@ -17,6 +17,29 @@ class ReserveShotRetryTests(unittest.TestCase):
             self.assertIn(anchors["man"], value)
             self.assertIn(anchors["door"], value)
 
+    def test_trace_only_glass_gets_early_focus_without_replacing_action(self):
+        # The 25 Dec AM reserve rejected shot 2; shot 3 intentionally shows
+        # the hand. These are distinct visual targets.
+        shot = {"action": "Four clean fingertip marks break the mist on the outside of a high window",
+                "camera": "high oblique close-up", "references": ["place", "object"]}
+        anchors = {"place": "third floor laundrette window", "object": "yellow cleaning cloth"}
+        base = ", ".join([shot["action"], *anchors.values(), shot["camera"]])
+        variants = prompts(shot, anchors, base, lambda s: len(s.split()) < 50)
+        self.assertEqual(variants[0], base)
+        self.assertIn("one continuous pane, only clear oval patches in condensation", variants[1])
+        for value in variants[1:]:
+            self.assertIn(shot["action"], value)
+            self.assertIn(anchors["place"], value)
+            self.assertIn(anchors["object"], value)
+        hand_shot = {**shot, "action": "Fingers pressing fingerprint marks on the misty window"}
+        actor_shot = {**shot, "visible_cast": ["person"]}
+        marked_dry = {**shot, "action": "Fingertip marks visible on the dusty window"}
+        for row in (hand_shot, actor_shot, marked_dry):
+            self.assertFalse(any("only clear oval patches" in x
+                for x in prompts(row, {**anchors, "person": "woman in a green coat"}, base, lambda _: True)))
+        self.assertFalse(any("only clear oval patches" in x
+            for x in prompts(shot, anchors, base, lambda s: len(s) <= len(base))))
+
     def test_technical_rejection_or_nonpositive_margin_retries(self):
         technical = dict(reasons=["near_duplicate"], score=12, semantic_score=None, semantic_margin=None)
         wrong = dict(reasons=[], score=12, semantic_score=25, semantic_margin=-.27)

@@ -1,8 +1,24 @@
 """Bounded visual recovery for the private reserve, preserving shot action."""
+import re
+
 from scripts.umbral3_semantic import choose_candidate
 
 MAX_EXTRA_PER_VIDEO = 8
 MAX_EXTRA_PER_SHOT = 2
+
+
+def _trace_focus(shot):
+    # The trace-only close-up and a later hand touching the same marks are
+    # different actions. Emphasize the visible trace in recovery; do not
+    # change the authored target or disguise a character's visible action.
+    action = shot['action']
+    if (shot.get('visible_cast')
+            or re.search(r"\b(?:hand|hands|finger|fingers|fingertips|person|woman|man|face|arm)\b", action, re.I)
+            or not re.search(r"\b(?:finger(?:tip)? marks|fingerprints?)\b", action, re.I)
+            or not re.search(r"\b(?:misty?|condensation|fogged)\b", action, re.I)
+            or not re.search(r"\b(?:window|glass|pane)\b", action, re.I)):
+        return None
+    return "one continuous pane, only clear oval patches in condensation"
 
 
 def prompts(shot, continuity, authored, fits):
@@ -16,6 +32,11 @@ def prompts(shot, continuity, authored, fits):
              if shot.get("visible_cast") else "isolated focal detail, uncluttered background")
     from scripts.visual_feedback import focus_cues
     details = focus_cues(shot)[1:]
+    trace = _trace_focus(shot)
+    if trace:
+        # Put the discriminating cue within the first bounded retries, rather
+        # than after generic alternatives that may never get attempted.
+        details = [trace, *details]
     candidates = [
         authored,
         *(', '.join([action, *anchors, detail, camera]) for detail in details),

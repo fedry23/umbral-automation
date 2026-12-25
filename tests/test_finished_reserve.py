@@ -1,9 +1,11 @@
+from contextlib import redirect_stdout
 import datetime as dt
 import io
 from pathlib import Path
 import tempfile
 import unittest
-from unittest.mock import patch
+from types import SimpleNamespace
+from unittest.mock import Mock, patch
 import zipfile
 
 from scripts import finished_reserve as reserve
@@ -46,6 +48,18 @@ class FinishedReserveTests(unittest.TestCase):
             got=list(reserve.forecast(Path("."), start))
         self.assertEqual(len(got), 1)
         self.assertIn("error", got[0])
+
+    def test_render_logs_dated_slot_before_rejected_scene(self):
+        fake = SimpleNamespace(render_story_media=Mock(side_effect=RuntimeError("scene rejected")))
+        stream = io.StringIO()
+        with patch.object(reserve, "read", return_value=self.plan), \
+             patch.dict("sys.modules", {"render": fake}), \
+             patch("sys.argv", ["reserve", "--mode", "render", "--plan-file", "plan.json",
+                                 "--directory", "unused"]), redirect_stdout(stream):
+            with self.assertRaises(RuntimeError):
+                reserve.main()
+        self.assertIn("UMBRAL_FINISHED_RENDERING=2026-12-11 09:00", stream.getvalue())
+        fake.render_story_media.assert_called_once()
 
     def test_key_changes_on_new_profile_number_or_series(self):
         for changed in ({"number":52}, {"profile":{}}, {"slot":"21"}, {"story":{}}, {"cut":{}}):
