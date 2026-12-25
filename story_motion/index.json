@@ -226,5 +226,101 @@
         "sha256": "2e56d4b23549b0f7253922c120d3cd11dc6ab58ca7f9f1ab41cd481736c83d9d"
       }
     ]
+  },
+  "El tapón del termo": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "el tapón subió un centímetro",
+        "action": "Black screw cap rises as it unscrews",
+        "asset": "termo-dic25.mp4",
+        "sha256": "d6853485f20799bac9ff84ef784fbe55c33eb5af2c2400269f7434d39a959eb6"
+      }
+    ]
+  },
+  "El carrete de la persiana": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "La polea giró al revés",
+        "action": "Ivory pulley reels in the dark strap backwards",
+        "asset": "polea-dic25.mp4",
+        "sha256": "c0b921e76661bc1b188c2f9cceebd75c1059c561d031b82219c6583d2ce07c06"
+      }
+    ]
+  },
+  "La ficha mordida": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "rebotó dos veces",
+        "action": "Chipped blue token bounces twice on the bench",
+        "asset": "ficha-dic25.mp4",
+        "sha256": "84868733895c9433d0cc444caf34edac6bee890d13c3c84c2d3b6cb454b1a0f5"
+      }
+    ]
+  },
+  "El reloj de arena vacío": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "Los granos ascendieron",
+        "action": "Red sand streams upwards through the hourglass",
+        "asset": "arena-dic25.mp4",
+        "sha256": "af225253d8834fee773891965eac07ccec94ba11a2c72fbc4e8979f7a2ddc914"
+      }
+    ]
+  },
+  "La esponja seca": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "se hinchó hasta doblar su altura",
+        "action": "Yellow sponge expands and releases dark water",
+        "asset": "esponja-dic25.mp4",
+        "sha256": "fd1c67b808f6c3bcdb4947e3927ea0f1fa586aa5612bc5b8668883b6a8e9d1b9"
+      }
+    ]
+  },
+  "El péndulo del escaparate": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "el péndulo empezó a oscilar",
+        "action": "Brass pendulum swings while clock hands remain fixed",
+        "asset": "pendulo-dic25.mp4",
+        "sha256": "0e87db554976cbd27e362245eb4a0c85465a01bf40ee6f93a409301559171df2"
+      }
+    ]
+  },
+  "El nudo del titiritero": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "El carrete giró",
+        "action": "Spool turns and unwinds green thread across cardboard",
+        "asset": "carrete-dic25.mp4",
+        "sha256": "17070848a89567181a649af44c1fff946f2548eae8280de4e9a66a6b942f1afc"
+      }
+    ]
+  },
+  "La plomada de latón": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "La plomada se inclinó más",
+        "action": "Brass plumb bob swings sideways beyond a pencilled circle",
+        "asset": "plomada-dic25.mp4",
+        "sha256": "f08b62cb66294def8dc1bf4ffb8674d5d4e5a1ccaeb903ed7a77d7a82fdb53fd"
+      }
+    ]
   }
 }
