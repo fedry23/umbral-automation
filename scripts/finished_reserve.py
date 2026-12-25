@@ -277,6 +277,10 @@ def main():
         from render import render_story_media
         plan = read(args.plan_file)
         date = dt.date.fromisoformat(plan["date"])
+        if plan["slot"] not in CATALOGS:
+            raise ValueError("Franja de reserva inválida")
+        # A failed render used to identify only a scene, not its selected date.
+        print(f"UMBRAL_FINISHED_RENDERING={label(plan)}", flush=True)
         story = {**plan["story"], "episode_number": plan["number"], "technical_profile": plan["profile"]}
         render_story_media(story, args.directory, date, video_name(plan), active_profile=plan["profile"])
         validate_media(args.directory, plan)
