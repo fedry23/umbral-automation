@@ -16,3 +16,14 @@ El índice 3D no modifica Archivo UMBRAL ni convierte sus cortes de 25–35 segu
 ## Reservas que desplaza una votación
 
 `interactive/reserved-fallbacks.json` conserva íntegramente los relatos y cortes independientes previstos como respaldo de las continuaciones. No es un catálogo de publicación. La prueba verifica sus huellas contra el plan y sus clips contra el storyboard, también cuando el título ya no está en la cola. Las nuevas series deben guardar sus pares de reserva antes de aceptar votos.
+
+## Reserva 28 de diciembre a 1 de enero
+
+Ocho acciones nuevas, originales, realizadas con geometría animada y cámara fija:
+tapón que se desenrosca, polea que recoge cinta, ficha que rebota dos veces,
+arena que asciende, esponja que se hincha, péndulo con agujas fijas, carrete
+que suelta hilo y plomada que se inclina. Fuente: `blender_25dec.py` (Blender
+4.3, 28 fotogramas a 12 fps, Cycles), codificados a 720×1280 H.264 / 24 fps
+sin audio. El render oficial exporta sus GIF mediante `scripts/story_motion.py`.
+No son vídeos completos de Historia: la sincronización definitiva requiere
+la locución real y la validación del paquete oficial.
