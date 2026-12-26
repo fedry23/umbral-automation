@@ -65,3 +65,5 @@
 2026-12-24T18:23+01:00 | comprobación preventiva 18:20, slot oficial 21:00; La silla plegable; reconciliar, bloqueo compartido, reutilizar artefacto vigente o regenerar si procede; no publicar antes de hora.
 
 2026-12-25T18:16+01:00 | comprobación preventiva 18:20, slot oficial 21:00; La nieve de agosto; reconciliar, bloqueo compartido, reutilizar reserva vigente, no publicar antes de hora.
+
+2026-12-26T20:24+01:00 | comprobación preventiva 20:20, slot oficial 21:00; Tres golpes en el cristal; reconciliar, bloqueo compartido, validar medio y regenerar si procede; no publicar antes de hora.
