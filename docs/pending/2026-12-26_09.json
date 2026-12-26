@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-26",
+  "container": "17946690759185965",
+  "status": "publish_intent",
+  "episode_number": 76,
+  "slot": "09",
+  "title": "El tel\u00e9fono de la curva",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 69.79066666666667,
+  "editorial_protocol": "scene-first-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-26_09.jpg",
+  "opening_hook_version": "scene-first-v1"
+}
