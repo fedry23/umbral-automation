@@ -3550,86 +3550,89 @@
     "publish_date": "2026-12-27"
   },
   {
-    "title": "El último probador",
-    "hook": "El maniquí llevaba mi alianza.",
-    "narration": "El maniquí llevaba mi alianza. Me estaba probando un traje para la boda de mi hermano cuando vi el anillo en su mano de plástico. Acababa de quitármelo para no enganchar el forro. Lo había dejado sobre el taburete, junto a la cartera. Solo quedaba el círculo en el terciopelo. Abrí la cortina y llamé a la dependienta. Me pidió el número del probador. Lo busqué en la puerta. En su lugar había una etiqueta con mi talla. Me quité la chaqueta. El maniquí se la quitó también. Por debajo de su camisa le asomaba el mismo vendaje que yo llevaba en el costado. Volví a llamar. La dependienta entró con un alfiletero en la muñeca, me abrochó la camisa hasta el cuello y cortó un hilo con los dientes. Quise darle las gracias. No tenía boca. Al otro lado de la cortina, mi hermano pagaba el traje y le decía al maniquí que estaba guapísimo.",
-    "caption": "El maniquí de la tienda llevaba mi alianza. Luego se quitó la chaqueta a la vez que yo.\n\n¿Te atreverías a tocarle la mano?\n\nSigue a @umbral.terror para escuchar el próximo relato.\n\n#RelatoDeTerror #Maniquí #UmbralTerror",
+    "title": "El segundo guante",
+    "hook": "La cuerda terminaba en mi muñeca.",
+    "narration": "La cuerda terminaba en mi muñeca. Después de seguirla entre los pinos, regresé a la puerta del refugio. El guante rojo se movía bajo mi manga. Me lo quité despacio. En la palma había un trozo de papel cuadriculado. Reconocí la letra torcida de mi hermana. Era un plano de nuestra habitación. Bajo la cama había dibujado un círculo verde. A su lado, una flecha señalaba el armario. Sobre la nieve se alzaba la puerta de aquel armario. Tiré del pomo. Mi hermana salió de espaldas, mucho mayor que yo. Me abrazó tan fuerte que noté los dos nudos de la cuerda clavándose en el pecho. Dijo que llevaba cincuenta inviernos intentando sacarme del bosque. Le pregunté por qué seguía usando aquellos guantes si ya no le cabían ni en los dedos. Señaló el refugio. A través del cristal vi a dos niños jugando con una cuerda. Cada vez que uno tiraba, mi hermana y yo dábamos un paso hacia atrás.",
+    "caption": "Seguí la cuerda hasta el bosque. Mi hermana había envejecido cincuenta años. ¿Quién sujetaba el otro extremo?\n\nGanó la votación · B · Seguir la cuerda.\n\nEl saco de dormir · 3/3. Este es el final de la ruta elegida. Comparte la primera parte con quien habría tomado la otra decisión.\n\n#TerrorInteractivo #TerrorDeMontaña #UmbralTerror",
     "scenes": [
-      "Gold wedding band on a rigid plastic ring finger, white shop mannequin in a navy suit, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
-      "Empty ring imprint beside a wallet on a velvet stool, narrow fitting room with a burgundy curtain, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
-      "An unprinted paper clothing tag hanging on the fitting room door, narrow fitting room with a burgundy curtain, close view, cold blue light and amber reflections, vertical cinematic illustration, no text",
-      "A strip of white gauze beneath a tailored shirt, white shop mannequin in a navy suit, waist framing, cold blue light and amber reflections, vertical cinematic illustration, no text",
-      "A tomato pincushion and a white shirt collar, narrow fitting room with a burgundy curtain, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text",
-      "A perfectly smooth faceless mannequin seen in a narrow mirror, narrow fitting room with a burgundy curtain, white shop mannequin in a navy suit, frontal view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+      "A red mitten caught in the yellow rope at a cabin doorway, snowy pine forest beside a timber hut, close view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A folded piece of squared paper resting on a tiny red mitten, snowy pine forest beside a timber hut, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "A single wooden wardrobe door upright in a snowy forest, snowy pine forest beside a timber hut, front view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "Two tight knots in yellow rope on the doorstep, snowy pine forest beside a timber hut, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "Two child sized red mittens on an old wooden windowsill, snowy pine forest beside a timber hut, side view, cold blue light and amber reflections, vertical cinematic illustration, no text",
+      "Two small seated silhouettes holding a taut rope behind frosted glass, snowy pine forest beside a timber hut, exterior wide view, cold blue light and amber reflections, vertical cinematic illustration, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
-        "place": "narrow fitting room with a burgundy curtain",
-        "object": "white shop mannequin in a navy suit"
+        "place": "snowy pine forest beside a timber hut"
       },
       "shots": [
         {
-          "action": "Gold wedding band on a rigid plastic ring finger",
-          "references": [
-            "object"
-          ],
-          "camera": "macro detail",
-          "narration": "El maniquí llevaba mi alianza. Me estaba probando un traje para la boda de mi hermano cuando vi el anillo en su mano de plástico.",
-          "prompt": "Gold wedding band on a rigid plastic ring finger, white shop mannequin in a navy suit, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text"
-        },
-        {
-          "action": "Empty ring imprint beside a wallet on a velvet stool",
-          "references": [
-            "place"
-          ],
-          "camera": "overhead view",
-          "narration": "Acababa de quitármelo para no enganchar el forro. Lo había dejado sobre el taburete, junto a la cartera. Solo quedaba el círculo en el terciopelo.",
-          "prompt": "Empty ring imprint beside a wallet on a velvet stool, narrow fitting room with a burgundy curtain, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text"
-        },
-        {
-          "action": "An unprinted paper clothing tag hanging on the fitting room door",
+          "action": "A red mitten caught in the yellow rope at a cabin doorway",
           "references": [
             "place"
           ],
           "camera": "close view",
-          "narration": "Abrí la cortina y llamé a la dependienta. Me pidió el número del probador. Lo busqué en la puerta. En su lugar había una etiqueta con mi talla.",
-          "prompt": "An unprinted paper clothing tag hanging on the fitting room door, narrow fitting room with a burgundy curtain, close view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+          "narration": "La cuerda terminaba en mi muñeca. Después de seguirla entre los pinos, regresé a la puerta del refugio. El guante rojo se movía bajo mi manga.",
+          "prompt": "A red mitten caught in the yellow rope at a cabin doorway, snowy pine forest beside a timber hut, close view, cold blue light and amber reflections, vertical cinematic illustration, no text"
         },
         {
-          "action": "A strip of white gauze beneath a tailored shirt",
-          "references": [
-            "object"
-          ],
-          "camera": "waist framing",
-          "narration": "Me quité la chaqueta. El maniquí se la quitó también. Por debajo de su camisa le asomaba el mismo vendaje que yo llevaba en el costado.",
-          "prompt": "A strip of white gauze beneath a tailored shirt, white shop mannequin in a navy suit, waist framing, cold blue light and amber reflections, vertical cinematic illustration, no text"
-        },
-        {
-          "action": "A tomato pincushion and a white shirt collar",
+          "action": "A folded piece of squared paper resting on a tiny red mitten",
           "references": [
             "place"
           ],
-          "camera": "macro detail",
-          "narration": "Volví a llamar. La dependienta entró con un alfiletero en la muñeca, me abrochó la camisa hasta el cuello y cortó un hilo con los dientes.",
-          "prompt": "A tomato pincushion and a white shirt collar, narrow fitting room with a burgundy curtain, macro detail, cold blue light and amber reflections, vertical cinematic illustration, no text"
+          "camera": "overhead view",
+          "narration": "Me lo quité despacio. En la palma había un trozo de papel cuadriculado. Reconocí la letra torcida de mi hermana. Era un plano de nuestra habitación.",
+          "prompt": "A folded piece of squared paper resting on a tiny red mitten, snowy pine forest beside a timber hut, overhead view, cold blue light and amber reflections, vertical cinematic illustration, no text"
         },
         {
-          "action": "A perfectly smooth faceless mannequin seen in a narrow mirror",
+          "action": "A single wooden wardrobe door upright in a snowy forest",
           "references": [
-            "place",
-            "object"
+            "place"
           ],
-          "camera": "frontal view",
-          "narration": "Quise darle las gracias. No tenía boca. Al otro lado de la cortina, mi hermano pagaba el traje y le decía al maniquí que estaba guapísimo.",
-          "prompt": "A perfectly smooth faceless mannequin seen in a narrow mirror, narrow fitting room with a burgundy curtain, white shop mannequin in a navy suit, frontal view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+          "camera": "front view",
+          "narration": "Bajo la cama había dibujado un círculo verde. A su lado, una flecha señalaba el armario. Sobre la nieve se alzaba la puerta de aquel armario.",
+          "prompt": "A single wooden wardrobe door upright in a snowy forest, snowy pine forest beside a timber hut, front view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "Two tight knots in yellow rope on the doorstep",
+          "references": [
+            "place"
+          ],
+          "camera": "extreme close-up",
+          "narration": "Tiré del pomo. Mi hermana salió de espaldas, mucho mayor que yo. Me abrazó tan fuerte que noté los dos nudos de la cuerda clavándose en el pecho.",
+          "prompt": "Two tight knots in yellow rope on the doorstep, snowy pine forest beside a timber hut, extreme close-up, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "Two child sized red mittens on an old wooden windowsill",
+          "references": [
+            "place"
+          ],
+          "camera": "side view",
+          "narration": "Dijo que llevaba cincuenta inviernos intentando sacarme del bosque. Le pregunté por qué seguía usando aquellos guantes si ya no le cabían ni en los dedos.",
+          "prompt": "Two child sized red mittens on an old wooden windowsill, snowy pine forest beside a timber hut, side view, cold blue light and amber reflections, vertical cinematic illustration, no text"
+        },
+        {
+          "action": "Two small seated silhouettes holding a taut rope behind frosted glass",
+          "references": [
+            "place"
+          ],
+          "camera": "exterior wide view",
+          "narration": "Señaló el refugio. A través del cristal vi a dos niños jugando con una cuerda. Cada vez que uno tiraba, mi hermana y yo dábamos un paso hacia atrás.",
+          "prompt": "Two small seated silhouettes holding a taut rope behind frosted glass, snowy pine forest beside a timber hut, exterior wide view, cold blue light and amber reflections, vertical cinematic illustration, no text"
         }
       ]
     },
-    "image_seed_base": 20612921,
+    "image_seed_base": 2061200500,
     "publish_date": "2026-12-28",
     "editorial_protocol": "scene-first-v1",
-    "cover_scene_index": 0
+    "cover_scene_index": 0,
+    "interactive": {
+      "id": "el-saco",
+      "parts": 3,
+      "path": "BB"
+    }
   },
   {
     "title": "La arandela de cobre",
