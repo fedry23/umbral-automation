@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-27",
+  "container": "17947042971185965",
+  "status": "publish_intent",
+  "episode_number": 8,
+  "slot": "21",
+  "title": "El silbido de un rayo",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 26.385083333333334,
+  "editorial_protocol": null,
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-27.jpg",
+  "series": "archive",
+  "render_format": "cinematic-5"
+}
