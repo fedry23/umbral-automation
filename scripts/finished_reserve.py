@@ -13,6 +13,7 @@ import os
 import zipfile
 
 from scripts import editorial_preflight as editorial
+from scripts import visual_holds
 from scripts.cinematic5_policy import indexed_cut, selected
 from scripts.episode_state import inventory, receipt_key
 from scripts.series_identity import ARCHIVE, CATALOGS, STORY, series_of
@@ -140,6 +141,7 @@ def validate_media(folder, plan, *, decode=False):
     video = folder / video_name(plan)
     from scripts import story_motion
     story_motion.verify(got, video.name, lambda name: (folder / name).read_bytes())
+    visual_holds.require_file(plan["date"], plan["slot"], video)
     duration = validate_mp4(video, cinematic=plan["cut"] is not None)
     if plan["cut"] is not None:
         if not (marks.get("format") == "cinematic-5" and marks.get("intro_end") == 0
@@ -204,6 +206,7 @@ def unpack(raw, plan, destination=None):
                 raise ValueError("Hash audiovisual incorrecto")
             if destination is not None:
                 data[name] = blob
+    visual_holds.require_sha(plan["date"], plan["slot"], manifest["files"][video_name(plan)])
     if destination is not None:
         destination.mkdir(parents=True, exist_ok=False)
         for name, blob in data.items():
@@ -261,7 +264,15 @@ def main():
                 continue
             raw = store.get(key(plan))
             if raw is not None:
-                unpack(raw, plan)
+                try:
+                    unpack(raw, plan)
+                except visual_holds.VisualHoldError:
+                    # Immutable private key cannot be overwritten. Do not count
+                    # this package or repeatedly try to overwrite it. A corrected
+                    # editorial plan has a new key; the regular publisher can
+                    # independently select/render a distinct candidate.
+                    print(f"::warning::{label(plan)} paquete privado rechazado visualmente; corregir plan")
+                    continue
                 ready += 1
                 print(f"{label(plan)} paquete privado verificado")
             else:
@@ -312,7 +323,15 @@ def main():
         plan = spec(root, day, slot, number)
         store = HfBucketStore.from_oidc()
         if args.mode == "eligible":
-            if not store.exists(key(plan)):
+            if visual_holds.held_hashes(day, slot):
+                raw = store.get(key(plan))
+                if raw is None:
+                    raise SystemExit(2)
+                try:
+                    unpack(raw, plan)
+                except visual_holds.VisualHoldError:
+                    raise SystemExit(2) from None
+            elif not store.exists(key(plan)):
                 raise SystemExit(2)
             return
         raw = store.get(key(plan))

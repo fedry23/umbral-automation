@@ -12,14 +12,14 @@ import zipfile
 from zoneinfo import ZoneInfo
 
 try:
-    from . import story_motion
+    from . import story_motion, visual_holds
     from .series_identity import caption_heading, series_of
 except ImportError:
     try:
-        from scripts import story_motion
+        from scripts import story_motion, visual_holds
         from scripts.series_identity import caption_heading, series_of
     except ModuleNotFoundError:
-        import story_motion
+        import story_motion, visual_holds
         from series_identity import caption_heading, series_of
 
 try:
@@ -214,6 +214,7 @@ def extract_run_zip(raw, date):
             raise ValueError("Artefacto obsoleto: no coincide con episodio oficial vigente")
         if z.getinfo("music.wav").file_size < 20000:
             raise ValueError("La música original está vacía")
+        visual_holds.require_bytes(date, "21", z.read(expected))
         motion_files = story_motion.verify(story, expected, z.read)
         for filename in [expected, "story_used.json", "caption.txt",
                          "cover.jpg", "branding_timing.json", *motion_files]:
