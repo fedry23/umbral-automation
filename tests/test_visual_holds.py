@@ -50,6 +50,8 @@ class HoldsTests(unittest.TestCase):
             self.assertIn("91a0974abd26aa7acce09e83fe795ff987c2de38dea18664e4e0c3fff1af2c4b",
                           visual_holds.held_hashes("2026-12-26", "21"))
             self.assertEqual(visual_holds.held_hashes("2026-12-26", "09"), set())
+            self.assertIn("a43a70f137cb6a3c26c63360e0326a3da98d3a8c238ab36261ef3695af405efb",
+                          visual_holds.held_hashes("2026-12-27", "21"))
 
     def test_both_publishers_skip_held_artifact_and_select_distinct_one(self):
         for stage, slot, suffix, name, catalog in (

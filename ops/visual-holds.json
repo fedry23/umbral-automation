@@ -8,6 +8,14 @@
       "run_id": 51922741724,
       "artifact_id": 17902612655,
       "reason": "Revisión 26/12: plano 6 desde fuera de cabina urbana, sin auricular ni furgoneta; grietas y colgante incorrectos. Publicado después a las 21:00:06, no repetir ni modificar."
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "21",
+      "sha256": "a43a70f137cb6a3c26c63360e0326a3da98d3a8c238ab36261ef3695af405efb",
+      "run_id": 52083439673,
+      "artifact_id": 17966356088,
+      "reason": "Revisión 27/12 del corte 26,385 s: plano 3 (15 s) gráfica ascendente después de una V; plano 4 (21 s) rejilla de líneas verticales sin los trazos de frecuencia descendente narrados ni monitor coherente. Corregir ilustraciones, no alterar horario."
     }
   ]
 }
