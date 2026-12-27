@@ -7015,13 +7015,15 @@
   "2026-12-27_21": {
     "title": "El silbido de un rayo",
     "hook": "Hay rayos que silban en el espacio.",
-    "narration": "Hay rayos que silban en el espacio. Una nota aguda cae durante varios segundos. Nace en una tormenta en la Tierra. Un rayo emite ondas electromagnéticas que pueden viajar entre hemisferios siguiendo el campo magnético. Un receptor permite convertir la señal en sonido. El satélite Polar captó varios de estos silbidos en cuarenta y ocho segundos. En el espectrograma parecen arañazos que caen.",
-    "caption": "Un rayo deja una señal que se puede escuchar como un silbido.\n\n¿Habrías reconocido una tormenta en esa nota descendente?\n\nSigue a @umbral.terror para descubrir otros sonidos extraños. Imágenes recreadas. Fuente NASA, Polar PWI.\n\n#ArchivoUmbral #MisteriosDelEspacio #Ciencia",
+    "narration": "Hay rayos que silban en el espacio. Una nota aguda cae durante varios segundos. Nace en una tormenta en la Tierra. Un rayo emite ondas electromagnéticas que pueden viajar entre hemisferios siguiendo el campo magnético. Un receptor permite convertir la señal en sonido. El satélite Polar captó varios de estos silbidos en un registro de cuarenta y ocho segundos. En el espectrograma parecen arañazos que caen.",
+    "caption": "Un rayo deja una señal que se puede escuchar como un silbido.\n\n¿Habrías reconocido una tormenta en esa nota descendente?\n\nSigue a @umbral.terror para descubrir otros sonidos extraños. Ilustraciones y señal recreadas, no registro real. Fuente NASA, Polar PWI.\n\n#ArchivoUmbral #MisteriosDelEspacio #Ciencia",
     "scenes": [
       "A single lightning bolt below the curved blue limb of Earth, illustrated Earth seen from space, orbital view, deep blue light, vertical cinematic illustration, no text",
       "A white lightning fork among dense night clouds, illustrated Earth seen from space, top down view, deep blue light, vertical cinematic illustration, no text",
-      "A glowing descending trace on dark graph paper, illustrated spectrogram monitor with dark rectangular bezel, dark laboratory receiver display, detail view, deep blue light, vertical cinematic illustration, no text",
-      "Thin falling lines on a dark blue spectrogram monitor, illustrated spectrogram monitor with dark rectangular bezel, dark laboratory receiver display, close-up illustration, deep blue light, vertical cinematic illustration, no text"
+      "Fine curved magnetic field lines beside Earth, illustrated Earth seen from space, scientific illustration, deep blue light, vertical cinematic illustration, no text",
+      "Three smooth descending frequency traces on a dark blue spectrogram monitor, illustrated spectrogram monitor, dark laboratory receiver display, deep blue light, vertical scientific illustration, no text",
+      "Scientific spacecraft antenna against the dark limb of Earth, illustrated Earth seen from space, wide illustration, deep blue light, vertical cinematic illustration, no text",
+      "Close view of the same descending frequency traces on a dark blue spectrogram monitor, illustrated spectrogram monitor, dark laboratory receiver display, deep blue light, vertical scientific illustration, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -7052,7 +7054,7 @@
             "place"
           ],
           "camera": "top down view",
-          "narration": "Nace en una tormenta en la Tierra. Un rayo emite ondas electromagnéticas que pueden viajar entre hemisferios siguiendo el campo magnético.",
+          "narration": "Nace en una tormenta en la Tierra.",
           "prompt": "A white lightning fork among dense night clouds, illustrated Earth seen from space, top down view, deep blue light, vertical cinematic illustration, no text",
           "location": "illustrated Earth seen from space",
           "lighting": "deep blue light",
@@ -7063,13 +7065,29 @@
           "objects": "illustrated Earth seen from space"
         },
         {
-          "action": "A glowing descending trace on dark graph paper",
+          "action": "Fine curved magnetic field lines beside Earth",
+          "references": [
+            "place"
+          ],
+          "camera": "scientific illustration",
+          "narration": "Un rayo emite ondas electromagnéticas que pueden viajar entre hemisferios siguiendo el campo magnético.",
+          "prompt": "Fine curved magnetic field lines beside Earth, illustrated Earth seen from space, scientific illustration, deep blue light, vertical cinematic illustration, no text",
+          "location": "illustrated Earth seen from space",
+          "lighting": "deep blue light",
+          "emotion": "unease",
+          "framing": "scientific illustration",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "illustrated Earth seen from space"
+        },
+        {
+          "action": "Three smooth descending frequency traces on a dark blue spectrogram monitor",
           "references": [
             "object"
           ],
           "camera": "detail view",
           "narration": "Un receptor permite convertir la señal en sonido.",
-          "prompt": "A glowing descending trace on dark graph paper, illustrated spectrogram monitor with dark rectangular bezel, dark laboratory receiver display, detail view, deep blue light, vertical cinematic illustration, no text",
+          "prompt": "Three smooth descending frequency traces on a dark blue spectrogram monitor, illustrated spectrogram monitor, dark laboratory receiver display, deep blue light, vertical scientific illustration, no text",
           "location": "dark laboratory receiver display",
           "lighting": "deep blue light",
           "emotion": "unease",
@@ -7079,13 +7097,29 @@
           "objects": "illustrated spectrogram monitor"
         },
         {
-          "action": "Thin falling lines on a dark blue spectrogram monitor",
+          "action": "Scientific spacecraft antenna against the dark limb of Earth",
+          "references": [
+            "place"
+          ],
+          "camera": "wide illustration",
+          "narration": "El satélite Polar captó varios de estos silbidos en un registro de cuarenta y ocho segundos.",
+          "prompt": "Scientific spacecraft antenna against the dark limb of Earth, illustrated Earth seen from space, wide illustration, deep blue light, vertical cinematic illustration, no text",
+          "location": "illustrated Earth seen from space",
+          "lighting": "deep blue light",
+          "emotion": "unease",
+          "framing": "wide illustration",
+          "wardrobe": "not applicable",
+          "characters": "no featured face",
+          "objects": "illustrated Earth seen from space"
+        },
+        {
+          "action": "Close view of the same descending frequency traces on a dark blue spectrogram monitor",
           "references": [
             "object"
           ],
           "camera": "close-up illustration",
-          "narration": "El satélite Polar captó varios de estos silbidos en cuarenta y ocho segundos. En el espectrograma parecen arañazos que caen.",
-          "prompt": "Thin falling lines on a dark blue spectrogram monitor, illustrated spectrogram monitor with dark rectangular bezel, dark laboratory receiver display, close-up illustration, deep blue light, vertical cinematic illustration, no text",
+          "narration": "En el espectrograma parecen arañazos que caen.",
+          "prompt": "Close view of the same descending frequency traces on a dark blue spectrogram monitor, illustrated spectrogram monitor, dark laboratory receiver display, deep blue light, vertical scientific illustration, no text",
           "location": "dark laboratory receiver display",
           "lighting": "deep blue light",
           "emotion": "unease",
@@ -7099,7 +7133,8 @@
     "image_seed_base": 20622721,
     "series": "archive",
     "format": "cinematic-5",
-    "episode_number": 0
+    "episode_number": 0,
+    "visual_pack": "silbido-rayo"
   },
   "2026-12-28_21": {
     "title": "El último probador",
