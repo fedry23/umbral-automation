@@ -17,6 +17,7 @@ from scripts.episode_state import inventory,receipt_key
 from scripts.umbral3_release_policy import approved_slot
 from scripts.technical_learning import load_profile
 from scripts.story_format import validate_full_story
+from scripts import visual_holds
 
 ROOT=Path(__file__).resolve().parents[1]
 MADRID=ZoneInfo("Europe/Madrid")
@@ -86,6 +87,7 @@ def stage(day,slot,root=ROOT,storage_python=None,run=subprocess.run,now=None):
         if story.get("technical_profile")!=load_profile(day,slot,root):
             raise RuntimeError("Stale audiovisual experiment in private video")
         importer.validate_cover(folder/"cover.jpg")
+        visual_holds.require_file(day,slot,folder/video)
         duration=importer.validate_mp4(folder/video)
         if (not caption.startswith(f"Historia {decision['episode_number']}: {story['title']}\n")
                 or not (folder/"subtitles.ass").read_text(encoding="utf-8").count("Dialogue:")):

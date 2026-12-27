@@ -67,3 +67,18 @@ publicadores de respaldo y sus protecciones. Un plano no semánticamente
 válido no entra en esta reserva: solo se intenta corregir ese plano, con
 hasta dos intentos extra por plano rechazado y ocho por vídeo. Una criba automática no es una
 certificación humana de anatomía o continuidad.
+
+### Rechazos visuales específicos
+
+Si una revisión comprueba un defecto real en un MP4, registrar en
+`ops/visual-holds.json` su fecha, franja, SHA-256 de los bytes del MP4,
+motivo y, cuando existan, IDs de run y artefacto. Hacerlo en main antes
+de que el publicador recupere el candidato. Los dos stagers comprueban
+el rechazo antes de copiar el MP4 y prueban el siguiente artefacto
+válido o usan la recuperación local existente. La reserva privada y la
+finalización de imágenes también comprueban el hash. Un paquete privado
+inmutable retenido no se cuenta como listo ni se sobrescribe: corregir el
+plan para una nueva clave o utilizar los caminos oficiales existentes.
+No se bloquea una fecha completa ni se exige aprobación manual de cada
+vídeo. Un rechazo registrado después de publicar es solo evidencia
+histórica: nunca tocar el recibo, borrar el Reel ni repetirlo.

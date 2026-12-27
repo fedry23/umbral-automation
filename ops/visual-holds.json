@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "holds": [
+    {
+      "date": "2026-12-26",
+      "slot": "21",
+      "sha256": "91a0974abd26aa7acce09e83fe795ff987c2de38dea18664e4e0c3fff1af2c4b",
+      "run_id": 51922741724,
+      "artifact_id": 17902612655,
+      "reason": "Revisión 26/12: plano 6 desde fuera de cabina urbana, sin auricular ni furgoneta; grietas y colgante incorrectos. Publicado después a las 21:00:06, no repetir ni modificar."
+    }
+  ]
+}
