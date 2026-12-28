@@ -293,6 +293,10 @@ def generate_images(story, out, *, model_revision=None):
             prompt = targeted_prompt(authored[i], prior, fits=lambda value: (
                 len(pipe.tokenizer(value, truncation=False).input_ids)
                 <= pipe.tokenizer.model_max_length))
+            if editorial_fidelity.enabled(story):
+                prompt = editorial_fidelity.horror_prompt(prompt, fits=lambda value: (
+                    len(pipe.tokenizer(value, truncation=False).input_ids)
+                    <= pipe.tokenizer.model_max_length))
         best_image, best_score, best_reasons = None, float('-inf'), []
         attempts, candidates, appearances = [], [], []
         cast = authored[i].get('visible_cast', []) if authored else []

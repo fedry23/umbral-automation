@@ -79,7 +79,7 @@ def compile_draft(draft, key, used):
         shots=[]
         for b in beats:
             prompt=", ".join([b["action"],b["camera"],*canon.values(),draft["lighting"],
-                              "realistic single film still, no text"])
+                              "realistic horror film still, no text"])
             # Conservative authoring budget; actual tokenizer is checked at render.
             if len(prompt.split())>37 or len(prompt)>245:
                 raise ValueError("Overloaded visual prompt")

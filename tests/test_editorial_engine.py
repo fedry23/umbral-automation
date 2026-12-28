@@ -85,3 +85,15 @@ class EngineTests(unittest.TestCase):
             self.assertEqual(report[1]["selected_candidate"],1)
             self.assertTrue(all(r["semantic_match"] for r in report))
             self.assertEqual(len(captured),6)
+    def test_horror_style_keeps_scene_and_respects_token_limit(self):
+        from scripts.editorial_fidelity import horror_prompt
+        prefix="Copper tag turning on peg, side closeup, green steel locker, copper tag, cold light, "
+        original=prefix+"realistic single film still, no text"
+        changed=horror_prompt(original,lambda s: True)
+        self.assertTrue(changed.startswith(prefix))
+        self.assertIn("horror film",changed)
+        self.assertIn("no text",changed)
+        self.assertEqual(horror_prompt(original,lambda s: False),original)
+        compact=horror_prompt(original,lambda s: len(s)<=len(original)+3)
+        self.assertTrue(compact.startswith(prefix))
+        self.assertNotIn("monster",changed)

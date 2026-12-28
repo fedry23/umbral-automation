@@ -15,3 +15,22 @@ def appearance_key(story, shot):
     if shot.get("visible_cast"):
         return None
     return "__editorial_prop__"
+
+def horror_prompt(prompt, fits):
+    """Strengthen horror atmosphere without replacing depicted action/anchors.
+
+    Prefer a short style substitution; never truncate or add subjects.
+    Leave the authored prompt unchanged if no candidate fits the tokenizer.
+    """
+    base = next((suffix for suffix in ("realistic single film still, no text", "realistic horror film still, no text") if prompt.endswith(", " + suffix)), None)
+    variants = []
+    if base is not None:
+        variants.extend(prompt[:-len(base)] + suffix for suffix in (
+            "photorealistic horror film still, deep shadows, visible focal detail, no text",
+            "photorealistic horror film still, deep shadows, no text",
+            "realistic horror film still, no text",
+        ))
+    elif "horror film still" not in prompt.casefold():
+        variants.extend((prompt + ", deep readable shadows, realistic horror",
+                         prompt + ", realistic horror"))
+    return next((value for value in variants if fits(value)), prompt)
