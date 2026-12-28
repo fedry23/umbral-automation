@@ -334,5 +334,17 @@
         "sha256": "bacd5af57bf256e257b7c8cad0b4c15b574bd2d9b5d184fbc913a3a47c4a1b61"
       }
     ]
+  },
+  "La palanca de la compuerta": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "La palanca bajó despacio hasta el tope.",
+        "action": "Red lever pivots down against steel stop",
+        "asset": "editorial-lever-202701.mp4",
+        "sha256": "d3fa70478f4ef2653f2b460abe85f942e92a9492e1259199a1ecfa345e979634"
+      }
+    ]
   }
 }

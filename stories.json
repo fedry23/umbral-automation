@@ -3978,5 +3978,93 @@
     "publish_date": "2027-01-01",
     "editorial_protocol": "scene-first-v1",
     "cover_scene_index": 0
+  },
+  {
+    "title": "La palanca de la compuerta",
+    "hook": "La palanca bajó sin que nadie la tocara.",
+    "caption": "La compuerta está aislada, pero una palanca recuerda cada movimiento.\n\n¿Volverías a levantarla?\n\nComparte este relato con quien haya trabajado solo de noche.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+    "narration": "La palanca bajó sin que nadie la tocara. Hacía la última ronda de una estación de bombeo clausurada. Me tocaba inventariar los mandos antes del desguace. Vi una raya hecha con grasa en el metal, a mitad del recorrido. La compuerta estaba desconectada y el cable terminaba cortado bajo el tablero. Subí la palanca para fotografiarla. La palanca bajó despacio hasta el tope. Al pasar por la raya se oyó un golpe dentro del tablero. En el reverso de la chapa había una mancha de grasa con forma de huella. Reconocí una pequeña cicatriz que tengo en mi pulgar. Volví a subirla y marqué otro punto con el trapo. Esta vez mantuve las manos sobre el pecho. La palanca bajó de nuevo. Al llegar a la segunda raya, mi pulgar se dobló solo. Comprendí de quién eran las marcas anteriores. La palanca seguía descendiendo y yo ya no podía cerrar la mano.",
+    "scenes": [
+      "Red lever tilting over control housing, side closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+      "Grease mark beside lever and severed cable, overhead closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+      "Red lever pivots down against steel stop, fixed closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+      "Greasy thumbprint under red lever housing, macro closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+      "Two grease marks beside raised lever, medium closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+      "Lever against lower stop beside fresh grease print, low closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "old pump control bench",
+        "object": "red steel lever"
+      },
+      "shots": [
+        {
+          "action": "Red lever tilting over control housing",
+          "camera": "side closeup",
+          "prompt": "Red lever tilting over control housing, side closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La palanca bajó sin que nadie la tocara. Hacía la última ronda de una estación de bombeo clausurada. Me tocaba inventariar los mandos antes del desguace."
+        },
+        {
+          "action": "Grease mark beside lever and severed cable",
+          "camera": "overhead closeup",
+          "prompt": "Grease mark beside lever and severed cable, overhead closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Vi una raya hecha con grasa en el metal, a mitad del recorrido. La compuerta estaba desconectada y el cable terminaba cortado bajo el tablero."
+        },
+        {
+          "action": "Red lever pivots down against steel stop",
+          "camera": "fixed closeup",
+          "prompt": "Red lever pivots down against steel stop, fixed closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Subí la palanca para fotografiarla. La palanca bajó despacio hasta el tope. Al pasar por la raya se oyó un golpe dentro del tablero."
+        },
+        {
+          "action": "Greasy thumbprint under red lever housing",
+          "camera": "macro closeup",
+          "prompt": "Greasy thumbprint under red lever housing, macro closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "En el reverso de la chapa había una mancha de grasa con forma de huella. Reconocí una pequeña cicatriz que tengo en mi pulgar."
+        },
+        {
+          "action": "Two grease marks beside raised lever",
+          "camera": "medium closeup",
+          "prompt": "Two grease marks beside raised lever, medium closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Volví a subirla y marqué otro punto con el trapo. Esta vez mantuve las manos sobre el pecho. La palanca bajó de nuevo."
+        },
+        {
+          "action": "Lever against lower stop beside fresh grease print",
+          "camera": "low closeup",
+          "prompt": "Lever against lower stop beside fresh grease print, low closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Al llegar a la segunda raya, mi pulgar se dobló solo. Comprendí de quién eran las marcas anteriores. La palanca seguía descendiendo y yo ya no podía cerrar la mano."
+        }
+      ]
+    },
+    "image_seed_base": 23690237,
+    "editorial_engine": "causal-v1",
+    "publish_date": "2027-01-02",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
   }
 ]

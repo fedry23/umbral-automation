@@ -8178,5 +8178,134 @@
     "editorial_engine": "causal-v1",
     "format": "cinematic-5",
     "episode_number": 0
+  },
+  "2027-01-02_21": {
+    "title": "La palanca de la compuerta",
+    "hook": "La palanca bajó sin que nadie la tocara.",
+    "caption": "La compuerta está aislada, pero una palanca recuerda cada movimiento.\n\n¿Volverías a levantarla?\n\nComparte este relato con quien haya trabajado solo de noche.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+    "narration": "La palanca bajó sin que nadie la tocara. Inventariaba la estación. Había una raya de grasa y un cable cortado bajo el tablero. La subí. Bajó despacio y golpeó el tablero. Debajo apareció una huella con mi cicatriz. Marqué otro punto y aparté las manos del mando. Mi pulgar se dobló con ella. No podía cerrarlo.",
+    "scenes": [
+      "Red lever tilting over control housing, side closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+      "Grease mark beside lever and severed cable, overhead closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+      "Red lever pivots down against steel stop, fixed closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+      "Greasy thumbprint under red lever housing, macro closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+      "Two grease marks beside raised lever, medium closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+      "Lever against lower stop beside fresh grease print, low closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "old pump control bench",
+        "object": "red steel lever"
+      },
+      "shots": [
+        {
+          "action": "Red lever tilting over control housing",
+          "camera": "side closeup",
+          "prompt": "Red lever tilting over control housing, side closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La palanca bajó sin que nadie la tocara. Inventariaba la estación.",
+          "location": "old pump control bench",
+          "lighting": "cold overhead light",
+          "emotion": "dread",
+          "framing": "side closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "red steel lever"
+        },
+        {
+          "action": "Grease mark beside lever and severed cable",
+          "camera": "overhead closeup",
+          "prompt": "Grease mark beside lever and severed cable, overhead closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Había una raya de grasa y un cable cortado bajo el tablero.",
+          "location": "old pump control bench",
+          "lighting": "cold overhead light",
+          "emotion": "dread",
+          "framing": "overhead closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "red steel lever"
+        },
+        {
+          "action": "Red lever pivots down against steel stop",
+          "camera": "fixed closeup",
+          "prompt": "Red lever pivots down against steel stop, fixed closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La subí. Bajó despacio y golpeó el tablero.",
+          "location": "old pump control bench",
+          "lighting": "cold overhead light",
+          "emotion": "dread",
+          "framing": "fixed closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "red steel lever"
+        },
+        {
+          "action": "Greasy thumbprint under red lever housing",
+          "camera": "macro closeup",
+          "prompt": "Greasy thumbprint under red lever housing, macro closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Debajo apareció una huella con mi cicatriz.",
+          "location": "old pump control bench",
+          "lighting": "cold overhead light",
+          "emotion": "dread",
+          "framing": "macro closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "red steel lever"
+        },
+        {
+          "action": "Two grease marks beside raised lever",
+          "camera": "medium closeup",
+          "prompt": "Two grease marks beside raised lever, medium closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Marqué otro punto y aparté las manos del mando.",
+          "location": "old pump control bench",
+          "lighting": "cold overhead light",
+          "emotion": "dread",
+          "framing": "medium closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "red steel lever"
+        },
+        {
+          "action": "Lever against lower stop beside fresh grease print",
+          "camera": "low closeup",
+          "prompt": "Lever against lower stop beside fresh grease print, low closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Mi pulgar se dobló con ella. No podía cerrarlo.",
+          "location": "old pump control bench",
+          "lighting": "cold overhead light",
+          "emotion": "dread",
+          "framing": "low closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "red steel lever"
+        }
+      ]
+    },
+    "image_seed_base": 99938108,
+    "editorial_engine": "causal-v1",
+    "format": "cinematic-5",
+    "episode_number": 0
   }
 }
