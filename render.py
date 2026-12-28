@@ -307,7 +307,7 @@ def generate_images(story, out, *, model_revision=None):
         for attempt in range(attempt_limit + max_extra):
             attempt_prompt = prompt
             action_retry = attempt >= attempt_limit
-            if alternatives is None and (reserve_qa or (technical_retry and attempt)):
+            if alternatives is None and (reserve_qa or (attempt and (technical_retry or allow_action_retry))):
                 from scripts.reserve_shot_retry import prompts as recovery_prompts
                 alternatives = recovery_prompts(authored[i], story['storyboard']['continuity'], prompt,
                     fits=lambda value: len(pipe.tokenizer(value, truncation=False).input_ids)
@@ -320,7 +320,7 @@ def generate_images(story, out, *, model_revision=None):
                 # Alternate framing only for this shot; previously selected shots stay fixed.
                 if alternatives:
                     attempt_prompt = alternatives[attempt % len(alternatives)]
-            elif technical_retry and attempt and alternatives:
+            elif not action_retry and attempt and alternatives:
                 attempt_prompt = alternatives[attempt % len(alternatives)]
             elif action_retry:
                 from scripts.umbral3_semantic import choose_candidate
@@ -333,14 +333,8 @@ def generate_images(story, out, *, model_revision=None):
                     recovery_budget -= 1
                 else:
                     break
-                shot = authored[i]
-                continuity = story['storyboard']['continuity']
-                action_first = ', '.join([
-                    shot['action'], *(continuity[key] for key in shot['references']),
-                    shot['camera'], 'single cinematic photograph',
-                ])
-                if len(pipe.tokenizer(action_first, truncation=False).input_ids) <= pipe.tokenizer.model_max_length:
-                    attempt_prompt = action_first
+                if alternatives:
+                    attempt_prompt = alternatives[attempt % len(alternatives)]
             seed = int(story.get('image_seed_base', 7300)) + i + attempt * 1009
             image = pipe(prompt=attempt_prompt, num_inference_steps=steps, guidance_scale=guidance,
                          height=height, width=width,

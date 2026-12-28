@@ -37,11 +37,13 @@ def prompts(shot, continuity, authored, fits):
         # Put the discriminating cue within the first bounded retries, rather
         # than after generic alternatives that may never get attempted.
         details = [trace, *details]
+    # Put the differentiating object before the location. A shared location
+    # first made close-ups turn into repeated wide views of the same building.
     candidates = [
         authored,
-        *(', '.join([action, *anchors, detail, camera]) for detail in details),
+        *(', '.join([action, detail, camera, *anchors]) for detail in details),
+        ', '.join([action, camera, focus, *anchors]),
         ', '.join([action, *anchors, camera, 'single realistic photograph']),
-        ', '.join([action, *anchors, focus, camera]),
         ', '.join([action, *anchors, 'single continuous view, dramatic side light', camera]),
         ', '.join([camera, action, *anchors, 'natural perspective']),
     ]

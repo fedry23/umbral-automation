@@ -40,11 +40,13 @@ class DeliveryTests(unittest.TestCase):
     def test_early_watchdog_only_requests_dated_preparation_once(self):
         with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, GITHUB_REPOSITORY="o/r"), \
                 patch("scripts.editorial_preflight.inspect", return_value=[]), \
+                patch.object(guard,"require_open_main") as check, \
                 patch.object(guard,"active_publisher",side_effect=[False, True]), \
                 patch.object(guard.subprocess,"run") as run:
             for minute in ("13", "43"):
                 guard.watchdog(self.clock("2026-12-13T08:"+minute), Path(tmp))
             run.assert_called_once()
+            check.assert_called_once_with("o/r", "2026-12-13_09")
             self.assertIn("publish_morning.yml",run.call_args.args[0])
             self.assertIn("recovery_day=2026-12-13",run.call_args.args[0])
 
