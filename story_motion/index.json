@@ -322,5 +322,17 @@
         "sha256": "f08b62cb66294def8dc1bf4ffb8674d5d4e5a1ccaeb903ed7a77d7a82fdb53fd"
       }
     ]
+  },
+  "El separador de hierro": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "El sujetalibros avanzó hasta tocar el volumen.",
+        "action": "Iron bookend closes gap against book",
+        "asset": "editorial-bookend-202701.mp4",
+        "sha256": "bacd5af57bf256e257b7c8cad0b4c15b574bd2d9b5d184fbc913a3a47c4a1b61"
+      }
+    ]
   }
 }

@@ -3683,5 +3683,93 @@
     "publish_date": "2027-01-01",
     "editorial_protocol": "scene-first-v1",
     "cover_scene_index": 0
+  },
+  {
+    "title": "El separador de hierro",
+    "hook": "El sujetalibros avanzó por sí solo.",
+    "caption": "En el depósito, el hierro se desplaza para cerrar un hueco que nadie debería ocupar.\n\n¿Devolverías el volumen a su sitio?\n\nSigue a Umbral para descubrir qué esconden los objetos corrientes.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+    "narration": "El sujetalibros avanzó por sí solo. Me habían encargado contar los libros del depósito municipal antes de trasladarlos a otra sala. Quedaba un hueco vacío. Junto al hueco había un libro con el lomo hundido y dos surcos recientes en la madera. El hierro encajaba exactamente en ellos. Extraje el libro para medir los surcos. El sujetalibros avanzó hasta tocar el volumen. Lo estaba empujando contra mi mano, lentamente, sin detenerse. Dejé caer el libro y el hierro paró. En la tapa apareció una hendidura nueva, del mismo ancho que mi dedo índice todavía entumecido. Pensé que si rellenaba el hueco acabaría la presión. Coloqué el volumen entre el resto y el sujetalibros volvió a su surco original. Apagué la lámpara. Antes de cerrar vi que el hueco no había desaparecido: ahora estaba entre los libros y tenía la silueta exacta de mi mano abierta.",
+    "scenes": [
+      "Iron bookend sliding toward empty shelf gap, shelf-level closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+      "Dented book beside two fresh shelf grooves, overhead closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+      "Iron bookend closes gap against book, fixed side closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+      "Fresh indentation on book beside iron edge, macro closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+      "Restored book flush with iron bookend, shelf-level closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+      "Hand-shaped gap between books beside bookend, straight-on closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "dusty library shelf",
+        "object": "black iron bookend"
+      },
+      "shots": [
+        {
+          "action": "Iron bookend sliding toward empty shelf gap",
+          "camera": "shelf-level closeup",
+          "prompt": "Iron bookend sliding toward empty shelf gap, shelf-level closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "El sujetalibros avanzó por sí solo. Me habían encargado contar los libros del depósito municipal antes de trasladarlos a otra sala. Quedaba un hueco vacío."
+        },
+        {
+          "action": "Dented book beside two fresh shelf grooves",
+          "camera": "overhead closeup",
+          "prompt": "Dented book beside two fresh shelf grooves, overhead closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Junto al hueco había un libro con el lomo hundido y dos surcos recientes en la madera. El hierro encajaba exactamente en ellos."
+        },
+        {
+          "action": "Iron bookend closes gap against book",
+          "camera": "fixed side closeup",
+          "prompt": "Iron bookend closes gap against book, fixed side closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Extraje el libro para medir los surcos. El sujetalibros avanzó hasta tocar el volumen. Lo estaba empujando contra mi mano, lentamente, sin detenerse."
+        },
+        {
+          "action": "Fresh indentation on book beside iron edge",
+          "camera": "macro closeup",
+          "prompt": "Fresh indentation on book beside iron edge, macro closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Dejé caer el libro y el hierro paró. En la tapa apareció una hendidura nueva, del mismo ancho que mi dedo índice todavía entumecido."
+        },
+        {
+          "action": "Restored book flush with iron bookend",
+          "camera": "shelf-level closeup",
+          "prompt": "Restored book flush with iron bookend, shelf-level closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Pensé que si rellenaba el hueco acabaría la presión. Coloqué el volumen entre el resto y el sujetalibros volvió a su surco original."
+        },
+        {
+          "action": "Hand-shaped gap between books beside bookend",
+          "camera": "straight-on closeup",
+          "prompt": "Hand-shaped gap between books beside bookend, straight-on closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Apagué la lámpara. Antes de cerrar vi que el hueco no había desaparecido: ahora estaba entre los libros y tenía la silueta exacta de mi mano abierta."
+        }
+      ]
+    },
+    "image_seed_base": 94167198,
+    "editorial_engine": "causal-v1",
+    "publish_date": "2027-01-02",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
   }
 ]

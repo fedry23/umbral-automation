@@ -8049,5 +8049,134 @@
     "image_seed_base": 2027110121,
     "format": "cinematic-5",
     "episode_number": 0
+  },
+  "2027-01-02_09": {
+    "title": "El separador de hierro",
+    "hook": "El sujetalibros avanzó por sí solo.",
+    "caption": "En el depósito, el hierro se desplaza para cerrar un hueco que nadie debería ocupar.\n\n¿Devolverías el volumen a su sitio?\n\nSigue a Umbral para descubrir qué esconden los objetos corrientes.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+    "narration": "El sujetalibros avanzó por sí solo. Contaba libros en el depósito. Un libro hundido tenía dos surcos recientes debajo. Saqué el libro. El hierro avanzó contra mi mano. Solté el volumen. Apareció una marca de mi dedo. Repuse el libro. El hierro retrocedió al surco. El hueco seguía allí. Tenía la forma de mi mano.",
+    "scenes": [
+      "Iron bookend sliding toward empty shelf gap, shelf-level closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+      "Dented book beside two fresh shelf grooves, overhead closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+      "Iron bookend closes gap against book, fixed side closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+      "Fresh indentation on book beside iron edge, macro closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+      "Restored book flush with iron bookend, shelf-level closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+      "Hand-shaped gap between books beside bookend, straight-on closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "dusty library shelf",
+        "object": "black iron bookend"
+      },
+      "shots": [
+        {
+          "action": "Iron bookend sliding toward empty shelf gap",
+          "camera": "shelf-level closeup",
+          "prompt": "Iron bookend sliding toward empty shelf gap, shelf-level closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "El sujetalibros avanzó por sí solo. Contaba libros en el depósito.",
+          "location": "dusty library shelf",
+          "lighting": "warm desk lamp",
+          "emotion": "dread",
+          "framing": "shelf-level closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "black iron bookend"
+        },
+        {
+          "action": "Dented book beside two fresh shelf grooves",
+          "camera": "overhead closeup",
+          "prompt": "Dented book beside two fresh shelf grooves, overhead closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Un libro hundido tenía dos surcos recientes debajo.",
+          "location": "dusty library shelf",
+          "lighting": "warm desk lamp",
+          "emotion": "dread",
+          "framing": "overhead closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "black iron bookend"
+        },
+        {
+          "action": "Iron bookend closes gap against book",
+          "camera": "fixed side closeup",
+          "prompt": "Iron bookend closes gap against book, fixed side closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Saqué el libro. El hierro avanzó contra mi mano.",
+          "location": "dusty library shelf",
+          "lighting": "warm desk lamp",
+          "emotion": "dread",
+          "framing": "fixed side closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "black iron bookend"
+        },
+        {
+          "action": "Fresh indentation on book beside iron edge",
+          "camera": "macro closeup",
+          "prompt": "Fresh indentation on book beside iron edge, macro closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Solté el volumen. Apareció una marca de mi dedo.",
+          "location": "dusty library shelf",
+          "lighting": "warm desk lamp",
+          "emotion": "dread",
+          "framing": "macro closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "black iron bookend"
+        },
+        {
+          "action": "Restored book flush with iron bookend",
+          "camera": "shelf-level closeup",
+          "prompt": "Restored book flush with iron bookend, shelf-level closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Repuse el libro. El hierro retrocedió al surco.",
+          "location": "dusty library shelf",
+          "lighting": "warm desk lamp",
+          "emotion": "dread",
+          "framing": "shelf-level closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "black iron bookend"
+        },
+        {
+          "action": "Hand-shaped gap between books beside bookend",
+          "camera": "straight-on closeup",
+          "prompt": "Hand-shaped gap between books beside bookend, straight-on closeup, dusty library shelf, black iron bookend, warm desk lamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "El hueco seguía allí. Tenía la forma de mi mano.",
+          "location": "dusty library shelf",
+          "lighting": "warm desk lamp",
+          "emotion": "dread",
+          "framing": "straight-on closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "black iron bookend"
+        }
+      ]
+    },
+    "image_seed_base": 242613765,
+    "editorial_engine": "causal-v1",
+    "format": "cinematic-5",
+    "episode_number": 0
   }
 }
