@@ -3771,5 +3771,93 @@
     "publish_date": "2027-01-02",
     "editorial_protocol": "scene-first-v1",
     "cover_scene_index": 0
+  },
+  {
+    "title": "La cuña de roble",
+    "hook": "La cuña se movió bajo la puerta.",
+    "caption": "Un calzo de madera deja de obedecer al peso de una puerta.\n\n¿Lo retirarías sin saber qué hay detrás?\n\nSigue a Umbral si te gustan los finales que cambian una pista.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+    "narration": "La cuña se movió bajo la puerta. Estaba limpiando el taller de mi abuelo para entregarlo a los nuevos dueños. La hoja era demasiado pesada para dejarla abierta. En el cemento había una línea pulida que cruzaba el umbral. La madera tenía una muesca que encajaba con una esquina rota de la línea. Puse la cuña en el extremo opuesto del surco. La cuña se deslizó hacia la derecha. La puerta permaneció inmóvil durante todo el desplazamiento. Raspó el cemento al detenerse. La línea pulida se hizo un poco más larga, hacia el interior del taller. La puerta empezó a cerrarse lentamente. Coloqué una herramienta encima para impedir que avanzara. La cuña levantó la herramienta sin esfuerzo y volvió a detenerse. El hueco de salida era estrechísimo. Conseguí salir de lado antes de que cerrara la hoja. Desde fuera vi el surco bajo la puerta. Ahora seguía hasta mis zapatos y la cuña avanzaba por él.",
+    "scenes": [
+      "Oak wedge shifted below timber door, floor-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+      "Notched wedge beside worn floor groove, overhead closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+      "Oak wedge slides along concrete groove, fixed low closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+      "Wedge at fresh scrape beneath descending door shadow, low angle closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+      "Metal tool tilted over oak wedge, side closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+      "Wedge beyond doorway on extended floor groove, ground-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "empty workshop doorway",
+        "object": "oak door wedge"
+      },
+      "shots": [
+        {
+          "action": "Oak wedge shifted below timber door",
+          "camera": "floor-level closeup",
+          "prompt": "Oak wedge shifted below timber door, floor-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La cuña se movió bajo la puerta. Estaba limpiando el taller de mi abuelo para entregarlo a los nuevos dueños. La hoja era demasiado pesada para dejarla abierta."
+        },
+        {
+          "action": "Notched wedge beside worn floor groove",
+          "camera": "overhead closeup",
+          "prompt": "Notched wedge beside worn floor groove, overhead closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "En el cemento había una línea pulida que cruzaba el umbral. La madera tenía una muesca que encajaba con una esquina rota de la línea."
+        },
+        {
+          "action": "Oak wedge slides along concrete groove",
+          "camera": "fixed low closeup",
+          "prompt": "Oak wedge slides along concrete groove, fixed low closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Puse la cuña en el extremo opuesto del surco. La cuña se deslizó hacia la derecha. La puerta permaneció inmóvil durante todo el desplazamiento."
+        },
+        {
+          "action": "Wedge at fresh scrape beneath descending door shadow",
+          "camera": "low angle closeup",
+          "prompt": "Wedge at fresh scrape beneath descending door shadow, low angle closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Raspó el cemento al detenerse. La línea pulida se hizo un poco más larga, hacia el interior del taller. La puerta empezó a cerrarse lentamente."
+        },
+        {
+          "action": "Metal tool tilted over oak wedge",
+          "camera": "side closeup",
+          "prompt": "Metal tool tilted over oak wedge, side closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Coloqué una herramienta encima para impedir que avanzara. La cuña levantó la herramienta sin esfuerzo y volvió a detenerse. El hueco de salida era estrechísimo."
+        },
+        {
+          "action": "Wedge beyond doorway on extended floor groove",
+          "camera": "ground-level closeup",
+          "prompt": "Wedge beyond doorway on extended floor groove, ground-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Conseguí salir de lado antes de que cerrara la hoja. Desde fuera vi el surco bajo la puerta. Ahora seguía hasta mis zapatos y la cuña avanzaba por él."
+        }
+      ]
+    },
+    "image_seed_base": 164576468,
+    "editorial_engine": "causal-v1",
+    "publish_date": "2027-01-03",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
   }
 ]

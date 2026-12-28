@@ -8307,5 +8307,134 @@
     "editorial_engine": "causal-v1",
     "format": "cinematic-5",
     "episode_number": 0
+  },
+  "2027-01-03_09": {
+    "title": "La cuña de roble",
+    "hook": "La cuña se movió bajo la puerta.",
+    "caption": "Un calzo de madera deja de obedecer al peso de una puerta.\n\n¿Lo retirarías sin saber qué hay detrás?\n\nSigue a Umbral si te gustan los finales que cambian una pista.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+    "narration": "La cuña se movió bajo la puerta. Limpiaba el taller. Una muesca de la madera coincidía con el surco del suelo. La cambié de sitio. Volvió a deslizarse a la derecha. El surco creció y la puerta empezó a cerrarse. Intenté frenarla con una herramienta. No sirvió. Salí de lado. El surco llegaba hasta mis zapatos.",
+    "scenes": [
+      "Oak wedge shifted below timber door, floor-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+      "Notched wedge beside worn floor groove, overhead closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+      "Oak wedge slides along concrete groove, fixed low closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+      "Wedge at fresh scrape beneath descending door shadow, low angle closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+      "Metal tool tilted over oak wedge, side closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+      "Wedge beyond doorway on extended floor groove, ground-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "empty workshop doorway",
+        "object": "oak door wedge"
+      },
+      "shots": [
+        {
+          "action": "Oak wedge shifted below timber door",
+          "camera": "floor-level closeup",
+          "prompt": "Oak wedge shifted below timber door, floor-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La cuña se movió bajo la puerta. Limpiaba el taller.",
+          "location": "empty workshop doorway",
+          "lighting": "warm sidelamp",
+          "emotion": "dread",
+          "framing": "floor-level closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "oak door wedge"
+        },
+        {
+          "action": "Notched wedge beside worn floor groove",
+          "camera": "overhead closeup",
+          "prompt": "Notched wedge beside worn floor groove, overhead closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Una muesca de la madera coincidía con el surco del suelo.",
+          "location": "empty workshop doorway",
+          "lighting": "warm sidelamp",
+          "emotion": "dread",
+          "framing": "overhead closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "oak door wedge"
+        },
+        {
+          "action": "Oak wedge slides along concrete groove",
+          "camera": "fixed low closeup",
+          "prompt": "Oak wedge slides along concrete groove, fixed low closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La cambié de sitio. Volvió a deslizarse a la derecha.",
+          "location": "empty workshop doorway",
+          "lighting": "warm sidelamp",
+          "emotion": "dread",
+          "framing": "fixed low closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "oak door wedge"
+        },
+        {
+          "action": "Wedge at fresh scrape beneath descending door shadow",
+          "camera": "low angle closeup",
+          "prompt": "Wedge at fresh scrape beneath descending door shadow, low angle closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "El surco creció y la puerta empezó a cerrarse.",
+          "location": "empty workshop doorway",
+          "lighting": "warm sidelamp",
+          "emotion": "dread",
+          "framing": "low angle closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "oak door wedge"
+        },
+        {
+          "action": "Metal tool tilted over oak wedge",
+          "camera": "side closeup",
+          "prompt": "Metal tool tilted over oak wedge, side closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Intenté frenarla con una herramienta. No sirvió.",
+          "location": "empty workshop doorway",
+          "lighting": "warm sidelamp",
+          "emotion": "dread",
+          "framing": "side closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "oak door wedge"
+        },
+        {
+          "action": "Wedge beyond doorway on extended floor groove",
+          "camera": "ground-level closeup",
+          "prompt": "Wedge beyond doorway on extended floor groove, ground-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Salí de lado. El surco llegaba hasta mis zapatos.",
+          "location": "empty workshop doorway",
+          "lighting": "warm sidelamp",
+          "emotion": "dread",
+          "framing": "ground-level closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "oak door wedge"
+        }
+      ]
+    },
+    "image_seed_base": 96897122,
+    "editorial_engine": "causal-v1",
+    "format": "cinematic-5",
+    "episode_number": 0
   }
 }

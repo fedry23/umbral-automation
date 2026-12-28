@@ -346,5 +346,17 @@
         "sha256": "d3fa70478f4ef2653f2b460abe85f942e92a9492e1259199a1ecfa345e979634"
       }
     ]
+  },
+  "La cuña de roble": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "La cuña se deslizó hacia la derecha.",
+        "action": "Oak wedge slides along concrete groove",
+        "asset": "editorial-wedge-202701.mp4",
+        "sha256": "dc9d12b67e825ecbb6c9a460764af9268936bf6be61ee6ad63063e127e73ca8a"
+      }
+    ]
   }
 }
