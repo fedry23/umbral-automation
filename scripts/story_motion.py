@@ -3,6 +3,7 @@
 The scene sources are authored and rendered separately; no Blender, network,
 Meta credentials or extra scheduler are needed on publishing runners.
 """
+import datetime as dt
 import hashlib
 import json
 from pathlib import Path
@@ -166,7 +167,14 @@ def verify(story, movie, read, root=ROOT):
                 or meta["identity"] != wanted or meta["video_sha256"] != hashlib.sha256(read(movie)).hexdigest()
                 or len(meta["clips"]) != len(wanted)):
             raise ValueError("El MP4 no corresponde al montaje 3D vigente")
-        for spec in wanted:
+        for spec, clip in zip(wanted, meta["clips"]):
+            if (not isinstance(clip, dict) or clip.get("shot") != spec["shot"]
+                    or clip.get("gif") != spec["gif"]
+                    or clip.get("clip") not in (spec["clip"], f"retimed-3d-{spec['shot']:02}.mp4")
+                    or not all(type(clip[k]) in (int, float) and math.isfinite(clip[k])
+                               for k in ("start", "end"))
+                    or not 0 <= clip["start"] < clip["end"] <= 180):
+                raise ValueError("Identidad o tiempo del inserto 3D inválido")
             raw = read(spec["gif"])
             if not raw.startswith((b"GIF87a", b"GIF89a")) or not 0 < len(raw) <= 2_500_000:
                 raise ValueError("GIF de animación vacío o inválido")
@@ -180,19 +188,21 @@ def verify(story, movie, read, root=ROOT):
 def audit(start, end, root=ROOT):
     from scripts.series_identity import CATALOGS
     result = []
+    first, last = dt.date.fromisoformat(start), dt.date.fromisoformat(end)
     for slot, path in CATALOGS.items():
         stories = json.loads((root/path).read_text(encoding="utf-8"))
-        for story in stories:
-            day = story.get("publish_date", "")
-            if start <= day <= end and story.get("series") != "archive":
-                ready = bool(identities(story, root))
-                result.append((day,slot,story["title"],ready))
+        for offset in range((last - first).days + 1):
+            day = (first + dt.timedelta(days=offset)).isoformat()
+            rows = [s for s in stories if s.get("publish_date") == day]
+            if len(rows) != 1:
+                result.append((day, slot, "Falta guion" if not rows else "Fecha duplicada", False))
+            elif rows[0].get("series") != "archive":
+                result.append((day, slot, rows[0]["title"], bool(identities(rows[0], root))))
     return sorted(result)
 
 
 if __name__ == "__main__":
     import argparse
-    import datetime as dt
     p = argparse.ArgumentParser(description="Review 3D coverage without generating or publishing.")
     p.add_argument("--from", dest="start", required=True, type=dt.date.fromisoformat)
     p.add_argument("--to", dest="end", required=True, type=dt.date.fromisoformat)

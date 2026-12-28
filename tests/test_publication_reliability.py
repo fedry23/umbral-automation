@@ -53,13 +53,18 @@ class PublicationReliabilityTests(unittest.TestCase):
                     watchdog(self.time("2026-11-24",9,13),root)
                 run.assert_not_called()
 
-    def test_missing_receipt_dispatches_exact_dated_workflow(self):
+    @patch("scripts.editorial_preflight.inspect", return_value=[])
+    @patch("scripts.publication_reliability.require_open_main")
+    def test_missing_receipt_dispatches_exact_dated_workflow(self, check, inspect):
         with tempfile.TemporaryDirectory() as folder, patch.dict("os.environ",{"GITHUB_REPOSITORY":"fedry23/umbral-automation"}):
             with patch("scripts.publication_reliability.active_publisher",return_value=False), patch("scripts.publication_reliability.subprocess.run") as run:
                 watchdog(self.time("2026-11-24",21,13),Path(folder))
                 run.assert_called_once_with(["gh","workflow","run","publish_daily.yml","--repo","fedry23/umbral-automation","--ref","main","-f","recovery_day=2026-11-24"],check=True)
+                check.assert_called_once_with("fedry23/umbral-automation", "2026-11-24")
+                inspect.assert_called_once_with(dt.date(2026,11,24), 1, ("21",), Path(folder), require_cinematic=False)
 
-    def test_active_publisher_does_not_duplicate_and_overdue_is_error(self):
+    @patch("scripts.editorial_preflight.inspect", return_value=[])
+    def test_active_publisher_does_not_duplicate_and_overdue_is_error(self, inspect):
         with tempfile.TemporaryDirectory() as folder, patch.dict("os.environ",{"GITHUB_REPOSITORY":"fedry23/umbral-automation"}):
             with patch("scripts.publication_reliability.active_publisher",return_value=True), patch("scripts.publication_reliability.subprocess.run") as run:
                 with self.assertRaisesRegex(RuntimeError,"OVERDUE"):

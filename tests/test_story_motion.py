@@ -65,3 +65,35 @@ class MotionTest(unittest.TestCase):
             with self.subTest(title=title):
                 row=rows[title]
                 self.assertTrue(story_motion.find_plan(row,row['storyboard']['shots']))
+
+    def test_calendar_audit_flags_missing_and_duplicated_slots_beside_archive(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            row = {"publish_date": "2027-01-02", "title": "Dato", "series": "archive"}
+            (root/"stories.json").write_text(json.dumps([row]))
+            (root/"stories_morning.json").write_text(json.dumps([row, row]))
+            self.assertEqual(story_motion.audit("2027-01-02", "2027-01-03", root), [
+                ("2027-01-02", "09", "Fecha duplicada", False),
+                ("2027-01-03", "09", "Falta guion", False),
+                ("2027-01-03", "21", "Falta guion", False)])
+
+    def test_clip_identity_and_timing_must_match_the_manifest(self):
+        from unittest.mock import patch
+        movie, gif = b"movie", b"GIF89a-test"
+        spec = {"clip": "a.mp4", "shot": 2, "gif": "story-motion-02.gif"}
+        clip = dict(spec, start=12, end=15)
+        def read(name):
+            if name == "story_motion.json":
+                return json.dumps({"version": "in-frame-3d-v1", "title": "T", "clips": [current],
+                    "identity": [spec], "video_sha256": hashlib.sha256(movie).hexdigest(),
+                    "gifs": {spec["gif"]: hashlib.sha256(gif).hexdigest()}})
+            return movie if name == "video" else gif
+        with patch.object(story_motion, "identities", return_value=[spec]):
+            for current in (clip, dict(clip, clip="retimed-3d-02.mp4")):
+                self.assertEqual(story_motion.verify({"title":"T"}, "video", read),
+                                 ("story_motion.json", spec["gif"]))
+            for change in ({"shot": 1}, {"clip": "b.mp4"}, {"gif": "other.gif"},
+                           {"start": float("nan")}, {"end": 11}, {"start": -1}):
+                current = dict(clip, **change)
+                with self.assertRaises(ValueError):
+                    story_motion.verify({"title":"T"}, "video", read)

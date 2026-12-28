@@ -4,12 +4,15 @@ import datetime as dt
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
+import time
 from zoneinfo import ZoneInfo
 
 MADRID = ZoneInfo("Europe/Madrid")
 WORKFLOWS = {"09": "publish_morning.yml", "21": "publish_daily.yml"}
 ACTIVE = {"queued", "pending", "in_progress", "requested", "waiting"}
+PREPARE_MINUTES = 210  # The existing publisher jobs have a 240-minute timeout.
 
 def local(now=None):
     now = now or dt.datetime.now(MADRID)
@@ -25,14 +28,20 @@ def in_window(day, slot, now=None):
         return False
     return (5 <= now.hour < 15) if slot == "09" else (17 <= now.hour < 24)
 
-def due_slot(now=None):
+def watchdog_slot(now):
+    """Use actual Madrid time, including a delayed alarm and the first ten minutes."""
     now = local(now)
     for slot in WORKFLOWS:
         target = now.replace(hour=int(slot), minute=0, second=0, microsecond=0)
-        elapsed = (now-target).total_seconds()/60
-        if elapsed >= 10 and in_window(now.date().isoformat(), slot, now):
+        elapsed = (now - target).total_seconds() / 60
+        if elapsed >= -PREPARE_MINUTES and in_window(now.date().isoformat(), slot, now):
             return slot, elapsed
     return None, None
+
+
+def due_slot(now=None):
+    slot, elapsed = watchdog_slot(now)
+    return (slot, elapsed) if slot and elapsed >= 10 else (None, None)
 
 def key_for(day, slot):
     return day + ("_09" if slot == "09" else "")
@@ -41,23 +50,37 @@ def verified(path, day, slot):
     if not path.exists():
         return False
     row = json.loads(path.read_text())
-    return (row.get("date") == day and row.get("slot", slot) == slot
+    return (isinstance(row, dict) and row.get("date") == day and row.get("slot", slot) == slot
             and row.get("verification") == "published_media_read_back"
             and isinstance(row.get("instagram_media_id"), str)
             and row["instagram_media_id"].isdigit()
             and isinstance(row.get("permalink"), str)
-            and row["permalink"].startswith("https://www.instagram.com/reel/"))
+            and bool(re.fullmatch(r"https://www\.instagram\.com/reel/[A-Za-z0-9_-]+/?", row["permalink"])))
 
 def morning_generation(now=None, root=Path(".")):
     """Generate only for the open Madrid morning slot; never roll over early."""
     now = local(now)
     day = now.date().isoformat()
     receipt = Path(root) / "docs/published" / (key_for(day, "09") + ".json")
-    return day, now.hour < 15 and not verified(receipt, day, "09")
+    pending = Path(root) / "docs/pending" / receipt.name
+    return day, now.hour < 15 and not pending.exists() and not verified(receipt, day, "09")
 
 
 def gh_json(path):
-    return json.loads(subprocess.check_output(["gh","api",path], text=True))
+    """Retry transient reads only. A failed read is never an empty inventory."""
+    for attempt in range(3):
+        try:
+            return json.loads(subprocess.check_output(
+                ["gh", "api", path], text=True, timeout=20, stderr=subprocess.PIPE))
+        except subprocess.CalledProcessError as error:
+            if attempt == 2 or not re.search(
+                    r"HTTP (?:408|429|5\d\d)\b|timeout|connection reset|unexpected EOF",
+                    error.stderr or "", re.I):
+                raise
+        except subprocess.TimeoutExpired:
+            if attempt == 2:
+                raise
+        time.sleep(2 ** attempt)
 
 def push_slot(filenames):
     paths = set(filenames)
@@ -70,7 +93,6 @@ def push_slot(filenames):
 def event_push_slot():
     event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
     before, after = event["before"], event["after"]
-    import re
     if not all(re.fullmatch("[a-f0-9]{40}", x) for x in (before,after)) or before == "0"*40:
         raise ValueError("Untrusted push commit range")
     repo = os.environ["GITHUB_REPOSITORY"]
@@ -87,6 +109,22 @@ def _actions_time(value):
         return None
 
 
+def _runs_today(prefix, day):
+    # A busy repository can have more than 100 newer runs while a job waits.
+    for page in range(1, 11):
+        rows = gh_json(f"{prefix}/runs?branch=main&per_page=100&page={page}")["workflow_runs"]
+        if not isinstance(rows, list):
+            raise ValueError("Invalid Actions inventory")
+        for row in rows:
+            created = _actions_time(row.get("created_at"))
+            if created and created.date().isoformat() < day:
+                return
+            yield row
+        if len(rows) < 100:
+            return
+    raise RuntimeError("Incomplete Actions inventory; do not dispatch blindly")
+
+
 def active_publisher(repo, slot, day, now=None):
     """Treat an active publishing *job*, not just a router, as a running publisher."""
     clock = local(now)
@@ -95,14 +133,17 @@ def active_publisher(repo, slot, day, now=None):
     legacy = {".github/workflows/" + name for name in (workflow, backup)}
     mixed = ".github/workflows/umbral3_hf_storage.yml"
     prefix = f"repos/{repo}/actions"
-    rows = gh_json(f"{prefix}/runs?branch=main&per_page=100")["workflow_runs"]
-    for run in rows:
+    for run in _runs_today(prefix, day):
         path = run.get("path", "").split("@")[0]
         if run.get("status") not in ACTIVE or path not in legacy | {mixed}:
             continue
         created = _actions_time(run.get("created_at"))
-        if created is None or created.date().isoformat() != day:
+        if created is None:
+            raise ValueError("Active workflow without a valid creation timestamp")
+        if created.date().isoformat() != day:
             continue
+        if path == mixed and run.get("event") == "workflow_run" and slot != "09":
+            continue  # This shared workflow listens only to morning generation.
         jobs = gh_json(f"{prefix}/runs/{run['id']}/jobs?filter=latest&per_page=100")["jobs"]
         for job in jobs:
             name = job.get("name", "").split(" / ")[-1]
@@ -118,25 +159,36 @@ def active_publisher(repo, slot, day, now=None):
                     return True
         # A newly queued run may not have populated jobs yet. Let a matching
         # legacy router resolve briefly, but don't wait on it indefinitely.
-        if (path in legacy and dt.timedelta(0) <= clock - created < dt.timedelta(minutes=8)
-                and (not jobs or any(j.get("name", "").split(" / ")[-1] == "rollout"
-                                    and j.get("status") in ACTIVE for j in jobs))):
-            return True
+        if dt.timedelta(0) <= clock - created < dt.timedelta(minutes=8):
+            router = "rollout" if path in legacy else "live-routing"
+            if path == mixed and not in_window(day, slot, created):
+                continue
+            if (not jobs or any(j.get("name", "").split(" / ")[-1] == router
+                                and j.get("status") in ACTIVE for j in jobs)):
+                return True
     return False
 
 
+def require_open_main(repo, key):
+    """Recheck the two ledgers in one snapshot after scanning Actions jobs."""
+    tree = gh_json(f"repos/{repo}/git/trees/main?recursive=1")
+    if tree.get("truncated") is not False or not isinstance(tree.get("tree"), list):
+        raise RuntimeError("Incomplete main tree; cannot exclude an existing receipt or intent")
+    paths = {entry["path"] for entry in tree["tree"]}
+    for folder in ("docs/published", "docs/pending"):
+        if folder not in paths:
+            raise RuntimeError(f"Missing ledger {folder} on main")
+        if f"{folder}/{key}.json" in paths:
+            raise RuntimeError(f"State changed for {key} on main; read back before recovery")
+
+
 def watchdog(now=None, root=Path(".")):
-    now = local(now)
-    slot, elapsed = due_slot(now)
-    # Use the existing watchdog alarms proactively when a cron has gone missing.
-    # This requests normal preparation only. Release still waits for the target.
-    if slot is None and now.hour in (8, 20):
-        slot = "09" if now.hour == 8 else "21"
-        elapsed = now.minute - 60
+    clock = local(now)
+    slot, elapsed = watchdog_slot(clock)
     if slot is None:
         print("No civil publication due for watchdog")
         return
-    day = now.date().isoformat()
+    day = clock.date().isoformat()
     key = key_for(day, slot)
     receipt = root/"docs/published"/(key+".json")
     pending = root/"docs/pending"/(key+".json")
@@ -147,20 +199,24 @@ def watchdog(now=None, root=Path(".")):
         raise RuntimeError(f"UNVERIFIED receipt {key}; reconcile, do not republish blindly")
     if pending.exists():
         raise RuntimeError(f"AMBIGUOUS {key}; durable intent requires Meta readback")
-    if elapsed < 0:
-        from scripts.editorial_preflight import inspect
-        if inspect(now.date(), 1, (slot,), root, require_cinematic=False):
-            raise RuntimeError("No valid dated story for preventive preparation")
+    from scripts.editorial_preflight import inspect
+    if inspect(clock.date(), 1, (slot,), root, require_cinematic=False):
+        raise RuntimeError(f"No valid dated story for {key}")
     repo = os.environ["GITHUB_REPOSITORY"]
-    if active_publisher(repo, slot, day, now):
+    if active_publisher(repo, slot, day, clock):
         print(f"UNCONFIRMED {key}: existing publisher active")
     else:
+        require_open_main(repo, key)
+        if not in_window(day, slot, local(now)):
+            raise RuntimeError(f"Expired watchdog slot {key}")
         subprocess.run(["gh","workflow","run",WORKFLOWS[slot],"--repo",repo,
                         "--ref","main","-f",f"recovery_day={day}"],check=True)
         print(f"UNCONFIRMED {key}: safe dated recovery dispatched")
     # A successful dispatch must never masquerade as publication.
     if elapsed >= 60:
         raise RuntimeError(f"OVERDUE {key}: no verified receipt after {int(elapsed)} min")
+    if elapsed >= 10:
+        print(f"::warning::Sin recibo confirmado para {key} tras {int(elapsed)} min")
 
 def main():
     p=argparse.ArgumentParser()

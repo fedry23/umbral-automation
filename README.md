@@ -1,5 +1,13 @@
 # UMBRAL
 
+## Recuperación de turnos desde el 28 de diciembre de 2026
+
+El control de publicación usa la hora de Madrid al ejecutarse. Si recibe una alarma de publicación adelantada o retrasada, puede solicitar la preparación desde las 05:30 o las 17:30 hasta el cierre de la franja. Esto respeta los 240 minutos disponibles para esperar al turno. El publicador oficial conserva sus propias ventanas y la salida a las 09:00 y 21:00. El control diurno de guiones sigue siendo solo editorial. Un informe editorial correcto jamás acredita una publicación.
+
+Antes de solicitar la recuperación se comprueban fecha, relato, publicadores activos e intentos. Tras consultar los trabajos se vuelve a leer el árbol de main. Un árbol incompleto o una intención sobrevenida detiene la solicitud. Los reintentos de red de este control solo se aplican a lecturas. Comprobar el recibo con lectura de Meta y la hora local real para medir el retraso. Después de esperar, justo antes del intento persistente, el publicador vuelve a comprobar la versión interactiva y los rechazos visuales específicos de la franja.
+
+Al auditar la cobertura 3D, una fecha ausente o duplicada da error. Solo se excluyen las franjas explícitas de Archivo. Los reintentos visuales de planos alternan encuadres con la misma acción y referencias del guion, sin modificar límites ni la puntuación exigida de la reserva.
+
 ## Producción desde el 21 de diciembre de 2026
 
 Las Historias que llevan `editorial_protocol: scene-first-v1` abren con la frase original, un plano elegido y el subtítulo desde el primer fotograma. Después se presentan número y título y continúa el guion sin repetir la frase. Se mantienen los seis planos, el relato de 140–170 palabras y el cierre. La portada usa el plano de apertura. Las fechas ya preparadas con otra versión siguen siendo válidas según su propio contrato. Archivo conserva su montaje y contador independientes. Horas oficiales de Madrid, 09:00 y 21:00.

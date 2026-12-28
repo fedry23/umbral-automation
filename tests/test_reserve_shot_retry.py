@@ -49,3 +49,12 @@ class ReserveShotRetryTests(unittest.TestCase):
         self.assertEqual(failure_summary([technical, wrong]),
                          [{"technical":["near_duplicate"], "margin":None},
                           {"technical":[], "margin":-.27}])
+
+    def test_small_subject_precedes_shared_scenery_in_first_alternative(self):
+        shot = {"action": "Squared paper on a red mitten", "camera": "overhead view",
+                "references": ["place"]}
+        place = "snowy pine forest beside a timber hut"
+        alt = prompts(shot, {"place":place}, "authored", lambda s: True)
+        self.assertTrue(alt[1].startswith(shot["action"] + ", " + shot["camera"]))
+        self.assertTrue(alt[1].endswith(place))
+        self.assertNotEqual(alt[1], alt[2])

@@ -24,12 +24,12 @@ except ImportError:
         from series_identity import caption_heading, is_archive, receipt_marker_suffix, series_of
 
 try:
-    from . import ig_poll, premiere
+    from . import ig_poll, premiere, visual_holds
 except ImportError:
     try:
-        from scripts import ig_poll, premiere
+        from scripts import ig_poll, premiere, visual_holds
     except ModuleNotFoundError:
-        import ig_poll, premiere
+        import ig_poll, premiere, visual_holds
 
 GRAPH = "https://graph.facebook.com/" + os.getenv("GRAPH_API_VERSION", "v25.0")
 TZ = ZoneInfo("Europe/Madrid")
@@ -498,8 +498,17 @@ def persist_intent(day, data):
                 if s.get("publish_date") == day]
         if len(rows) != 1 or any(story.get(k) != rows[0].get(k) for k in (
                 "title", "series", "narration", "caption", "scenes", "storyboard",
-                "visual_pack", "recreated_sounds", "editorial_protocol", "image_seed_base", "cover_scene_index")):
+                "visual_pack", "recreated_sounds", "editorial_protocol", "image_seed_base",
+                "cover_scene_index", "interactive", "hook")):
             raise ValueError("Stale storyboard or editorial version after refresh")
+        # A reviewed rejection can arrive during the wait for 09:00 or 21:00.
+        # Read the refreshed registry before writing an intent or sending anything.
+        video = OUT / ("umbral_" + receipt_key(day).replace("-", "") + ".mp4")
+        visual_holds.require_file(day, SLOT, video)
+        motion = OUT / "story_motion.json"
+        if motion.is_file():
+            # The audio compatibility pass can have remuxed the original MP4.
+            visual_holds.require_sha(day, SLOT, json.loads(motion.read_text())["video_sha256"])
     if story.get("episode_number") != data.get("episode_number"):
         raise ValueError("Prepared container episode mismatch")
     for key, value in render_metadata(day, story).items():
