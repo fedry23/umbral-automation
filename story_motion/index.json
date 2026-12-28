@@ -358,5 +358,17 @@
         "sha256": "dc9d12b67e825ecbb6c9a460764af9268936bf6be61ee6ad63063e127e73ca8a"
       }
     ]
+  },
+  "La rejilla de inspección": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "La rejilla se levantó sobre su bisagra.",
+        "action": "Hinged vent flap opens above dark recess",
+        "asset": "editorial-shutter-202701.mp4",
+        "sha256": "04d9b43af7a61ae1e65787364fc17195f7e99d200b049fb596e3752aa149d51b"
+      }
+    ]
   }
 }

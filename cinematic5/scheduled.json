@@ -8436,5 +8436,134 @@
     "editorial_engine": "causal-v1",
     "format": "cinematic-5",
     "episode_number": 0
+  },
+  "2027-01-03_21": {
+    "title": "La rejilla de inspección",
+    "hook": "La rejilla se levantó sin corriente.",
+    "caption": "La rejilla de un conducto seco se abre al escuchar un golpe.\n\n¿Repetirías el golpe para comprobarlo?\n\nComparte la historia con alguien que no soporte los ruidos de casa.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+    "narration": "La rejilla se levantó sin corriente. Fotografiaba los conductos vacíos del sótano. Vi tres abolladuras. Golpeé una con el mango de la escoba. Se levantó. El conducto devolvió exactamente mi golpe. Di dos golpes. Regresó un tercero y otra abolladura. Me alejé sin ruido. La rejilla se cerró. Se abrió con mi latido. El sonido empezó a ralentizarse.",
+    "scenes": [
+      "Steel vent flap lifting slightly from floor, low closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Three dents on ribbed steel vent flap, macro closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Hinged vent flap opens above dark recess, fixed side closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "New dent on open metal flap, overhead closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Closed vent flap flush with concrete floor, medium closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Deepening dent in raised steel flap, tight closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "basement concrete floor",
+        "object": "ribbed steel vent flap"
+      },
+      "shots": [
+        {
+          "action": "Steel vent flap lifting slightly from floor",
+          "camera": "low closeup",
+          "prompt": "Steel vent flap lifting slightly from floor, low closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La rejilla se levantó sin corriente. Fotografiaba los conductos vacíos del sótano.",
+          "location": "basement concrete floor",
+          "lighting": "cold side light",
+          "emotion": "dread",
+          "framing": "low closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "ribbed steel vent flap"
+        },
+        {
+          "action": "Three dents on ribbed steel vent flap",
+          "camera": "macro closeup",
+          "prompt": "Three dents on ribbed steel vent flap, macro closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Vi tres abolladuras. Golpeé una con el mango de la escoba.",
+          "location": "basement concrete floor",
+          "lighting": "cold side light",
+          "emotion": "dread",
+          "framing": "macro closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "ribbed steel vent flap"
+        },
+        {
+          "action": "Hinged vent flap opens above dark recess",
+          "camera": "fixed side closeup",
+          "prompt": "Hinged vent flap opens above dark recess, fixed side closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Se levantó. El conducto devolvió exactamente mi golpe.",
+          "location": "basement concrete floor",
+          "lighting": "cold side light",
+          "emotion": "dread",
+          "framing": "fixed side closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "ribbed steel vent flap"
+        },
+        {
+          "action": "New dent on open metal flap",
+          "camera": "overhead closeup",
+          "prompt": "New dent on open metal flap, overhead closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Di dos golpes. Regresó un tercero y otra abolladura.",
+          "location": "basement concrete floor",
+          "lighting": "cold side light",
+          "emotion": "dread",
+          "framing": "overhead closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "ribbed steel vent flap"
+        },
+        {
+          "action": "Closed vent flap flush with concrete floor",
+          "camera": "medium closeup",
+          "prompt": "Closed vent flap flush with concrete floor, medium closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Me alejé sin ruido. La rejilla se cerró.",
+          "location": "basement concrete floor",
+          "lighting": "cold side light",
+          "emotion": "dread",
+          "framing": "medium closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "ribbed steel vent flap"
+        },
+        {
+          "action": "Deepening dent in raised steel flap",
+          "camera": "tight closeup",
+          "prompt": "Deepening dent in raised steel flap, tight closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Se abrió con mi latido. El sonido empezó a ralentizarse.",
+          "location": "basement concrete floor",
+          "lighting": "cold side light",
+          "emotion": "dread",
+          "framing": "tight closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "ribbed steel vent flap"
+        }
+      ]
+    },
+    "image_seed_base": 217473605,
+    "editorial_engine": "causal-v1",
+    "format": "cinematic-5",
+    "episode_number": 0
   }
 }
