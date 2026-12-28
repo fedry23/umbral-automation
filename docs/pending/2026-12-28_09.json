@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-28",
+  "container": "17947106601185965",
+  "status": "publish_intent",
+  "episode_number": 79,
+  "slot": "09",
+  "title": "El tap\u00f3n del termo",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 66.71066666666667,
+  "editorial_protocol": "scene-first-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-28_09.jpg",
+  "opening_hook_version": "scene-first-v1"
+}
