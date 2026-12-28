@@ -8694,5 +8694,134 @@
     "editorial_engine": "causal-v1",
     "format": "cinematic-5",
     "episode_number": 0
+  },
+  "2027-01-04_21": {
+    "title": "El rodillo de la cinta",
+    "hook": "El rodillo giró sin mover la cinta.",
+    "caption": "Un rodillo aislado gira y deja una raya que no debería existir.\n\n¿Te quedarías para comprobar la siguiente vuelta?\n\nComparte con quien haya trabajado con maquinaria parada.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+    "narration": "El rodillo giró sin mover la cinta. La línea estaba desconectada. Una franja roja coincidía con marcas del carril. Lo coloqué sobre una marca. Recorrió el carril. En el suelo volvió a rodar. Marcó mi bota. La raya estaba debajo del cuero. Me quité la bota. Giró otra vez. La raya apareció en mi calcetín.",
+    "scenes": [
+      "Loose steel roller turning on isolated track, side closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+      "Red stripe on roller beside repeated rail marks, overhead closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+      "Steel roller travels along track leaving red mark, fixed side closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+      "Red stripe on roller beside freshly stained boot, low closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+      "Discarded boot beside red-striped roller, floor-level closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+      "Red-striped roller stopped beside stained sock, tight low closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "quiet conveyor workshop",
+        "object": "steel roller with red stripe"
+      },
+      "shots": [
+        {
+          "action": "Loose steel roller turning on isolated track",
+          "camera": "side closeup",
+          "prompt": "Loose steel roller turning on isolated track, side closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "El rodillo giró sin mover la cinta. La línea estaba desconectada.",
+          "location": "quiet conveyor workshop",
+          "lighting": "cool industrial light",
+          "emotion": "dread",
+          "framing": "side closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "steel roller with red stripe"
+        },
+        {
+          "action": "Red stripe on roller beside repeated rail marks",
+          "camera": "overhead closeup",
+          "prompt": "Red stripe on roller beside repeated rail marks, overhead closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Una franja roja coincidía con marcas del carril.",
+          "location": "quiet conveyor workshop",
+          "lighting": "cool industrial light",
+          "emotion": "dread",
+          "framing": "overhead closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "steel roller with red stripe"
+        },
+        {
+          "action": "Steel roller travels along track leaving red mark",
+          "camera": "fixed side closeup",
+          "prompt": "Steel roller travels along track leaving red mark, fixed side closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Lo coloqué sobre una marca. Recorrió el carril.",
+          "location": "quiet conveyor workshop",
+          "lighting": "cool industrial light",
+          "emotion": "dread",
+          "framing": "fixed side closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "steel roller with red stripe"
+        },
+        {
+          "action": "Red stripe on roller beside freshly stained boot",
+          "camera": "low closeup",
+          "prompt": "Red stripe on roller beside freshly stained boot, low closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "En el suelo volvió a rodar. Marcó mi bota.",
+          "location": "quiet conveyor workshop",
+          "lighting": "cool industrial light",
+          "emotion": "dread",
+          "framing": "low closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "steel roller with red stripe"
+        },
+        {
+          "action": "Discarded boot beside red-striped roller",
+          "camera": "floor-level closeup",
+          "prompt": "Discarded boot beside red-striped roller, floor-level closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La raya estaba debajo del cuero. Me quité la bota.",
+          "location": "quiet conveyor workshop",
+          "lighting": "cool industrial light",
+          "emotion": "dread",
+          "framing": "floor-level closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "steel roller with red stripe"
+        },
+        {
+          "action": "Red-striped roller stopped beside stained sock",
+          "camera": "tight low closeup",
+          "prompt": "Red-striped roller stopped beside stained sock, tight low closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Giró otra vez. La raya apareció en mi calcetín.",
+          "location": "quiet conveyor workshop",
+          "lighting": "cool industrial light",
+          "emotion": "dread",
+          "framing": "tight low closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "steel roller with red stripe"
+        }
+      ]
+    },
+    "image_seed_base": 141356703,
+    "editorial_engine": "causal-v1",
+    "format": "cinematic-5",
+    "episode_number": 0
   }
 }

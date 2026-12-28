@@ -382,5 +382,17 @@
         "sha256": "f2a78cddfdf49f5b8ee787003f95fa7f4e915001c997ae471e0054da5520a793"
       }
     ]
+  },
+  "El rodillo de la cinta": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "El rodillo recorrió el carril.",
+        "action": "Steel roller travels along track leaving red mark",
+        "asset": "editorial-roller-202701.mp4",
+        "sha256": "cbcac0c1bf6ccb0a385dc591f254ee130a3009e78464c2dd30b5126896e62fd4"
+      }
+    ]
   }
 }

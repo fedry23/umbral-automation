@@ -4154,5 +4154,93 @@
     "publish_date": "2027-01-03",
     "editorial_protocol": "scene-first-v1",
     "cover_scene_index": 0
+  },
+  {
+    "title": "El rodillo de la cinta",
+    "hook": "El rodillo giró sin mover la cinta.",
+    "caption": "Un rodillo aislado gira y deja una raya que no debería existir.\n\n¿Te quedarías para comprobar la siguiente vuelta?\n\nComparte con quien haya trabajado con maquinaria parada.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+    "narration": "El rodillo giró sin mover la cinta. Retiraba piezas de una línea de embalaje desconectada desde hacía meses. Había dejado ese rodillo suelto sobre un carril. Tenía una franja roja de pintura y el carril presentaba una mancha roja a intervalos regulares. Coincidían exactamente con el perímetro de la pieza. Lo coloqué sobre la primera mancha para medir la distancia. El rodillo recorrió el carril. Su raya roja dejó una marca nueva al final. Levanté el rodillo y lo dejé en el suelo. Giró igualmente. Al completar una vuelta apareció una mancha roja enfrente, sobre mi propia bota izquierda. Intenté quitar la pintura con un trapo. No era pintura fresca: la mancha estaba por debajo del cuero. Me quité la bota y retrocedí. El rodillo dio otra vuelta y paró. En mi calcetín apareció una raya roja idéntica, a la altura de la marca anterior. Todavía no había tocado mi pie.",
+    "scenes": [
+      "Loose steel roller turning on isolated track, side closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+      "Red stripe on roller beside repeated rail marks, overhead closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+      "Steel roller travels along track leaving red mark, fixed side closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+      "Red stripe on roller beside freshly stained boot, low closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+      "Discarded boot beside red-striped roller, floor-level closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+      "Red-striped roller stopped beside stained sock, tight low closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "quiet conveyor workshop",
+        "object": "steel roller with red stripe"
+      },
+      "shots": [
+        {
+          "action": "Loose steel roller turning on isolated track",
+          "camera": "side closeup",
+          "prompt": "Loose steel roller turning on isolated track, side closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "El rodillo giró sin mover la cinta. Retiraba piezas de una línea de embalaje desconectada desde hacía meses. Había dejado ese rodillo suelto sobre un carril."
+        },
+        {
+          "action": "Red stripe on roller beside repeated rail marks",
+          "camera": "overhead closeup",
+          "prompt": "Red stripe on roller beside repeated rail marks, overhead closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Tenía una franja roja de pintura y el carril presentaba una mancha roja a intervalos regulares. Coincidían exactamente con el perímetro de la pieza."
+        },
+        {
+          "action": "Steel roller travels along track leaving red mark",
+          "camera": "fixed side closeup",
+          "prompt": "Steel roller travels along track leaving red mark, fixed side closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Lo coloqué sobre la primera mancha para medir la distancia. El rodillo recorrió el carril. Su raya roja dejó una marca nueva al final."
+        },
+        {
+          "action": "Red stripe on roller beside freshly stained boot",
+          "camera": "low closeup",
+          "prompt": "Red stripe on roller beside freshly stained boot, low closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Levanté el rodillo y lo dejé en el suelo. Giró igualmente. Al completar una vuelta apareció una mancha roja enfrente, sobre mi propia bota izquierda."
+        },
+        {
+          "action": "Discarded boot beside red-striped roller",
+          "camera": "floor-level closeup",
+          "prompt": "Discarded boot beside red-striped roller, floor-level closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Intenté quitar la pintura con un trapo. No era pintura fresca: la mancha estaba por debajo del cuero. Me quité la bota y retrocedí."
+        },
+        {
+          "action": "Red-striped roller stopped beside stained sock",
+          "camera": "tight low closeup",
+          "prompt": "Red-striped roller stopped beside stained sock, tight low closeup, quiet conveyor workshop, steel roller with red stripe, cool industrial light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "El rodillo dio otra vuelta y paró. En mi calcetín apareció una raya roja idéntica, a la altura de la marca anterior. Todavía no había tocado mi pie."
+        }
+      ]
+    },
+    "image_seed_base": 177582567,
+    "editorial_engine": "causal-v1",
+    "publish_date": "2027-01-04",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
   }
 ]
