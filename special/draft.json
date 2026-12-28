@@ -1,0 +1,69 @@
+{
+  "title": "La placa del vestuario",
+  "hook": "La placa de cobre se giró sola.",
+  "caption": "Una placa de cobre gira. La taquilla se cierra sin que nadie toque la puerta.\n\n¿Te atreverías a comprobar qué ocurre al darle otra vuelta?\n\nSigue a Umbral para descubrir historias de terror cotidiano.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+  "place": "abandoned green steel locker",
+  "object": "rectangular copper tag with two dark rivets",
+  "lighting": "dim sickly green light, deep shadows",
+  "beats": [
+    {
+      "stage": "anomaly",
+      "cause": "ronda",
+      "effect": "gira",
+      "long": "La placa de cobre se giró sola. Revisaba el vestuario de una fábrica cerrada para comprobar que nadie hubiera dejado objetos personales en las taquillas.",
+      "short": "La placa de cobre se giró sola. Revisaba taquillas vacías.",
+      "action": "Copper tag turned sideways on locker peg",
+      "camera": "medium closeup"
+    },
+    {
+      "stage": "clue",
+      "cause": "gira",
+      "effect": "arañazos",
+      "long": "En la cara que acababa de quedar visible había dos remaches oscuros y un profundo arañazo. La puerta, que estaba abierta, se cerró con un golpe seco.",
+      "short": "Dos remaches y un arañazo. La taquilla se cerró.",
+      "action": "Scratched copper tag beside closed locker door",
+      "camera": "macro closeup"
+    },
+    {
+      "stage": "test",
+      "cause": "arañazos",
+      "effect": "abre",
+      "long": "Abrí la puerta y giré la placa hasta ocultar el arañazo. Solté el metal. La placa dio media vuelta sobre el gancho y la puerta se cerró.",
+      "short": "Oculté el arañazo. La placa giró y cerró la puerta.",
+      "action": "Copper tag flips around peg above locker",
+      "camera": "fixed closeup"
+    },
+    {
+      "stage": "consequence",
+      "cause": "abre",
+      "effect": "atrapa",
+      "long": "Comprendí que el cierre dependía de aquella cara. Al abrir de nuevo, vi una raya idéntica en la chapa interior, justo a la altura de mis uñas.",
+      "short": "La raya se repetía en el interior de la puerta.",
+      "action": "Fresh scratch on locker inner steel panel beside tag",
+      "camera": "side closeup"
+    },
+    {
+      "stage": "decision",
+      "cause": "atrapa",
+      "effect": "bloqueo",
+      "long": "Retiré la placa y la sujeté con un trapo para impedir que girase. La puerta quedó abierta. Me acerqué para recuperar las llaves que había dejado dentro.",
+      "short": "Sujetaba la placa con un trapo. La puerta quedó abierta.",
+      "action": "Copper tag wedged in folded cloth beside open locker",
+      "camera": "closeup"
+    },
+    {
+      "stage": "payoff",
+      "cause": "bloqueo",
+      "effect": "final",
+      "long": "El metal se giró dentro del trapo. La puerta atrapó mi mano. Al mirar el arañazo de la placa reconocí la forma de mis uñas rompiéndose contra la chapa.",
+      "short": "El metal giró dentro del trapo. Mis uñas arañaron la chapa.",
+      "action": "Copper tag reverse scratches beside closing steel door",
+      "camera": "tight closeup"
+    }
+  ],
+  "motion": {
+    "shot": 3,
+    "cue": "La placa dio media vuelta sobre el gancho",
+    "asset": "special-tag.mp4"
+  }
+}

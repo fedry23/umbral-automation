@@ -158,7 +158,7 @@ def frame(story, kind, t, duration):
         if episode and episode.get("premiere"):
             center("TÚ DECIDES", 286, font(42), (255, 143, 105))
         else:
-            center(('ARCHIVO ' if is_archive(story) else 'HISTORIA ')+str(story['episode_number']).zfill(2),290,font(27),(231,93,87))
+            center('HISTORIA ESPECIAL' if story.get('special_preview') else ('ARCHIVO ' if is_archive(story) else 'HISTORIA ')+str(story['episode_number']).zfill(2),290,font(27),(231,93,87))
         style, lines = fit_title(od, story['title'], max_width=610)
         for i,line in enumerate(lines):
             center(line,730+i*(style.size+12),style,(239,231,225))

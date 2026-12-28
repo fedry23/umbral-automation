@@ -67,6 +67,8 @@ OUTRO_PHRASE = 'Has cruzado el umbral. Y ahora... no mires atrás.'
 
 
 def episode_intro(story):
+    if story.get('special_preview'):
+        return f"Historia especial. {story['title']}."
     number = story.get('episode_number')
     if not isinstance(number, int) or isinstance(number, bool) or number < 1:
         raise ValueError('La historia necesita un episode_number fijo y positivo')

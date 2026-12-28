@@ -1,0 +1,89 @@
+{
+  "title": "La placa del vestuario",
+  "hook": "La placa de cobre se giró sola.",
+  "caption": "Una placa de cobre gira. La taquilla se cierra sin que nadie toque la puerta.\n\n¿Te atreverías a comprobar qué ocurre al darle otra vuelta?\n\nSigue a Umbral para descubrir historias de terror cotidiano.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+  "narration": "La placa de cobre se giró sola. Revisaba el vestuario de una fábrica cerrada para comprobar que nadie hubiera dejado objetos personales en las taquillas. En la cara que acababa de quedar visible había dos remaches oscuros y un profundo arañazo. La puerta, que estaba abierta, se cerró con un golpe seco. Abrí la puerta y giré la placa hasta ocultar el arañazo. Solté el metal. La placa dio media vuelta sobre el gancho y la puerta se cerró. Comprendí que el cierre dependía de aquella cara. Al abrir de nuevo, vi una raya idéntica en la chapa interior, justo a la altura de mis uñas. Retiré la placa y la sujeté con un trapo para impedir que girase. La puerta quedó abierta. Me acerqué para recuperar las llaves que había dejado dentro. El metal se giró dentro del trapo. La puerta atrapó mi mano. Al mirar el arañazo de la placa reconocí la forma de mis uñas rompiéndose contra la chapa.",
+  "scenes": [
+    "Copper tag turned sideways on locker peg, medium closeup, abandoned green steel locker, rectangular copper tag with two dark rivets, dim sickly green light, deep shadows, photorealistic horror film still, no text",
+    "Scratched copper tag beside closed locker door, macro closeup, abandoned green steel locker, rectangular copper tag with two dark rivets, dim sickly green light, deep shadows, photorealistic horror film still, no text",
+    "Copper tag flips around peg above locker, fixed closeup, abandoned green steel locker, rectangular copper tag with two dark rivets, dim sickly green light, deep shadows, photorealistic horror film still, no text",
+    "Fresh scratch on locker inner steel panel beside tag, side closeup, abandoned green steel locker, rectangular copper tag with two dark rivets, dim sickly green light, deep shadows, photorealistic horror film still, no text",
+    "Copper tag wedged in folded cloth beside open locker, closeup, abandoned green steel locker, rectangular copper tag with two dark rivets, dim sickly green light, deep shadows, photorealistic horror film still, no text",
+    "Copper tag reverse scratches beside closing steel door, tight closeup, abandoned green steel locker, rectangular copper tag with two dark rivets, dim sickly green light, deep shadows, photorealistic horror film still, no text"
+  ],
+  "storyboard": {
+    "version": 1,
+    "continuity": {
+      "place": "abandoned green steel locker",
+      "object": "rectangular copper tag with two dark rivets"
+    },
+    "shots": [
+      {
+        "action": "Copper tag turned sideways on locker peg",
+        "camera": "medium closeup",
+        "prompt": "Copper tag turned sideways on locker peg, medium closeup, abandoned green steel locker, rectangular copper tag with two dark rivets, dim sickly green light, deep shadows, photorealistic horror film still, no text",
+        "references": [
+          "place",
+          "object"
+        ],
+        "narration": "La placa de cobre se giró sola. Revisaba el vestuario de una fábrica cerrada para comprobar que nadie hubiera dejado objetos personales en las taquillas."
+      },
+      {
+        "action": "Scratched copper tag beside closed locker door",
+        "camera": "macro closeup",
+        "prompt": "Scratched copper tag beside closed locker door, macro closeup, abandoned green steel locker, rectangular copper tag with two dark rivets, dim sickly green light, deep shadows, photorealistic horror film still, no text",
+        "references": [
+          "place",
+          "object"
+        ],
+        "narration": "En la cara que acababa de quedar visible había dos remaches oscuros y un profundo arañazo. La puerta, que estaba abierta, se cerró con un golpe seco."
+      },
+      {
+        "action": "Copper tag flips around peg above locker",
+        "camera": "fixed closeup",
+        "prompt": "Copper tag flips around peg above locker, fixed closeup, abandoned green steel locker, rectangular copper tag with two dark rivets, dim sickly green light, deep shadows, photorealistic horror film still, no text",
+        "references": [
+          "place",
+          "object"
+        ],
+        "narration": "Abrí la puerta y giré la placa hasta ocultar el arañazo. Solté el metal. La placa dio media vuelta sobre el gancho y la puerta se cerró."
+      },
+      {
+        "action": "Fresh scratch on locker inner steel panel beside tag",
+        "camera": "side closeup",
+        "prompt": "Fresh scratch on locker inner steel panel beside tag, side closeup, abandoned green steel locker, rectangular copper tag with two dark rivets, dim sickly green light, deep shadows, photorealistic horror film still, no text",
+        "references": [
+          "place",
+          "object"
+        ],
+        "narration": "Comprendí que el cierre dependía de aquella cara. Al abrir de nuevo, vi una raya idéntica en la chapa interior, justo a la altura de mis uñas."
+      },
+      {
+        "action": "Copper tag wedged in folded cloth beside open locker",
+        "camera": "closeup",
+        "prompt": "Copper tag wedged in folded cloth beside open locker, closeup, abandoned green steel locker, rectangular copper tag with two dark rivets, dim sickly green light, deep shadows, photorealistic horror film still, no text",
+        "references": [
+          "place",
+          "object"
+        ],
+        "narration": "Retiré la placa y la sujeté con un trapo para impedir que girase. La puerta quedó abierta. Me acerqué para recuperar las llaves que había dejado dentro."
+      },
+      {
+        "action": "Copper tag reverse scratches beside closing steel door",
+        "camera": "tight closeup",
+        "prompt": "Copper tag reverse scratches beside closing steel door, tight closeup, abandoned green steel locker, rectangular copper tag with two dark rivets, dim sickly green light, deep shadows, photorealistic horror film still, no text",
+        "references": [
+          "place",
+          "object"
+        ],
+        "narration": "El metal se giró dentro del trapo. La puerta atrapó mi mano. Al mirar el arañazo de la placa reconocí la forma de mis uñas rompiéndose contra la chapa."
+      }
+    ]
+  },
+  "image_seed_base": 86238217,
+  "editorial_engine": "causal-v1",
+  "editorial_protocol": "scene-first-v1",
+  "cover_scene_index": 0,
+  "episode_number": 1,
+  "special_preview": true
+}

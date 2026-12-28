@@ -1,17 +1,13 @@
-name: UMBRAL - Render sustituto independiente (NO PUBLICA)
+name: UMBRAL - Muestra especial aislada (NO PUBLICA)
 on:
-  workflow_dispatch:
   push:
-    branches: [main]
-    paths:
-      - 'ops/replacement-render-kick.txt'
+    branches: ['test/editorial-causal-v1-20261228']
+    paths: ['special/story.json']
 permissions:
   contents: read
-concurrency:
-  group: umbral-replacement-render
-  cancel-in-progress: false
 jobs:
   render:
+    if: github.repository == 'fedry23/umbral-automation' && github.ref == 'refs/heads/test/editorial-causal-v1-20261228'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -21,31 +17,20 @@ jobs:
       - uses: ./.github/actions/setup-render
         with:
           models: "true"
-      - name: Validar relato independiente
-        run: python scripts/auto_repair.py --file stories.json
-      - name: Generar sustituto sin tocar Instagram
+      - name: Validar y renderizar especial sin credenciales de publicación
         env:
-          UMBRAL_REPLACEMENT_STORY_FILE: stories/replacement_latest_2026-11-17.json
-          UMBRAL_DATE: '2026-11-17'
-          UMBRAL_SPEED: '1.08'
+          UMBRAL_IMAGE_PROFILE: quality
+          UMBRAL_SEMANTIC_RANKING: '1'
+          UMBRAL_IMAGE_ATTEMPTS: '3'
         run: |
-          python -u render.py
-          test -s output/umbral_20261117.mp4
-          test -s output/cover.jpg
-          python scripts/validate_replacement_artifact.py
-      - name: Guardar vídeo de sustitución para verificación
+          python -m special.render_special
+          python -c "from pathlib import Path; from scripts.stage_daily_reel import validate_mp4,validate_cover; validate_mp4(Path('output-special/umbral-especial.mp4')); validate_cover(Path('output-special/cover.jpg'))"
+          test -s output-special/cover.jpg
+          test -s output-special/story_motion.json
+      - name: Conservar muestra íntegra
         uses: actions/upload-artifact@v4
         with:
-          name: umbral-replacement-preview
-          path: |
-            output/*.mp4
-            output/cover.jpg
-            output/story_used.json
-            output/caption.txt
-            output/branding_timing.json
-            output/music.wav
-            output/intro_card.png
-            output/outro_card.png
-            output/subtitles.ass
+          name: umbral-causal-v1-especial
+          path: output-special/
           retention-days: 7
           if-no-files-found: error

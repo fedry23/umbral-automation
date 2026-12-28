@@ -394,5 +394,17 @@
         "sha256": "cbcac0c1bf6ccb0a385dc591f254ee130a3009e78464c2dd30b5126896e62fd4"
       }
     ]
+  },
+  "La placa del vestuario": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "La placa dio media vuelta sobre el gancho",
+        "action": "Copper tag flips around peg above locker",
+        "asset": "special-tag.mp4",
+        "sha256": "ad60eef59bb893f841454b391e0f58fdd124886f5ff9280451acfac31a3606ac"
+      }
+    ]
   }
 }

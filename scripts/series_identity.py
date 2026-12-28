@@ -38,10 +38,14 @@ def receipt_marker_suffix(row):
 
 
 def caption_heading(row):
+    if row.get("special_preview"):
+        return f"Historia especial: {row['title']}"
     return f"{heading(row)} {row['episode_number']}: {row['title']}"
 
 
 def badge(row):
+    if row.get("special_preview"):
+        return "HISTORIA ESPECIAL"
     if row.get("interactive", {}).get("premiere"):
         return "TÚ DECIDES   ·   1/3"
     label = "ARCHIVO" if is_archive(row) else "HISTORIA"
