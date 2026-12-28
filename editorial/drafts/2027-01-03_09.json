@@ -1,0 +1,69 @@
+{
+  "title": "La cuña de roble",
+  "hook": "La cuña se movió bajo la puerta.",
+  "caption": "Un calzo de madera deja de obedecer al peso de una puerta.\n\n¿Lo retirarías sin saber qué hay detrás?\n\nSigue a Umbral si te gustan los finales que cambian una pista.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+  "place": "empty workshop doorway",
+  "object": "oak door wedge",
+  "lighting": "warm sidelamp",
+  "motion": {
+    "shot": 3,
+    "cue": "La cuña se deslizó hacia la derecha.",
+    "asset": "editorial-wedge-202701.mp4"
+  },
+  "beats": [
+    {
+      "stage": "anomaly",
+      "cause": "entrada",
+      "effect": "desplazamiento",
+      "long": "La cuña se movió bajo la puerta. Estaba limpiando el taller de mi abuelo para entregarlo a los nuevos dueños. La hoja era demasiado pesada para dejarla abierta.",
+      "short": "La cuña se movió bajo la puerta. Limpiaba el taller.",
+      "action": "Oak wedge shifted below timber door",
+      "camera": "floor-level closeup"
+    },
+    {
+      "stage": "clue",
+      "cause": "desplazamiento",
+      "effect": "surco",
+      "long": "En el cemento había una línea pulida que cruzaba el umbral. La madera tenía una muesca que encajaba con una esquina rota de la línea.",
+      "short": "Una muesca de la madera coincidía con el surco del suelo.",
+      "action": "Notched wedge beside worn floor groove",
+      "camera": "overhead closeup"
+    },
+    {
+      "stage": "test",
+      "cause": "surco",
+      "effect": "sigue",
+      "long": "Puse la cuña en el extremo opuesto del surco. La cuña se deslizó hacia la derecha. La puerta permaneció inmóvil durante todo el desplazamiento.",
+      "short": "La cambié de sitio. Volvió a deslizarse a la derecha.",
+      "action": "Oak wedge slides along concrete groove",
+      "camera": "fixed low closeup"
+    },
+    {
+      "stage": "consequence",
+      "cause": "sigue",
+      "effect": "raspado",
+      "long": "Raspó el cemento al detenerse. La línea pulida se hizo un poco más larga, hacia el interior del taller. La puerta empezó a cerrarse lentamente.",
+      "short": "El surco creció y la puerta empezó a cerrarse.",
+      "action": "Wedge at fresh scrape beneath descending door shadow",
+      "camera": "low angle closeup"
+    },
+    {
+      "stage": "decision",
+      "cause": "raspado",
+      "effect": "barrera",
+      "long": "Coloqué una herramienta encima para impedir que avanzara. La cuña levantó la herramienta sin esfuerzo y volvió a detenerse. El hueco de salida era estrechísimo.",
+      "short": "Intenté frenarla con una herramienta. No sirvió.",
+      "action": "Metal tool tilted over oak wedge",
+      "camera": "side closeup"
+    },
+    {
+      "stage": "payoff",
+      "cause": "barrera",
+      "effect": "encierro",
+      "long": "Conseguí salir de lado antes de que cerrara la hoja. Desde fuera vi el surco bajo la puerta. Ahora seguía hasta mis zapatos y la cuña avanzaba por él.",
+      "short": "Salí de lado. El surco llegaba hasta mis zapatos.",
+      "action": "Wedge beyond doorway on extended floor groove",
+      "camera": "ground-level closeup"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+"""Compile a model-written scene-first draft into the two existing editorial catalogs.
+
+No network, secrets, scheduling or publishing. The caller must use a fresh main
+snapshot and verify absence of remote pending/receipts and active slot edits
+before committing the returned changes with a non-forced compare-and-swap.
+"""
+import argparse
+import datetime as dt
+import hashlib
+import json
+import re
+import unicodedata
+from pathlib import Path
+from zoneinfo import ZoneInfo
+from scripts import caption_copy, scene_first, story_motion
+from scripts.cinematic5 import validate as validate_cut
+from scripts.storyboard import validate_storyboard
+from scripts.story_format import validate_story_length
+from scripts.editorial_preflight import inspect, SLOTS
+
+ROOT = Path(__file__).resolve().parents[1]
+def read(root, name):
+    return json.loads((root/name).read_text(encoding="utf-8"))
+
+def norm(s):
+    return " ".join(unicodedata.normalize("NFC",s).casefold().split())
+
+def shingles(s):
+    words = re.findall(r"[^\W_]+", norm(s))
+    return set(zip(words,words[1:],words[2:],words[3:]))
+
+def seed(key, used):
+    value = int(hashlib.sha256(key.encode()).hexdigest()[:7],16)
+    while value in used:
+        value += 1
+    used.add(value)
+    return value
+
+def inventory(root, today):
+    stories = {slot:read(root,path) for slot,path in SLOTS.items()}
+    cuts = read(root,"cinematic5/scheduled.json")
+    archive = set(read(root,"archive/trial-slots.json")["archive"])
+    found=[]
+    for n in range(1,8):
+        day=(today+dt.timedelta(days=n)).isoformat()
+        for slot in SLOTS:
+            key=f"{day}_{slot}"
+            rows=[s for s in stories[slot] if s.get("publish_date")==day]
+            if not rows and key not in cuts:
+                status="archive_review" if key in archive else "missing"
+            else:
+                status="occupied" if len(rows)==1 and key in cuts else "conflict"
+            found.append((key,status))
+    return found
+
+def compile_draft(draft, key, used):
+    if set(draft) != {"title","hook","caption","place","object","lighting","beats","motion"}:
+        raise ValueError("Unexpected draft fields")
+    beats=draft["beats"]
+    if len(beats)!=6:
+        raise ValueError("Six scene beats required")
+    # Require explicit cause -> effect chain; this checks linkage, not truth.
+    stages=("anomaly","clue","test","consequence","decision","payoff")
+    for i,b in enumerate(beats):
+        if set(b)!={"stage","cause","effect","long","short","action","camera"} or b["stage"]!=stages[i]:
+            raise ValueError("Invalid dramatic stage")
+        if not b["cause"] or not b["effect"] or b["cause"]==b["effect"]:
+            raise ValueError("Missing or circular causal beat")
+        if i and b["cause"]!=beats[i-1]["effect"]:
+            raise ValueError("Disconnected causal beat")
+        if not all(b[k].endswith((".","?","!")) for k in ("short","long")):
+            raise ValueError("Each beat must be complete sentences")
+    if len({b["effect"] for b in beats})!=6:
+        raise ValueError("Repeated causal result")
+    # The same action, camera, fixed location, prop and lighting serve both versions.
+    canon={"place":draft["place"],"object":draft["object"]}
+    result=[]
+    for variant in ("long","short"):
+        shots=[]
+        for b in beats:
+            prompt=", ".join([b["action"],b["camera"],*canon.values(),draft["lighting"],
+                              "realistic single film still, no text"])
+            # Conservative authoring budget; actual tokenizer is checked at render.
+            if len(prompt.split())>37 or len(prompt)>245:
+                raise ValueError("Overloaded visual prompt")
+            shots.append({"action":b["action"],"camera":b["camera"],"prompt":prompt,
+                          "references":["place","object"],"narration":b[variant],
+                          **({"location":canon["place"],"lighting":draft["lighting"],
+                              "emotion":"dread","framing":b["camera"],"wardrobe":"not visible",
+                              "characters":"none visible","objects":canon["object"]} if variant=="short" else {})})
+        story={"title":draft["title"],"hook":draft["hook"],"caption":draft["caption"],
+               "narration":" ".join(b[variant] for b in beats),"scenes":[s["prompt"] for s in shots],
+               "storyboard":{"version":1,"continuity":canon,"shots":shots},
+               "image_seed_base":seed(key+variant,used),"editorial_engine":"causal-v1"}
+        if variant=="long":
+            story.update(publish_date=key[:10],editorial_protocol="scene-first-v1",cover_scene_index=0)
+            validate_story_length(story); scene_first.split(story); caption_copy.validate_copy(story)
+        else:
+            story.update(format="cinematic-5",episode_number=0); validate_cut(story)
+        validate_storyboard(story);result.append(story)
+    return result
+
+def stage(root, key, draft, today, blocked=()):
+    if dict(inventory(root,today)).get(key)!="missing" or key in blocked:
+        raise ValueError("Slot occupied, protected, not future or reserved for Archive")
+    day,slot=key.split("_")
+    receipt=day+("_09" if slot=="09" else "")+".json"
+    if any((root/"docs"/folder/receipt).exists() for folder in ("pending","published")):
+        raise ValueError("Receipt or pending intent exists")
+    catalogs={s:read(root,p) for s,p in SLOTS.items()}
+    cuts=read(root,"cinematic5/scheduled.json"); index=read(root,"story_motion/index.json")
+    history=[*catalogs["09"],*catalogs["21"],*read(root,"stories.archive.json")]
+    used={s.get("image_seed_base") for s in [*history,*cuts.values()]}
+    story,cut=compile_draft(draft,key,used)
+    for old in history:
+        if norm(old["title"])==norm(story["title"]):
+            raise ValueError("Reused title")
+        a,b=shingles(old["narration"]),shingles(story["narration"])
+        if a and b and len(a&b)/min(len(a),len(b))>=.18:
+            raise ValueError("Excessive narrative overlap")
+    motion=draft["motion"]
+    if set(motion)!={"shot","cue","asset"} or type(motion["shot"]) is not int or not 1<=motion["shot"]<=6:
+        raise ValueError("Invalid motion contract")
+    i=motion["shot"]-1; asset=motion["asset"]
+    if not re.fullmatch(r"[a-z0-9-]+\.mp4",asset):
+        raise ValueError("Invalid motion filename")
+    path=root/"story_motion/assets"/asset
+    if not path.is_file() or path.is_symlink():raise ValueError("Missing original animation")
+    story_motion._duration(path)
+    digest=hashlib.sha256(path.read_bytes()).hexdigest()
+    if any(x["sha256"]==digest or x["asset"]==asset for row in index.values() for x in row["clips"]):
+        raise ValueError("Reused animation")
+    index[story["title"]]={"version":1,"clips":[{"shot":i+1,"cue":motion["cue"],
+      "action":story["storyboard"]["shots"][i]["action"],"asset":asset,"sha256":digest}]}
+    # Validate in isolated staging when called from CLI; no Git publication here.
+    catalogs[slot].append(story);cuts[key]=cut
+    changes={SLOTS[slot]:catalogs[slot],"cinematic5/scheduled.json":cuts,"story_motion/index.json":index}
+    old={p:(root/p).read_bytes() for p in changes}
+    try:
+        for p,data in changes.items():
+            (root/p).write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        issues=inspect(dt.date.fromisoformat(day),1,(slot,),root=root)
+        if issues:raise ValueError(str(issues))
+        story_motion.identities(story,root)
+    except BaseException:
+        for p,data in old.items():(root/p).write_bytes(data)
+        raise
+    return changes
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--root",type=Path,default=ROOT)
+    p.add_argument("--today",type=dt.date.fromisoformat,default=dt.datetime.now(ZoneInfo("Europe/Madrid")).date())
+    p.add_argument("--draft",type=Path);p.add_argument("--slot")
+    args=p.parse_args()
+    if args.draft:
+        if not args.slot:p.error("--slot required")
+        stage(args.root,args.slot,json.loads(args.draft.read_text()),args.today)
+    else:
+        print(json.dumps(inventory(args.root,args.today),ensure_ascii=False))
+if __name__=="__main__":main()

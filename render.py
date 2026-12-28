@@ -239,6 +239,7 @@ def generate_images(story, out, *, model_revision=None):
     if semantic not in ('0', '1'):
         raise ValueError('Invalid semantic ranking mode')
     from scripts.visual_feedback import load_prior, semantic_targets, targeted_prompt
+    from scripts import editorial_fidelity
     authored = None
     if 'storyboard' in story:
         from scripts.storyboard import validate_storyboard
@@ -262,7 +263,9 @@ def generate_images(story, out, *, model_revision=None):
             revision = os.getenv('UMBRAL_CLIP_REVISION') or model_info(MODEL, timeout=30).sha
             if not revision or len(revision) != 40:
                 raise RuntimeError('Cannot pin semantic model')
-            ranker = SceneRanker(semantic_targets(authored, story["storyboard"]["continuity"]), revision)
+            targets = (editorial_fidelity.target_prompts(authored, story["storyboard"]["continuity"])
+                       if editorial_fidelity.enabled(story) else semantic_targets(authored, story["storyboard"]["continuity"]))
+            ranker = SceneRanker(targets, revision)
         except Exception as exc:
             if strict_semantic:
                 raise
@@ -295,6 +298,7 @@ def generate_images(story, out, *, model_revision=None):
         cast = authored[i].get('visible_cast', []) if authored else []
         # An image embedding of a group cannot tell which person belongs to a role.
         role = cast[0] if len(cast) == 1 else None
+        reference_key = role or editorial_fidelity.appearance_key(story, authored[i] if authored else None)
         rank_shot = ranker is not None and (strict_semantic or rank_all or role is not None)
         allow_action_retry = rank_shot and not strict_semantic
         attempt_limit = min(max_attempts, 2) if allow_action_retry or reserve_qa else max_attempts
@@ -355,7 +359,7 @@ def generate_images(story, out, *, model_revision=None):
                 target, margin, appearance = None, None, None
                 if not reasons:
                     try:
-                        if role is None:
+                        if reference_key is None:
                             target, margin = ranker.score(image, i)
                         else:
                             target, margin, appearance = ranker.measure(image, i)
@@ -365,7 +369,7 @@ def generate_images(story, out, *, model_revision=None):
                         # Preserve the unaided long cut if model inference fails.
                         pass
                 try:
-                    similarity = appearance_similarity(role_references.get(role), appearance)
+                    similarity = appearance_similarity(role_references.get(reference_key), appearance)
                 except ValueError:
                     similarity, appearance = None, None
                 attempts.append({'seed': seed, 'score': score, 'reasons': reasons,
@@ -413,9 +417,9 @@ def generate_images(story, out, *, model_revision=None):
                     raise
             best_image = candidates[selected]
             best_score, best_reasons = attempts[selected]['score'], []
-            if semantic_match and role is not None and appearances[selected] is not None:
+            if semantic_match and reference_key is not None and appearances[selected] is not None:
                 # The first matching view stays the reference for that character.
-                role_references.setdefault(role, appearances[selected])
+                role_references.setdefault(reference_key, appearances[selected])
         if best_reasons:
             # Do not silently publish an objectively defective frame.
             raise RuntimeError(f'Imagen {i + 1} sin candidato válido tras '

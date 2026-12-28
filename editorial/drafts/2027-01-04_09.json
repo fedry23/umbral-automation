@@ -1,0 +1,69 @@
+{
+  "title": "El cajón de las muestras",
+  "hook": "El cajón salió del mueble cerrado.",
+  "caption": "Un cajón de muestras se abre siempre que falta algo en su interior.\n\n¿Volverías a cerrarlo?\n\nSigue a Umbral para más relatos de lugares que parecen seguros.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+  "place": "old sample cabinet",
+  "object": "oak drawer with brass pull",
+  "lighting": "muted warm light",
+  "motion": {
+    "shot": 3,
+    "cue": "El cajón salió unos centímetros.",
+    "asset": "editorial-drawer-202701.mp4"
+  },
+  "beats": [
+    {
+      "stage": "anomaly",
+      "cause": "inventario",
+      "effect": "abre",
+      "long": "El cajón salió del mueble cerrado. Catalogaba las muestras de una antigua carpintería antes de tirar los muebles. Todos tenían los tiradores cubiertos por polvo.",
+      "short": "El cajón salió del mueble cerrado. Catalogaba muestras antiguas.",
+      "action": "Oak drawer slightly open from cabinet",
+      "camera": "front closeup"
+    },
+    {
+      "stage": "clue",
+      "cause": "abre",
+      "effect": "falta",
+      "long": "Dentro había seis muestras cuadradas de distintos barnices. Vi un séptimo espacio marcado por una silueta limpia en el polvo, junto a una astilla de madera.",
+      "short": "Seis muestras y un hueco limpio en el polvo.",
+      "action": "Open drawer with empty square in dust",
+      "camera": "overhead closeup"
+    },
+    {
+      "stage": "test",
+      "cause": "falta",
+      "effect": "regresa",
+      "long": "Guardé una muestra en mi bolsillo para etiquetarla. El cajón salió unos centímetros. Cuando la devolví, se cerró hasta quedar enrasado con el mueble.",
+      "short": "Retiré una muestra. El cajón salió. Al devolverla se cerró.",
+      "action": "Oak drawer slides outward from cabinet",
+      "camera": "fixed side closeup"
+    },
+    {
+      "stage": "consequence",
+      "cause": "regresa",
+      "effect": "astilla",
+      "long": "La astilla era del mismo barniz que quedaba en el hueco. La recogí pensando que la pieza perdida se había partido y coloqué allí la astilla.",
+      "short": "Coloqué la astilla en el hueco de la muestra perdida.",
+      "action": "Wood splinter in empty dusty sample square",
+      "camera": "macro closeup"
+    },
+    {
+      "stage": "decision",
+      "cause": "astilla",
+      "effect": "vacío",
+      "long": "El cajón no se cerró. Entonces vi que el hueco limpio había cambiado de forma. Ya no era cuadrado: reproducía la palma de mi mano.",
+      "short": "El hueco dejó de ser cuadrado. Parecía mi palma.",
+      "action": "Palm-shaped clean patch inside open drawer",
+      "camera": "overhead closeup"
+    },
+    {
+      "stage": "payoff",
+      "cause": "vacío",
+      "effect": "dedos",
+      "long": "Apoyé la mano por un instante, convencido de que así se cerraría. El tirador avanzó hacia dentro. La madera atrapó mis dedos y el cajón por fin quedó inmóvil.",
+      "short": "Apoyé la mano. El cajón se cerró con mis dedos dentro.",
+      "action": "Closed drawer with fingers trapped at rim",
+      "camera": "tight front closeup"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "title": "El separador de hierro",
+  "hook": "El sujetalibros avanzó por sí solo.",
+  "caption": "En el depósito, el hierro se desplaza para cerrar un hueco que nadie debería ocupar.\n\n¿Devolverías el volumen a su sitio?\n\nSigue a Umbral para descubrir qué esconden los objetos corrientes.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+  "place": "dusty library shelf",
+  "object": "black iron bookend",
+  "lighting": "warm desk lamp",
+  "motion": {
+    "shot": 3,
+    "cue": "El sujetalibros avanzó hasta tocar el volumen.",
+    "asset": "editorial-bookend-202701.mp4"
+  },
+  "beats": [
+    {
+      "stage": "anomaly",
+      "cause": "hallazgo",
+      "effect": "hueco",
+      "long": "El sujetalibros avanzó por sí solo. Me habían encargado contar los libros del depósito municipal antes de trasladarlos a otra sala. Quedaba un hueco vacío.",
+      "short": "El sujetalibros avanzó por sí solo. Contaba libros en el depósito.",
+      "action": "Iron bookend sliding toward empty shelf gap",
+      "camera": "shelf-level closeup"
+    },
+    {
+      "stage": "clue",
+      "cause": "hueco",
+      "effect": "marca",
+      "long": "Junto al hueco había un libro con el lomo hundido y dos surcos recientes en la madera. El hierro encajaba exactamente en ellos.",
+      "short": "Un libro hundido tenía dos surcos recientes debajo.",
+      "action": "Dented book beside two fresh shelf grooves",
+      "camera": "overhead closeup"
+    },
+    {
+      "stage": "test",
+      "cause": "marca",
+      "effect": "prueba",
+      "long": "Extraje el libro para medir los surcos. El sujetalibros avanzó hasta tocar el volumen. Lo estaba empujando contra mi mano, lentamente, sin detenerse.",
+      "short": "Saqué el libro. El hierro avanzó contra mi mano.",
+      "action": "Iron bookend closes gap against book",
+      "camera": "fixed side closeup"
+    },
+    {
+      "stage": "consequence",
+      "cause": "prueba",
+      "effect": "presion",
+      "long": "Dejé caer el libro y el hierro paró. En la tapa apareció una hendidura nueva, del mismo ancho que mi dedo índice todavía entumecido.",
+      "short": "Solté el volumen. Apareció una marca de mi dedo.",
+      "action": "Fresh indentation on book beside iron edge",
+      "camera": "macro closeup"
+    },
+    {
+      "stage": "decision",
+      "cause": "presion",
+      "effect": "reponer",
+      "long": "Pensé que si rellenaba el hueco acabaría la presión. Coloqué el volumen entre el resto y el sujetalibros volvió a su surco original.",
+      "short": "Repuse el libro. El hierro retrocedió al surco.",
+      "action": "Restored book flush with iron bookend",
+      "camera": "shelf-level closeup"
+    },
+    {
+      "stage": "payoff",
+      "cause": "reponer",
+      "effect": "mano",
+      "long": "Apagué la lámpara. Antes de cerrar vi que el hueco no había desaparecido: ahora estaba entre los libros y tenía la silueta exacta de mi mano abierta.",
+      "short": "El hueco seguía allí. Tenía la forma de mi mano.",
+      "action": "Hand-shaped gap between books beside bookend",
+      "camera": "straight-on closeup"
+    }
+  ]
+}

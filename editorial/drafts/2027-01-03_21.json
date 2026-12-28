@@ -1,0 +1,69 @@
+{
+  "title": "La rejilla de inspección",
+  "hook": "La rejilla se levantó sin corriente.",
+  "caption": "La rejilla de un conducto seco se abre al escuchar un golpe.\n\n¿Repetirías el golpe para comprobarlo?\n\nComparte la historia con alguien que no soporte los ruidos de casa.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+  "place": "basement concrete floor",
+  "object": "ribbed steel vent flap",
+  "lighting": "cold side light",
+  "motion": {
+    "shot": 3,
+    "cue": "La rejilla se levantó sobre su bisagra.",
+    "asset": "editorial-shutter-202701.mp4"
+  },
+  "beats": [
+    {
+      "stage": "anomaly",
+      "cause": "inventario",
+      "effect": "movimiento",
+      "long": "La rejilla se levantó sin corriente. Estaba vaciando el sótano de un supermercado y debía fotografiar los conductos antes de que los albañiles cubrieran el suelo.",
+      "short": "La rejilla se levantó sin corriente. Fotografiaba los conductos vacíos del sótano.",
+      "action": "Steel vent flap lifting slightly from floor",
+      "camera": "low closeup"
+    },
+    {
+      "stage": "clue",
+      "cause": "movimiento",
+      "effect": "eco",
+      "long": "Debajo no había ventilador, solo un conducto seco. Una de las nervaduras tenía tres pequeñas abolladuras alineadas. Golpeé una de ellas con el mango de la escoba.",
+      "short": "Vi tres abolladuras. Golpeé una con el mango de la escoba.",
+      "action": "Three dents on ribbed steel vent flap",
+      "camera": "macro closeup"
+    },
+    {
+      "stage": "test",
+      "cause": "eco",
+      "effect": "sube",
+      "long": "La rejilla se levantó sobre su bisagra. Del conducto llegó un golpe idéntico al mío. La cerré y el sonido cesó de golpe.",
+      "short": "Se levantó. El conducto devolvió exactamente mi golpe.",
+      "action": "Hinged vent flap opens above dark recess",
+      "camera": "fixed side closeup"
+    },
+    {
+      "stage": "consequence",
+      "cause": "sube",
+      "effect": "tres",
+      "long": "Probé con dos golpes juntos. Volvieron dos golpes. Entonces oí un tercero sin haber tocado el metal. La rejilla quedó abierta y apareció otra abolladura.",
+      "short": "Di dos golpes. Regresó un tercero y otra abolladura.",
+      "action": "New dent on open metal flap",
+      "camera": "overhead closeup"
+    },
+    {
+      "stage": "decision",
+      "cause": "tres",
+      "effect": "silencio",
+      "long": "Me alejé despacio para no hacer ruido. La rejilla se cerró. Pensé que aquello solo podía repetir lo que oyera mientras estuviera levantada.",
+      "short": "Me alejé sin ruido. La rejilla se cerró.",
+      "action": "Closed vent flap flush with concrete floor",
+      "camera": "medium closeup"
+    },
+    {
+      "stage": "payoff",
+      "cause": "silencio",
+      "effect": "latido",
+      "long": "Al pasar junto a ella contuve la respiración. Se levantó igualmente. Desde el conducto llegó el sonido de mi corazón, cada vez más lento. Otra abolladura empezó a hundirse.",
+      "short": "Se abrió con mi latido. El sonido empezó a ralentizarse.",
+      "action": "Deepening dent in raised steel flap",
+      "camera": "tight closeup"
+    }
+  ]
+}

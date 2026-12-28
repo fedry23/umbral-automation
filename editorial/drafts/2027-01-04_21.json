@@ -1,0 +1,69 @@
+{
+  "title": "El rodillo de la cinta",
+  "hook": "El rodillo giró sin mover la cinta.",
+  "caption": "Un rodillo aislado gira y deja una raya que no debería existir.\n\n¿Te quedarías para comprobar la siguiente vuelta?\n\nComparte con quien haya trabajado con maquinaria parada.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+  "place": "quiet conveyor workshop",
+  "object": "steel roller with red stripe",
+  "lighting": "cool industrial light",
+  "motion": {
+    "shot": 3,
+    "cue": "El rodillo recorrió el carril.",
+    "asset": "editorial-roller-202701.mp4"
+  },
+  "beats": [
+    {
+      "stage": "anomaly",
+      "cause": "revisión",
+      "effect": "giro",
+      "long": "El rodillo giró sin mover la cinta. Retiraba piezas de una línea de embalaje desconectada desde hacía meses. Había dejado ese rodillo suelto sobre un carril.",
+      "short": "El rodillo giró sin mover la cinta. La línea estaba desconectada.",
+      "action": "Loose steel roller turning on isolated track",
+      "camera": "side closeup"
+    },
+    {
+      "stage": "clue",
+      "cause": "giro",
+      "effect": "raya",
+      "long": "Tenía una franja roja de pintura y el carril presentaba una mancha roja a intervalos regulares. Coincidían exactamente con el perímetro de la pieza.",
+      "short": "Una franja roja coincidía con marcas del carril.",
+      "action": "Red stripe on roller beside repeated rail marks",
+      "camera": "overhead closeup"
+    },
+    {
+      "stage": "test",
+      "cause": "raya",
+      "effect": "recorre",
+      "long": "Lo coloqué sobre la primera mancha para medir la distancia. El rodillo recorrió el carril. Su raya roja dejó una marca nueva al final.",
+      "short": "Lo coloqué sobre una marca. Recorrió el carril.",
+      "action": "Steel roller travels along track leaving red mark",
+      "camera": "fixed side closeup"
+    },
+    {
+      "stage": "consequence",
+      "cause": "recorre",
+      "effect": "salta",
+      "long": "Levanté el rodillo y lo dejé en el suelo. Giró igualmente. Al completar una vuelta apareció una mancha roja enfrente, sobre mi propia bota izquierda.",
+      "short": "En el suelo volvió a rodar. Marcó mi bota.",
+      "action": "Red stripe on roller beside freshly stained boot",
+      "camera": "low closeup"
+    },
+    {
+      "stage": "decision",
+      "cause": "salta",
+      "effect": "limpia",
+      "long": "Intenté quitar la pintura con un trapo. No era pintura fresca: la mancha estaba por debajo del cuero. Me quité la bota y retrocedí.",
+      "short": "La raya estaba debajo del cuero. Me quité la bota.",
+      "action": "Discarded boot beside red-striped roller",
+      "camera": "floor-level closeup"
+    },
+    {
+      "stage": "payoff",
+      "cause": "limpia",
+      "effect": "marca",
+      "long": "El rodillo dio otra vuelta y paró. En mi calcetín apareció una raya roja idéntica, a la altura de la marca anterior. Todavía no había tocado mi pie.",
+      "short": "Giró otra vez. La raya apareció en mi calcetín.",
+      "action": "Red-striped roller stopped beside stained sock",
+      "camera": "tight low closeup"
+    }
+  ]
+}
