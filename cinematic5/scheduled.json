@@ -8565,5 +8565,134 @@
     "editorial_engine": "causal-v1",
     "format": "cinematic-5",
     "episode_number": 0
+  },
+  "2027-01-04_09": {
+    "title": "El cajón de las muestras",
+    "hook": "El cajón salió del mueble cerrado.",
+    "caption": "Un cajón de muestras se abre siempre que falta algo en su interior.\n\n¿Volverías a cerrarlo?\n\nSigue a Umbral para más relatos de lugares que parecen seguros.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+    "narration": "El cajón salió del mueble cerrado. Catalogaba muestras antiguas. Seis muestras y un hueco limpio en el polvo. Retiré una muestra. El cajón salió. Al devolverla se cerró. Coloqué la astilla en el hueco de la muestra perdida. El hueco dejó de ser cuadrado. Parecía mi palma. Apoyé la mano. El cajón se cerró con mis dedos dentro.",
+    "scenes": [
+      "Oak drawer slightly open from cabinet, front closeup, old sample cabinet, oak drawer with brass pull, muted warm light, realistic single film still, no text",
+      "Open drawer with empty square in dust, overhead closeup, old sample cabinet, oak drawer with brass pull, muted warm light, realistic single film still, no text",
+      "Oak drawer slides outward from cabinet, fixed side closeup, old sample cabinet, oak drawer with brass pull, muted warm light, realistic single film still, no text",
+      "Wood splinter in empty dusty sample square, macro closeup, old sample cabinet, oak drawer with brass pull, muted warm light, realistic single film still, no text",
+      "Palm-shaped clean patch inside open drawer, overhead closeup, old sample cabinet, oak drawer with brass pull, muted warm light, realistic single film still, no text",
+      "Closed drawer with fingers trapped at rim, tight front closeup, old sample cabinet, oak drawer with brass pull, muted warm light, realistic single film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "old sample cabinet",
+        "object": "oak drawer with brass pull"
+      },
+      "shots": [
+        {
+          "action": "Oak drawer slightly open from cabinet",
+          "camera": "front closeup",
+          "prompt": "Oak drawer slightly open from cabinet, front closeup, old sample cabinet, oak drawer with brass pull, muted warm light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "El cajón salió del mueble cerrado. Catalogaba muestras antiguas.",
+          "location": "old sample cabinet",
+          "lighting": "muted warm light",
+          "emotion": "dread",
+          "framing": "front closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "oak drawer with brass pull"
+        },
+        {
+          "action": "Open drawer with empty square in dust",
+          "camera": "overhead closeup",
+          "prompt": "Open drawer with empty square in dust, overhead closeup, old sample cabinet, oak drawer with brass pull, muted warm light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Seis muestras y un hueco limpio en el polvo.",
+          "location": "old sample cabinet",
+          "lighting": "muted warm light",
+          "emotion": "dread",
+          "framing": "overhead closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "oak drawer with brass pull"
+        },
+        {
+          "action": "Oak drawer slides outward from cabinet",
+          "camera": "fixed side closeup",
+          "prompt": "Oak drawer slides outward from cabinet, fixed side closeup, old sample cabinet, oak drawer with brass pull, muted warm light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Retiré una muestra. El cajón salió. Al devolverla se cerró.",
+          "location": "old sample cabinet",
+          "lighting": "muted warm light",
+          "emotion": "dread",
+          "framing": "fixed side closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "oak drawer with brass pull"
+        },
+        {
+          "action": "Wood splinter in empty dusty sample square",
+          "camera": "macro closeup",
+          "prompt": "Wood splinter in empty dusty sample square, macro closeup, old sample cabinet, oak drawer with brass pull, muted warm light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Coloqué la astilla en el hueco de la muestra perdida.",
+          "location": "old sample cabinet",
+          "lighting": "muted warm light",
+          "emotion": "dread",
+          "framing": "macro closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "oak drawer with brass pull"
+        },
+        {
+          "action": "Palm-shaped clean patch inside open drawer",
+          "camera": "overhead closeup",
+          "prompt": "Palm-shaped clean patch inside open drawer, overhead closeup, old sample cabinet, oak drawer with brass pull, muted warm light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "El hueco dejó de ser cuadrado. Parecía mi palma.",
+          "location": "old sample cabinet",
+          "lighting": "muted warm light",
+          "emotion": "dread",
+          "framing": "overhead closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "oak drawer with brass pull"
+        },
+        {
+          "action": "Closed drawer with fingers trapped at rim",
+          "camera": "tight front closeup",
+          "prompt": "Closed drawer with fingers trapped at rim, tight front closeup, old sample cabinet, oak drawer with brass pull, muted warm light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Apoyé la mano. El cajón se cerró con mis dedos dentro.",
+          "location": "old sample cabinet",
+          "lighting": "muted warm light",
+          "emotion": "dread",
+          "framing": "tight front closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "oak drawer with brass pull"
+        }
+      ]
+    },
+    "image_seed_base": 68645248,
+    "editorial_engine": "causal-v1",
+    "format": "cinematic-5",
+    "episode_number": 0
   }
 }

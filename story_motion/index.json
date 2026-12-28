@@ -370,5 +370,17 @@
         "sha256": "04d9b43af7a61ae1e65787364fc17195f7e99d200b049fb596e3752aa149d51b"
       }
     ]
+  },
+  "El cajón de las muestras": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "El cajón salió unos centímetros.",
+        "action": "Oak drawer slides outward from cabinet",
+        "asset": "editorial-drawer-202701.mp4",
+        "sha256": "f2a78cddfdf49f5b8ee787003f95fa7f4e915001c997ae471e0054da5520a793"
+      }
+    ]
   }
 }
