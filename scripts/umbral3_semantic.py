@@ -25,13 +25,19 @@ def choose_candidate(candidates):
     if not valid:
         raise RuntimeError("No technically valid candidate with positive target-shot margin")
     best = max(valid)
-    # Appearance is a tie-breaker, never a way to rescue the wrong shot.
-    near = [(key, i) for key, i in valid if key[0] >= best[0][0] - 0.75
-            and isinstance(candidates[i].get("reference_similarity"), (int, float))
-            and math.isfinite(candidates[i]["reference_similarity"])]
-    if not near:
-        return best[1]
-    return max(near, key=lambda entry: (candidates[entry[1]]["reference_similarity"], entry[0]))[1]
+    # A product photo should not win a close tie with an equally relevant
+    # horror still. Neither look nor appearance can rescue the wrong action.
+    near = [(key, i) for key, i in valid if key[0] >= best[0][0] - 0.75]
+    def tie(entry):
+        key, i = entry
+        look = candidates[i].get("horror_margin")
+        similarity = candidates[i].get("reference_similarity")
+        if look is not None and not math.isfinite(look):
+            raise ValueError("Non-finite visual style result")
+        if not isinstance(similarity, (int, float)) or not math.isfinite(similarity):
+            similarity = -2
+        return (look is not None and look > 0, similarity, key)
+    return max(near, key=tie)[1]
 
 
 def appearance_similarity(reference, candidate):
@@ -57,7 +63,9 @@ class SceneRanker:
         self.prompts = list(prompts)
         if len(self.prompts) < 2:
             raise ValueError("Semantic ranking needs competing scenes")
-        tokens = self.processor.tokenizer(self.prompts, padding=True, truncation=False, return_tensors="pt")
+        from scripts.editorial_fidelity import LOOK
+        tokens = self.processor.tokenizer([*self.prompts, *LOOK], padding=True, truncation=False,
+                                          return_tensors="pt")
         if tokens["input_ids"].shape[1] > self.model.config.text_config.max_position_embeddings:
             raise ValueError("Semantic prompt exceeds token limit")
         self.tokens = tokens
@@ -67,6 +75,10 @@ class SceneRanker:
         return target, margin
 
     def measure(self, image, index):
+        target, margin, _, appearance = self.measure_scene(image, index)
+        return target, margin, appearance
+
+    def measure_scene(self, image, index):
         # Letterbox so the portrait composition is not silently center-cropped.
         from PIL import ImageOps
         square = ImageOps.pad(image.convert("RGB"), (224, 224), color=(127, 127, 127))
@@ -75,8 +87,15 @@ class SceneRanker:
             output = self.model(**self.tokens, **inputs)
             logits = output.logits_per_image[0].tolist()
             appearance = output.image_embeds[0].tolist()
-        target = float(logits[index])
-        competitors = [float(v) for i, v in enumerate(logits) if i != index]
-        if not all(math.isfinite(v) for v in [target, *competitors]):
-            raise ValueError("Non-finite CLIP logits")
-        return target, target - max(competitors), appearance
+        return (*separate_scores(logits, len(self.prompts), index), appearance)
+
+
+def separate_scores(logits, count, index):
+    """Keep the photographic look comparison separate from scene competition."""
+    if len(logits) != count + 3 or not 0 <= index < count or count < 2:
+        raise ValueError("Incomplete scene/lighting comparison")
+    if not all(math.isfinite(v) for v in logits):
+        raise ValueError("Non-finite CLIP logits")
+    target = logits[index]
+    competitors = [v for i, v in enumerate(logits[:count]) if i != index]
+    return target, target - max(competitors), logits[count] - max(logits[count+1:])

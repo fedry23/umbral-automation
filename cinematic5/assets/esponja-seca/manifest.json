@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "title": "La esponja seca",
+  "scripts": {
+    "full": "d3d60acd54ed2441241e0e90c7c778b74908320ee2e21e2b5a5dba90d4e557e5",
+    "short": "98dac96f67d7273f3f07e9faf1323989401195e2dfb1d1ee783d56c1ed27c553"
+  },
+  "assets": [
+    {
+      "file": "01.jpg",
+      "action": "Yellow dry sponge swelling on a white sink",
+      "sha256": "7e5d37e01f03f851e773fb6971194a70160e95865219c72611f4ac97984248b5"
+    },
+    {
+      "file": "02.jpg",
+      "action": "Dry rectangular sponge over cracked empty sink",
+      "sha256": "0a4099a7cce0af74bef9162cb7f8046cc0f712a5dd1ab3440dadf22aa634bf21"
+    },
+    {
+      "file": "03.jpg",
+      "action": "Yellow sponge expands and releases dark water",
+      "sha256": "479e119f3a7f42569dbcde692deb217d670f3147e75565b1bd3b9deb60e90475"
+    },
+    {
+      "file": "04.jpg",
+      "action": "Dark water following a crack in the sink",
+      "sha256": "2c0f676b0ed7831af7e16e3f7c98d06a8444d7a66bef13fd17bd82d4294dd4ed"
+    },
+    {
+      "file": "05.jpg",
+      "action": "Brass ring lodged in the yellow sponge pores",
+      "sha256": "c4e436eca317930007888872e2ebbb7660a1691e222e95efcb89ae66d2e98f04"
+    },
+    {
+      "file": "06.jpg",
+      "action": "Shrunken yellow sponge beside a faint ring impression on the sink",
+      "sha256": "4c8fd916027f296231efe79e32220963fa714d3a4231f716a00c7ee4bd9d1d5c"
+    }
+  ]
+}

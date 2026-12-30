@@ -48,13 +48,38 @@ conexión, informa de la franja pendiente y no altera producción.
    Las reservas interactivas y Archivo se mantienen mediante su flujo autorizado,
    no se crean votos o datos factuales con el generador de ficción.
 
-## Fidelidad
+## Fidelidad de las imágenes
 
-Los clips 3D son planos de acción propios, no recreaciones de personas reales.
-El nuevo perfil de autoría conserva un objeto canónico en ambas versiones.
-La selección CLIP existente compara acciones; causal-v1 añade el objeto concreto
-a los objetivos y usa similitud de apariencia del objeto como desempate de
-candidatos con margen positivo. CLIP no garantiza anatomía ni continuidad:
-la similitud es de fotograma completo y no una prueba de identidad. No se
-modifican los bloqueos, política de publicación, modelos de difusión, costes,
-intentos ni recibos. Los Reels finales se verifican en el flujo habitual.
+Cada acción describe lo que se ve en ese momento del relato. En un borrador
+`causal-v1`, usa `"show_object": false` cuando el objeto ya no aparece.
+El campo opcional `reveal_cue` contiene una frase literal y única del plano
+largo a partir del segundo. El montaje espera al bloque de subtítulos que la
+contiene antes de cambiar de imagen. El audio y los insertos físicos mantienen
+sus tiempos originales. La precisión es la del bloque de voz.
+
+En las historias con `scene-first-v1` o `causal-v1`, cada intento generado
+conserva acción, referencias visibles y dirección de terror dentro del límite
+del modelo. CLIP compara la acción con las demás escenas por separado del
+ambiente. El plano debe superar a todos los demás. Entre candidatos cercanos
+se favorecen el aspecto cinematográfico de terror y la continuidad visual.
+La comparación no garantiza la anatomía ni la identidad de un objeto.
+Si se agotan los intentos sin coincidencia, el render falla y deja el
+detalle en `image_quality_report.json`.
+
+### Secuencias revisadas
+
+Los diez relatos del 31 de diciembre de 2026 al 4 de enero de 2027 llevan
+seis imágenes originales por relato. Para añadir un juego ya revisado,
+registra su nombre en `scripts.archive_art.STORY_SEQUENCES` y en
+`visual_pack` de ambas versiones. En `cinematic5/assets/<nombre>/`, guarda
+los JPEG verticales de 576 × 1024 de `01.jpg` a `06.jpg`. El manifiesto v2
+asocia cada nombre de archivo con su acción y su SHA-256. Sus claves
+`scripts.full` y `scripts.short` se calculan con `sequence_digest` para
+cada guion. Comprueba el montaje antes de actualizar estas huellas.
+El corte interno puede omitir acciones y conserva su orden.
+
+La revisión previa comprueba archivos y guiones. El render carga los planos
+verificados sin recurrir al modelo de imagen. Las secuencias quedan vinculadas
+al texto y las marcas concretas. Una imagen de otra acción, un archivo alterado
+o un guion distinto detienen el montaje. No se asigna aprobación humana mediante
+una puntuación automática.

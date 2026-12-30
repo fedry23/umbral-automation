@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "title": "La palanca de la compuerta",
+  "scripts": {
+    "full": "1fe5ef2ac4cbb31bef3baef8f2462712537c08001e898b03345f66b240842498",
+    "short": "d1a36743cad7f61860be4c200b2c0050aebdd5d0c49c085e5200f665c603af5c"
+  },
+  "assets": [
+    {
+      "file": "01.jpg",
+      "action": "Red lever tilting over control housing",
+      "sha256": "71c2370935ecf6fbcfc314d0516036184ba0c4970b5d6c07e7c2775ad3cf6b46"
+    },
+    {
+      "file": "02.jpg",
+      "action": "Grease mark beside lever and severed cable",
+      "sha256": "a92761f457e1ab39dd2b07c37047c7add797bbece2cdb8d10fd00d2c3594a23f"
+    },
+    {
+      "file": "03.jpg",
+      "action": "Red lever pivots down against steel stop",
+      "sha256": "90bac0a0de27de95a42e6e478980af19708ffd4e41fd09acaa6dd3386c9d5369"
+    },
+    {
+      "file": "04.jpg",
+      "action": "Greasy thumbprint under red lever housing",
+      "sha256": "7c699f32f019149f9ceb6db4d54495da6ab8c3d4c587dddc8469f92bed70abe3"
+    },
+    {
+      "file": "05.jpg",
+      "action": "Two grease marks beside raised lever",
+      "sha256": "86e99b7234a91c6f3505b0fc700276509a5bc0c3ae6fef73171daed6565703a4"
+    },
+    {
+      "file": "06.jpg",
+      "action": "Blackened thumb curling into an open palm beside the lowered lever",
+      "sha256": "09785806ad75fe6036f0f0d8c603bea68529710da6f89861691d8edb1b8fd5ed"
+    }
+  ]
+}

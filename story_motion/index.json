@@ -282,8 +282,8 @@
         "shot": 3,
         "cue": "se hinchó hasta doblar su altura",
         "action": "Yellow sponge expands and releases dark water",
-        "asset": "esponja-dic25.mp4",
-        "sha256": "fd1c67b808f6c3bcdb4947e3927ea0f1fa586aa5612bc5b8668883b6a8e9d1b9"
+        "asset": "nocturno-esponja.mp4",
+        "sha256": "8b890e8d7ebae69edf8ea099e28d0f1c20118720aa68105ba5deb786b693e911"
       }
     ]
   },
@@ -294,8 +294,8 @@
         "shot": 3,
         "cue": "el péndulo empezó a oscilar",
         "action": "Brass pendulum swings while clock hands remain fixed",
-        "asset": "pendulo-dic25.mp4",
-        "sha256": "0e87db554976cbd27e362245eb4a0c85465a01bf40ee6f93a409301559171df2"
+        "asset": "nocturno-pendulo.mp4",
+        "sha256": "6e00cfbfa0d46587bbf8b4aae5300559d176e55e5e87f4c11eb4599ab1cd52ea"
       }
     ]
   },
@@ -306,8 +306,8 @@
         "shot": 3,
         "cue": "El carrete giró",
         "action": "Spool turns and unwinds green thread across cardboard",
-        "asset": "carrete-dic25.mp4",
-        "sha256": "17070848a89567181a649af44c1fff946f2548eae8280de4e9a66a6b942f1afc"
+        "asset": "nocturno-carrete.mp4",
+        "sha256": "e272df3b2e48c4d869e69ac5356c56ebf2fa5a2131d77aeaa3928de411a8ff73"
       }
     ]
   },
@@ -318,8 +318,8 @@
         "shot": 3,
         "cue": "La plomada se inclinó más",
         "action": "Brass plumb bob swings sideways beyond a pencilled circle",
-        "asset": "plomada-dic25.mp4",
-        "sha256": "f08b62cb66294def8dc1bf4ffb8674d5d4e5a1ccaeb903ed7a77d7a82fdb53fd"
+        "asset": "nocturno-plomada.mp4",
+        "sha256": "f53e935e7b23e5feb9570aad476ac4cde7bdcb9db0910f848e28f1948edce0b2"
       }
     ]
   },
@@ -330,8 +330,8 @@
         "shot": 3,
         "cue": "El sujetalibros avanzó hasta tocar el volumen.",
         "action": "Iron bookend closes gap against book",
-        "asset": "editorial-bookend-202701.mp4",
-        "sha256": "bacd5af57bf256e257b7c8cad0b4c15b574bd2d9b5d184fbc913a3a47c4a1b61"
+        "asset": "nocturno-bookend.mp4",
+        "sha256": "41bd3c9d418a0aa9bdd906627e1d29dd71cb7e883835ffd2f39e2df557598dbe"
       }
     ]
   },
@@ -342,8 +342,8 @@
         "shot": 3,
         "cue": "La palanca bajó despacio hasta el tope.",
         "action": "Red lever pivots down against steel stop",
-        "asset": "editorial-lever-202701.mp4",
-        "sha256": "d3fa70478f4ef2653f2b460abe85f942e92a9492e1259199a1ecfa345e979634"
+        "asset": "nocturno-lever.mp4",
+        "sha256": "942ade734285ec0050ebdde2b4987e21c67c1efe4a18277a982ddbf0ab57e971"
       }
     ]
   },
@@ -354,8 +354,8 @@
         "shot": 3,
         "cue": "La cuña se deslizó hacia la derecha.",
         "action": "Oak wedge slides along concrete groove",
-        "asset": "editorial-wedge-202701.mp4",
-        "sha256": "dc9d12b67e825ecbb6c9a460764af9268936bf6be61ee6ad63063e127e73ca8a"
+        "asset": "nocturno-wedge.mp4",
+        "sha256": "f5267454a305f515c5efc7454b650fb4fdda63a2c447c9594014ad75778e3bac"
       }
     ]
   },
@@ -366,8 +366,8 @@
         "shot": 3,
         "cue": "La rejilla se levantó sobre su bisagra.",
         "action": "Hinged vent flap opens above dark recess",
-        "asset": "editorial-shutter-202701.mp4",
-        "sha256": "04d9b43af7a61ae1e65787364fc17195f7e99d200b049fb596e3752aa149d51b"
+        "asset": "nocturno-shutter.mp4",
+        "sha256": "2ca8ccc292df4769c91b1d5dc9c3213332416a7a8d7fbb1309827a2de0c5d16f"
       }
     ]
   },
@@ -378,8 +378,8 @@
         "shot": 3,
         "cue": "El cajón salió unos centímetros.",
         "action": "Oak drawer slides outward from cabinet",
-        "asset": "editorial-drawer-202701.mp4",
-        "sha256": "f2a78cddfdf49f5b8ee787003f95fa7f4e915001c997ae471e0054da5520a793"
+        "asset": "nocturno-drawer.mp4",
+        "sha256": "d63c6eea262f89db4925191665f37e8395837cb84f0bccc418c1d1a4b6f33ab2"
       }
     ]
   },
@@ -390,8 +390,8 @@
         "shot": 3,
         "cue": "El rodillo recorrió el carril.",
         "action": "Steel roller travels along track leaving red mark",
-        "asset": "editorial-roller-202701.mp4",
-        "sha256": "cbcac0c1bf6ccb0a385dc591f254ee130a3009e78464c2dd30b5126896e62fd4"
+        "asset": "nocturno-roller.mp4",
+        "sha256": "db2c20a47f60b3dbd24d6b9cbb11e5aabf5cc19f5918fbc76610f1dfb2d77824"
       }
     ]
   }

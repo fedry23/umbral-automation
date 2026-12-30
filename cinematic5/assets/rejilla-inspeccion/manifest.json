@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "title": "La rejilla de inspección",
+  "scripts": {
+    "full": "5363114922432708bd8feafc10f511906a6b043e8b319170799e04d725652e6a",
+    "short": "3c487c894ab7f2d9cfe35a81e7e6f90916da1f2740c6e243fe94927708459d4d"
+  },
+  "assets": [
+    {
+      "file": "01.jpg",
+      "action": "Steel vent flap lifting slightly from floor",
+      "sha256": "ed264e73fc3b9af5afdc7e339a4ec30e204da5fd18a82b50728f4a4859b74d35"
+    },
+    {
+      "file": "02.jpg",
+      "action": "Three dents on ribbed steel vent flap",
+      "sha256": "2cfa358f99372619857dcfa29754ebd924d4895b2809405c63df939261ac62d1"
+    },
+    {
+      "file": "03.jpg",
+      "action": "Hinged vent flap opens above dark recess",
+      "sha256": "7be4d5a24d41d168dd28ab91e276f3104822b24d5dca327bf580f8148606ad5c"
+    },
+    {
+      "file": "04.jpg",
+      "action": "Fourth fresh dent in a row on the open steel flap",
+      "sha256": "913f0137b547e275c5e4c462526f51920ae838de5529bbc30eac23b47908138b"
+    },
+    {
+      "file": "05.jpg",
+      "action": "Closed vent flap flush with concrete floor",
+      "sha256": "7999d436ad9db43a96ba27dd76d81527eea603e1f946108b50cd16bb5539d78b"
+    },
+    {
+      "file": "06.jpg",
+      "action": "Deepening dent in raised steel flap",
+      "sha256": "639e98b56069efcac67bb3c0f7f5e1869759935a869710d77e8f0c55528a5504"
+    }
+  ]
+}

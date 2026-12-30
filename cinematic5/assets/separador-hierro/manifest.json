@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "title": "El separador de hierro",
+  "scripts": {
+    "full": "f308c86b8be69ee49335c852cd9a1189960e0838148130184cd46193e85b1ebb",
+    "short": "cf86fdc6441fa6d2c29ac98fd25b0b89423a41daf161a058c59e8ab5d4e55d3a"
+  },
+  "assets": [
+    {
+      "file": "01.jpg",
+      "action": "Iron bookend sliding toward empty shelf gap",
+      "sha256": "5b20ad618fdef415bd48022cc2aa50723bb0d174c80c23a928e730e5718dcd1a"
+    },
+    {
+      "file": "02.jpg",
+      "action": "Dented book beside two fresh shelf grooves",
+      "sha256": "599f2e625005ab025f129725f02b9f0e18c420f60f38a7f5659eef66ffff3575"
+    },
+    {
+      "file": "03.jpg",
+      "action": "Iron bookend closes gap against book",
+      "sha256": "d099e34503d79e90199e49474c1cfbd8aee1b3d29c411bf45022e56513ad9b75"
+    },
+    {
+      "file": "04.jpg",
+      "action": "Fresh indentation on book beside iron edge",
+      "sha256": "3e28ebaa6a0982e82dbc36b74ab6be29244447e8501988ad60bf3e9bdc150966"
+    },
+    {
+      "file": "05.jpg",
+      "action": "Restored book flush with iron bookend",
+      "sha256": "d6af6d43162cffa3d1462bfd29a15fc4ebcae854107c42dc5f073fb448133c6f"
+    },
+    {
+      "file": "06.jpg",
+      "action": "Hand-shaped gap between books beside bookend",
+      "sha256": "eab2a43241a37433a4b6a95ac7464dc771fae04a3a6d90e185ab4dcd16af630f"
+    }
+  ]
+}

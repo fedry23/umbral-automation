@@ -3819,7 +3819,7 @@
       "Brass pendulum swings while clock hands remain fixed, frontal medium view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
       "Pencil touching the stopped brass pendulum, close side view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
       "Two fresh fingerprints on the glass case above old marks, close frontal view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
-      "Still brass pendulum leaning forward behind ticking clock hands, frontal close view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
+      "Two fingertips pressed against the glass in front of the brass pendulum, frontal close view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -3846,7 +3846,8 @@
           ],
           "camera": "macro detail",
           "narration": "El reloj estaba parado desde su muerte. En la madera había dos pequeñas marcas, donde mi abuelo apoyaba los dedos al darle cuerda cada mañana.",
-          "prompt": "Two dark finger marks on the wood below the case, macro detail, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Two dark finger marks on the wood below the case, macro detail, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "En la madera"
         },
         {
           "action": "Brass pendulum swings while clock hands remain fixed",
@@ -3856,7 +3857,8 @@
           ],
           "camera": "frontal medium view",
           "narration": "Apenas toqué el cristal, el péndulo empezó a oscilar sin que avanzaran las agujas. Cada vez que llegaba al extremo, regresaba más rápido.",
-          "prompt": "Brass pendulum swings while clock hands remain fixed, frontal medium view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Brass pendulum swings while clock hands remain fixed, frontal medium view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "el péndulo empezó"
         },
         {
           "action": "Pencil touching the stopped brass pendulum",
@@ -3876,24 +3878,27 @@
           ],
           "camera": "close frontal view",
           "narration": "Busqué un trapo para cubrir el reloj. En el cristal quedaron dos huellas frescas a la misma altura de las marcas de la madera.",
-          "prompt": "Two fresh fingerprints on the glass case above old marks, close frontal view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Two fresh fingerprints on the glass case above old marks, close frontal view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "En el cristal"
         },
         {
-          "action": "Still brass pendulum leaning forward behind ticking clock hands",
+          "action": "Two fingertips pressed against the glass in front of the brass pendulum",
           "references": [
             "place",
             "object"
           ],
           "camera": "frontal close view",
           "narration": "Saqué el lápiz. El péndulo se inclinó hacia mí y quedó inmóvil. Las agujas empezaron a avanzar. Las dos huellas tenían ahora mis propios dedos.",
-          "prompt": "Still brass pendulum leaning forward behind ticking clock hands, frontal close view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Two fingertips pressed against the glass in front of the brass pendulum, frontal close view, closed watch repair shop, small brass pendulum under a glass clock case, dim amber clockmaker lamp and cool grey glass, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "Las dos huellas"
         }
       ]
     },
     "image_seed_base": 2026123121,
     "publish_date": "2026-12-31",
     "editorial_protocol": "scene-first-v1",
-    "cover_scene_index": 0
+    "cover_scene_index": 0,
+    "visual_pack": "pendulo-escaparate"
   },
   {
     "title": "La plomada de latón",
@@ -3906,7 +3911,7 @@
       "Brass plumb bob swings sideways beyond a pencilled circle, fixed wide close view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
       "Wooden strip sliding towards a plaster wall below taut cord, low side view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
       "Brass weight on floor beside two pencilled circles, overhead view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
-      "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+      "Empty frayed beige cord pointing at the viewer above the attic stairs, tilted first person view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -3932,7 +3937,8 @@
           ],
           "camera": "overhead view",
           "narration": "La cuerda estaba atada a una viga. En el suelo había una marca circular de lápiz, justo debajo del lugar donde debía descansar la punta.",
-          "prompt": "Small pencilled circle below a hanging beige cord, overhead view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Small pencilled circle below a hanging beige cord, overhead view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "En el suelo"
         },
         {
           "action": "Brass plumb bob swings sideways beyond a pencilled circle",
@@ -3942,7 +3948,8 @@
           ],
           "camera": "fixed wide close view",
           "narration": "Sujetando el extremo, esperé a que se estabilizara. La plomada se inclinó más, cruzó el círculo del suelo y quedó suspendida con la cuerda tensa.",
-          "prompt": "Brass plumb bob swings sideways beyond a pencilled circle, fixed wide close view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Brass plumb bob swings sideways beyond a pencilled circle, fixed wide close view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "La plomada se inclinó"
         },
         {
           "action": "Wooden strip sliding towards a plaster wall below taut cord",
@@ -3961,23 +3968,26 @@
           ],
           "camera": "overhead view",
           "narration": "Solté la cuerda. El peso cayó de golpe. En el suelo vi otro círculo de lápiz, donde había estado apoyado mi pie mientras esperaba.",
-          "prompt": "Brass weight on floor beside two pencilled circles, overhead view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Brass weight on floor beside two pencilled circles, overhead view, unfinished attic with exposed timber beams, brass plumb bob hanging from a thin beige cord, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "En el suelo"
         },
         {
-          "action": "Empty beige cord stretched sideways towards the attic stairs",
+          "action": "Empty frayed beige cord pointing at the viewer above the attic stairs",
           "references": [
             "place"
           ],
-          "camera": "wide low view",
+          "camera": "tilted first person view",
           "narration": "Quise salir por la escalera. Noté que el suelo se inclinaba bajo mis botas. Miré arriba: la cuerda vacía apuntaba directamente hacia mi pecho.",
-          "prompt": "Empty beige cord stretched sideways towards the attic stairs, wide low view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Empty frayed beige cord pointing at the viewer above the attic stairs, tilted first person view, unfinished attic with exposed timber beams, dusty rose sunset with deep brown timber shadows, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "Miré arriba"
         }
       ]
     },
     "image_seed_base": 2027010121,
     "publish_date": "2027-01-01",
     "editorial_protocol": "scene-first-v1",
-    "cover_scene_index": 0
+    "cover_scene_index": 0,
+    "visual_pack": "plomada-laton"
   },
   {
     "title": "La palanca de la compuerta",
@@ -3990,7 +4000,7 @@
       "Red lever pivots down against steel stop, fixed closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
       "Greasy thumbprint under red lever housing, macro closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
       "Two grease marks beside raised lever, medium closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
-      "Lever against lower stop beside fresh grease print, low closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text"
+      "Blackened thumb curling into an open palm beside the lowered lever, low closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -4027,7 +4037,8 @@
             "place",
             "object"
           ],
-          "narration": "Subí la palanca para fotografiarla. La palanca bajó despacio hasta el tope. Al pasar por la raya se oyó un golpe dentro del tablero."
+          "narration": "Subí la palanca para fotografiarla. La palanca bajó despacio hasta el tope. Al pasar por la raya se oyó un golpe dentro del tablero.",
+          "reveal_cue": "La palanca bajó despacio"
         },
         {
           "action": "Greasy thumbprint under red lever housing",
@@ -4047,17 +4058,19 @@
             "place",
             "object"
           ],
-          "narration": "Volví a subirla y marqué otro punto con el trapo. Esta vez mantuve las manos sobre el pecho. La palanca bajó de nuevo."
+          "narration": "Volví a subirla y marqué otro punto con el trapo. Esta vez mantuve las manos sobre el pecho. La palanca bajó de nuevo.",
+          "reveal_cue": "marqué otro punto"
         },
         {
-          "action": "Lever against lower stop beside fresh grease print",
+          "action": "Blackened thumb curling into an open palm beside the lowered lever",
           "camera": "low closeup",
-          "prompt": "Lever against lower stop beside fresh grease print, low closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
+          "prompt": "Blackened thumb curling into an open palm beside the lowered lever, low closeup, old pump control bench, red steel lever, cold overhead light, realistic single film still, no text",
           "references": [
             "place",
             "object"
           ],
-          "narration": "Al llegar a la segunda raya, mi pulgar se dobló solo. Comprendí de quién eran las marcas anteriores. La palanca seguía descendiendo y yo ya no podía cerrar la mano."
+          "narration": "Al llegar a la segunda raya, mi pulgar se dobló solo. Comprendí de quién eran las marcas anteriores. La palanca seguía descendiendo y yo ya no podía cerrar la mano.",
+          "reveal_cue": "mi pulgar se dobló"
         }
       ]
     },
@@ -4065,7 +4078,8 @@
     "editorial_engine": "causal-v1",
     "publish_date": "2027-01-02",
     "editorial_protocol": "scene-first-v1",
-    "cover_scene_index": 0
+    "cover_scene_index": 0,
+    "visual_pack": "palanca-compuerta"
   },
   {
     "title": "La rejilla de inspección",
@@ -4076,7 +4090,7 @@
       "Steel vent flap lifting slightly from floor, low closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
       "Three dents on ribbed steel vent flap, macro closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
       "Hinged vent flap opens above dark recess, fixed side closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
-      "New dent on open metal flap, overhead closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Fourth fresh dent in a row on the open steel flap, overhead closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
       "Closed vent flap flush with concrete floor, medium closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
       "Deepening dent in raised steel flap, tight closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text"
     ],
@@ -4105,7 +4119,8 @@
             "place",
             "object"
           ],
-          "narration": "Debajo no había ventilador, solo un conducto seco. Una de las nervaduras tenía tres pequeñas abolladuras alineadas. Golpeé una de ellas con el mango de la escoba."
+          "narration": "Debajo no había ventilador, solo un conducto seco. Una de las nervaduras tenía tres pequeñas abolladuras alineadas. Golpeé una de ellas con el mango de la escoba.",
+          "reveal_cue": "Una de las nervaduras"
         },
         {
           "action": "Hinged vent flap opens above dark recess",
@@ -4118,14 +4133,15 @@
           "narration": "La rejilla se levantó sobre su bisagra. Del conducto llegó un golpe idéntico al mío. La cerré y el sonido cesó de golpe."
         },
         {
-          "action": "New dent on open metal flap",
+          "action": "Fourth fresh dent in a row on the open steel flap",
           "camera": "overhead closeup",
-          "prompt": "New dent on open metal flap, overhead closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "prompt": "Fourth fresh dent in a row on the open steel flap, overhead closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
           "references": [
             "place",
             "object"
           ],
-          "narration": "Probé con dos golpes juntos. Volvieron dos golpes. Entonces oí un tercero sin haber tocado el metal. La rejilla quedó abierta y apareció otra abolladura."
+          "narration": "Probé con dos golpes juntos. Volvieron dos golpes. Entonces oí un tercero sin haber tocado el metal. La rejilla quedó abierta y apareció otra abolladura.",
+          "reveal_cue": "La rejilla quedó abierta"
         },
         {
           "action": "Closed vent flap flush with concrete floor",
@@ -4135,7 +4151,8 @@
             "place",
             "object"
           ],
-          "narration": "Me alejé despacio para no hacer ruido. La rejilla se cerró. Pensé que aquello solo podía repetir lo que oyera mientras estuviera levantada."
+          "narration": "Me alejé despacio para no hacer ruido. La rejilla se cerró. Pensé que aquello solo podía repetir lo que oyera mientras estuviera levantada.",
+          "reveal_cue": "La rejilla se cerró"
         },
         {
           "action": "Deepening dent in raised steel flap",
@@ -4145,7 +4162,8 @@
             "place",
             "object"
           ],
-          "narration": "Al pasar junto a ella contuve la respiración. Se levantó igualmente. Desde el conducto llegó el sonido de mi corazón, cada vez más lento. Otra abolladura empezó a hundirse."
+          "narration": "Al pasar junto a ella contuve la respiración. Se levantó igualmente. Desde el conducto llegó el sonido de mi corazón, cada vez más lento. Otra abolladura empezó a hundirse.",
+          "reveal_cue": "Se levantó igualmente"
         }
       ]
     },
@@ -4153,7 +4171,8 @@
     "editorial_engine": "causal-v1",
     "publish_date": "2027-01-03",
     "editorial_protocol": "scene-first-v1",
-    "cover_scene_index": 0
+    "cover_scene_index": 0,
+    "visual_pack": "rejilla-inspeccion"
   },
   {
     "title": "El rodillo de la cinta",
@@ -4203,7 +4222,8 @@
             "place",
             "object"
           ],
-          "narration": "Lo coloqué sobre la primera mancha para medir la distancia. El rodillo recorrió el carril. Su raya roja dejó una marca nueva al final."
+          "narration": "Lo coloqué sobre la primera mancha para medir la distancia. El rodillo recorrió el carril. Su raya roja dejó una marca nueva al final.",
+          "reveal_cue": "El rodillo recorrió"
         },
         {
           "action": "Red stripe on roller beside freshly stained boot",
@@ -4213,7 +4233,8 @@
             "place",
             "object"
           ],
-          "narration": "Levanté el rodillo y lo dejé en el suelo. Giró igualmente. Al completar una vuelta apareció una mancha roja enfrente, sobre mi propia bota izquierda."
+          "narration": "Levanté el rodillo y lo dejé en el suelo. Giró igualmente. Al completar una vuelta apareció una mancha roja enfrente, sobre mi propia bota izquierda.",
+          "reveal_cue": "apareció una mancha roja"
         },
         {
           "action": "Discarded boot beside red-striped roller",
@@ -4223,7 +4244,8 @@
             "place",
             "object"
           ],
-          "narration": "Intenté quitar la pintura con un trapo. No era pintura fresca: la mancha estaba por debajo del cuero. Me quité la bota y retrocedí."
+          "narration": "Intenté quitar la pintura con un trapo. No era pintura fresca: la mancha estaba por debajo del cuero. Me quité la bota y retrocedí.",
+          "reveal_cue": "Me quité la bota"
         },
         {
           "action": "Red-striped roller stopped beside stained sock",
@@ -4233,7 +4255,8 @@
             "place",
             "object"
           ],
-          "narration": "El rodillo dio otra vuelta y paró. En mi calcetín apareció una raya roja idéntica, a la altura de la marca anterior. Todavía no había tocado mi pie."
+          "narration": "El rodillo dio otra vuelta y paró. En mi calcetín apareció una raya roja idéntica, a la altura de la marca anterior. Todavía no había tocado mi pie.",
+          "reveal_cue": "En mi calcetín"
         }
       ]
     },
@@ -4241,6 +4264,7 @@
     "editorial_engine": "causal-v1",
     "publish_date": "2027-01-04",
     "editorial_protocol": "scene-first-v1",
-    "cover_scene_index": 0
+    "cover_scene_index": 0,
+    "visual_pack": "rodillo-cinta"
   }
 ]

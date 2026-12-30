@@ -15,26 +15,66 @@ HISTORIA_PACKS = {
     "butaca-diecisiete": ("seat", "cushion", "screen", "projection", "switch", "impressions"),
     "escalera-aljibe": ("hatch", "chalk", "water", "climb", "push", "kitchen"),
 }
+STORY_SEQUENCES = frozenset({
+    "esponja-seca", "pendulo-escaparate", "nudo-titiritero", "plomada-laton",
+    "separador-hierro", "palanca-compuerta", "cuna-roble", "rejilla-inspeccion",
+    "cajon-muestras", "rodillo-cinta",
+})
+FRAME_NAMES = tuple(f"{i:02}" for i in range(1, 7))
 
 
-def load_pinned_images(story, out):
+def sequence_digest(story):
+    """Bind the spoken lines, shot order and cues. A late episode number is immaterial."""
+    from scripts.storyboard import validate_storyboard
+    shots = validate_storyboard(story)
+    if story["scenes"] != [s["prompt"] for s in shots]:
+        raise ValueError("Shot list differs from storyboard")
+    keys = ("title", "format", "publish_date", "storyboard", "cover_scene_index", "visual_pack")
+    payload = json.dumps({k: story.get(k) for k in keys}, ensure_ascii=False,
+                         sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(payload.encode()).hexdigest()
+
+
+def _sequence_files(manifest, story):
+    variant = "short" if story.get("format") == "cinematic-5" else "full"
+    if (manifest.get("version") != 2 or manifest.get("title") != story.get("title")
+            or manifest["scripts"][variant] != sequence_digest(story)):
+        raise ValueError("Illustrations belong to another script or shot sequence")
+    # The internal short can omit shots. Never zip four beats to the first four stills.
+    files = manifest["assets"]
+    if (tuple(item.get("file") for item in files) != tuple(n + ".jpg" for n in FRAME_NAMES)
+            or len({item["sha256"] for item in files}) != len(files)
+            or len({item["action"] for item in files}) != len(files)):
+        raise ValueError("Invalid or repeated sequence asset")
+    ordered = [item["action"] for item in files]
+    actions = [s["action"] for s in story["storyboard"]["shots"]]
+    subset = [item for item in files if item["action"] in actions]
+    if ((variant == "full" and actions != ordered)
+            or actions != [item["action"] for item in subset]):
+        raise ValueError("Shot actions differ from the bound images")
+    return subset
+
+
+def pinned_assets(story, project):
+    """Check order, script and original bytes even in preflight before Pillow is installed."""
     pack = story.get("visual_pack")
     if pack is None:
         return None
     archive = is_archive(story)
     approved = PACKS if archive else HISTORIA_PACKS
-    if not isinstance(pack, str) or pack not in approved:
+    if not isinstance(pack, str) or (pack not in approved and (archive or pack not in STORY_SEQUENCES)):
         raise ValueError("Invalid visual pack for the episode series")
-    from PIL import Image
-    out = Path(out)
-    root = ROOT / ("archive/assets" if archive else "cinematic5/assets") / pack
+    root = Path(project) / ("archive/assets" if archive else "cinematic5/assets") / pack
     manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
-    if (manifest.get("version") != 1 or manifest.get("title") != story.get("title")
-            or manifest.get("scenes") != story.get("scenes")):
-        raise ValueError("Archivo illustrations are not bound to this exact title and shot list")
-    files = manifest["assets"]
-    if tuple(item.get("file") for item in files) != tuple(n + ".jpg" for n in approved[pack]):
-        raise ValueError("Archivo illustrations out of sequence")
+    if pack in STORY_SEQUENCES:
+        files = _sequence_files(manifest, story)
+    else:
+        if (manifest.get("version") != 1 or manifest.get("title") != story.get("title")
+                or manifest.get("scenes") != story.get("scenes")):
+            raise ValueError("Archivo illustrations are not bound to this exact title and shot list")
+        files = manifest["assets"]
+        if tuple(item.get("file") for item in files) != tuple(n + ".jpg" for n in approved[pack]):
+            raise ValueError("Archivo illustrations out of sequence")
     verified = []
     for item in files:
         p = root / item["file"]
@@ -43,6 +83,18 @@ def load_pinned_images(story, out):
         raw = p.read_bytes()
         if hashlib.sha256(raw).hexdigest() != item["sha256"]:
             raise ValueError("Archivo illustration digest mismatch")
+        verified.append((item, raw))
+    return verified
+
+
+def load_pinned_images(story, out):
+    assets = pinned_assets(story, ROOT)
+    if assets is None:
+        return None
+    from PIL import Image
+    out = Path(out)
+    verified = []
+    for item, raw in assets:
         with Image.open(io.BytesIO(raw)) as im:
             if im.format != "JPEG" or im.size != (576, 1024):
                 raise ValueError("Archivo illustration must be portrait JPEG")
@@ -54,6 +106,6 @@ def load_pinned_images(story, out):
         paths.append(path)
         reports.append({"scene": i + 1, "selected_candidate": 0,
                         "source": "pinned_original_illustration",
-                        "source_sha256": files[i]["sha256"], "reasons": []})
+                        "source_sha256": assets[i][0]["sha256"], "reasons": []})
     (out / "image_quality_report.json").write_text(json.dumps(reports, indent=2))
     return paths

@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "title": "La plomada de latón",
+  "scripts": {
+    "full": "253af8714aa4353c372ba8c7665c239f3a64b7608bf913ed0fac7a05260e7293",
+    "short": "b75ee6e4c73cefbd3af440134a8b5a8398c645c99dfbedbd00189f4f1d8a009b"
+  },
+  "assets": [
+    {
+      "file": "01.jpg",
+      "action": "Brass plumb bob suspended at a strange sideways angle",
+      "sha256": "87c17b74c0b1293a932cb47236a5698f305e9819ce60c0ed32d7930ee36457e1"
+    },
+    {
+      "file": "02.jpg",
+      "action": "Small pencilled circle below a hanging beige cord",
+      "sha256": "4c5cc210145edbfe2e0dfe59dd920402b980b87ebf4094c54e9a27a13639b3b6"
+    },
+    {
+      "file": "03.jpg",
+      "action": "Brass plumb bob swings sideways beyond a pencilled circle",
+      "sha256": "5244e282dd0f14eb3defe7445e0b95f290d9eb7df4abb9c324823fe82eb41f4f"
+    },
+    {
+      "file": "04.jpg",
+      "action": "Wooden strip sliding towards a plaster wall below taut cord",
+      "sha256": "86e6d3b496cd8fac5374381b3af748ee92547c94d60783e9abad35887d65a82c"
+    },
+    {
+      "file": "05.jpg",
+      "action": "Brass weight on floor beside two pencilled circles",
+      "sha256": "22df8906747fc528117fa301e6559ceeb51c8a3162f77e6a18f81f7c2c60903e"
+    },
+    {
+      "file": "06.jpg",
+      "action": "Empty frayed beige cord pointing at the viewer above the attic stairs",
+      "sha256": "9b5bb7d04b61f75c3a56c2b5948832d3f58da3a8a7b4320f02abf6a5e28a595e"
+    }
+  ]
+}

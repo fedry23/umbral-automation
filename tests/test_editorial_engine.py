@@ -70,10 +70,10 @@ class EngineTests(unittest.TestCase):
                 return SimpleNamespace(images=[Image.new('RGB',(16,16),(generator.seed%255,20,30))])
         class Ranker:
             def __init__(self,targets,revision):captured.extend(targets)
-            def measure(self,image,i):
+            def measure_scene(self,image,i):
                 attempt=(image.getpixel((0,0))[0]-(first+i))%255
-                if i==0:return 21,2.0,[1,0] if not attempt else [0,1]
-                return (21,1.9,[0,1]) if not attempt else (21,1.7,[1,0])
+                if i==0:return 21,2.0,1,[1,0] if not attempt else [0,1]
+                return (21,1.9,1,[0,1]) if not attempt else (21,1.7,1,[1,0])
         fake=dict(torch=SimpleNamespace(set_num_threads=lambda *a:None,float32=None,Generator=Seed),
                   diffusers=SimpleNamespace(AutoPipelineForText2Image=SimpleNamespace(from_pretrained=lambda *a,**k:Pipe())),
                   huggingface_hub=SimpleNamespace(model_info=lambda *a,**k:SimpleNamespace(sha='e'*40)))

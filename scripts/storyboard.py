@@ -30,11 +30,19 @@ def validate_storyboard(story):
         raise ValueError('Invalid storyboard cast')
     seen_cast = set()
     used, prompts = set(), set()
-    for shot in shots:
+    for index, shot in enumerate(shots):
         if not isinstance(shot, dict):
             raise ValueError('Invalid shot')
         for key in ('narration', 'action', 'camera', 'prompt'):
             _text(shot.get(key), key)
+        if "reveal_cue" in shot:
+            cue = _text(shot["reveal_cue"], "reveal cue")
+            from scripts.story_motion import normalize
+            text = normalize(shot["narration"])
+            phrase = normalize(cue)
+            if (not index or not phrase or cue not in shot["narration"]
+                    or len(re.findall(r"(?<!\w)" + re.escape(phrase) + r"(?!\w)", text)) != 1):
+                raise ValueError("Reveal cue must be unique within its narrated shot after the opener")
         prompt = shot['prompt']
         if not 8 <= len(prompt.split()) <= 50:
             raise ValueError('Prompt must contain 8–50 words before token validation')
@@ -116,3 +124,22 @@ def shot_boundaries(shots, cues, branding):
     if any(b <= a for a, b in zip(boundaries, boundaries[1:])):
         raise ValueError('Non-positive shot duration')
     return boundaries
+
+
+def image_boundaries(shots, cues, speech_bounds):
+    """Keep the preceding view until the line revealing the new evidence is heard.
+
+    Voice, subtitle and physical-insert times always use the original speech bounds.
+    """
+    from scripts.story_motion import cue_start
+    bounds = list(speech_bounds)
+    if len(bounds) != len(shots) + 1:
+        raise ValueError("Missing shot boundaries")
+    for i, shot in enumerate(shots):
+        if "reveal_cue" in shot:
+            start, end = speech_bounds[i:i + 2]
+            onset = cue_start(shot["reveal_cue"], cues, start, end)
+            if i == 0 or onset < start - .02 or onset >= end:
+                raise ValueError("Reveal outside its shot")
+            bounds[i] = max(onset, start)
+    return bounds

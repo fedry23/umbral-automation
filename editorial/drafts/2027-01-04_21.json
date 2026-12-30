@@ -8,7 +8,7 @@
   "motion": {
     "shot": 3,
     "cue": "El rodillo recorrió el carril.",
-    "asset": "editorial-roller-202701.mp4"
+    "asset": "nocturno-roller.mp4"
   },
   "beats": [
     {
@@ -36,7 +36,8 @@
       "long": "Lo coloqué sobre la primera mancha para medir la distancia. El rodillo recorrió el carril. Su raya roja dejó una marca nueva al final.",
       "short": "Lo coloqué sobre una marca. Recorrió el carril.",
       "action": "Steel roller travels along track leaving red mark",
-      "camera": "fixed side closeup"
+      "camera": "fixed side closeup",
+      "reveal_cue": "El rodillo recorrió"
     },
     {
       "stage": "consequence",
@@ -45,7 +46,8 @@
       "long": "Levanté el rodillo y lo dejé en el suelo. Giró igualmente. Al completar una vuelta apareció una mancha roja enfrente, sobre mi propia bota izquierda.",
       "short": "En el suelo volvió a rodar. Marcó mi bota.",
       "action": "Red stripe on roller beside freshly stained boot",
-      "camera": "low closeup"
+      "camera": "low closeup",
+      "reveal_cue": "apareció una mancha roja"
     },
     {
       "stage": "decision",
@@ -54,7 +56,8 @@
       "long": "Intenté quitar la pintura con un trapo. No era pintura fresca: la mancha estaba por debajo del cuero. Me quité la bota y retrocedí.",
       "short": "La raya estaba debajo del cuero. Me quité la bota.",
       "action": "Discarded boot beside red-striped roller",
-      "camera": "floor-level closeup"
+      "camera": "floor-level closeup",
+      "reveal_cue": "Me quité la bota"
     },
     {
       "stage": "payoff",
@@ -63,7 +66,8 @@
       "long": "El rodillo dio otra vuelta y paró. En mi calcetín apareció una raya roja idéntica, a la altura de la marca anterior. Todavía no había tocado mi pie.",
       "short": "Giró otra vez. La raya apareció en mi calcetín.",
       "action": "Red-striped roller stopped beside stained sock",
-      "camera": "tight low closeup"
+      "camera": "tight low closeup",
+      "reveal_cue": "En mi calcetín"
     }
   ]
 }
