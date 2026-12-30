@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "title": "El silbido de un rayo",
+  "scenes": [
+    "A single lightning bolt below the curved blue limb of Earth, illustrated Earth seen from space, orbital view, deep blue light, vertical cinematic illustration, no text",
+    "A white lightning fork among dense night clouds, illustrated Earth seen from space, top down view, deep blue light, vertical cinematic illustration, no text",
+    "Fine curved magnetic field lines beside Earth, illustrated Earth seen from space, scientific illustration, deep blue light, vertical cinematic illustration, no text",
+    "Three smooth descending frequency traces on a dark blue spectrogram monitor, illustrated spectrogram monitor, dark laboratory receiver display, deep blue light, vertical scientific illustration, no text",
+    "Scientific spacecraft antenna against the dark limb of Earth, illustrated Earth seen from space, wide illustration, deep blue light, vertical cinematic illustration, no text",
+    "Close view of the same descending frequency traces on a dark blue spectrogram monitor, illustrated spectrogram monitor, dark laboratory receiver display, deep blue light, vertical scientific illustration, no text"
+  ],
+  "assets": [
+    {
+      "file": "orbit.jpg",
+      "sha256": "18e45be602639602c1fcdece06da6a97cf89f859bb5524f07d09f885151fd359"
+    },
+    {
+      "file": "storm.jpg",
+      "sha256": "edc09a672c5a54e2cab06333aa444b2cd97b7c672ef129fe7f0860c565587f4d"
+    },
+    {
+      "file": "field.jpg",
+      "sha256": "be7a818ec7c5cb729d627e1b72b1d2e5064fd8b0c2113500a8a155f8a4670dbf"
+    },
+    {
+      "file": "receiver.jpg",
+      "sha256": "881f70f17495fc0b9d2b1c4f80ed541f1dfdfda28a2694f25a6ff65f8c00e24f"
+    },
+    {
+      "file": "satellite.jpg",
+      "sha256": "9fc04ecd26a8a29f18323583bc354de15f1f2fcbb033db1a4d71c4092e1125b5"
+    },
+    {
+      "file": "spectrogram.jpg",
+      "sha256": "8376918e7e15925dac7d118bb9c737814083485801f2b392dbaceacf9d15122b"
+    }
+  ]
+}

@@ -3473,14 +3473,14 @@
     "title": "El silbido de un rayo",
     "hook": "Hay rayos que silban en el espacio.",
     "narration": "Hay rayos que silban en el espacio. Imagina que escuchas por unos auriculares una nota aguda que cae durante varios segundos hasta perderse en el ruido. La pista para explicar ese sonido está en una tormenta terrestre. Al caer un rayo se producen ondas electromagnéticas. Algunas de ellas pueden recorrer distancias enormes. En el plasma que rodea la Tierra, esas ondas pueden viajar siguiendo las líneas del campo magnético de un hemisferio al otro. Un receptor puede detectarlas. Al convertir la señal en sonido aparece un silbido descendente. Para estudiarlo se utiliza un espectrograma, una imagen que muestra cómo cambia la frecuencia con el tiempo. En marzo de mil novecientos noventa y seis, el instrumento de ondas de plasma del satélite Polar registró varios de estos silbidos en un intervalo de cuarenta y ocho segundos. En esa imagen, la marca de un relámpago lejano es un trazo que se precipita hacia abajo. Los investigadores llaman a esas señales whistlers.",
-    "caption": "Un rayo deja una señal que se puede escuchar como un silbido.\n\n¿Habrías reconocido una tormenta en esa nota descendente?\n\nSigue a @umbral.terror para descubrir otros sonidos extraños. Imágenes recreadas. Fuente NASA, Polar PWI.\n\n#ArchivoUmbral #MisteriosDelEspacio #Ciencia",
+    "caption": "Un rayo deja una señal que se puede escuchar como un silbido.\n\n¿Habrías reconocido una tormenta en esa nota descendente?\n\nSigue a @umbral.terror para descubrir otros sonidos extraños. Ilustraciones y señal recreadas, no registro real. Fuente NASA, Polar PWI.\n\n#ArchivoUmbral #MisteriosDelEspacio #Ciencia",
     "scenes": [
       "A single lightning bolt below the curved blue limb of Earth, illustrated Earth seen from space, orbital view, deep blue light, vertical cinematic illustration, no text",
       "A white lightning fork among dense night clouds, illustrated Earth seen from space, top down view, deep blue light, vertical cinematic illustration, no text",
       "Fine curved magnetic field lines beside Earth, illustrated Earth seen from space, scientific illustration, deep blue light, vertical cinematic illustration, no text",
-      "A glowing descending trace on dark graph paper, illustrated spectrogram monitor, detail view, deep blue light, vertical cinematic illustration, no text",
+      "Three smooth descending frequency traces on a dark blue spectrogram monitor, illustrated spectrogram monitor, dark laboratory receiver display, deep blue light, vertical scientific illustration, no text",
       "Scientific spacecraft antenna against the dark limb of Earth, illustrated Earth seen from space, wide illustration, deep blue light, vertical cinematic illustration, no text",
-      "Thin falling lines on a dark blue spectrogram monitor, illustrated spectrogram monitor, close-up illustration, deep blue light, vertical cinematic illustration, no text"
+      "Close view of the same descending frequency traces on a dark blue spectrogram monitor, illustrated spectrogram monitor, dark laboratory receiver display, deep blue light, vertical scientific illustration, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -3517,13 +3517,13 @@
           "prompt": "Fine curved magnetic field lines beside Earth, illustrated Earth seen from space, scientific illustration, deep blue light, vertical cinematic illustration, no text"
         },
         {
-          "action": "A glowing descending trace on dark graph paper",
+          "action": "Three smooth descending frequency traces on a dark blue spectrogram monitor",
           "references": [
             "object"
           ],
           "camera": "detail view",
           "narration": "Al convertir la señal en sonido aparece un silbido descendente. Para estudiarlo se utiliza un espectrograma, una imagen que muestra cómo cambia la frecuencia con el tiempo.",
-          "prompt": "A glowing descending trace on dark graph paper, illustrated spectrogram monitor, detail view, deep blue light, vertical cinematic illustration, no text"
+          "prompt": "Three smooth descending frequency traces on a dark blue spectrogram monitor, illustrated spectrogram monitor, dark laboratory receiver display, deep blue light, vertical scientific illustration, no text"
         },
         {
           "action": "Scientific spacecraft antenna against the dark limb of Earth",
@@ -3535,19 +3535,20 @@
           "prompt": "Scientific spacecraft antenna against the dark limb of Earth, illustrated Earth seen from space, wide illustration, deep blue light, vertical cinematic illustration, no text"
         },
         {
-          "action": "Thin falling lines on a dark blue spectrogram monitor",
+          "action": "Close view of the same descending frequency traces on a dark blue spectrogram monitor",
           "references": [
             "object"
           ],
           "camera": "close-up illustration",
           "narration": "En esa imagen, la marca de un relámpago lejano es un trazo que se precipita hacia abajo. Los investigadores llaman a esas señales whistlers.",
-          "prompt": "Thin falling lines on a dark blue spectrogram monitor, illustrated spectrogram monitor, close-up illustration, deep blue light, vertical cinematic illustration, no text"
+          "prompt": "Close view of the same descending frequency traces on a dark blue spectrogram monitor, illustrated spectrogram monitor, dark laboratory receiver display, deep blue light, vertical scientific illustration, no text"
         }
       ]
     },
     "image_seed_base": 20612721,
     "series": "archive",
-    "publish_date": "2026-12-27"
+    "publish_date": "2026-12-27",
+    "visual_pack": "silbido-rayo"
   },
   {
     "title": "El segundo guante",

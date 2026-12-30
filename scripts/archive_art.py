@@ -8,6 +8,7 @@ from scripts.series_identity import is_archive
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKS = {
+    "silbido-rayo": ("orbit", "storm", "field", "receiver", "satellite", "spectrogram"),
     "three-sounds": ("forest", "red-fox", "dune", "sand-grains", "hydrophone", "iceberg"),
     "cave-lights": ("cavern", "ceiling", "larva", "silk-lines", "trapped-gnat", "trap-reveal"),
 }

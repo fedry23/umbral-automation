@@ -90,9 +90,19 @@ class IndependentSeries(unittest.TestCase):
     def test_pinned_illustrations_cover_both_cut_variants(self):
         from scripts.archive_art import ROOT, load_pinned_images
         cut_index = json.loads((ROOT / "cinematic5/scheduled.json").read_text())
-        for key in ("2026-12-03_21", "2026-12-06_09"):
+        for key in ("2026-12-03_21", "2026-12-06_09", "2026-12-27_21"):
             cut = cut_index[key]
             self.assertEqual(len(load_pinned_images(cut, self.root)),6)
             reversed_scenes = {**cut, "scenes":list(reversed(cut["scenes"]))}
             with self.assertRaisesRegex(ValueError,"exact title and shot list"):
                 load_pinned_images(reversed_scenes, self.root)
+
+    def test_silbido_exact_long_and_short_match_same_original_assets(self):
+        from scripts.archive_art import ROOT, load_pinned_images
+        long = next(s for s in json.loads((ROOT / "stories.json").read_text())
+                    if s.get("publish_date") == "2026-12-27")
+        short = json.loads((ROOT / "cinematic5/scheduled.json").read_text())["2026-12-27_21"]
+        self.assertEqual(long["scenes"], short["scenes"])
+        self.assertEqual(long["visual_pack"], short["visual_pack"])
+        self.assertEqual(len(load_pinned_images(long, self.root)), 6)
+        self.assertEqual(len(load_pinned_images(short, self.root)), 6)
