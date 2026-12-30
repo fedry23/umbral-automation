@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-30",
+  "container": "17947589766185965",
+  "status": "publish_intent",
+  "episode_number": 84,
+  "slot": "21",
+  "title": "El reloj de arena vac\u00edo",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 63.29816666666667,
+  "editorial_protocol": "scene-first-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-30.jpg",
+  "opening_hook_version": "scene-first-v1"
+}
