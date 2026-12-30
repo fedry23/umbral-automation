@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "title": "El péndulo del escaparate",
+  "scripts": {
+    "full": "321db5b957193e4a7990589783c07b5ae453e65418839fe9c14e1b2b75b619c4",
+    "short": "5e4e9d069ce64f6323b6cd8f6bb45a925aef793aea5c357d176b17e9f067cc73"
+  },
+  "assets": [
+    {
+      "file": "01.jpg",
+      "action": "Brass pendulum hanging under a dusty glass clock case",
+      "sha256": "0cc0b3a1bc6fa45cddf6fa519c0b5643091e8591069e5569bb4a913c4249bcb9"
+    },
+    {
+      "file": "02.jpg",
+      "action": "Two dark finger marks on the wood below the case",
+      "sha256": "2f8625931dcef77a7e58fbf587e59d1fbbd2f93e3d40ea2d297e71d110b4a584"
+    },
+    {
+      "file": "03.jpg",
+      "action": "Brass pendulum swings while clock hands remain fixed",
+      "sha256": "875d30b01073d9ce7028f703e653263d81806a99cb0c723ef45040f4133189a5"
+    },
+    {
+      "file": "04.jpg",
+      "action": "Pencil touching the stopped brass pendulum",
+      "sha256": "e74d5b12853fd6ace47ae7e1e567c119da5d7d9e1b07d1a3cc84d3cf53b8a33a"
+    },
+    {
+      "file": "05.jpg",
+      "action": "Two fresh fingerprints on the glass case above old marks",
+      "sha256": "76854c2af4162d045220d3c8453953490d17cc2a6362468303483deb26494359"
+    },
+    {
+      "file": "06.jpg",
+      "action": "Two fingertips pressed against the glass in front of the brass pendulum",
+      "sha256": "3bbbfcf89e848c8cbe94ca27ce46537996978002a716d917e8a0ceba8ac2ab62"
+    }
+  ]
+}

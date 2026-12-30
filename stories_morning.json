@@ -3517,12 +3517,12 @@
     "caption": "Sin una sola gota en el grifo, una esponja vieja empieza a hincharse.\n\n¿Apartarías la esponja del lavabo?\n\nEnvíalo a quien haya vaciado alguna vez un taller abandonado.\n\n#HorrorCotidiano #RelatosDeTerror #UmbralTerror",
     "narration": "La esponja seca volvió a hincharse. Estaba limpiando el pequeño taller de cerámica de mi tía antes de entregar las llaves al nuevo dueño. En el lavabo había una grieta marrón y una esponja rígida. Hacía meses que habían cortado el agua. La levanté y apenas pesaba nada. La dejé en el borde. Se levantó despacio, se hinchó hasta doblar su altura, y expulsó un hilo de agua oscura por un agujero. Aparté la esponja con unas pinzas. El hilo siguió saliendo de su interior y recorrió la grieta hasta tapar una pequeña huella circular en la loza. Recordé que mi tía colgaba su anillo del grifo para trabajar. Busqué la huella y vi una pequeña alianza de latón entre los poros húmedos. Presioné la esponja para sacarla. Se contrajo de golpe y el anillo desapareció. Quedó una marca circular en la loza. Sentí otra igual apretándome el dedo.",
     "scenes": [
-      "Yellow dry sponge swelling on a white sink, macro side view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text",
-      "Dry rectangular sponge over cracked empty sink, overhead view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text",
-      "Yellow sponge expands and releases dark water, side close view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text",
-      "Dark water following a crack in the sink, tight overhead view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text",
-      "Brass ring lodged in the yellow sponge pores, macro detail, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text",
-      "Shrunken yellow sponge beside a faint ring impression on the sink, tight table view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text"
+      "Yellow dry sponge swelling on a white sink, macro side view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, cold dawn light through broken blinds, single cinematic vertical frame, realistic materials, no text",
+      "Dry rectangular sponge over cracked empty sink, overhead view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, cold dawn light through broken blinds, single cinematic vertical frame, realistic materials, no text",
+      "Yellow sponge expands and releases dark water, side close view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, cold dawn light through broken blinds, single cinematic vertical frame, realistic materials, no text",
+      "Dark water following a crack in the sink, tight overhead view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, cold dawn light through broken blinds, single cinematic vertical frame, realistic materials, no text",
+      "Brass ring lodged in the yellow sponge pores, macro detail, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, cold dawn light through broken blinds, single cinematic vertical frame, realistic materials, no text",
+      "Shrunken yellow sponge beside a faint ring impression on the sink, tight sink view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, cold dawn light through broken blinds, single cinematic vertical frame, realistic materials, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -3539,7 +3539,7 @@
           ],
           "camera": "macro side view",
           "narration": "La esponja seca volvió a hincharse. Estaba limpiando el pequeño taller de cerámica de mi tía antes de entregar las llaves al nuevo dueño.",
-          "prompt": "Yellow dry sponge swelling on a white sink, macro side view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Yellow dry sponge swelling on a white sink, macro side view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, cold dawn light through broken blinds, single cinematic vertical frame, realistic materials, no text"
         },
         {
           "action": "Dry rectangular sponge over cracked empty sink",
@@ -3549,7 +3549,7 @@
           ],
           "camera": "overhead view",
           "narration": "En el lavabo había una grieta marrón y una esponja rígida. Hacía meses que habían cortado el agua. La levanté y apenas pesaba nada.",
-          "prompt": "Dry rectangular sponge over cracked empty sink, overhead view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Dry rectangular sponge over cracked empty sink, overhead view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, cold dawn light through broken blinds, single cinematic vertical frame, realistic materials, no text"
         },
         {
           "action": "Yellow sponge expands and releases dark water",
@@ -3559,7 +3559,8 @@
           ],
           "camera": "side close view",
           "narration": "La dejé en el borde. Se levantó despacio, se hinchó hasta doblar su altura, y expulsó un hilo de agua oscura por un agujero.",
-          "prompt": "Yellow sponge expands and releases dark water, side close view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Yellow sponge expands and releases dark water, side close view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, cold dawn light through broken blinds, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "se hinchó hasta doblar su altura"
         },
         {
           "action": "Dark water following a crack in the sink",
@@ -3569,7 +3570,8 @@
           ],
           "camera": "tight overhead view",
           "narration": "Aparté la esponja con unas pinzas. El hilo siguió saliendo de su interior y recorrió la grieta hasta tapar una pequeña huella circular en la loza.",
-          "prompt": "Dark water following a crack in the sink, tight overhead view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Dark water following a crack in the sink, tight overhead view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, cold dawn light through broken blinds, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "recorrió la grieta"
         },
         {
           "action": "Brass ring lodged in the yellow sponge pores",
@@ -3579,7 +3581,8 @@
           ],
           "camera": "macro detail",
           "narration": "Recordé que mi tía colgaba su anillo del grifo para trabajar. Busqué la huella y vi una pequeña alianza de latón entre los poros húmedos.",
-          "prompt": "Brass ring lodged in the yellow sponge pores, macro detail, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Brass ring lodged in the yellow sponge pores, macro detail, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, cold dawn light through broken blinds, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "vi una pequeña alianza"
         },
         {
           "action": "Shrunken yellow sponge beside a faint ring impression on the sink",
@@ -3587,16 +3590,18 @@
             "place",
             "object"
           ],
-          "camera": "tight table view",
+          "camera": "tight sink view",
           "narration": "Presioné la esponja para sacarla. Se contrajo de golpe y el anillo desapareció. Quedó una marca circular en la loza. Sentí otra igual apretándome el dedo.",
-          "prompt": "Shrunken yellow sponge beside a faint ring impression on the sink, tight table view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, soft peach morning light with charcoal reflections, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Shrunken yellow sponge beside a faint ring impression on the sink, tight sink view, old ceramic workshop washbasin, rectangular yellow sponge on a cracked white sink, cold dawn light through broken blinds, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "Se contrajo de golpe"
         }
       ]
     },
     "image_seed_base": 2026123109,
     "publish_date": "2026-12-31",
     "editorial_protocol": "scene-first-v1",
-    "cover_scene_index": 0
+    "cover_scene_index": 0,
+    "visual_pack": "esponja-seca"
   },
   {
     "title": "El nudo del titiritero",
@@ -3609,13 +3614,14 @@
       "Spool turns and unwinds green thread across cardboard, side close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
       "Wooden puppet head turned towards taut green cotton thread, medium view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
       "Cut green thread trailing from the turning spool, table level, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
-      "Green double knot looped around a wristwatch on a table, macro close view, small abandoned puppet storage room, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
+      "Double green knot cinched around a leather watch strap on a wrist, macro close view, dark theatre corridor, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "small abandoned puppet storage room",
-        "object": "wooden spool with dark green cotton thread"
+        "object": "wooden spool with dark green cotton thread",
+        "corridor": "dark theatre corridor"
       },
       "shots": [
         {
@@ -3636,7 +3642,8 @@
           ],
           "camera": "overhead macro",
           "narration": "Sobre la mesa encontré un carrete de madera y un trozo de hilo verde. En el extremo tenía un nudo doble, igual que los títeres.",
-          "prompt": "Wooden spool and double knot in green cotton thread, overhead macro, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Wooden spool and double knot in green cotton thread, overhead macro, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "En el extremo"
         },
         {
           "action": "Spool turns and unwinds green thread across cardboard",
@@ -3646,7 +3653,8 @@
           ],
           "camera": "side close view",
           "narration": "Lo puse en una caja abierta. El carrete giró, soltó varias vueltas de hilo y se detuvo justo cuando el extremo llegó a la tapa.",
-          "prompt": "Spool turns and unwinds green thread across cardboard, side close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Spool turns and unwinds green thread across cardboard, side close view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "El carrete giró"
         },
         {
           "action": "Wooden puppet head turned towards taut green cotton thread",
@@ -3656,7 +3664,8 @@
           ],
           "camera": "medium view",
           "narration": "El hilo se tensó hacia una marioneta guardada en la esquina. La cabeza del muñeco giró unos centímetros. Sus manos seguían atadas a la caja.",
-          "prompt": "Wooden puppet head turned towards taut green cotton thread, medium view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Wooden puppet head turned towards taut green cotton thread, medium view, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "La cabeza del muñeco"
         },
         {
           "action": "Cut green thread trailing from the turning spool",
@@ -3669,20 +3678,22 @@
           "prompt": "Cut green thread trailing from the turning spool, table level, small abandoned puppet storage room, wooden spool with dark green cotton thread, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
         },
         {
-          "action": "Green double knot looped around a wristwatch on a table",
+          "action": "Double green knot cinched around a leather watch strap on a wrist",
           "references": [
-            "place"
+            "corridor"
           ],
           "camera": "macro close view",
           "narration": "Salí al pasillo y cerré la caja. Sentí un tirón en la muñeca. El extremo verde tenía el mismo nudo doble, apretado alrededor de mi reloj.",
-          "prompt": "Green double knot looped around a wristwatch on a table, macro close view, small abandoned puppet storage room, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text"
+          "prompt": "Double green knot cinched around a leather watch strap on a wrist, macro close view, dark theatre corridor, soft yellow light through dusty fabric curtains, single cinematic vertical frame, realistic materials, no text",
+          "reveal_cue": "Sentí un tirón"
         }
       ]
     },
     "image_seed_base": 2027010109,
     "publish_date": "2027-01-01",
     "editorial_protocol": "scene-first-v1",
-    "cover_scene_index": 0
+    "cover_scene_index": 0,
+    "visual_pack": "nudo-titiritero"
   },
   {
     "title": "El separador de hierro",
@@ -3732,7 +3743,8 @@
             "place",
             "object"
           ],
-          "narration": "Extraje el libro para medir los surcos. El sujetalibros avanzó hasta tocar el volumen. Lo estaba empujando contra mi mano, lentamente, sin detenerse."
+          "narration": "Extraje el libro para medir los surcos. El sujetalibros avanzó hasta tocar el volumen. Lo estaba empujando contra mi mano, lentamente, sin detenerse.",
+          "reveal_cue": "El sujetalibros avanzó"
         },
         {
           "action": "Fresh indentation on book beside iron edge",
@@ -3742,7 +3754,8 @@
             "place",
             "object"
           ],
-          "narration": "Dejé caer el libro y el hierro paró. En la tapa apareció una hendidura nueva, del mismo ancho que mi dedo índice todavía entumecido."
+          "narration": "Dejé caer el libro y el hierro paró. En la tapa apareció una hendidura nueva, del mismo ancho que mi dedo índice todavía entumecido.",
+          "reveal_cue": "En la tapa"
         },
         {
           "action": "Restored book flush with iron bookend",
@@ -3752,7 +3765,8 @@
             "place",
             "object"
           ],
-          "narration": "Pensé que si rellenaba el hueco acabaría la presión. Coloqué el volumen entre el resto y el sujetalibros volvió a su surco original."
+          "narration": "Pensé que si rellenaba el hueco acabaría la presión. Coloqué el volumen entre el resto y el sujetalibros volvió a su surco original.",
+          "reveal_cue": "Coloqué el volumen"
         },
         {
           "action": "Hand-shaped gap between books beside bookend",
@@ -3762,7 +3776,8 @@
             "place",
             "object"
           ],
-          "narration": "Apagué la lámpara. Antes de cerrar vi que el hueco no había desaparecido: ahora estaba entre los libros y tenía la silueta exacta de mi mano abierta."
+          "narration": "Apagué la lámpara. Antes de cerrar vi que el hueco no había desaparecido: ahora estaba entre los libros y tenía la silueta exacta de mi mano abierta.",
+          "reveal_cue": "ahora estaba entre los libros"
         }
       ]
     },
@@ -3770,7 +3785,8 @@
     "editorial_engine": "causal-v1",
     "publish_date": "2027-01-02",
     "editorial_protocol": "scene-first-v1",
-    "cover_scene_index": 0
+    "cover_scene_index": 0,
+    "visual_pack": "separador-hierro"
   },
   {
     "title": "La cuña de roble",
@@ -3783,7 +3799,7 @@
       "Oak wedge slides along concrete groove, fixed low closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
       "Wedge at fresh scrape beneath descending door shadow, low angle closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
       "Metal tool tilted over oak wedge, side closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
-      "Wedge beyond doorway on extended floor groove, ground-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text"
+      "Oak wedge on the extended groove pointing at two boots outside, ground-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text"
     ],
     "storyboard": {
       "version": 1,
@@ -3810,7 +3826,8 @@
             "place",
             "object"
           ],
-          "narration": "En el cemento había una línea pulida que cruzaba el umbral. La madera tenía una muesca que encajaba con una esquina rota de la línea."
+          "narration": "En el cemento había una línea pulida que cruzaba el umbral. La madera tenía una muesca que encajaba con una esquina rota de la línea.",
+          "reveal_cue": "La madera tenía"
         },
         {
           "action": "Oak wedge slides along concrete groove",
@@ -3820,7 +3837,8 @@
             "place",
             "object"
           ],
-          "narration": "Puse la cuña en el extremo opuesto del surco. La cuña se deslizó hacia la derecha. La puerta permaneció inmóvil durante todo el desplazamiento."
+          "narration": "Puse la cuña en el extremo opuesto del surco. La cuña se deslizó hacia la derecha. La puerta permaneció inmóvil durante todo el desplazamiento.",
+          "reveal_cue": "La cuña se deslizó"
         },
         {
           "action": "Wedge at fresh scrape beneath descending door shadow",
@@ -3840,17 +3858,19 @@
             "place",
             "object"
           ],
-          "narration": "Coloqué una herramienta encima para impedir que avanzara. La cuña levantó la herramienta sin esfuerzo y volvió a detenerse. El hueco de salida era estrechísimo."
+          "narration": "Coloqué una herramienta encima para impedir que avanzara. La cuña levantó la herramienta sin esfuerzo y volvió a detenerse. El hueco de salida era estrechísimo.",
+          "reveal_cue": "La cuña levantó"
         },
         {
-          "action": "Wedge beyond doorway on extended floor groove",
+          "action": "Oak wedge on the extended groove pointing at two boots outside",
           "camera": "ground-level closeup",
-          "prompt": "Wedge beyond doorway on extended floor groove, ground-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "prompt": "Oak wedge on the extended groove pointing at two boots outside, ground-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
           "references": [
             "place",
             "object"
           ],
-          "narration": "Conseguí salir de lado antes de que cerrara la hoja. Desde fuera vi el surco bajo la puerta. Ahora seguía hasta mis zapatos y la cuña avanzaba por él."
+          "narration": "Conseguí salir de lado antes de que cerrara la hoja. Desde fuera vi el surco bajo la puerta. Ahora seguía hasta mis zapatos y la cuña avanzaba por él.",
+          "reveal_cue": "Desde fuera"
         }
       ]
     },
@@ -3858,7 +3878,8 @@
     "editorial_engine": "causal-v1",
     "publish_date": "2027-01-03",
     "editorial_protocol": "scene-first-v1",
-    "cover_scene_index": 0
+    "cover_scene_index": 0,
+    "visual_pack": "cuna-roble"
   },
   {
     "title": "El cajón de las muestras",
@@ -3908,7 +3929,8 @@
             "place",
             "object"
           ],
-          "narration": "Guardé una muestra en mi bolsillo para etiquetarla. El cajón salió unos centímetros. Cuando la devolví, se cerró hasta quedar enrasado con el mueble."
+          "narration": "Guardé una muestra en mi bolsillo para etiquetarla. El cajón salió unos centímetros. Cuando la devolví, se cerró hasta quedar enrasado con el mueble.",
+          "reveal_cue": "El cajón salió unos centímetros"
         },
         {
           "action": "Wood splinter in empty dusty sample square",
@@ -3918,7 +3940,8 @@
             "place",
             "object"
           ],
-          "narration": "La astilla era del mismo barniz que quedaba en el hueco. La recogí pensando que la pieza perdida se había partido y coloqué allí la astilla."
+          "narration": "La astilla era del mismo barniz que quedaba en el hueco. La recogí pensando que la pieza perdida se había partido y coloqué allí la astilla.",
+          "reveal_cue": "coloqué allí la astilla"
         },
         {
           "action": "Palm-shaped clean patch inside open drawer",
@@ -3928,7 +3951,8 @@
             "place",
             "object"
           ],
-          "narration": "El cajón no se cerró. Entonces vi que el hueco limpio había cambiado de forma. Ya no era cuadrado: reproducía la palma de mi mano."
+          "narration": "El cajón no se cerró. Entonces vi que el hueco limpio había cambiado de forma. Ya no era cuadrado: reproducía la palma de mi mano.",
+          "reveal_cue": "había cambiado de forma"
         },
         {
           "action": "Closed drawer with fingers trapped at rim",
@@ -3938,7 +3962,8 @@
             "place",
             "object"
           ],
-          "narration": "Apoyé la mano por un instante, convencido de que así se cerraría. El tirador avanzó hacia dentro. La madera atrapó mis dedos y el cajón por fin quedó inmóvil."
+          "narration": "Apoyé la mano por un instante, convencido de que así se cerraría. El tirador avanzó hacia dentro. La madera atrapó mis dedos y el cajón por fin quedó inmóvil.",
+          "reveal_cue": "La madera atrapó"
         }
       ]
     },
@@ -3946,6 +3971,7 @@
     "editorial_engine": "causal-v1",
     "publish_date": "2027-01-04",
     "editorial_protocol": "scene-first-v1",
-    "cover_scene_index": 0
+    "cover_scene_index": 0,
+    "visual_pack": "cajon-muestras"
   }
 ]

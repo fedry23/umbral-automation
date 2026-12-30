@@ -21,6 +21,7 @@ from scripts.umbral3_lightning_scenes import PIN
 from scripts.umbral3_refill_gate import BACKEND
 from scripts.umbral3_reserve import story_key
 from scripts.umbral3_evidence import verify_media_bundle
+from scripts import editorial_fidelity
 
 ROOT=Path(__file__).resolve().parents[1]
 MODEL="openai/clip-vit-base-patch32"
@@ -49,7 +50,7 @@ def story_for(root,day,slot):
     return matches[0]
 
 
-def assess_logits(scores):
+def assess_logits(scores, *, exact_shots=False):
     """Require subject relevance AND a dark/unsettling signal from six actual frames.
 
     Each row: six story-shot image/text logits, then horror, cheerful, neutral.
@@ -65,21 +66,28 @@ def assess_logits(scores):
     for i,row in enumerate(scores):
         if any(type(v) not in (int,float) or not math.isfinite(v) for v in row):
             raise ValueError("Nonfinite machine vision similarity")
-        # The expected storyboard shot must be among the top three authored beats.
+        # Older boards may describe the same action from several angles.
         rank=1+sum(v>row[i] for k,v in enumerate(row[:6]) if k!=i)
         margin=row[6]-max(row[7],row[8])
-        if rank<=THRESHOLD["max_semantic_rank"]:
+        matches = (row[i] > max(v for k,v in enumerate(row[:6]) if k!=i)
+                   if exact_shots else rank <= THRESHOLD["max_semantic_rank"])
+        if matches:
             hits+=1
         if margin>=THRESHOLD["min_horror_margin"]:
             horror+=1
         evidence.append({"scene":i,"shot_rank":rank,
                          "horror_margin":round(margin,3)})
-    passed=hits>=THRESHOLD["min_scene_matches"] and horror>=THRESHOLD["min_horror_votes"]
+    required = 6 if exact_shots else THRESHOLD["min_scene_matches"]
+    passed=hits>=required and horror>=THRESHOLD["min_horror_votes"]
     return {"passed":passed,"matching_scenes":hits,"horror_scenes":horror,
             "evidence":evidence}
 
 
 def _prompts(story):
+    if editorial_fidelity.enabled(story):
+        board = story["storyboard"]
+        targets = editorial_fidelity.target_prompts(board["shots"], board["continuity"])
+        return [*targets, *editorial_fidelity.LOOK]
     # CLIP truncates at 77 tokens. Preserve both subject and final anomaly.
     lines=[]
     for shot in story["scenes"]:
@@ -167,7 +175,7 @@ def evaluate_bundle(raw,story,day,slot,backend=BACKEND,semantic=None):
         # Caller may supply synthetic scores only in local unit tests. Runtime
         # always invokes the actual pinned CLIP model on ALL six restored PNGs.
         scores=_clip_logits(images,story) if semantic is None else semantic
-        outcome=assess_logits(scores)
+        outcome=assess_logits(scores, exact_shots=editorial_fidelity.enabled(story))
         # Public Actions logs contain only bounded numerical quality evidence,
         # NEVER private images, narration, prompts or media URLs. These values
         # separate a true visual failure from a flawed text-image comparison.

@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfo
 
 from scripts.cinematic5 import validate as validate_cut
 from scripts import scene_first, caption_copy, ig_poll
+from scripts.archive_art import STORY_SEQUENCES, pinned_assets
 from scripts.cinematic5_policy import enabled
 from scripts.series_identity import series_of
 from scripts.storyboard import cast_identity, validate_storyboard
@@ -56,6 +57,8 @@ def inspect(start, days, slots=("09", "21"), root=ROOT, *,
                 story = matches[0]
                 story_key(story)
                 series_of(story)
+                if story.get("visual_pack") in STORY_SEQUENCES:
+                    pinned_assets(story, root)
                 if "interactive" in story:
                     if slot != "21":
                         raise ValueError("La serie se emite por la noche")
@@ -86,7 +89,9 @@ def inspect(start, days, slots=("09", "21"), root=ROOT, *,
                         raise ValueError("Personajes distintos entre corte y respaldo")
                     if any(cut.get(field) != story.get(field) for field in ("title", "caption", "visual_pack", "recreated_sounds", "interactive")):
                         raise ValueError("El corte y el respaldo no tienen los mismos metadatos editoriales")
-            except (ValueError, KeyError, TypeError, AttributeError) as error:
+                    if cut.get("visual_pack") in STORY_SEQUENCES:
+                        pinned_assets(cut, root)
+            except (ValueError, KeyError, TypeError, AttributeError, OSError) as error:
                 problems.append((offset, day, slot, str(error)))
     return problems
 

@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "title": "El nudo del titiritero",
+  "scripts": {
+    "full": "b3e3bc078a657f5d88e62b6f888fa44c9481a6ea54ebc8bc8018c9ed1b5050ff",
+    "short": "0ea6b31e7ee7820da012d474bc089d83ff55215b044031337067af122a4f9c55"
+  },
+  "assets": [
+    {
+      "file": "01.jpg",
+      "action": "Wooden spool rolling across a worn table",
+      "sha256": "845208f94e77b06a33822f5f88626b4b343095c7cb5f9c365a136678d73e6109"
+    },
+    {
+      "file": "02.jpg",
+      "action": "Wooden spool and double knot in green cotton thread",
+      "sha256": "c04d569b28f9bd7ac6bcc373cf35d71fca6684e34afcb30b5b1a87fe67afe908"
+    },
+    {
+      "file": "03.jpg",
+      "action": "Spool turns and unwinds green thread across cardboard",
+      "sha256": "46389be7f055f064a69e02dc8c64ba65afbf962aa82c0cf949bed2c3ce1a6bf3"
+    },
+    {
+      "file": "04.jpg",
+      "action": "Wooden puppet head turned towards taut green cotton thread",
+      "sha256": "e3a310c4291fbd907d0e767d0c73a7eca6b7053321a405af5b9c67b17685e254"
+    },
+    {
+      "file": "05.jpg",
+      "action": "Cut green thread trailing from the turning spool",
+      "sha256": "cf5c9eecf76a502721d9b1dc472df5a7cae76c53cb020c238f74d20db728a21e"
+    },
+    {
+      "file": "06.jpg",
+      "action": "Double green knot cinched around a leather watch strap on a wrist",
+      "sha256": "70e0f1d05187556e8d0a25d36ae364cc1175179b35ec844dcfaa0bc6812b2534"
+    }
+  ]
+}

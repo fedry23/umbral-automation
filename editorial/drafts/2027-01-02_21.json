@@ -8,7 +8,7 @@
   "motion": {
     "shot": 3,
     "cue": "La palanca bajó despacio hasta el tope.",
-    "asset": "editorial-lever-202701.mp4"
+    "asset": "nocturno-lever.mp4"
   },
   "beats": [
     {
@@ -36,7 +36,8 @@
       "long": "Subí la palanca para fotografiarla. La palanca bajó despacio hasta el tope. Al pasar por la raya se oyó un golpe dentro del tablero.",
       "short": "La subí. Bajó despacio y golpeó el tablero.",
       "action": "Red lever pivots down against steel stop",
-      "camera": "fixed closeup"
+      "camera": "fixed closeup",
+      "reveal_cue": "La palanca bajó despacio"
     },
     {
       "stage": "consequence",
@@ -54,7 +55,8 @@
       "long": "Volví a subirla y marqué otro punto con el trapo. Esta vez mantuve las manos sobre el pecho. La palanca bajó de nuevo.",
       "short": "Marqué otro punto y aparté las manos del mando.",
       "action": "Two grease marks beside raised lever",
-      "camera": "medium closeup"
+      "camera": "medium closeup",
+      "reveal_cue": "marqué otro punto"
     },
     {
       "stage": "payoff",
@@ -62,8 +64,9 @@
       "effect": "atrapado",
       "long": "Al llegar a la segunda raya, mi pulgar se dobló solo. Comprendí de quién eran las marcas anteriores. La palanca seguía descendiendo y yo ya no podía cerrar la mano.",
       "short": "Mi pulgar se dobló con ella. No podía cerrarlo.",
-      "action": "Lever against lower stop beside fresh grease print",
-      "camera": "low closeup"
+      "action": "Blackened thumb curling into an open palm beside the lowered lever",
+      "camera": "low closeup",
+      "reveal_cue": "mi pulgar se dobló"
     }
   ]
 }

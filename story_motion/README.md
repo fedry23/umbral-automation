@@ -27,3 +27,24 @@ que suelta hilo y plomada que se inclina. Fuente: `blender_25dec.py` (Blender
 sin audio. El render oficial exporta sus GIF mediante `scripts/story_motion.py`.
 No son vídeos completos de Historia: la sincronización definitiva requiere
 la locución real y la validación del paquete oficial.
+
+## Iluminación y acción del 31 de diciembre al 4 de enero
+
+Los diez insertos `nocturno-*.mp4` conservan la frase y el plano que disparan
+el movimiento. La cámara permanece fija. Blender calcula luces laterales,
+sombras y reflejos en las piezas animadas. Los modelos disponibles son
+`esponja`, `pendulo`, `carrete`, `plomada`, `bookend`, `lever`, `wedge`,
+`shutter`, `drawer` y `roller`. Ejemplo para revisar la esponja en local con
+Blender y FFmpeg desde la raíz del repositorio.
+
+```bash
+blender -b -t 4 --python-exit-code 1 -P story_motion/blender_nocturno.py -- esponja /tmp/renders full
+ffmpeg -framerate 12 -i /tmp/renders/esponja/%04d.png \
+  -vf "format=yuv444p,hqdn3d=7:5:7:5,scale=720:1280:flags=lanczos,setsar=1,fps=24,format=yuv420p" \
+  -an -c:v libx264 -preset medium -crf 21 -movflags +faststart -threads 3 /tmp/nocturno-esponja.mp4
+```
+
+La opción `preview` genera solo los fotogramas 1, 14 y 28. La opción `full`
+genera los 28. Verifica cada movimiento y su encuadre antes de actualizar
+el archivo y su SHA-256 en el índice. La publicación usa los clips ya
+codificados. No necesita ejecutar Blender.

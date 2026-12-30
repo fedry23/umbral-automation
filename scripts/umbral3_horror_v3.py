@@ -65,7 +65,17 @@ def directed_prompts_v3(story, tokenizer):
     if story.get("title")==TITLE:
         prompts=list(PROMPTS)
     else:
-        prompts=_new_story_prompts(shots,tokenizer)
+        from scripts import editorial_fidelity
+        if editorial_fidelity.enabled(story):
+            # Recent boards are comma-delimited. Parsing a second sentence
+            # discarded their continuity references in the private SDXL path.
+            def fits(value):
+                return len(tokenizer(value, truncation=False).input_ids) <= tokenizer.model_max_length
+            prompts = [editorial_fidelity.shot_prompts(
+                shot, story["storyboard"]["continuity"], i, {}, fits)[0]
+                for i, shot in enumerate(shots)]
+        else:
+            prompts=_new_story_prompts(shots,tokenizer)
     for i,prompt in enumerate(prompts):
         if len(tokenizer(prompt,truncation=False).input_ids)>tokenizer.model_max_length:
             raise ValueError(f"Horror v3 scene {i+1} exceeds actual tokenizer context")

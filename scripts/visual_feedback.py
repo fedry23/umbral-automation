@@ -46,9 +46,9 @@ def focus_cues(shot):
     return []
 
 
-def targeted_prompt(shot, prior, *, fits=lambda prompt: True):
+def targeted_prompt(shot, prior, *, fits=lambda prompt: True, base_prompt=None):
     """Preserve the authored action/anchors while adding at most two short cues."""
-    base, action = shot["prompt"], shot["action"]
+    base, action = base_prompt or shot["prompt"], shot["action"]
     frame = f'{action} {shot["camera"]}'
     additions = []
     cues = focus_cues(shot)

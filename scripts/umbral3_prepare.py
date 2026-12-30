@@ -36,6 +36,7 @@ def visual_recipe():
             'code':{p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest()
                     for p in ('render.py','image_quality.py','scripts/storyboard.py',
                               'scripts/technical_learning.py','scripts/visual_feedback.py',
+                              'scripts/editorial_fidelity.py','scripts/archive_art.py',
                               'scripts/reserve_shot_retry.py','learning/shot-focus.json',
                               'scripts/umbral3_semantic.py','requirements.txt','requirements-test.txt')}}
 

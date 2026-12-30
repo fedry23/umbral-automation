@@ -8,7 +8,7 @@
   "motion": {
     "shot": 3,
     "cue": "La rejilla se levantó sobre su bisagra.",
-    "asset": "editorial-shutter-202701.mp4"
+    "asset": "nocturno-shutter.mp4"
   },
   "beats": [
     {
@@ -27,7 +27,8 @@
       "long": "Debajo no había ventilador, solo un conducto seco. Una de las nervaduras tenía tres pequeñas abolladuras alineadas. Golpeé una de ellas con el mango de la escoba.",
       "short": "Vi tres abolladuras. Golpeé una con el mango de la escoba.",
       "action": "Three dents on ribbed steel vent flap",
-      "camera": "macro closeup"
+      "camera": "macro closeup",
+      "reveal_cue": "Una de las nervaduras"
     },
     {
       "stage": "test",
@@ -44,8 +45,9 @@
       "effect": "tres",
       "long": "Probé con dos golpes juntos. Volvieron dos golpes. Entonces oí un tercero sin haber tocado el metal. La rejilla quedó abierta y apareció otra abolladura.",
       "short": "Di dos golpes. Regresó un tercero y otra abolladura.",
-      "action": "New dent on open metal flap",
-      "camera": "overhead closeup"
+      "action": "Fourth fresh dent in a row on the open steel flap",
+      "camera": "overhead closeup",
+      "reveal_cue": "La rejilla quedó abierta"
     },
     {
       "stage": "decision",
@@ -54,7 +56,8 @@
       "long": "Me alejé despacio para no hacer ruido. La rejilla se cerró. Pensé que aquello solo podía repetir lo que oyera mientras estuviera levantada.",
       "short": "Me alejé sin ruido. La rejilla se cerró.",
       "action": "Closed vent flap flush with concrete floor",
-      "camera": "medium closeup"
+      "camera": "medium closeup",
+      "reveal_cue": "La rejilla se cerró"
     },
     {
       "stage": "payoff",
@@ -63,7 +66,8 @@
       "long": "Al pasar junto a ella contuve la respiración. Se levantó igualmente. Desde el conducto llegó el sonido de mi corazón, cada vez más lento. Otra abolladura empezó a hundirse.",
       "short": "Se abrió con mi latido. El sonido empezó a ralentizarse.",
       "action": "Deepening dent in raised steel flap",
-      "camera": "tight closeup"
+      "camera": "tight closeup",
+      "reveal_cue": "Se levantó igualmente"
     }
   ]
 }

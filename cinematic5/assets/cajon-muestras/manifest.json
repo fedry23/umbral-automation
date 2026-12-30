@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "title": "El cajón de las muestras",
+  "scripts": {
+    "full": "764a23168996bc8362d45a784b921031a42d75fa22834041d36ccf407ba49c0e",
+    "short": "589c1c5ef9f8b94027f4e5c1cfbba78ec522b937ca43c8f5c150ee8c55fe60b6"
+  },
+  "assets": [
+    {
+      "file": "01.jpg",
+      "action": "Oak drawer slightly open from cabinet",
+      "sha256": "f8c3138050c9af800b10a6fab44f7b51bc091827a1147f48ad953bb991795e2a"
+    },
+    {
+      "file": "02.jpg",
+      "action": "Open drawer with empty square in dust",
+      "sha256": "b144755f4ac13db742044518c9e041efdbf9d8d3562ce3ddf6944d288263b423"
+    },
+    {
+      "file": "03.jpg",
+      "action": "Oak drawer slides outward from cabinet",
+      "sha256": "dfe4a046c84639bcea8023ba2dee44882a3cdfb1e9c546be8c65850a6fb1cbf6"
+    },
+    {
+      "file": "04.jpg",
+      "action": "Wood splinter in empty dusty sample square",
+      "sha256": "7bc6b9105bde9865e80b53a86e83ab2ecc94d1bf547e44371ee9921cfe44eee3"
+    },
+    {
+      "file": "05.jpg",
+      "action": "Palm-shaped clean patch inside open drawer",
+      "sha256": "908fa77f903d09b4405c85e3785a92540f61b09fb2b9f42e391d9279ad49479a"
+    },
+    {
+      "file": "06.jpg",
+      "action": "Closed drawer with fingers trapped at rim",
+      "sha256": "567d1d9b988301f7ee261990e750c91d39aca1c16cc45735ec23dac61bbe9851"
+    }
+  ]
+}

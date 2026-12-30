@@ -78,4 +78,5 @@ light((-3,-3,4),460,3,(1,.79,.58));light((3,1,3),340,2,(.55,.72,1))
 bpy.ops.object.camera_add(location=(3.1,-4.7,3.8));cam=bpy.context.object;cam.rotation_euler=(Vector((0,0,.58))-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.type='ORTHO';cam.data.ortho_scale=5.8;scene.camera=cam
 scene.render.image_settings.file_format='PNG';scene.render.filepath=str(folder/'frame-')
 scene.render.threads_mode='FIXED';scene.render.threads=3
-bpy.ops.render.render(animation=True)
+if __name__ == "__main__":
+    bpy.ops.render.render(animation=True)

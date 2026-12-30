@@ -8,7 +8,7 @@
   "motion": {
     "shot": 3,
     "cue": "El cajón salió unos centímetros.",
-    "asset": "editorial-drawer-202701.mp4"
+    "asset": "nocturno-drawer.mp4"
   },
   "beats": [
     {
@@ -36,7 +36,8 @@
       "long": "Guardé una muestra en mi bolsillo para etiquetarla. El cajón salió unos centímetros. Cuando la devolví, se cerró hasta quedar enrasado con el mueble.",
       "short": "Retiré una muestra. El cajón salió. Al devolverla se cerró.",
       "action": "Oak drawer slides outward from cabinet",
-      "camera": "fixed side closeup"
+      "camera": "fixed side closeup",
+      "reveal_cue": "El cajón salió unos centímetros"
     },
     {
       "stage": "consequence",
@@ -45,7 +46,8 @@
       "long": "La astilla era del mismo barniz que quedaba en el hueco. La recogí pensando que la pieza perdida se había partido y coloqué allí la astilla.",
       "short": "Coloqué la astilla en el hueco de la muestra perdida.",
       "action": "Wood splinter in empty dusty sample square",
-      "camera": "macro closeup"
+      "camera": "macro closeup",
+      "reveal_cue": "coloqué allí la astilla"
     },
     {
       "stage": "decision",
@@ -54,7 +56,8 @@
       "long": "El cajón no se cerró. Entonces vi que el hueco limpio había cambiado de forma. Ya no era cuadrado: reproducía la palma de mi mano.",
       "short": "El hueco dejó de ser cuadrado. Parecía mi palma.",
       "action": "Palm-shaped clean patch inside open drawer",
-      "camera": "overhead closeup"
+      "camera": "overhead closeup",
+      "reveal_cue": "había cambiado de forma"
     },
     {
       "stage": "payoff",
@@ -63,7 +66,8 @@
       "long": "Apoyé la mano por un instante, convencido de que así se cerraría. El tirador avanzó hacia dentro. La madera atrapó mis dedos y el cajón por fin quedó inmóvil.",
       "short": "Apoyé la mano. El cajón se cerró con mis dedos dentro.",
       "action": "Closed drawer with fingers trapped at rim",
-      "camera": "tight front closeup"
+      "camera": "tight front closeup",
+      "reveal_cue": "La madera atrapó"
     }
   ]
 }

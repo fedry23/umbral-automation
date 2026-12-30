@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "title": "El rodillo de la cinta",
+  "scripts": {
+    "full": "33bd43e71e847beee894bf391c8694e67eaaa47db268323766532a513780c23d",
+    "short": "cf237b7a8112ff2580847c4f7590c10a8826b8a80f3c783ae6b354fe1ad12b0f"
+  },
+  "assets": [
+    {
+      "file": "01.jpg",
+      "action": "Loose steel roller turning on isolated track",
+      "sha256": "b3914f1fbb61992a1c8bdf20a201a4a71dbca28882b259e18a2dfa727586e6f7"
+    },
+    {
+      "file": "02.jpg",
+      "action": "Red stripe on roller beside repeated rail marks",
+      "sha256": "9dcf08dbe973d0aa58054745bb8a3d85e59b3c27a6f213c09ecdb615ff4616cc"
+    },
+    {
+      "file": "03.jpg",
+      "action": "Steel roller travels along track leaving red mark",
+      "sha256": "362b9f4e8a4074bd79ec76352783a266e7fa362dea2d67af09fb25ca2045a357"
+    },
+    {
+      "file": "04.jpg",
+      "action": "Red stripe on roller beside freshly stained boot",
+      "sha256": "e75c59bd455ba409701786a5ac0019fd332af4daf5956b4b2f81cc50a5641bd9"
+    },
+    {
+      "file": "05.jpg",
+      "action": "Discarded boot beside red-striped roller",
+      "sha256": "4f9fa35d4e80e842969891dab30cb42c927e967e77bea7cfa0de09e1f9949aff"
+    },
+    {
+      "file": "06.jpg",
+      "action": "Red-striped roller stopped beside stained sock",
+      "sha256": "5f101e5eaedf303000e8fb74c3bb3807f99df7e74d36344417e2e34b45662765"
+    }
+  ]
+}

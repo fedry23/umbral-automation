@@ -252,8 +252,9 @@ def generate_images(story, out, *, model_revision=None):
     has_cast = authored and any(len(shot.get("visible_cast", [])) == 1 for shot in authored)
     ranker, role_references = None, {}
     # Compare every authored shot for new stories, including scenes without actors.
-    # Preserve the existing strict reserve and the bounded regular fallback.
-    rank_all = scene_first.enabled(story) and bool(authored)
+    # Modern fiction and the finished reserve both require a positive match.
+    rank_all = editorial_fidelity.enabled(story) and bool(authored)
+    require_match = strict_semantic or rank_all
     if strict_semantic or has_cast or rank_all:
         if not authored:
             raise ValueError('Semantic experiment requires authored storyboard')
@@ -267,7 +268,7 @@ def generate_images(story, out, *, model_revision=None):
                        if editorial_fidelity.enabled(story) else semantic_targets(authored, story["storyboard"]["continuity"]))
             ranker = SceneRanker(targets, revision)
         except Exception as exc:
-            if strict_semantic:
+            if require_match:
                 raise
             print(f'Comparación de personaje no disponible en respaldo ({type(exc).__name__})', flush=True)
     paths, report = [], []
@@ -283,7 +284,14 @@ def generate_images(story, out, *, model_revision=None):
     for i, scene in enumerate(visual_shots(story)):
         scene_start = time.monotonic()
         prompt = scene_image_prompt(scene)
-        if 'storyboard' in story:
+        alternatives = None
+        if rank_all:
+            alternatives = editorial_fidelity.shot_prompts(
+                authored[i], story["storyboard"]["continuity"], i, prior,
+                fits=lambda value: len(pipe.tokenizer(value, truncation=False).input_ids)
+                                   <= pipe.tokenizer.model_max_length)
+            prompt = alternatives[0]
+        elif 'storyboard' in story:
             # Authored prompts already contain camera, action and continuity.
             # Fail instead of silently dropping information at CLIP's limit.
             prompt = scene
@@ -293,10 +301,6 @@ def generate_images(story, out, *, model_revision=None):
             prompt = targeted_prompt(authored[i], prior, fits=lambda value: (
                 len(pipe.tokenizer(value, truncation=False).input_ids)
                 <= pipe.tokenizer.model_max_length))
-            if editorial_fidelity.enabled(story):
-                prompt = editorial_fidelity.horror_prompt(prompt, fits=lambda value: (
-                    len(pipe.tokenizer(value, truncation=False).input_ids)
-                    <= pipe.tokenizer.model_max_length))
         best_image, best_score, best_reasons = None, float('-inf'), []
         attempts, candidates, appearances = [], [], []
         cast = authored[i].get('visible_cast', []) if authored else []
@@ -311,7 +315,6 @@ def generate_images(story, out, *, model_revision=None):
         # Technical fallback previously regenerated a failed shot with the
         # exact same wording. Vary only that shot and preserve the attempt cap.
         technical_retry = bool(authored and not rank_shot and not reserve_qa)
-        alternatives = None
         for attempt in range(attempt_limit + max_extra):
             attempt_prompt = prompt
             action_retry = attempt >= attempt_limit
@@ -360,15 +363,17 @@ def generate_images(story, out, *, model_revision=None):
                             _, prior_reasons = assess_image(image, prev)
                         if 'near_duplicate' in prior_reasons and 'near_duplicate' not in reasons:
                             reasons.append('near_duplicate')
-                target, margin, appearance = None, None, None
+                target, margin, look, appearance = None, None, None, None
                 if not reasons:
                     try:
-                        if reference_key is None:
+                        if rank_all:
+                            target, margin, look, appearance = ranker.measure_scene(image, i)
+                        elif reference_key is None:
                             target, margin = ranker.score(image, i)
                         else:
                             target, margin, appearance = ranker.measure(image, i)
                     except Exception:
-                        if strict_semantic:
+                        if require_match:
                             raise
                         # Preserve the unaided long cut if model inference fails.
                         pass
@@ -378,6 +383,7 @@ def generate_images(story, out, *, model_revision=None):
                     similarity, appearance = None, None
                 attempts.append({'seed': seed, 'score': score, 'reasons': reasons,
                                  'semantic_score': target, 'semantic_margin': margin,
+                                 **({'horror_margin': look} if rank_all else {}),
                                  'reference_similarity': similarity,
                                  **({'action_retry': True} if action_retry else {})})
                 candidates.append(image if not reasons else None)
@@ -399,14 +405,7 @@ def generate_images(story, out, *, model_revision=None):
             except (RuntimeError, ValueError):
                 semantic_match = False
                 selected = next((j for j, candidate in enumerate(candidates) if candidate is not None), None)
-                if rank_all and selected is not None:
-                    # Even a fallback must prefer the closest match, and stay flagged.
-                    eligible = (j for j, img in enumerate(candidates) if img is not None)
-                    def rank(j):
-                        margin = attempts[j].get('semantic_margin')
-                        return (margin if margin is not None else float('-inf'), attempts[j]['score'])
-                    selected = max(eligible, key=rank)
-                if strict_semantic or selected is None:
+                if require_match or selected is None:
                     report.append({'scene': i + 1, 'attempts': attempts,
                                    'accepted_score': None, 'selected_candidate': None,
                                    'semantic_revision': revision, 'visual_approved': False,
@@ -510,8 +509,10 @@ def encode(out, images, duration, outfile, branding=None, cues=None, music_gain=
         if lead:
             lead_story = json.loads((out / 'brand_story.json').read_text())
             prefix = [(images[lead_story["cover_scene_index"]], lead)]
+        from scripts.storyboard import image_boundaries
+        visual = image_boundaries(storyboard, cues, bounds) if storyboard else bounds
         timeline = (prefix + [(intro, intro_end - lead)]
-                    + [(img, bounds[i + 1] - bounds[i]) for i, img in enumerate(images)]
+                    + [(img, visual[i + 1] - visual[i]) for i, img in enumerate(images)]
                     + [(outro, duration - outro_start)])
     animated_inputs = []
     motion_clips = []
@@ -799,18 +800,22 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
     write_subtitles(subtitles, out / 'subtitles.ass', outline=params['subtitle_outline'],
                     opening=scene_first.enabled(story))
     if storyboard is not None:
-        from scripts.storyboard import shot_boundaries
+        from scripts.storyboard import image_boundaries, shot_boundaries
         bounds = shot_boundaries(storyboard, cues, timing)
+        visual = image_boundaries(storyboard, cues, bounds)
         from scripts.archive_sound import add_archive_foley
         add_archive_foley(story, bounds, out)
         (out / 'shot_timeline.json').write_text(json.dumps([
             {'shot': i + 1, 'start': bounds[i], 'end': bounds[i + 1],
+             'image_start': visual[i], 'image_end': visual[i+1],
              'narration': shot['narration']}
             for i, shot in enumerate(storyboard)
         ], ensure_ascii=False, indent=2), encoding='utf-8')
     if prepared_images is not None:
         if reserve_store is not None or reserve_slot not in ('09', '21'):
             raise ValueError("Prepared scenes need an exclusive trusted civil slot")
+        if story.get('visual_pack') is not None:
+            raise ValueError("A generated handoff cannot override a pinned visual sequence")
         from scripts.umbral3_reserve import validated_prepared_images
         images = validated_prepared_images(prepared_images, story, date.isoformat(),
                                            reserve_slot, out)
@@ -822,7 +827,7 @@ def render_story_media(story, out, date, filename, *, active_profile=None, reser
     elif story.get('interactive', {}).get('premiere'):
         from scripts.premiere_render import film_frames
         images = film_frames(story, out)
-    elif reserve_store is None:
+    elif reserve_store is None or story.get('visual_pack') is not None:
         images = generate_images(story, out)
     else:
         from scripts.umbral3_prepare import visual_recipe

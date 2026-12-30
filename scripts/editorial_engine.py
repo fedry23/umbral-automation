@@ -62,7 +62,8 @@ def compile_draft(draft, key, used):
     # Require explicit cause -> effect chain; this checks linkage, not truth.
     stages=("anomaly","clue","test","consequence","decision","payoff")
     for i,b in enumerate(beats):
-        if set(b)!={"stage","cause","effect","long","short","action","camera"} or b["stage"]!=stages[i]:
+        if (set(b) - {"show_object","reveal_cue"} != {"stage","cause","effect","long","short","action","camera"}
+                or b["stage"]!=stages[i] or type(b.get("show_object", True)) is not bool):
             raise ValueError("Invalid dramatic stage")
         if not b["cause"] or not b["effect"] or b["cause"]==b["effect"]:
             raise ValueError("Missing or circular causal beat")
@@ -78,16 +79,19 @@ def compile_draft(draft, key, used):
     for variant in ("long","short"):
         shots=[]
         for b in beats:
-            prompt=", ".join([b["action"],b["camera"],*canon.values(),draft["lighting"],
+            refs = ["place", "object"] if b.get("show_object", True) else ["place"]
+            prompt=", ".join([b["action"],b["camera"],*(canon[r] for r in refs),draft["lighting"],
                               "realistic horror film still, no text"])
             # Conservative authoring budget; actual tokenizer is checked at render.
             if len(prompt.split())>37 or len(prompt)>245:
                 raise ValueError("Overloaded visual prompt")
             shots.append({"action":b["action"],"camera":b["camera"],"prompt":prompt,
-                          "references":["place","object"],"narration":b[variant],
+                          "references":refs,"narration":b[variant],
+                          **({"reveal_cue":b["reveal_cue"]} if variant=="long" and "reveal_cue" in b else {}),
                           **({"location":canon["place"],"lighting":draft["lighting"],
                               "emotion":"dread","framing":b["camera"],"wardrobe":"not visible",
-                              "characters":"none visible","objects":canon["object"]} if variant=="short" else {})})
+                              "characters":"none visible","objects":canon["object"] if "object" in refs
+                              else b["action"]} if variant=="short" else {})})
         story={"title":draft["title"],"hook":draft["hook"],"caption":draft["caption"],
                "narration":" ".join(b[variant] for b in beats),"scenes":[s["prompt"] for s in shots],
                "storyboard":{"version":1,"continuity":canon,"shots":shots},

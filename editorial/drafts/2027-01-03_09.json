@@ -8,7 +8,7 @@
   "motion": {
     "shot": 3,
     "cue": "La cuña se deslizó hacia la derecha.",
-    "asset": "editorial-wedge-202701.mp4"
+    "asset": "nocturno-wedge.mp4"
   },
   "beats": [
     {
@@ -27,7 +27,8 @@
       "long": "En el cemento había una línea pulida que cruzaba el umbral. La madera tenía una muesca que encajaba con una esquina rota de la línea.",
       "short": "Una muesca de la madera coincidía con el surco del suelo.",
       "action": "Notched wedge beside worn floor groove",
-      "camera": "overhead closeup"
+      "camera": "overhead closeup",
+      "reveal_cue": "La madera tenía"
     },
     {
       "stage": "test",
@@ -36,7 +37,8 @@
       "long": "Puse la cuña en el extremo opuesto del surco. La cuña se deslizó hacia la derecha. La puerta permaneció inmóvil durante todo el desplazamiento.",
       "short": "La cambié de sitio. Volvió a deslizarse a la derecha.",
       "action": "Oak wedge slides along concrete groove",
-      "camera": "fixed low closeup"
+      "camera": "fixed low closeup",
+      "reveal_cue": "La cuña se deslizó"
     },
     {
       "stage": "consequence",
@@ -54,7 +56,8 @@
       "long": "Coloqué una herramienta encima para impedir que avanzara. La cuña levantó la herramienta sin esfuerzo y volvió a detenerse. El hueco de salida era estrechísimo.",
       "short": "Intenté frenarla con una herramienta. No sirvió.",
       "action": "Metal tool tilted over oak wedge",
-      "camera": "side closeup"
+      "camera": "side closeup",
+      "reveal_cue": "La cuña levantó"
     },
     {
       "stage": "payoff",
@@ -62,8 +65,9 @@
       "effect": "encierro",
       "long": "Conseguí salir de lado antes de que cerrara la hoja. Desde fuera vi el surco bajo la puerta. Ahora seguía hasta mis zapatos y la cuña avanzaba por él.",
       "short": "Salí de lado. El surco llegaba hasta mis zapatos.",
-      "action": "Wedge beyond doorway on extended floor groove",
-      "camera": "ground-level closeup"
+      "action": "Oak wedge on the extended groove pointing at two boots outside",
+      "camera": "ground-level closeup",
+      "reveal_cue": "Desde fuera"
     }
   ]
 }
