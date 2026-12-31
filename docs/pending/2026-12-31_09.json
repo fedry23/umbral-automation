@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-31",
+  "container": "17947706817185965",
+  "status": "publish_intent",
+  "episode_number": 85,
+  "slot": "09",
+  "title": "La esponja seca",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 63.619166666666665,
+  "editorial_protocol": "scene-first-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-31_09.jpg",
+  "opening_hook_version": "scene-first-v1"
+}
