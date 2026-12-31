@@ -418,5 +418,17 @@
         "sha256": "357ef42853219cd95d95bd4f87a62b9dc98e097e2780a988b3c2a9b3ee69d6b4"
       }
     ]
+  },
+  "El último escondite": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 4,
+        "cue": "La peonza se incorporó sobre la punta.",
+        "action": "Blue top rising from its side to spin upright",
+        "asset": "enero-peonza.mp4",
+        "sha256": "fb6569a5216cb1ac958133d98250cd3bcdf8f30b74b26f83b28cf7f0ad6e57e9"
+      }
+    ]
   }
 }

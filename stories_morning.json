@@ -4062,5 +4062,94 @@
     "publish_date": "2027-01-05",
     "editorial_protocol": "scene-first-v1",
     "cover_scene_index": 0
+  },
+  {
+    "title": "El último escondite",
+    "hook": "La peonza giraba sin perder velocidad.",
+    "caption": "La peonza de Reyes solo gira mientras queda alguien escondido. Los cuatro estamos ya en el salón.\n\n¿Dónde mirarías primero si la puerta de la terraza estuviera abierta?\n\nSigue a UMBRAL si quieres volver a escuchar los juegos de tu infancia a oscuras.\n\n#NocheDeReyes #CuentosDeTerror #JuegosDeInfancia #UmbralTerror",
+    "narration": "La peonza giraba sin perder velocidad. Era la mañana de Reyes. Había sacado mi vieja caja de juguetes para enseñarles a mis hijos a jugar al escondite. Al salir mi hija de detrás del sofá, la peonza cayó de lado. De pequeño me encantaba ese truco. Siempre sabía cuándo había encontrado al último. Para demostrárselo mandé a los dos al pasillo. Mi hija volvió enseguida. Bajo las cortinas asomaban los calcetines de mi hijo. Al descubrirlo, la peonza se paró. Nos sentamos los cuatro a desayunar. Nadie había vuelto a tocarla. La peonza se incorporó sobre la punta. Empezó a girar entre las migas. Fui a cerrar la puerta de la terraza. Había dejado de nevar. Vi unas pisadas enormes que entraban en el salón y se perdían detrás del sofá. Mi hija se asomó antes de que pudiera detenerla. Me preguntó desde cuándo jugábamos con ese señor. La peonza cayó de lado.",
+    "scenes": [
+      "Spinning top beside torn gift wrapping, floor level closeup, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+      "Top lying on its side beside sofa fringe, side closeup, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+      "Striped socks peeking beneath long curtains, low view across floor, oak floored sitting room, winter dawn light, realistic horror film still, no text",
+      "Blue top rising from its side to spin upright, fixed closeup, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+      "Large wet boot prints leading from open terrace to sofa, medium low angle, oak floored sitting room, winter dawn light, realistic horror film still, no text",
+      "Top toppled beside a wet boot print near sofa, ground level detail, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "oak floored sitting room",
+        "object": "blue wooden spinning top with ivory stripe"
+      },
+      "shots": [
+        {
+          "action": "Spinning top beside torn gift wrapping",
+          "camera": "floor level closeup",
+          "prompt": "Spinning top beside torn gift wrapping, floor level closeup, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La peonza giraba sin perder velocidad. Era la mañana de Reyes. Había sacado mi vieja caja de juguetes para enseñarles a mis hijos a jugar al escondite."
+        },
+        {
+          "action": "Top lying on its side beside sofa fringe",
+          "camera": "side closeup",
+          "prompt": "Top lying on its side beside sofa fringe, side closeup, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Al salir mi hija de detrás del sofá, la peonza cayó de lado. De pequeño me encantaba ese truco. Siempre sabía cuándo había encontrado al último."
+        },
+        {
+          "action": "Striped socks peeking beneath long curtains",
+          "camera": "low view across floor",
+          "prompt": "Striped socks peeking beneath long curtains, low view across floor, oak floored sitting room, winter dawn light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Para demostrárselo mandé a los dos al pasillo. Mi hija volvió enseguida. Bajo las cortinas asomaban los calcetines de mi hijo. Al descubrirlo, la peonza se paró."
+        },
+        {
+          "action": "Blue top rising from its side to spin upright",
+          "camera": "fixed closeup",
+          "prompt": "Blue top rising from its side to spin upright, fixed closeup, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Nos sentamos los cuatro a desayunar. Nadie había vuelto a tocarla. La peonza se incorporó sobre la punta. Empezó a girar entre las migas.",
+          "reveal_cue": "La peonza se incorporó"
+        },
+        {
+          "action": "Large wet boot prints leading from open terrace to sofa",
+          "camera": "medium low angle",
+          "prompt": "Large wet boot prints leading from open terrace to sofa, medium low angle, oak floored sitting room, winter dawn light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Fui a cerrar la puerta de la terraza. Había dejado de nevar. Vi unas pisadas enormes que entraban en el salón y se perdían detrás del sofá.",
+          "reveal_cue": "Vi unas pisadas enormes"
+        },
+        {
+          "action": "Top toppled beside a wet boot print near sofa",
+          "camera": "ground level detail",
+          "prompt": "Top toppled beside a wet boot print near sofa, ground level detail, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Mi hija se asomó antes de que pudiera detenerla. Me preguntó desde cuándo jugábamos con ese señor. La peonza cayó de lado.",
+          "reveal_cue": "La peonza cayó de lado"
+        }
+      ]
+    },
+    "image_seed_base": 231207247,
+    "editorial_engine": "causal-v1",
+    "publish_date": "2027-01-06",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
   }
 ]

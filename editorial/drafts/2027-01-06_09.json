@@ -1,0 +1,74 @@
+{
+  "title": "El último escondite",
+  "hook": "La peonza giraba sin perder velocidad.",
+  "caption": "La peonza de Reyes solo gira mientras queda alguien escondido. Los cuatro estamos ya en el salón.\n\n¿Dónde mirarías primero si la puerta de la terraza estuviera abierta?\n\nSigue a UMBRAL si quieres volver a escuchar los juegos de tu infancia a oscuras.\n\n#NocheDeReyes #CuentosDeTerror #JuegosDeInfancia #UmbralTerror",
+  "place": "oak floored sitting room",
+  "object": "blue wooden spinning top with ivory stripe",
+  "lighting": "winter dawn light",
+  "motion": {
+    "shot": 4,
+    "cue": "La peonza se incorporó sobre la punta.",
+    "asset": "enero-peonza.mp4"
+  },
+  "beats": [
+    {
+      "stage": "anomaly",
+      "cause": "Estrenar en Reyes el juguete de mi infancia",
+      "effect": "La peonza gira mientras mi hija se esconde",
+      "long": "La peonza giraba sin perder velocidad. Era la mañana de Reyes. Había sacado mi vieja caja de juguetes para enseñarles a mis hijos a jugar al escondite.",
+      "short": "La peonza giraba sin perder velocidad. Jugábamos al escondite por Reyes.",
+      "action": "Spinning top beside torn gift wrapping",
+      "camera": "floor level closeup"
+    },
+    {
+      "stage": "clue",
+      "cause": "La peonza gira mientras mi hija se esconde",
+      "effect": "Cae justo cuando sale la última niña",
+      "long": "Al salir mi hija de detrás del sofá, la peonza cayó de lado. De pequeño me encantaba ese truco. Siempre sabía cuándo había encontrado al último.",
+      "short": "Cayó al salir mi hija. Siempre detectaba al último escondido.",
+      "action": "Top lying on its side beside sofa fringe",
+      "camera": "side closeup"
+    },
+    {
+      "stage": "test",
+      "cause": "Cae justo cuando sale la última niña",
+      "effect": "Una segunda partida confirma que detecta a quien sigue oculto",
+      "long": "Para demostrárselo mandé a los dos al pasillo. Mi hija volvió enseguida. Bajo las cortinas asomaban los calcetines de mi hijo. Al descubrirlo, la peonza se paró.",
+      "short": "Mi hijo se ocultó tras las cortinas. Giró hasta que lo encontré.",
+      "action": "Striped socks peeking beneath long curtains",
+      "camera": "low view across floor",
+      "show_object": false
+    },
+    {
+      "stage": "consequence",
+      "cause": "Una segunda partida confirma que detecta a quien sigue oculto",
+      "effect": "Sin empezar otra partida vuelve a girar",
+      "long": "Nos sentamos los cuatro a desayunar. Nadie había vuelto a tocarla. La peonza se incorporó sobre la punta. Empezó a girar entre las migas.",
+      "short": "Estábamos los cuatro desayunando. La peonza se incorporó sobre la punta.",
+      "action": "Blue top rising from its side to spin upright",
+      "camera": "fixed closeup",
+      "reveal_cue": "La peonza se incorporó"
+    },
+    {
+      "stage": "decision",
+      "cause": "Sin empezar otra partida vuelve a girar",
+      "effect": "Alguien ha entrado por la terraza",
+      "long": "Fui a cerrar la puerta de la terraza. Había dejado de nevar. Vi unas pisadas enormes que entraban en el salón y se perdían detrás del sofá.",
+      "short": "Unas pisadas enormes iban de la terraza al sofá.",
+      "action": "Large wet boot prints leading from open terrace to sofa",
+      "camera": "medium low angle",
+      "show_object": false,
+      "reveal_cue": "Vi unas pisadas enormes"
+    },
+    {
+      "stage": "payoff",
+      "cause": "Alguien ha entrado por la terraza",
+      "effect": "Mi hija encuentra al desconocido y el juguete se detiene",
+      "long": "Mi hija se asomó antes de que pudiera detenerla. Me preguntó desde cuándo jugábamos con ese señor. La peonza cayó de lado.",
+      "short": "Mi hija miró detrás. «Papá, ¿desde cuándo jugamos con ese señor?» La peonza cayó.",
+      "action": "Top toppled beside a wet boot print near sofa",
+      "camera": "ground level detail",
+      "reveal_cue": "La peonza cayó de lado"
+    }
+  ]
+}

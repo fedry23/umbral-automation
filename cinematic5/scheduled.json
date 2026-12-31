@@ -9086,5 +9086,132 @@
     "editorial_engine": "causal-v1",
     "format": "cinematic-5",
     "episode_number": 0
+  },
+  "2027-01-06_09": {
+    "title": "El último escondite",
+    "hook": "La peonza giraba sin perder velocidad.",
+    "caption": "La peonza de Reyes solo gira mientras queda alguien escondido. Los cuatro estamos ya en el salón.\n\n¿Dónde mirarías primero si la puerta de la terraza estuviera abierta?\n\nSigue a UMBRAL si quieres volver a escuchar los juegos de tu infancia a oscuras.\n\n#NocheDeReyes #CuentosDeTerror #JuegosDeInfancia #UmbralTerror",
+    "narration": "La peonza giraba sin perder velocidad. Jugábamos al escondite por Reyes. Cayó al salir mi hija. Siempre detectaba al último escondido. Mi hijo se ocultó tras las cortinas. Giró hasta que lo encontré. Estábamos los cuatro desayunando. La peonza se incorporó sobre la punta. Unas pisadas enormes iban de la terraza al sofá. Mi hija miró detrás. «Papá, ¿desde cuándo jugamos con ese señor?» La peonza cayó.",
+    "scenes": [
+      "Spinning top beside torn gift wrapping, floor level closeup, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+      "Top lying on its side beside sofa fringe, side closeup, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+      "Striped socks peeking beneath long curtains, low view across floor, oak floored sitting room, winter dawn light, realistic horror film still, no text",
+      "Blue top rising from its side to spin upright, fixed closeup, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+      "Large wet boot prints leading from open terrace to sofa, medium low angle, oak floored sitting room, winter dawn light, realistic horror film still, no text",
+      "Top toppled beside a wet boot print near sofa, ground level detail, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "oak floored sitting room",
+        "object": "blue wooden spinning top with ivory stripe"
+      },
+      "shots": [
+        {
+          "action": "Spinning top beside torn gift wrapping",
+          "camera": "floor level closeup",
+          "prompt": "Spinning top beside torn gift wrapping, floor level closeup, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La peonza giraba sin perder velocidad. Jugábamos al escondite por Reyes.",
+          "location": "oak floored sitting room",
+          "lighting": "winter dawn light",
+          "emotion": "dread",
+          "framing": "floor level closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "blue wooden spinning top with ivory stripe"
+        },
+        {
+          "action": "Top lying on its side beside sofa fringe",
+          "camera": "side closeup",
+          "prompt": "Top lying on its side beside sofa fringe, side closeup, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Cayó al salir mi hija. Siempre detectaba al último escondido.",
+          "location": "oak floored sitting room",
+          "lighting": "winter dawn light",
+          "emotion": "dread",
+          "framing": "side closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "blue wooden spinning top with ivory stripe"
+        },
+        {
+          "action": "Striped socks peeking beneath long curtains",
+          "camera": "low view across floor",
+          "prompt": "Striped socks peeking beneath long curtains, low view across floor, oak floored sitting room, winter dawn light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Mi hijo se ocultó tras las cortinas. Giró hasta que lo encontré.",
+          "location": "oak floored sitting room",
+          "lighting": "winter dawn light",
+          "emotion": "dread",
+          "framing": "low view across floor",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Striped socks peeking beneath long curtains"
+        },
+        {
+          "action": "Blue top rising from its side to spin upright",
+          "camera": "fixed closeup",
+          "prompt": "Blue top rising from its side to spin upright, fixed closeup, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Estábamos los cuatro desayunando. La peonza se incorporó sobre la punta.",
+          "location": "oak floored sitting room",
+          "lighting": "winter dawn light",
+          "emotion": "dread",
+          "framing": "fixed closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "blue wooden spinning top with ivory stripe"
+        },
+        {
+          "action": "Large wet boot prints leading from open terrace to sofa",
+          "camera": "medium low angle",
+          "prompt": "Large wet boot prints leading from open terrace to sofa, medium low angle, oak floored sitting room, winter dawn light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Unas pisadas enormes iban de la terraza al sofá.",
+          "location": "oak floored sitting room",
+          "lighting": "winter dawn light",
+          "emotion": "dread",
+          "framing": "medium low angle",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Large wet boot prints leading from open terrace to sofa"
+        },
+        {
+          "action": "Top toppled beside a wet boot print near sofa",
+          "camera": "ground level detail",
+          "prompt": "Top toppled beside a wet boot print near sofa, ground level detail, oak floored sitting room, blue wooden spinning top with ivory stripe, winter dawn light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Mi hija miró detrás. «Papá, ¿desde cuándo jugamos con ese señor?» La peonza cayó.",
+          "location": "oak floored sitting room",
+          "lighting": "winter dawn light",
+          "emotion": "dread",
+          "framing": "ground level detail",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "blue wooden spinning top with ivory stripe"
+        }
+      ]
+    },
+    "image_seed_base": 16425472,
+    "editorial_engine": "causal-v1",
+    "format": "cinematic-5",
+    "episode_number": 0
   }
 }
