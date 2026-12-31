@@ -1,0 +1,77 @@
+{
+  "title": "Los bajos del vestido",
+  "hook": "El vestido volvió a llenarse de barro.",
+  "caption": "Cada mañana aparece un poco más de barro en el bajo del vestido del escaparate. Anoche até el maniquí a la mesa.\n\n¿Te quedarías a ver qué pasa cuando cierran la tienda?\n\nSigue a UMBRAL para descubrir qué se mueve cuando se apagan los escaparates.\n\n#TerrorCotidiano #Escaparates #RelatosDeTerror #UmbralTerror",
+  "place": "tailor shop with green felt table",
+  "object": "brass handled steel scissors",
+  "lighting": "dim window light",
+  "motion": {
+    "shot": 4,
+    "cue": "Las tijeras se cerraron sobre el cordón.",
+    "asset": "enero-tijeras.mp4"
+  },
+  "beats": [
+    {
+      "stage": "anomaly",
+      "cause": "Evitar otra mancha antes de entregar un vestido",
+      "effect": "Aparece barro de nuevo en el vestido",
+      "long": "El vestido volvió a llenarse de barro. Tenía que entregarlo el viernes y ya lo había limpiado dos veces sin sacarlo del escaparate.",
+      "short": "El vestido volvió a llenarse de barro. Seguía en el escaparate.",
+      "action": "Dried mud coating the hem of a cream dress",
+      "camera": "low fabric closeup",
+      "show_object": false
+    },
+    {
+      "stage": "clue",
+      "cause": "Aparece barro de nuevo en el vestido",
+      "effect": "Las huellas pertenecen al maniquí",
+      "long": "Seguí las pisadas hasta la puerta del patio. En cada talón había un hueco redondo. Justo donde encaja el soporte del maniquí.",
+      "short": "Las huellas llegaban al patio. Tenían los agujeros de los talones del maniquí.",
+      "action": "Round gaps in the heels of muddy footprints",
+      "camera": "overhead detail",
+      "show_object": false
+    },
+    {
+      "stage": "test",
+      "cause": "Las huellas pertenecen al maniquí",
+      "effect": "Inmovilizo el maniquí y vigilo desde el probador",
+      "long": "Esa noche le até la cintura a la mesa de corte con un cordón rojo. Dejé las tijeras abiertas junto al nudo y me escondí en el probador.",
+      "short": "Lo até a la mesa. Dejé las tijeras junto al nudo y me escondí.",
+      "action": "Red cord tethering a dressed mannequin to the cutting table",
+      "camera": "medium shot",
+      "reveal_cue": "un cordón rojo"
+    },
+    {
+      "stage": "consequence",
+      "cause": "Inmovilizo el maniquí y vigilo desde el probador",
+      "effect": "El cordón se corta y lo deja libre",
+      "long": "Al dar las doce, el cordón se tensó entre las hojas. Las tijeras se cerraron sobre el cordón. Oí dos pasos secos y el chirrido de la puerta del patio.",
+      "short": "Las tijeras se cerraron sobre el cordón. Oí abrirse el patio.",
+      "action": "Scissors cutting a taut red cord on green felt",
+      "camera": "fixed overhead closeup",
+      "reveal_cue": "Las tijeras se cerraron"
+    },
+    {
+      "stage": "decision",
+      "cause": "El cordón se corta y lo deja libre",
+      "effect": "Encuentro la tela limpia y el maniquí fuera",
+      "long": "Corrí a salvar el vestido. Estaba doblado sobre la mesa, impecable. A través del cristal vi al maniquí de pie en el barro, mirando hacia el probador.",
+      "short": "El vestido estaba doblado. El maniquí me miraba desde el patio.",
+      "action": "Mannequin standing in a muddy courtyard beyond glass",
+      "camera": "view past folded cream dress",
+      "show_object": false,
+      "reveal_cue": "A través del cristal"
+    },
+    {
+      "stage": "payoff",
+      "cause": "Encuentro la tela limpia y el maniquí fuera",
+      "effect": "Las huellas de vuelta revelan que el maniquí no salía solo",
+      "long": "Seguí las huellas de vuelta con la mirada. Ya no tenían agujeros en los talones. Acababan justo detrás de la cortina donde me había escondido.",
+      "short": "Las pisadas de vuelta tenían talones enteros. Terminaban dentro de mi escondite.",
+      "action": "Whole muddy heel prints ending beneath the fitting room curtain",
+      "camera": "low tracking angle",
+      "show_object": false,
+      "reveal_cue": "Ya no tenían agujeros"
+    }
+  ]
+}

@@ -9341,5 +9341,130 @@
     "editorial_engine": "causal-v1",
     "format": "cinematic-5",
     "episode_number": 0
+  },
+  "2027-01-07_09": {
+    "title": "Los bajos del vestido",
+    "hook": "El vestido volvió a llenarse de barro.",
+    "caption": "Cada mañana aparece un poco más de barro en el bajo del vestido del escaparate. Anoche até el maniquí a la mesa.\n\n¿Te quedarías a ver qué pasa cuando cierran la tienda?\n\nSigue a UMBRAL para descubrir qué se mueve cuando se apagan los escaparates.\n\n#TerrorCotidiano #Escaparates #RelatosDeTerror #UmbralTerror",
+    "narration": "El vestido volvió a llenarse de barro. Seguía en el escaparate. Las huellas llegaban al patio. Tenían los agujeros de los talones del maniquí. Lo até a la mesa. Dejé las tijeras junto al nudo y me escondí. Las tijeras se cerraron sobre el cordón. Oí abrirse el patio. El vestido estaba doblado. El maniquí me miraba desde el patio. Las pisadas de vuelta tenían talones enteros. Terminaban dentro de mi escondite.",
+    "scenes": [
+      "Dried mud coating the hem of a cream dress, low fabric closeup, tailor shop with green felt table, dim window light, realistic horror film still, no text",
+      "Round gaps in the heels of muddy footprints, overhead detail, tailor shop with green felt table, dim window light, realistic horror film still, no text",
+      "Red cord tethering a dressed mannequin to the cutting table, medium shot, tailor shop with green felt table, brass handled steel scissors, dim window light, realistic horror film still, no text",
+      "Scissors cutting a taut red cord on green felt, fixed overhead closeup, tailor shop with green felt table, brass handled steel scissors, dim window light, realistic horror film still, no text",
+      "Mannequin standing in a muddy courtyard beyond glass, view past folded cream dress, tailor shop with green felt table, dim window light, realistic horror film still, no text",
+      "Whole muddy heel prints ending beneath the fitting room curtain, low tracking angle, tailor shop with green felt table, dim window light, realistic horror film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "tailor shop with green felt table",
+        "object": "brass handled steel scissors"
+      },
+      "shots": [
+        {
+          "action": "Dried mud coating the hem of a cream dress",
+          "camera": "low fabric closeup",
+          "prompt": "Dried mud coating the hem of a cream dress, low fabric closeup, tailor shop with green felt table, dim window light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "El vestido volvió a llenarse de barro. Seguía en el escaparate.",
+          "location": "tailor shop with green felt table",
+          "lighting": "dim window light",
+          "emotion": "dread",
+          "framing": "low fabric closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Dried mud coating the hem of a cream dress"
+        },
+        {
+          "action": "Round gaps in the heels of muddy footprints",
+          "camera": "overhead detail",
+          "prompt": "Round gaps in the heels of muddy footprints, overhead detail, tailor shop with green felt table, dim window light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Las huellas llegaban al patio. Tenían los agujeros de los talones del maniquí.",
+          "location": "tailor shop with green felt table",
+          "lighting": "dim window light",
+          "emotion": "dread",
+          "framing": "overhead detail",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Round gaps in the heels of muddy footprints"
+        },
+        {
+          "action": "Red cord tethering a dressed mannequin to the cutting table",
+          "camera": "medium shot",
+          "prompt": "Red cord tethering a dressed mannequin to the cutting table, medium shot, tailor shop with green felt table, brass handled steel scissors, dim window light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Lo até a la mesa. Dejé las tijeras junto al nudo y me escondí.",
+          "location": "tailor shop with green felt table",
+          "lighting": "dim window light",
+          "emotion": "dread",
+          "framing": "medium shot",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "brass handled steel scissors"
+        },
+        {
+          "action": "Scissors cutting a taut red cord on green felt",
+          "camera": "fixed overhead closeup",
+          "prompt": "Scissors cutting a taut red cord on green felt, fixed overhead closeup, tailor shop with green felt table, brass handled steel scissors, dim window light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Las tijeras se cerraron sobre el cordón. Oí abrirse el patio.",
+          "location": "tailor shop with green felt table",
+          "lighting": "dim window light",
+          "emotion": "dread",
+          "framing": "fixed overhead closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "brass handled steel scissors"
+        },
+        {
+          "action": "Mannequin standing in a muddy courtyard beyond glass",
+          "camera": "view past folded cream dress",
+          "prompt": "Mannequin standing in a muddy courtyard beyond glass, view past folded cream dress, tailor shop with green felt table, dim window light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "El vestido estaba doblado. El maniquí me miraba desde el patio.",
+          "location": "tailor shop with green felt table",
+          "lighting": "dim window light",
+          "emotion": "dread",
+          "framing": "view past folded cream dress",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Mannequin standing in a muddy courtyard beyond glass"
+        },
+        {
+          "action": "Whole muddy heel prints ending beneath the fitting room curtain",
+          "camera": "low tracking angle",
+          "prompt": "Whole muddy heel prints ending beneath the fitting room curtain, low tracking angle, tailor shop with green felt table, dim window light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Las pisadas de vuelta tenían talones enteros. Terminaban dentro de mi escondite.",
+          "location": "tailor shop with green felt table",
+          "lighting": "dim window light",
+          "emotion": "dread",
+          "framing": "low tracking angle",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Whole muddy heel prints ending beneath the fitting room curtain"
+        }
+      ]
+    },
+    "image_seed_base": 192242265,
+    "editorial_engine": "causal-v1",
+    "format": "cinematic-5",
+    "episode_number": 0
   }
 }

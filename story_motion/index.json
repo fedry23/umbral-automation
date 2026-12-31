@@ -442,5 +442,17 @@
         "sha256": "947be027e4e85e78717f3f2787f2e41975b847322c56582ceb0b2b2556472e8b"
       }
     ]
+  },
+  "Los bajos del vestido": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 4,
+        "cue": "Las tijeras se cerraron sobre el cordón.",
+        "action": "Scissors cutting a taut red cord on green felt",
+        "asset": "enero-tijeras.mp4",
+        "sha256": "06a7af7b4db9854620b1b7e283e8d637fbfc444016450c49549ad9b8f5cfc716"
+      }
+    ]
   }
 }
