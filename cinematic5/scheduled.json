@@ -8961,5 +8961,130 @@
     "editorial_engine": "causal-v1",
     "format": "cinematic-5",
     "episode_number": 0
+  },
+  "2027-01-05_21": {
+    "title": "Dos tirones cortos",
+    "hook": "El corcho se hundió sin anzuelo.",
+    "caption": "He quitado el anzuelo y algo sigue tirando bajo el embarcadero. Reconozco la señal de mi hermano.\n\n¿Recogerías el sedal si supieras quién tira de él?\n\nCompártelo con quien te haya llevado a pescar de noche.\n\n#TerrorEnElAgua #PescaNocturna #HistoriasDeMiedo #UmbralTerror",
+    "narration": "El corcho se hundió sin anzuelo. Recogía la caña de Andrés. De pequeños engañábamos a papá tirando del sedal bajo las tablas. Esperé nuestra señal para cambiar de sitio. Dos tirones cortos y uno largo. El hilo llevaba a la escalera donde Andrés se ahogó. Solté la caña. Los peldaños se mojaron de abajo arriba. La caña se alzó sola. Andrés susurró que ahora me escondiera yo.",
+    "scenes": [
+      "Float plunging below the black surface, waterline closeup, rotting wooden pier at night, red fishing float with white band, cold moonlight, realistic horror film still, no text",
+      "Fishing line disappearing beneath the wet boards, low side view, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+      "Striped float dipping twice before sinking completely, fixed closeup, rotting wooden pier at night, red fishing float with white band, cold moonlight, realistic horror film still, no text",
+      "Fishing line stretched toward a rusted ladder, steep overhead view, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+      "Wet bare footprints climbing the dry ladder rungs, side closeup, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+      "Abandoned fishing rod tilting upright above the ladder, low medium shot, rotting wooden pier at night, cold moonlight, realistic horror film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "rotting wooden pier at night",
+        "object": "red fishing float with white band"
+      },
+      "shots": [
+        {
+          "action": "Float plunging below the black surface",
+          "camera": "waterline closeup",
+          "prompt": "Float plunging below the black surface, waterline closeup, rotting wooden pier at night, red fishing float with white band, cold moonlight, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "El corcho se hundió sin anzuelo. Recogía la caña de Andrés.",
+          "location": "rotting wooden pier at night",
+          "lighting": "cold moonlight",
+          "emotion": "dread",
+          "framing": "waterline closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "red fishing float with white band"
+        },
+        {
+          "action": "Fishing line disappearing beneath the wet boards",
+          "camera": "low side view",
+          "prompt": "Fishing line disappearing beneath the wet boards, low side view, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "De pequeños engañábamos a papá tirando del sedal bajo las tablas.",
+          "location": "rotting wooden pier at night",
+          "lighting": "cold moonlight",
+          "emotion": "dread",
+          "framing": "low side view",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Fishing line disappearing beneath the wet boards"
+        },
+        {
+          "action": "Striped float dipping twice before sinking completely",
+          "camera": "fixed closeup",
+          "prompt": "Striped float dipping twice before sinking completely, fixed closeup, rotting wooden pier at night, red fishing float with white band, cold moonlight, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Esperé nuestra señal para cambiar de sitio. Dos tirones cortos y uno largo.",
+          "location": "rotting wooden pier at night",
+          "lighting": "cold moonlight",
+          "emotion": "dread",
+          "framing": "fixed closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "red fishing float with white band"
+        },
+        {
+          "action": "Fishing line stretched toward a rusted ladder",
+          "camera": "steep overhead view",
+          "prompt": "Fishing line stretched toward a rusted ladder, steep overhead view, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "El hilo llevaba a la escalera donde Andrés se ahogó.",
+          "location": "rotting wooden pier at night",
+          "lighting": "cold moonlight",
+          "emotion": "dread",
+          "framing": "steep overhead view",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Fishing line stretched toward a rusted ladder"
+        },
+        {
+          "action": "Wet bare footprints climbing the dry ladder rungs",
+          "camera": "side closeup",
+          "prompt": "Wet bare footprints climbing the dry ladder rungs, side closeup, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Solté la caña. Los peldaños se mojaron de abajo arriba.",
+          "location": "rotting wooden pier at night",
+          "lighting": "cold moonlight",
+          "emotion": "dread",
+          "framing": "side closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Wet bare footprints climbing the dry ladder rungs"
+        },
+        {
+          "action": "Abandoned fishing rod tilting upright above the ladder",
+          "camera": "low medium shot",
+          "prompt": "Abandoned fishing rod tilting upright above the ladder, low medium shot, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "La caña se alzó sola. Andrés susurró que ahora me escondiera yo.",
+          "location": "rotting wooden pier at night",
+          "lighting": "cold moonlight",
+          "emotion": "dread",
+          "framing": "low medium shot",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Abandoned fishing rod tilting upright above the ladder"
+        }
+      ]
+    },
+    "image_seed_base": 182698287,
+    "editorial_engine": "causal-v1",
+    "format": "cinematic-5",
+    "episode_number": 0
   }
 }

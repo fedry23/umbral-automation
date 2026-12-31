@@ -1,0 +1,76 @@
+{
+  "title": "Dos tirones cortos",
+  "hook": "El corcho se hundió sin anzuelo.",
+  "caption": "He quitado el anzuelo y algo sigue tirando bajo el embarcadero. Reconozco la señal de mi hermano.\n\n¿Recogerías el sedal si supieras quién tira de él?\n\nCompártelo con quien te haya llevado a pescar de noche.\n\n#TerrorEnElAgua #PescaNocturna #HistoriasDeMiedo #UmbralTerror",
+  "place": "rotting wooden pier at night",
+  "object": "red fishing float with white band",
+  "lighting": "cold moonlight",
+  "motion": {
+    "shot": 3,
+    "cue": "Dos tirones cortos y uno largo.",
+    "asset": "enero-corcho.mp4"
+  },
+  "beats": [
+    {
+      "stage": "anomaly",
+      "cause": "Recoger las cañas antes de vender el embarcadero",
+      "effect": "El corcho se sumerge sin anzuelo",
+      "long": "El corcho se hundió sin anzuelo. Estaba recogiendo las cañas del embarcadero familiar antes de entregarle las llaves al nuevo dueño. Solo quedaba la de Andrés.",
+      "short": "El corcho se hundió sin anzuelo. Recogía la caña de Andrés.",
+      "action": "Float plunging below the black surface",
+      "camera": "waterline closeup"
+    },
+    {
+      "stage": "clue",
+      "cause": "El corcho se sumerge sin anzuelo",
+      "effect": "Recuerdo la broma que le gastábamos a papá",
+      "long": "Mi hermano y yo le gastábamos una broma a papá. Uno se escondía bajo las tablas, tiraba del sedal y el otro fingía sacar un pez enorme.",
+      "short": "De pequeños engañábamos a papá tirando del sedal bajo las tablas.",
+      "action": "Fishing line disappearing beneath the wet boards",
+      "camera": "low side view",
+      "show_object": false
+    },
+    {
+      "stage": "test",
+      "cause": "Recuerdo la broma que le gastábamos a papá",
+      "effect": "La señal para cambiar de puesto se repite",
+      "long": "Dejé el corcho quieto y esperé nuestra señal para cambiar de sitio. Dos tirones cortos y uno largo. Desapareció bajo el agua.",
+      "short": "Esperé nuestra señal para cambiar de sitio. Dos tirones cortos y uno largo.",
+      "action": "Striped float dipping twice before sinking completely",
+      "camera": "fixed closeup",
+      "reveal_cue": "Dos tirones cortos"
+    },
+    {
+      "stage": "consequence",
+      "cause": "La señal para cambiar de puesto se repite",
+      "effect": "El sedal conduce a la escalera donde perdí a Andrés",
+      "long": "Seguí la dirección del hilo hasta la escalera de hierro. Allí había dejado Andrés sus zapatillas el día que se ahogó. Me tocaba bajar a mí.",
+      "short": "El hilo llevaba a la escalera donde Andrés se ahogó.",
+      "action": "Fishing line stretched toward a rusted ladder",
+      "camera": "steep overhead view",
+      "show_object": false,
+      "reveal_cue": "la escalera de hierro"
+    },
+    {
+      "stage": "decision",
+      "cause": "El sedal conduce a la escalera donde perdí a Andrés",
+      "effect": "Suelto la caña y oigo subir a alguien",
+      "long": "Solté la caña y retrocedí. La madera crujió. Uno a uno, los peldaños secos de la escalera se fueron mojando hasta el último.",
+      "short": "Solté la caña. Los peldaños se mojaron de abajo arriba.",
+      "action": "Wet bare footprints climbing the dry ladder rungs",
+      "camera": "side closeup",
+      "show_object": false,
+      "reveal_cue": "los peldaños secos"
+    },
+    {
+      "stage": "payoff",
+      "cause": "Suelto la caña y oigo subir a alguien",
+      "effect": "Quién acaba de subir espera que yo ocupe su sitio",
+      "long": "La caña se levantó sola. El corcho cayó al agua junto a la escalera. A mi espalda, Andrés me dijo muy bajito que ahora me escondiera yo.",
+      "short": "La caña se alzó sola. Andrés susurró que ahora me escondiera yo.",
+      "action": "Abandoned fishing rod tilting upright above the ladder",
+      "camera": "low medium shot",
+      "show_object": false
+    }
+  ]
+}

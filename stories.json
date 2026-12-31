@@ -4266,5 +4266,92 @@
     "editorial_protocol": "scene-first-v1",
     "cover_scene_index": 0,
     "visual_pack": "rodillo-cinta"
+  },
+  {
+    "title": "Dos tirones cortos",
+    "hook": "El corcho se hundió sin anzuelo.",
+    "caption": "He quitado el anzuelo y algo sigue tirando bajo el embarcadero. Reconozco la señal de mi hermano.\n\n¿Recogerías el sedal si supieras quién tira de él?\n\nCompártelo con quien te haya llevado a pescar de noche.\n\n#TerrorEnElAgua #PescaNocturna #HistoriasDeMiedo #UmbralTerror",
+    "narration": "El corcho se hundió sin anzuelo. Estaba recogiendo las cañas del embarcadero familiar antes de entregarle las llaves al nuevo dueño. Solo quedaba la de Andrés. Mi hermano y yo le gastábamos una broma a papá. Uno se escondía bajo las tablas, tiraba del sedal y el otro fingía sacar un pez enorme. Dejé el corcho quieto y esperé nuestra señal para cambiar de sitio. Dos tirones cortos y uno largo. Desapareció bajo el agua. Seguí la dirección del hilo hasta la escalera de hierro. Allí había dejado Andrés sus zapatillas el día que se ahogó. Me tocaba bajar a mí. Solté la caña y retrocedí. La madera crujió. Uno a uno, los peldaños secos de la escalera se fueron mojando hasta el último. La caña se levantó sola. El corcho cayó al agua junto a la escalera. A mi espalda, Andrés me dijo muy bajito que ahora me escondiera yo.",
+    "scenes": [
+      "Float plunging below the black surface, waterline closeup, rotting wooden pier at night, red fishing float with white band, cold moonlight, realistic horror film still, no text",
+      "Fishing line disappearing beneath the wet boards, low side view, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+      "Striped float dipping twice before sinking completely, fixed closeup, rotting wooden pier at night, red fishing float with white band, cold moonlight, realistic horror film still, no text",
+      "Fishing line stretched toward a rusted ladder, steep overhead view, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+      "Wet bare footprints climbing the dry ladder rungs, side closeup, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+      "Abandoned fishing rod tilting upright above the ladder, low medium shot, rotting wooden pier at night, cold moonlight, realistic horror film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "rotting wooden pier at night",
+        "object": "red fishing float with white band"
+      },
+      "shots": [
+        {
+          "action": "Float plunging below the black surface",
+          "camera": "waterline closeup",
+          "prompt": "Float plunging below the black surface, waterline closeup, rotting wooden pier at night, red fishing float with white band, cold moonlight, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "El corcho se hundió sin anzuelo. Estaba recogiendo las cañas del embarcadero familiar antes de entregarle las llaves al nuevo dueño. Solo quedaba la de Andrés."
+        },
+        {
+          "action": "Fishing line disappearing beneath the wet boards",
+          "camera": "low side view",
+          "prompt": "Fishing line disappearing beneath the wet boards, low side view, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Mi hermano y yo le gastábamos una broma a papá. Uno se escondía bajo las tablas, tiraba del sedal y el otro fingía sacar un pez enorme."
+        },
+        {
+          "action": "Striped float dipping twice before sinking completely",
+          "camera": "fixed closeup",
+          "prompt": "Striped float dipping twice before sinking completely, fixed closeup, rotting wooden pier at night, red fishing float with white band, cold moonlight, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Dejé el corcho quieto y esperé nuestra señal para cambiar de sitio. Dos tirones cortos y uno largo. Desapareció bajo el agua.",
+          "reveal_cue": "Dos tirones cortos"
+        },
+        {
+          "action": "Fishing line stretched toward a rusted ladder",
+          "camera": "steep overhead view",
+          "prompt": "Fishing line stretched toward a rusted ladder, steep overhead view, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Seguí la dirección del hilo hasta la escalera de hierro. Allí había dejado Andrés sus zapatillas el día que se ahogó. Me tocaba bajar a mí.",
+          "reveal_cue": "la escalera de hierro"
+        },
+        {
+          "action": "Wet bare footprints climbing the dry ladder rungs",
+          "camera": "side closeup",
+          "prompt": "Wet bare footprints climbing the dry ladder rungs, side closeup, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Solté la caña y retrocedí. La madera crujió. Uno a uno, los peldaños secos de la escalera se fueron mojando hasta el último.",
+          "reveal_cue": "los peldaños secos"
+        },
+        {
+          "action": "Abandoned fishing rod tilting upright above the ladder",
+          "camera": "low medium shot",
+          "prompt": "Abandoned fishing rod tilting upright above the ladder, low medium shot, rotting wooden pier at night, cold moonlight, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "La caña se levantó sola. El corcho cayó al agua junto a la escalera. A mi espalda, Andrés me dijo muy bajito que ahora me escondiera yo."
+        }
+      ]
+    },
+    "image_seed_base": 158424396,
+    "editorial_engine": "causal-v1",
+    "publish_date": "2027-01-05",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
   }
 ]

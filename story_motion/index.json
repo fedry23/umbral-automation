@@ -406,5 +406,17 @@
         "sha256": "69402bd52f41a3afceb114bc66298d1c09ae079d1d8625acdabdda075c4919a3"
       }
     ]
+  },
+  "Dos tirones cortos": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "Dos tirones cortos y uno largo.",
+        "action": "Striped float dipping twice before sinking completely",
+        "asset": "enero-corcho.mp4",
+        "sha256": "357ef42853219cd95d95bd4f87a62b9dc98e097e2780a988b3c2a9b3ee69d6b4"
+      }
+    ]
   }
 }
