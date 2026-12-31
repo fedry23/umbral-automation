@@ -9213,5 +9213,133 @@
     "editorial_engine": "causal-v1",
     "format": "cinematic-5",
     "episode_number": 0
+  },
+  "2027-01-06_21": {
+    "title": "El aforo",
+    "hook": "El piano nos contó al entrar.",
+    "caption": "Entramos tres al salón y bajaron tres teclas del piano. Al marcharnos, el recuento siguió.\n\n¿Volverías a por tus cosas si el teclado siguiera bajando?\n\nCompártelo con quien siempre te propone explorar edificios vacíos.\n\n#TerrorPsicologico #HistoriasDeMiedo #UmbralTerror",
+    "narration": "El piano nos contó al entrar. Éramos tres. Había tres teclas hundidas. Mis compañeros salieron. Subieron dos teclas. Al salir yo, la tercera. Volvimos a entrar despacio. Tres teclas blancas bajaron una tras otra. Bajó otra. El único pasillo estaba vacío. Salimos. Una tecla seguía abajo. La puerta se cerró. Miré por el cristal. Todas arriba. A mi lado, alguien pidió las correas.",
+    "scenes": [
+      "Three separated white keys sunk below the others, angled keyboard closeup, abandoned ballroom with parquet floor, black upright piano with ivory keys, cold stage light, realistic horror film still, no text",
+      "Level keyboard visible through an open doorway, medium doorway shot, abandoned ballroom with parquet floor, black upright piano with ivory keys, cold stage light, realistic horror film still, no text",
+      "White piano keys depressing one after another, fixed low closeup, abandoned ballroom with parquet floor, black upright piano with ivory keys, cold stage light, realistic horror film still, no text",
+      "Empty corridor stretching beyond the open double door, wide reverse angle, abandoned ballroom with parquet floor, cold stage light, realistic horror film still, no text",
+      "Single sunken key above abandoned moving straps, tight side shot, abandoned ballroom with parquet floor, black upright piano with ivory keys, cold stage light, realistic horror film still, no text",
+      "Perfectly level keys framed by a narrow door window, tight view through glass, abandoned ballroom with parquet floor, black upright piano with ivory keys, cold stage light, realistic horror film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "abandoned ballroom with parquet floor",
+        "object": "black upright piano with ivory keys"
+      },
+      "shots": [
+        {
+          "action": "Three separated white keys sunk below the others",
+          "camera": "angled keyboard closeup",
+          "prompt": "Three separated white keys sunk below the others, angled keyboard closeup, abandoned ballroom with parquet floor, black upright piano with ivory keys, cold stage light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "El piano nos contó al entrar. Éramos tres. Había tres teclas hundidas.",
+          "location": "abandoned ballroom with parquet floor",
+          "lighting": "cold stage light",
+          "emotion": "dread",
+          "framing": "angled keyboard closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "black upright piano with ivory keys"
+        },
+        {
+          "action": "Level keyboard visible through an open doorway",
+          "camera": "medium doorway shot",
+          "prompt": "Level keyboard visible through an open doorway, medium doorway shot, abandoned ballroom with parquet floor, black upright piano with ivory keys, cold stage light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Mis compañeros salieron. Subieron dos teclas. Al salir yo, la tercera.",
+          "location": "abandoned ballroom with parquet floor",
+          "lighting": "cold stage light",
+          "emotion": "dread",
+          "framing": "medium doorway shot",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "black upright piano with ivory keys"
+        },
+        {
+          "action": "White piano keys depressing one after another",
+          "camera": "fixed low closeup",
+          "prompt": "White piano keys depressing one after another, fixed low closeup, abandoned ballroom with parquet floor, black upright piano with ivory keys, cold stage light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Volvimos a entrar despacio. Tres teclas blancas bajaron una tras otra.",
+          "location": "abandoned ballroom with parquet floor",
+          "lighting": "cold stage light",
+          "emotion": "dread",
+          "framing": "fixed low closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "black upright piano with ivory keys"
+        },
+        {
+          "action": "Empty corridor stretching beyond the open double door",
+          "camera": "wide reverse angle",
+          "prompt": "Empty corridor stretching beyond the open double door, wide reverse angle, abandoned ballroom with parquet floor, cold stage light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Bajó otra. El único pasillo estaba vacío.",
+          "location": "abandoned ballroom with parquet floor",
+          "lighting": "cold stage light",
+          "emotion": "dread",
+          "framing": "wide reverse angle",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Empty corridor stretching beyond the open double door"
+        },
+        {
+          "action": "Single sunken key above abandoned moving straps",
+          "camera": "tight side shot",
+          "prompt": "Single sunken key above abandoned moving straps, tight side shot, abandoned ballroom with parquet floor, black upright piano with ivory keys, cold stage light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Salimos. Una tecla seguía abajo. La puerta se cerró.",
+          "location": "abandoned ballroom with parquet floor",
+          "lighting": "cold stage light",
+          "emotion": "dread",
+          "framing": "tight side shot",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "black upright piano with ivory keys"
+        },
+        {
+          "action": "Perfectly level keys framed by a narrow door window",
+          "camera": "tight view through glass",
+          "prompt": "Perfectly level keys framed by a narrow door window, tight view through glass, abandoned ballroom with parquet floor, black upright piano with ivory keys, cold stage light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Miré por el cristal. Todas arriba. A mi lado, alguien pidió las correas.",
+          "location": "abandoned ballroom with parquet floor",
+          "lighting": "cold stage light",
+          "emotion": "dread",
+          "framing": "tight view through glass",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "black upright piano with ivory keys"
+        }
+      ]
+    },
+    "image_seed_base": 204282556,
+    "editorial_engine": "causal-v1",
+    "format": "cinematic-5",
+    "episode_number": 0
   }
 }

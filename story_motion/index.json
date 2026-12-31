@@ -430,5 +430,17 @@
         "sha256": "fb6569a5216cb1ac958133d98250cd3bcdf8f30b74b26f83b28cf7f0ad6e57e9"
       }
     ]
+  },
+  "El aforo": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "Tres teclas blancas bajaron una tras otra.",
+        "action": "White piano keys depressing one after another",
+        "asset": "enero-piano.mp4",
+        "sha256": "947be027e4e85e78717f3f2787f2e41975b847322c56582ceb0b2b2556472e8b"
+      }
+    ]
   }
 }
