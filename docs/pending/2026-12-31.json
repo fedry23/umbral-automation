@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-31",
+  "container": "17947814853185965",
+  "status": "publish_intent",
+  "episode_number": 86,
+  "slot": "21",
+  "title": "El p\u00e9ndulo del escaparate",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 64.189375,
+  "editorial_protocol": "scene-first-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2026-12-31.jpg",
+  "opening_hook_version": "scene-first-v1"
+}
