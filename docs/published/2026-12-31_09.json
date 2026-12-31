@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-31",
+  "title": "La esponja seca",
+  "episode_number": 85,
+  "instagram_media_id": "17883673953680567",
+  "published_at": "2026-12-31T08:00:05+0000",
+  "verification": "published_media_read_back",
+  "cover_url_sent": "https://fedry23.github.io/umbral-automation/reels/2026-12-31_09.jpg",
+  "slot": "09",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 63.619166666666665,
+  "editorial_protocol": "scene-first-v1",
+  "opening_hook_version": "scene-first-v1",
+  "permalink": "https://www.instagram.com/reel/DhmoG0soQqO/",
+  "cover_verification": {
+    "matched": true,
+    "mean_pixel_error": 0.0,
+    "method": "center-crop resize mean absolute RGB error <18/255"
+  }
+}
