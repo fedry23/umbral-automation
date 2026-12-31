@@ -61,6 +61,35 @@ class FinishedReserveTests(unittest.TestCase):
         self.assertIn("UMBRAL_FINISHED_RENDERING=2026-12-11 09:00", stream.getvalue())
         fake.render_story_media.assert_called_once()
 
+    def test_batch_never_replans_a_confirmed_morning_or_counts_it_as_ready(self):
+        day = "2026-12-11"
+        with tempfile.TemporaryDirectory() as d:
+            output = Path(d) / "output"
+            env = dict(BOOTSTRAP="true", OFFSET="0", PUSHED_AT=day+"T13:00:00Z",
+                       GITHUB_OUTPUT=str(output))
+            now = dt.datetime(2026, 12, 11, 16, tzinfo=MADRID)
+            log = io.StringIO()
+            receipts = {day+"_09": {"verification": "published_media_read_back"}}
+            with patch.dict("os.environ", env), patch("sys.argv", [
+                    "reserve", "--mode", "plan", "--date", day, "--slot", "09"]), \
+                 patch.object(reserve, "require_batch") as batch, \
+                 patch.object(reserve, "inventory", return_value=(51, receipts)), \
+                 patch("scripts.umbral3_hf_storage.HfBucketStore.from_oidc") as oidc, \
+                 patch.object(reserve, "forecast", return_value=[]) as forecast, \
+                 patch.object(reserve.dt, "datetime", wraps=dt.datetime) as clock, redirect_stdout(log):
+                clock.now.return_value = now
+                reserve.main()
+                batch.assert_called_once()
+                self.assertEqual(output.read_text(), "render=false\n")
+                self.assertNotIn("UMBRAL_RESERVE_READY", log.getvalue())
+                oidc.assert_not_called()
+                forecast.assert_not_called()
+                # Neither a different slot nor an unverified receipt is sufficient.
+                for row in ({day: receipts[day+"_09"]}, {day+"_09": {}}):
+                    with patch.object(reserve, "inventory", return_value=(51, row)), \
+                            self.assertRaisesRegex(ValueError, "Franja de la tanda"):
+                        reserve.main()
+
     def test_key_changes_on_new_profile_number_or_series(self):
         for changed in ({"number":52}, {"profile":{}}, {"slot":"21"}, {"story":{}}, {"cut":{}}):
             self.assertNotEqual(reserve.key(self.plan), reserve.key({**self.plan, **changed}))

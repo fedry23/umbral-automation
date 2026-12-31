@@ -14,6 +14,7 @@ import os
 from zoneinfo import ZoneInfo
 import zipfile
 
+from scripts.archive_art import ROOT, pinned_assets
 from scripts.umbral3_hf_candidate_index import find
 from scripts.umbral3_lightning_scenes import PIN
 from scripts.umbral3_reserve import story_key
@@ -30,10 +31,15 @@ def check(store, day, slot, all_stories=None):
     index=0 if slot=="09" else 1
     story,when,civil=load_slot(index,target,all_stories or catalogs())
     digest=story_key(story)
-    pointer=find(store,when,civil,BACKEND)
     result={"anchor":when,"slot":civil,"index":index,"date":when,
             "story_sha256":digest,"generated":False,
             "ready_to_publish":False}
+    # Reviewed visuals belong to finished-reserve. Verify the binding before
+    # skipping the generic image generator, without claiming a completed ZIP.
+    if story.get("visual_pack") is not None:
+        pinned_assets(story, ROOT)
+        return {**result, "generate": False, "pinned_visuals": True}
+    pointer=find(store,when,civil,BACKEND)
     if pointer is None:
         result["generate"]=True
         return result
@@ -74,15 +80,20 @@ def recover_backlog(store, today, slot, all_stories=None):
     if isinstance(today,dt.datetime) or type(today) is not dt.date or slot not in ("09","21"):
         raise ValueError("Backlog requires a civil date and a supported slot")
     last=None
+    pinned_dates=[]
     for offset in range(1,8):
         target=today+dt.timedelta(days=offset)
         decision=check(store,target-dt.timedelta(days=7),slot,all_stories)
+        if decision.get("pinned_visuals"):
+            pinned_dates.append(target.isoformat())
         if decision.get("generate") is True:
             return {**decision,"recovered_backlog":offset<7,
-                    "checked_future_dates":offset,"all_slots_complete":False}
+                    "checked_future_dates":offset,"all_slots_complete":False,
+                    "finished_reserve_dates":pinned_dates}
         last=decision
     return {**last,"generate":False,"recovered_backlog":False,
-            "checked_future_dates":7,"all_slots_complete":True}
+            "checked_future_dates":7,"all_slots_complete":not pinned_dates,
+            "finished_reserve_dates":pinned_dates}
 
 
 def assert_generation_budget(store):

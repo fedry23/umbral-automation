@@ -45,11 +45,15 @@ class EngineTests(unittest.TestCase):
         self.assertTrue(all(board["continuity"]["object"] in t.lower() for t in targets))
         self.assertEqual(appearance_key(story,board["shots"][0]),"__editorial_prop__")
         self.assertIsNone(appearance_key({},board["shots"][0]))
-    def test_all_initial_drafts(self):
+    def test_initial_and_subsequent_drafts_have_distinct_seeds(self):
         used=set()
-        for p in (ROOT/"editorial/drafts").glob("*.json"):
-            compile_draft(json.loads(p.read_text()),p.stem,used)
-        self.assertEqual(len(used),12)
+        paths=sorted((ROOT/"editorial/drafts").glob("*.json"))
+        initial={f"2027-01-0{day}_{slot}" for day in (2,3,4) for slot in ("09","21")}
+        self.assertTrue(initial.issubset({p.stem for p in paths}))
+        for p in paths:
+            with self.subTest(slot=p.stem):
+                compile_draft(json.loads(p.read_text()),p.stem,used)
+        self.assertEqual(len(used),2*len(paths))
     def test_real_image_entrypoint_uses_prop_as_tiebreaker(self):
         import os, sys
         from types import SimpleNamespace

@@ -249,6 +249,16 @@ def main():
         now = dt.datetime.now(editorial.MADRID)
         if os.environ.get("BOOTSTRAP") == "true":
             require_batch(root, os.environ["PUSHED_AT"], args.date, int(os.environ["OFFSET"]))
+            # A daytime batch also includes this morning's already served slot.
+            # Only a verified receipt can close it without checking a private ZIP.
+            if args.slot and dt.date.fromisoformat(args.date) <= now.date():
+                _, receipts = inventory(root)
+                receipt = receipts.get(receipt_key(args.date, args.slot), {})
+                if receipt.get("verification") == "published_media_read_back":
+                    with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as file:
+                        print("render=false", file=file)
+                    print(f"UMBRAL_RESERVE_ALREADY_PUBLISHED={args.date} {args.slot}:00")
+                    return
         store = HfBucketStore.from_oidc()
         ready = checked = 0
         missing = []
