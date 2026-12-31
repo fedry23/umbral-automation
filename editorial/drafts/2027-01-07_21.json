@@ -1,0 +1,77 @@
+{
+  "title": "La cadena de la pensión",
+  "hook": "La puerta vibró con la segunda tos.",
+  "caption": "Hay alguien en el pasillo que sabe imitar mi voz. He puesto la cadena y he empezado a probar qué más sabe hacer.\n\n¿Qué sonido harías para comprobar quién hay al otro lado?\n\nCompártelo con quien siempre echa la cadena antes de dormir.\n\n#TerrorNocturno #RelatosDeMiedo #Pensiones #UmbralTerror",
+  "place": "cheap guest room with green door",
+  "object": "brass security chain",
+  "lighting": "warm hallway light",
+  "motion": {
+    "shot": 5,
+    "cue": "La puerta se abrió hasta tensar la cadena.",
+    "asset": "enero-cadena.mp4"
+  },
+  "beats": [
+    {
+      "stage": "anomaly",
+      "cause": "Dormir en una pensión después de una avería en carretera",
+      "effect": "Alguien repite mi tos tras la puerta",
+      "long": "La puerta vibró con la segunda tos. La primera había sido mía. Pasaba la noche en una pensión de carretera porque se me había averiado el coche. Alguien me imitaba desde el pasillo.",
+      "short": "La puerta vibró con la segunda tos. La primera fue mía.",
+      "action": "Door rattling against its frame in an empty room",
+      "camera": "bedside view"
+    },
+    {
+      "stage": "clue",
+      "cause": "Alguien repite mi tos tras la puerta",
+      "effect": "Hasta el ruido de la cadena se repite",
+      "long": "Me levanté sin encender la luz y eché la cadena. Al cabo de un segundo, oí el mismo tintineo en el pasillo. Hasta el último eslabón.",
+      "short": "Eché la cadena. Un segundo después sonó otra en el pasillo.",
+      "action": "Brass chain hanging loose between two door plates",
+      "camera": "macro side view",
+      "reveal_cue": "eché la cadena"
+    },
+    {
+      "stage": "test",
+      "cause": "Hasta el ruido de la cadena se repite",
+      "effect": "Una secuencia inventada descarta una coincidencia",
+      "long": "Golpeé la madera dos veces con una moneda y terminé rascándola. Dos golpes y un arañazo me contestaron desde fuera. Siempre con un segundo de retraso.",
+      "short": "Di dos golpes con una moneda y rasqué. Lo repitió.",
+      "action": "Fresh crescent scratch in green paint beside lock",
+      "camera": "extreme closeup",
+      "show_object": false,
+      "reveal_cue": "rascándola"
+    },
+    {
+      "stage": "consequence",
+      "cause": "Una secuencia inventada descarta una coincidencia",
+      "effect": "El pestillo también se abre por el otro lado",
+      "long": "Pensé que podría verle por la rendija. Quité el pestillo, sujeté el pomo y esperé. Del otro lado llegó el clic de otro pestillo.",
+      "short": "Quité el pestillo. Oí otro clic fuera.",
+      "action": "Unlocked thumbturn above a round tarnished knob",
+      "camera": "tight detail",
+      "show_object": false,
+      "reveal_cue": "Quité el pestillo"
+    },
+    {
+      "stage": "decision",
+      "cause": "El pestillo también se abre por el otro lado",
+      "effect": "La puerta se mueve cuando ya he soltado el pomo",
+      "long": "Tiré apenas un centímetro y solté el pomo. Conté un segundo. La puerta se abrió hasta tensar la cadena. El pasillo estaba vacío.",
+      "short": "Tiré y solté. La puerta se abrió hasta tensar la cadena.",
+      "action": "Green door opening until the slack chain snaps taut",
+      "camera": "fixed oblique closeup",
+      "reveal_cue": "La puerta se abrió"
+    },
+    {
+      "stage": "payoff",
+      "cause": "La puerta se mueve cuando ya he soltado el pomo",
+      "effect": "La imitación ya está en el interior del cuarto",
+      "long": "Cerré de golpe y me apoyé contra la madera. Se me escapó un sollozo. Conté un segundo. Esta vez lo oí debajo de la cama.",
+      "short": "Cerré. Sollocé. Un segundo después me contestaron debajo de la cama.",
+      "action": "Dark gap under the sagging bed beside a discarded suitcase",
+      "camera": "floor level view",
+      "show_object": false,
+      "reveal_cue": "debajo de la cama"
+    }
+  ]
+}

@@ -4445,5 +4445,95 @@
     "publish_date": "2027-01-06",
     "editorial_protocol": "scene-first-v1",
     "cover_scene_index": 0
+  },
+  {
+    "title": "La cadena de la pensión",
+    "hook": "La puerta vibró con la segunda tos.",
+    "caption": "Hay alguien en el pasillo que sabe imitar mi voz. He puesto la cadena y he empezado a probar qué más sabe hacer.\n\n¿Qué sonido harías para comprobar quién hay al otro lado?\n\nCompártelo con quien siempre echa la cadena antes de dormir.\n\n#TerrorNocturno #RelatosDeMiedo #Pensiones #UmbralTerror",
+    "narration": "La puerta vibró con la segunda tos. La primera había sido mía. Pasaba la noche en una pensión de carretera porque se me había averiado el coche. Alguien me imitaba desde el pasillo. Me levanté sin encender la luz y eché la cadena. Al cabo de un segundo, oí el mismo tintineo en el pasillo. Hasta el último eslabón. Golpeé la madera dos veces con una moneda y terminé rascándola. Dos golpes y un arañazo me contestaron desde fuera. Siempre con un segundo de retraso. Pensé que podría verle por la rendija. Quité el pestillo, sujeté el pomo y esperé. Del otro lado llegó el clic de otro pestillo. Tiré apenas un centímetro y solté el pomo. Conté un segundo. La puerta se abrió hasta tensar la cadena. El pasillo estaba vacío. Cerré de golpe y me apoyé contra la madera. Se me escapó un sollozo. Conté un segundo. Esta vez lo oí debajo de la cama.",
+    "scenes": [
+      "Door rattling against its frame in an empty room, bedside view, cheap guest room with green door, brass security chain, warm hallway light, realistic horror film still, no text",
+      "Brass chain hanging loose between two door plates, macro side view, cheap guest room with green door, brass security chain, warm hallway light, realistic horror film still, no text",
+      "Fresh crescent scratch in green paint beside lock, extreme closeup, cheap guest room with green door, warm hallway light, realistic horror film still, no text",
+      "Unlocked thumbturn above a round tarnished knob, tight detail, cheap guest room with green door, warm hallway light, realistic horror film still, no text",
+      "Green door opening until the slack chain snaps taut, fixed oblique closeup, cheap guest room with green door, brass security chain, warm hallway light, realistic horror film still, no text",
+      "Dark gap under the sagging bed beside a discarded suitcase, floor level view, cheap guest room with green door, warm hallway light, realistic horror film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "cheap guest room with green door",
+        "object": "brass security chain"
+      },
+      "shots": [
+        {
+          "action": "Door rattling against its frame in an empty room",
+          "camera": "bedside view",
+          "prompt": "Door rattling against its frame in an empty room, bedside view, cheap guest room with green door, brass security chain, warm hallway light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La puerta vibró con la segunda tos. La primera había sido mía. Pasaba la noche en una pensión de carretera porque se me había averiado el coche. Alguien me imitaba desde el pasillo."
+        },
+        {
+          "action": "Brass chain hanging loose between two door plates",
+          "camera": "macro side view",
+          "prompt": "Brass chain hanging loose between two door plates, macro side view, cheap guest room with green door, brass security chain, warm hallway light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Me levanté sin encender la luz y eché la cadena. Al cabo de un segundo, oí el mismo tintineo en el pasillo. Hasta el último eslabón.",
+          "reveal_cue": "eché la cadena"
+        },
+        {
+          "action": "Fresh crescent scratch in green paint beside lock",
+          "camera": "extreme closeup",
+          "prompt": "Fresh crescent scratch in green paint beside lock, extreme closeup, cheap guest room with green door, warm hallway light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Golpeé la madera dos veces con una moneda y terminé rascándola. Dos golpes y un arañazo me contestaron desde fuera. Siempre con un segundo de retraso.",
+          "reveal_cue": "rascándola"
+        },
+        {
+          "action": "Unlocked thumbturn above a round tarnished knob",
+          "camera": "tight detail",
+          "prompt": "Unlocked thumbturn above a round tarnished knob, tight detail, cheap guest room with green door, warm hallway light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Pensé que podría verle por la rendija. Quité el pestillo, sujeté el pomo y esperé. Del otro lado llegó el clic de otro pestillo.",
+          "reveal_cue": "Quité el pestillo"
+        },
+        {
+          "action": "Green door opening until the slack chain snaps taut",
+          "camera": "fixed oblique closeup",
+          "prompt": "Green door opening until the slack chain snaps taut, fixed oblique closeup, cheap guest room with green door, brass security chain, warm hallway light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Tiré apenas un centímetro y solté el pomo. Conté un segundo. La puerta se abrió hasta tensar la cadena. El pasillo estaba vacío.",
+          "reveal_cue": "La puerta se abrió"
+        },
+        {
+          "action": "Dark gap under the sagging bed beside a discarded suitcase",
+          "camera": "floor level view",
+          "prompt": "Dark gap under the sagging bed beside a discarded suitcase, floor level view, cheap guest room with green door, warm hallway light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Cerré de golpe y me apoyé contra la madera. Se me escapó un sollozo. Conté un segundo. Esta vez lo oí debajo de la cama.",
+          "reveal_cue": "debajo de la cama"
+        }
+      ]
+    },
+    "image_seed_base": 109793875,
+    "editorial_engine": "causal-v1",
+    "publish_date": "2027-01-07",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
   }
 ]

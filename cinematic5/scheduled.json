@@ -9466,5 +9466,131 @@
     "editorial_engine": "causal-v1",
     "format": "cinematic-5",
     "episode_number": 0
+  },
+  "2027-01-07_21": {
+    "title": "La cadena de la pensión",
+    "hook": "La puerta vibró con la segunda tos.",
+    "caption": "Hay alguien en el pasillo que sabe imitar mi voz. He puesto la cadena y he empezado a probar qué más sabe hacer.\n\n¿Qué sonido harías para comprobar quién hay al otro lado?\n\nCompártelo con quien siempre echa la cadena antes de dormir.\n\n#TerrorNocturno #RelatosDeMiedo #Pensiones #UmbralTerror",
+    "narration": "La puerta vibró con la segunda tos. La primera fue mía. Eché la cadena. Un segundo después sonó otra en el pasillo. Di dos golpes con una moneda y rasqué. Lo repitió. Quité el pestillo. Oí otro clic fuera. Tiré y solté. La puerta se abrió hasta tensar la cadena. Cerré. Sollocé. Un segundo después me contestaron debajo de la cama.",
+    "scenes": [
+      "Door rattling against its frame in an empty room, bedside view, cheap guest room with green door, brass security chain, warm hallway light, realistic horror film still, no text",
+      "Brass chain hanging loose between two door plates, macro side view, cheap guest room with green door, brass security chain, warm hallway light, realistic horror film still, no text",
+      "Fresh crescent scratch in green paint beside lock, extreme closeup, cheap guest room with green door, warm hallway light, realistic horror film still, no text",
+      "Unlocked thumbturn above a round tarnished knob, tight detail, cheap guest room with green door, warm hallway light, realistic horror film still, no text",
+      "Green door opening until the slack chain snaps taut, fixed oblique closeup, cheap guest room with green door, brass security chain, warm hallway light, realistic horror film still, no text",
+      "Dark gap under the sagging bed beside a discarded suitcase, floor level view, cheap guest room with green door, warm hallway light, realistic horror film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "cheap guest room with green door",
+        "object": "brass security chain"
+      },
+      "shots": [
+        {
+          "action": "Door rattling against its frame in an empty room",
+          "camera": "bedside view",
+          "prompt": "Door rattling against its frame in an empty room, bedside view, cheap guest room with green door, brass security chain, warm hallway light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La puerta vibró con la segunda tos. La primera fue mía.",
+          "location": "cheap guest room with green door",
+          "lighting": "warm hallway light",
+          "emotion": "dread",
+          "framing": "bedside view",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "brass security chain"
+        },
+        {
+          "action": "Brass chain hanging loose between two door plates",
+          "camera": "macro side view",
+          "prompt": "Brass chain hanging loose between two door plates, macro side view, cheap guest room with green door, brass security chain, warm hallway light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Eché la cadena. Un segundo después sonó otra en el pasillo.",
+          "location": "cheap guest room with green door",
+          "lighting": "warm hallway light",
+          "emotion": "dread",
+          "framing": "macro side view",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "brass security chain"
+        },
+        {
+          "action": "Fresh crescent scratch in green paint beside lock",
+          "camera": "extreme closeup",
+          "prompt": "Fresh crescent scratch in green paint beside lock, extreme closeup, cheap guest room with green door, warm hallway light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Di dos golpes con una moneda y rasqué. Lo repitió.",
+          "location": "cheap guest room with green door",
+          "lighting": "warm hallway light",
+          "emotion": "dread",
+          "framing": "extreme closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Fresh crescent scratch in green paint beside lock"
+        },
+        {
+          "action": "Unlocked thumbturn above a round tarnished knob",
+          "camera": "tight detail",
+          "prompt": "Unlocked thumbturn above a round tarnished knob, tight detail, cheap guest room with green door, warm hallway light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Quité el pestillo. Oí otro clic fuera.",
+          "location": "cheap guest room with green door",
+          "lighting": "warm hallway light",
+          "emotion": "dread",
+          "framing": "tight detail",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Unlocked thumbturn above a round tarnished knob"
+        },
+        {
+          "action": "Green door opening until the slack chain snaps taut",
+          "camera": "fixed oblique closeup",
+          "prompt": "Green door opening until the slack chain snaps taut, fixed oblique closeup, cheap guest room with green door, brass security chain, warm hallway light, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Tiré y solté. La puerta se abrió hasta tensar la cadena.",
+          "location": "cheap guest room with green door",
+          "lighting": "warm hallway light",
+          "emotion": "dread",
+          "framing": "fixed oblique closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "brass security chain"
+        },
+        {
+          "action": "Dark gap under the sagging bed beside a discarded suitcase",
+          "camera": "floor level view",
+          "prompt": "Dark gap under the sagging bed beside a discarded suitcase, floor level view, cheap guest room with green door, warm hallway light, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Cerré. Sollocé. Un segundo después me contestaron debajo de la cama.",
+          "location": "cheap guest room with green door",
+          "lighting": "warm hallway light",
+          "emotion": "dread",
+          "framing": "floor level view",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "Dark gap under the sagging bed beside a discarded suitcase"
+        }
+      ]
+    },
+    "image_seed_base": 170920717,
+    "editorial_engine": "causal-v1",
+    "format": "cinematic-5",
+    "episode_number": 0
   }
 }
