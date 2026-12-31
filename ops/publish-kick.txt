@@ -71,3 +71,5 @@
 2026-12-28T18:23+01:00 | comprobación preventiva 18:20, slot oficial 21:00; El segundo guante; reconciliar, bloqueo compartido, validar medio y regenerar si procede; no publicar antes de hora.
 2026-12-29 21 18:20 Europe/Madrid
 2026-12-30 21 18:20 Europe/Madrid
+
+2026-12-31 21 18:20 Europe/Madrid
