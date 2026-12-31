@@ -3973,5 +3973,94 @@
     "editorial_protocol": "scene-first-v1",
     "cover_scene_index": 0,
     "visual_pack": "cajon-muestras"
+  },
+  {
+    "title": "La segunda caída",
+    "hook": "Las fichas volvían a estar de pie.",
+    "caption": "Las fichas del dominó se colocan solas detrás de la puerta. Mi padre decía que lo peligroso era oírlas caer una sola vez.\n\n¿Esperarías el segundo golpe o encenderías la luz?\n\nSigue a UMBRAL para escuchar más historias de casas que guardan las costumbres de sus dueños.\n\n#RelatosDeTerror #CasasEncantadas #UmbralTerror",
+    "narration": "Las fichas volvían a estar de pie. Había tirado la fila al entrar en el dormitorio de mi padre. Era mi primera noche allí desde su entierro. De niño le ayudaba a colocar el doble seis junto a la puerta. Si oía caer las fichas, tenía que esperar a que cayeran otra vez. Quise saber quién las había recogido. Desde dentro abrí la puerta hasta derribarlas y volví a cerrar. Las fichas se levantaron una tras otra. Vi dos surcos bajo la puerta, uno de ida y otro de vuelta. La primera caída le avisaba de que alguien había entrado. La segunda, de que ya se había ido. Me acosté con la lámpara encendida. De madrugada me despertó el golpeteo seco del dominó. Vi cerrarse la puerta y empecé a contar. Llevo una hora esperando la segunda caída. Acabo de notar cómo se hunde el colchón por el lado en el que dormía mi padre.",
+    "scenes": [
+      "Standing row of dominoes behind the closed door, wide floor shot, old bedroom with oak floor, ivory dominoes with black pips, amber light under door, realistic horror film still, no text",
+      "Double six touching the bottom of the door, extreme closeup, old bedroom with oak floor, ivory dominoes with black pips, amber light under door, realistic horror film still, no text",
+      "Fallen dominoes rising in sequence along the floor, fixed low angle, old bedroom with oak floor, ivory dominoes with black pips, amber light under door, realistic horror film still, no text",
+      "Two arcs scratched into wood beneath the door, high closeup, old bedroom with oak floor, amber light under door, realistic horror film still, no text",
+      "Bedroom door closing above scattered tiles, view from bed, old bedroom with oak floor, ivory dominoes with black pips, amber light under door, realistic horror film still, no text",
+      "Deep new hollow forming in an empty cotton mattress, bedside closeup, old bedroom with oak floor, amber light under door, realistic horror film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "old bedroom with oak floor",
+        "object": "ivory dominoes with black pips"
+      },
+      "shots": [
+        {
+          "action": "Standing row of dominoes behind the closed door",
+          "camera": "wide floor shot",
+          "prompt": "Standing row of dominoes behind the closed door, wide floor shot, old bedroom with oak floor, ivory dominoes with black pips, amber light under door, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Las fichas volvían a estar de pie. Había tirado la fila al entrar en el dormitorio de mi padre. Era mi primera noche allí desde su entierro."
+        },
+        {
+          "action": "Double six touching the bottom of the door",
+          "camera": "extreme closeup",
+          "prompt": "Double six touching the bottom of the door, extreme closeup, old bedroom with oak floor, ivory dominoes with black pips, amber light under door, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "De niño le ayudaba a colocar el doble seis junto a la puerta. Si oía caer las fichas, tenía que esperar a que cayeran otra vez."
+        },
+        {
+          "action": "Fallen dominoes rising in sequence along the floor",
+          "camera": "fixed low angle",
+          "prompt": "Fallen dominoes rising in sequence along the floor, fixed low angle, old bedroom with oak floor, ivory dominoes with black pips, amber light under door, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Quise saber quién las había recogido. Desde dentro abrí la puerta hasta derribarlas y volví a cerrar. Las fichas se levantaron una tras otra.",
+          "reveal_cue": "Las fichas se levantaron"
+        },
+        {
+          "action": "Two arcs scratched into wood beneath the door",
+          "camera": "high closeup",
+          "prompt": "Two arcs scratched into wood beneath the door, high closeup, old bedroom with oak floor, amber light under door, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Vi dos surcos bajo la puerta, uno de ida y otro de vuelta. La primera caída le avisaba de que alguien había entrado. La segunda, de que ya se había ido."
+        },
+        {
+          "action": "Bedroom door closing above scattered tiles",
+          "camera": "view from bed",
+          "prompt": "Bedroom door closing above scattered tiles, view from bed, old bedroom with oak floor, ivory dominoes with black pips, amber light under door, realistic horror film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Me acosté con la lámpara encendida. De madrugada me despertó el golpeteo seco del dominó. Vi cerrarse la puerta y empecé a contar.",
+          "reveal_cue": "Vi cerrarse la puerta"
+        },
+        {
+          "action": "Deep new hollow forming in an empty cotton mattress",
+          "camera": "bedside closeup",
+          "prompt": "Deep new hollow forming in an empty cotton mattress, bedside closeup, old bedroom with oak floor, amber light under door, realistic horror film still, no text",
+          "references": [
+            "place"
+          ],
+          "narration": "Llevo una hora esperando la segunda caída. Acabo de notar cómo se hunde el colchón por el lado en el que dormía mi padre.",
+          "reveal_cue": "se hunde el colchón"
+        }
+      ]
+    },
+    "image_seed_base": 9886480,
+    "editorial_engine": "causal-v1",
+    "publish_date": "2027-01-05",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0
   }
 ]

@@ -394,5 +394,17 @@
         "sha256": "db2c20a47f60b3dbd24d6b9cbb11e5aabf5cc19f5918fbc76610f1dfb2d77824"
       }
     ]
+  },
+  "La segunda caída": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "Las fichas se levantaron una tras otra.",
+        "action": "Fallen dominoes rising in sequence along the floor",
+        "asset": "enero-domino.mp4",
+        "sha256": "69402bd52f41a3afceb114bc66298d1c09ae079d1d8625acdabdda075c4919a3"
+      }
+    ]
   }
 }

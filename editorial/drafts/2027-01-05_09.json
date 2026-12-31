@@ -1,0 +1,74 @@
+{
+  "title": "La segunda caída",
+  "hook": "Las fichas volvían a estar de pie.",
+  "caption": "Las fichas del dominó se colocan solas detrás de la puerta. Mi padre decía que lo peligroso era oírlas caer una sola vez.\n\n¿Esperarías el segundo golpe o encenderías la luz?\n\nSigue a UMBRAL para escuchar más historias de casas que guardan las costumbres de sus dueños.\n\n#RelatosDeTerror #CasasEncantadas #UmbralTerror",
+  "place": "old bedroom with oak floor",
+  "object": "ivory dominoes with black pips",
+  "lighting": "amber light under door",
+  "motion": {
+    "shot": 3,
+    "cue": "Las fichas se levantaron una tras otra.",
+    "asset": "enero-domino.mp4"
+  },
+  "beats": [
+    {
+      "stage": "anomaly",
+      "cause": "Dormir en la habitación de mi padre al vaciar el piso",
+      "effect": "Una fila reaparece tras haberla tirado",
+      "long": "Las fichas volvían a estar de pie. Había tirado la fila al entrar en el dormitorio de mi padre. Era mi primera noche allí desde su entierro.",
+      "short": "Las fichas volvían a estar de pie. Las tiré al entrar en el dormitorio de mi padre.",
+      "action": "Standing row of dominoes behind the closed door",
+      "camera": "wide floor shot"
+    },
+    {
+      "stage": "clue",
+      "cause": "Una fila reaparece tras haberla tirado",
+      "effect": "Recuerdo que mi padre esperaba dos caídas",
+      "long": "De niño le ayudaba a colocar el doble seis junto a la puerta. Si oía caer las fichas, tenía que esperar a que cayeran otra vez.",
+      "short": "Papá me enseñó a esperar siempre dos caídas.",
+      "action": "Double six touching the bottom of the door",
+      "camera": "extreme closeup"
+    },
+    {
+      "stage": "test",
+      "cause": "Recuerdo que mi padre esperaba dos caídas",
+      "effect": "Compruebo que la fila se recompone al cerrar",
+      "long": "Quise saber quién las había recogido. Desde dentro abrí la puerta hasta derribarlas y volví a cerrar. Las fichas se levantaron una tras otra.",
+      "short": "Abrí y cerré. Las fichas se levantaron una tras otra.",
+      "action": "Fallen dominoes rising in sequence along the floor",
+      "camera": "fixed low angle",
+      "reveal_cue": "Las fichas se levantaron"
+    },
+    {
+      "stage": "consequence",
+      "cause": "Compruebo que la fila se recompone al cerrar",
+      "effect": "La misma alarma delata la entrada y la salida",
+      "long": "Vi dos surcos bajo la puerta, uno de ida y otro de vuelta. La primera caída le avisaba de que alguien había entrado. La segunda, de que ya se había ido.",
+      "short": "La primera caída anunciaba una entrada. La segunda, una salida.",
+      "action": "Two arcs scratched into wood beneath the door",
+      "camera": "high closeup",
+      "show_object": false
+    },
+    {
+      "stage": "decision",
+      "cause": "La misma alarma delata la entrada y la salida",
+      "effect": "Desde la cama oigo una sola entrada",
+      "long": "Me acosté con la lámpara encendida. De madrugada me despertó el golpeteo seco del dominó. Vi cerrarse la puerta y empecé a contar.",
+      "short": "Me despertó una caída. Vi cerrarse la puerta.",
+      "action": "Bedroom door closing above scattered tiles",
+      "camera": "view from bed",
+      "reveal_cue": "Vi cerrarse la puerta"
+    },
+    {
+      "stage": "payoff",
+      "cause": "Desde la cama oigo una sola entrada",
+      "effect": "La única caída explica el peso que acaba de llegar a la cama",
+      "long": "Llevo una hora esperando la segunda caída. Acabo de notar cómo se hunde el colchón por el lado en el que dormía mi padre.",
+      "short": "Sigo esperando la segunda. El colchón acaba de hundirse a mi lado.",
+      "action": "Deep new hollow forming in an empty cotton mattress",
+      "camera": "bedside closeup",
+      "show_object": false,
+      "reveal_cue": "se hunde el colchón"
+    }
+  ]
+}
