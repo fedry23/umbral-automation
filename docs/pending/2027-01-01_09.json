@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-01",
+  "container": "17947973571185965",
+  "status": "publish_intent",
+  "episode_number": 87,
+  "slot": "09",
+  "title": "El nudo del titiritero",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 62.29125,
+  "editorial_protocol": "scene-first-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2027-01-01_09.jpg",
+  "opening_hook_version": "scene-first-v1"
+}
