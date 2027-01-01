@@ -73,3 +73,5 @@
 2026-12-30 21 18:20 Europe/Madrid
 
 2026-12-31 21 18:20 Europe/Madrid
+
+2027-01-01 21 18:20 Europe/Madrid
