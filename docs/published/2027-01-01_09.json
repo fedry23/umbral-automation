@@ -1,0 +1,24 @@
+{
+  "date": "2027-01-01",
+  "title": "El nudo del titiritero",
+  "episode_number": 87,
+  "instagram_media_id": "18237099949333704",
+  "published_at": "2027-01-01T08:00:05+0000",
+  "verification": "published_media_read_back",
+  "cover_url_sent": "https://fedry23.github.io/umbral-automation/reels/2027-01-01_09.jpg",
+  "slot": "09",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 62.29125,
+  "editorial_protocol": "scene-first-v1",
+  "opening_hook_version": "scene-first-v1",
+  "permalink": "https://www.instagram.com/reel/DhpP9zlzRQb/",
+  "cover_verification": {
+    "matched": true,
+    "mean_pixel_error": 0.0,
+    "method": "center-crop resize mean absolute RGB error <18/255"
+  }
+}
