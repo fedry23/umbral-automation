@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-01",
+  "container": "17948080701185965",
+  "status": "publish_intent",
+  "episode_number": 88,
+  "slot": "21",
+  "title": "La plomada de lat\u00f3n",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 64.00691666666667,
+  "editorial_protocol": "scene-first-v1",
+  "cover_url": "https://fedry23.github.io/umbral-automation/reels/2027-01-01.jpg",
+  "opening_hook_version": "scene-first-v1"
+}
