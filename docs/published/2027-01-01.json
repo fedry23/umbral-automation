@@ -1,0 +1,24 @@
+{
+  "date": "2027-01-01",
+  "title": "La plomada de latón",
+  "episode_number": 88,
+  "instagram_media_id": "18177555013404650",
+  "published_at": "2027-01-01T20:00:05+0000",
+  "verification": "published_media_read_back",
+  "cover_url_sent": "https://fedry23.github.io/umbral-automation/reels/2027-01-01.jpg",
+  "slot": "21",
+  "technical_profile": {
+    "experiment": "music-balance-v1",
+    "arm": "control",
+    "music_gain": 1.0
+  },
+  "duration_seconds": 64.00691666666667,
+  "editorial_protocol": "scene-first-v1",
+  "opening_hook_version": "scene-first-v1",
+  "permalink": "https://www.instagram.com/reel/DhqV1mDzl00/",
+  "cover_verification": {
+    "matched": true,
+    "mean_pixel_error": 0.0,
+    "method": "center-crop resize mean absolute RGB error <18/255"
+  }
+}
