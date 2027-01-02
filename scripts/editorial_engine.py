@@ -12,7 +12,7 @@ import re
 import unicodedata
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from scripts import caption_copy, scene_first, story_motion
+from scripts import caption_copy, scene_first, story_motion, jose_profile
 from scripts.cinematic5 import validate as validate_cut
 from scripts.storyboard import validate_storyboard
 from scripts.story_format import validate_story_length
@@ -50,11 +50,22 @@ def inventory(root, today):
                 status="archive_review" if key in archive else "missing"
             else:
                 status="occupied" if len(rows)==1 and key in cuts else "conflict"
+                if status=="occupied" and jose_profile.required(day, rows[0]):
+                    if rows[0].get("interactive"):
+                        status="protected_interactive"
+                    else:
+                        try:
+                            jose_profile.validate(rows[0]); jose_profile.validate(cuts[key])
+                        except (ValueError, KeyError, TypeError):
+                            status="jose_migration"
             found.append((key,status))
     return found
 
 def compile_draft(draft, key, used):
-    if set(draft) != {"title","hook","caption","place","object","lighting","beats","motion"}:
+    has_jose = "protagonist" in draft
+    if has_jose and draft["protagonist"] != jose_profile.IDENTITY:
+        raise ValueError("Unknown protagonist")
+    if set(draft) - {"protagonist"} != {"title","hook","caption","place","object","lighting","beats","motion"}:
         raise ValueError("Unexpected draft fields")
     beats=draft["beats"]
     if len(beats)!=6:
@@ -62,9 +73,14 @@ def compile_draft(draft, key, used):
     # Require explicit cause -> effect chain; this checks linkage, not truth.
     stages=("anomaly","clue","test","consequence","decision","payoff")
     for i,b in enumerate(beats):
-        if (set(b) - {"show_object","reveal_cue"} != {"stage","cause","effect","long","short","action","camera"}
+        if (set(b) - ({"show_object","reveal_cue","show_jose","character_framing"} if has_jose else {"show_object","reveal_cue"}) != {"stage","cause","effect","long","short","action","camera"}
                 or b["stage"]!=stages[i] or type(b.get("show_object", True)) is not bool):
             raise ValueError("Invalid dramatic stage")
+        if has_jose:
+            visible = b.get("show_jose", False)
+            framing = b.get("character_framing")
+            if type(visible) is not bool or (visible and framing not in jose_profile.FRAMINGS) or (not visible and framing is not None):
+                raise ValueError("José must have an intentional visible framing")
         if not b["cause"] or not b["effect"] or b["cause"]==b["effect"]:
             raise ValueError("Missing or circular causal beat")
         if i and b["cause"]!=beats[i-1]["effect"]:
@@ -75,11 +91,16 @@ def compile_draft(draft, key, used):
         raise ValueError("Repeated causal result")
     # The same action, camera, fixed location, prop and lighting serve both versions.
     canon={"place":draft["place"],"object":draft["object"]}
+    if has_jose:
+        canon["jose"] = jose_profile.ANCHOR
     result=[]
     for variant in ("long","short"):
         shots=[]
         for b in beats:
             refs = ["place", "object"] if b.get("show_object", True) else ["place"]
+            visible = has_jose and b.get("show_jose", False)
+            if visible:
+                refs.append("jose")
             prompt=", ".join([b["action"],b["camera"],*(canon[r] for r in refs),draft["lighting"],
                               "realistic horror film still, no text"])
             # Conservative authoring budget; actual tokenizer is checked at render.
@@ -87,15 +108,20 @@ def compile_draft(draft, key, used):
                 raise ValueError("Overloaded visual prompt")
             shots.append({"action":b["action"],"camera":b["camera"],"prompt":prompt,
                           "references":refs,"narration":b[variant],
+                          **({"visible_cast":["jose"] if visible else [], "character_framing":b.get("character_framing")} if has_jose else {}),
                           **({"reveal_cue":b["reveal_cue"]} if variant=="long" and "reveal_cue" in b else {}),
                           **({"location":canon["place"],"lighting":draft["lighting"],
-                              "emotion":"dread","framing":b["camera"],"wardrobe":"not visible",
-                              "characters":"none visible","objects":canon["object"] if "object" in refs
+                              "emotion":"dread","framing":b["camera"],"wardrobe":"charcoal jacket, rust-orange shoulder, dark trousers" if visible else "not visible",
+                              "characters":"José" if visible else "none visible","objects":canon["object"] if "object" in refs
                               else b["action"]} if variant=="short" else {})})
         story={"title":draft["title"],"hook":draft["hook"],"caption":draft["caption"],
                "narration":" ".join(b[variant] for b in beats),"scenes":[s["prompt"] for s in shots],
                "storyboard":{"version":1,"continuity":canon,"shots":shots},
                "image_seed_base":seed(key+variant,used),"editorial_engine":"causal-v1"}
+        if has_jose:
+            story["protagonist"]=jose_profile.IDENTITY
+            story["storyboard"]["cast"]=["jose"]
+            jose_profile.validate(story)
         if variant=="long":
             story.update(publish_date=key[:10],editorial_protocol="scene-first-v1",cover_scene_index=0)
             validate_story_length(story); scene_first.split(story); caption_copy.validate_copy(story)
@@ -116,6 +142,9 @@ def stage(root, key, draft, today, blocked=()):
     history=[*catalogs["09"],*catalogs["21"],*read(root,"stories.archive.json")]
     used={s.get("image_seed_base") for s in [*history,*cuts.values()]}
     story,cut=compile_draft(draft,key,used)
+    if jose_profile.required(day,story):
+        jose_profile.validate_pair(story,cut)
+        jose_profile.validate(story)
     for old in history:
         if norm(old["title"])==norm(story["title"]):
             raise ValueError("Reused title")
@@ -126,6 +155,8 @@ def stage(root, key, draft, today, blocked=()):
     if set(motion)!={"shot","cue","asset"} or type(motion["shot"]) is not int or not 1<=motion["shot"]<=6:
         raise ValueError("Invalid motion contract")
     i=motion["shot"]-1; asset=motion["asset"]
+    if story.get("protagonist")==jose_profile.IDENTITY and "jose" not in story["storyboard"]["shots"][i].get("visible_cast",[]):
+        raise ValueError("The new character motion must show José")
     if not re.fullmatch(r"[a-z0-9-]+\.mp4",asset):
         raise ValueError("Invalid motion filename")
     path=root/"story_motion/assets"/asset

@@ -19,6 +19,7 @@ STORY_SEQUENCES = frozenset({
     "esponja-seca", "pendulo-escaparate", "nudo-titiritero", "plomada-laton",
     "separador-hierro", "palanca-compuerta", "cuna-roble", "rejilla-inspeccion",
     "cajon-muestras", "rodillo-cinta",
+    "jose-cuna-roble", "jose-rejilla-inspeccion",
 })
 FRAME_NAMES = tuple(f"{i:02}" for i in range(1, 7))
 

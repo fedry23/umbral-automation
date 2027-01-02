@@ -9,7 +9,7 @@ import unicodedata
 from zoneinfo import ZoneInfo
 
 from scripts.cinematic5 import validate as validate_cut
-from scripts import scene_first, caption_copy, ig_poll
+from scripts import scene_first, caption_copy, ig_poll, jose_profile
 from scripts.archive_art import STORY_SEQUENCES, pinned_assets
 from scripts.cinematic5_policy import enabled
 from scripts.series_identity import series_of
@@ -55,6 +55,8 @@ def inspect(start, days, slots=("09", "21"), root=ROOT, *,
                 if len(matches) != 1:
                     raise ValueError(f"{len(matches)} relatos fechados; se necesita exactamente uno")
                 story = matches[0]
+                if "protagonist" in story:
+                    jose_profile.validate(story)
                 story_key(story)
                 series_of(story)
                 if story.get("visual_pack") in STORY_SEQUENCES:
@@ -83,6 +85,7 @@ def inspect(start, days, slots=("09", "21"), root=ROOT, *,
                     if not isinstance(cut, dict):
                         raise ValueError("Falta el corte Cinematic")
                     validate_cut(cut)
+                    jose_profile.validate_pair(story,cut)
                     if series_of(cut) != series_of(story):
                         raise ValueError("Serie distinta entre corte y respaldo")
                     if cast_identity(cut) != cast_identity(story):

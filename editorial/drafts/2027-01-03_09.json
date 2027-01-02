@@ -1,7 +1,7 @@
 {
   "title": "La cuña de roble",
   "hook": "La cuña se movió bajo la puerta.",
-  "caption": "Un calzo de madera deja de obedecer al peso de una puerta.\n\n¿Lo retirarías sin saber qué hay detrás?\n\nSigue a Umbral si te gustan los finales que cambian una pista.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+  "caption": "José solo quería vaciar el taller de su abuelo. Una cuña empieza a seguirlo.\n\n¿Te atreverías a retirar la cuña?\n\nSigue a Umbral para descubrir qué persigue a José.\n\n#RelatosDeTerror #TerrorPsicologico #UmbralTerror",
   "place": "empty workshop doorway",
   "object": "oak door wedge",
   "lighting": "warm sidelamp",
@@ -15,8 +15,8 @@
       "stage": "anomaly",
       "cause": "entrada",
       "effect": "desplazamiento",
-      "long": "La cuña se movió bajo la puerta. Estaba limpiando el taller de mi abuelo para entregarlo a los nuevos dueños. La hoja era demasiado pesada para dejarla abierta.",
-      "short": "La cuña se movió bajo la puerta. Limpiaba el taller.",
+      "long": "La cuña se movió bajo la puerta. Me llamo José. Limpiaba el taller de mi abuelo antes de entregarlo a los nuevos dueños. La hoja era demasiado pesada para dejarla abierta.",
+      "short": "La cuña se movió bajo la puerta. Soy José. Limpiaba el taller.",
       "action": "Oak wedge shifted below timber door",
       "camera": "floor-level closeup"
     },
@@ -63,11 +63,14 @@
       "stage": "payoff",
       "cause": "barrera",
       "effect": "encierro",
-      "long": "Conseguí salir de lado antes de que cerrara la hoja. Desde fuera vi el surco bajo la puerta. Ahora seguía hasta mis zapatos y la cuña avanzaba por él.",
-      "short": "Salí de lado. El surco llegaba hasta mis zapatos.",
-      "action": "Oak wedge on the extended groove pointing at two boots outside",
-      "camera": "ground-level closeup",
-      "reveal_cue": "Desde fuera"
+      "long": "Conseguí salir de lado antes de que cerrara la hoja. Desde fuera vi el surco bajo la puerta. Ahora seguía hasta mis zapatos y la cuña avanzaba por él. Retrocedí aterrorizado.",
+      "short": "Salí de lado. El surco llegaba hasta mis zapatos. Retrocedí.",
+      "action": "Man recoils as tapered oak wedge approaches boots",
+      "camera": "low full shot",
+      "reveal_cue": "Desde fuera",
+      "show_jose": true,
+      "character_framing": "full"
     }
-  ]
+  ],
+  "protagonist": "jose-v1"
 }

@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "title": "La cuña de roble",
+  "scripts": {
+    "full": "cf6c373f4b187690d18915d66e2a3431af274309d1ba8286d77225a6f126220e",
+    "short": "c31550e08a56a59057af687d9766cbd2914402a4aceda562e9c105e8be5ac8e5"
+  },
+  "assets": [
+    {
+      "file": "01.jpg",
+      "action": "Oak wedge shifted below timber door",
+      "sha256": "62891b4cec1707aa9ae8b7611168de02ec3749f14301f0e2516c08d18f3b082e"
+    },
+    {
+      "file": "02.jpg",
+      "action": "Notched wedge beside worn floor groove",
+      "sha256": "adcf7f1e1e2f3376158360273683e0517219e45a6028e92257007331025cf16d"
+    },
+    {
+      "file": "03.jpg",
+      "action": "Oak wedge slides along concrete groove",
+      "sha256": "992ba3d7c7630d77ee91a276361acf410abdb258d5feb1b4f20b7eca4a04148a"
+    },
+    {
+      "file": "04.jpg",
+      "action": "Wedge at fresh scrape beneath descending door shadow",
+      "sha256": "5ad90530b1b9a65035d6d830e8d603a26c6c903077d87988f02a59040904376c"
+    },
+    {
+      "file": "05.jpg",
+      "action": "Metal tool tilted over oak wedge",
+      "sha256": "c2de2a4c323641fbdc876de0f26e02ef0739714eb5c72997e7ce24d40e86d5ea"
+    },
+    {
+      "file": "06.jpg",
+      "action": "Man recoils as tapered oak wedge approaches boots",
+      "sha256": "d6372eb08e860fda28904fecbb9bd0300833001ea234d1fc4d89c6af24ad07ce"
+    }
+  ]
+}

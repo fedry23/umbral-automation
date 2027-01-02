@@ -3791,21 +3791,22 @@
   {
     "title": "La cuña de roble",
     "hook": "La cuña se movió bajo la puerta.",
-    "caption": "Un calzo de madera deja de obedecer al peso de una puerta.\n\n¿Lo retirarías sin saber qué hay detrás?\n\nSigue a Umbral si te gustan los finales que cambian una pista.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
-    "narration": "La cuña se movió bajo la puerta. Estaba limpiando el taller de mi abuelo para entregarlo a los nuevos dueños. La hoja era demasiado pesada para dejarla abierta. En el cemento había una línea pulida que cruzaba el umbral. La madera tenía una muesca que encajaba con una esquina rota de la línea. Puse la cuña en el extremo opuesto del surco. La cuña se deslizó hacia la derecha. La puerta permaneció inmóvil durante todo el desplazamiento. Raspó el cemento al detenerse. La línea pulida se hizo un poco más larga, hacia el interior del taller. La puerta empezó a cerrarse lentamente. Coloqué una herramienta encima para impedir que avanzara. La cuña levantó la herramienta sin esfuerzo y volvió a detenerse. El hueco de salida era estrechísimo. Conseguí salir de lado antes de que cerrara la hoja. Desde fuera vi el surco bajo la puerta. Ahora seguía hasta mis zapatos y la cuña avanzaba por él.",
+    "caption": "José solo quería vaciar el taller de su abuelo. Una cuña empieza a seguirlo.\n\n¿Te atreverías a retirar la cuña?\n\nSigue a Umbral para descubrir qué persigue a José.\n\n#RelatosDeTerror #TerrorPsicologico #UmbralTerror",
+    "narration": "La cuña se movió bajo la puerta. Me llamo José. Limpiaba el taller de mi abuelo antes de entregarlo a los nuevos dueños. La hoja era demasiado pesada para dejarla abierta. En el cemento había una línea pulida que cruzaba el umbral. La madera tenía una muesca que encajaba con una esquina rota de la línea. Puse la cuña en el extremo opuesto del surco. La cuña se deslizó hacia la derecha. La puerta permaneció inmóvil durante todo el desplazamiento. Raspó el cemento al detenerse. La línea pulida se hizo un poco más larga, hacia el interior del taller. La puerta empezó a cerrarse lentamente. Coloqué una herramienta encima para impedir que avanzara. La cuña levantó la herramienta sin esfuerzo y volvió a detenerse. El hueco de salida era estrechísimo. Conseguí salir de lado antes de que cerrara la hoja. Desde fuera vi el surco bajo la puerta. Ahora seguía hasta mis zapatos y la cuña avanzaba por él. Retrocedí aterrorizado.",
     "scenes": [
       "Oak wedge shifted below timber door, floor-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
       "Notched wedge beside worn floor groove, overhead closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
       "Oak wedge slides along concrete groove, fixed low closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
       "Wedge at fresh scrape beneath descending door shadow, low angle closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
       "Metal tool tilted over oak wedge, side closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
-      "Oak wedge on the extended groove pointing at two boots outside, ground-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text"
+      "Man recoils as tapered oak wedge approaches boots, low full shot, empty workshop doorway, oak door wedge, dark-haired stubbled man, charcoal jacket with rust-orange left shoulder patch, warm sidelamp, realistic horror film still, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "empty workshop doorway",
-        "object": "oak door wedge"
+        "object": "oak door wedge",
+        "jose": "dark-haired stubbled man, charcoal jacket with rust-orange left shoulder patch"
       },
       "shots": [
         {
@@ -3816,7 +3817,9 @@
             "place",
             "object"
           ],
-          "narration": "La cuña se movió bajo la puerta. Estaba limpiando el taller de mi abuelo para entregarlo a los nuevos dueños. La hoja era demasiado pesada para dejarla abierta."
+          "narration": "La cuña se movió bajo la puerta. Me llamo José. Limpiaba el taller de mi abuelo antes de entregarlo a los nuevos dueños. La hoja era demasiado pesada para dejarla abierta.",
+          "visible_cast": [],
+          "character_framing": null
         },
         {
           "action": "Notched wedge beside worn floor groove",
@@ -3827,6 +3830,8 @@
             "object"
           ],
           "narration": "En el cemento había una línea pulida que cruzaba el umbral. La madera tenía una muesca que encajaba con una esquina rota de la línea.",
+          "visible_cast": [],
+          "character_framing": null,
           "reveal_cue": "La madera tenía"
         },
         {
@@ -3838,6 +3843,8 @@
             "object"
           ],
           "narration": "Puse la cuña en el extremo opuesto del surco. La cuña se deslizó hacia la derecha. La puerta permaneció inmóvil durante todo el desplazamiento.",
+          "visible_cast": [],
+          "character_framing": null,
           "reveal_cue": "La cuña se deslizó"
         },
         {
@@ -3848,7 +3855,9 @@
             "place",
             "object"
           ],
-          "narration": "Raspó el cemento al detenerse. La línea pulida se hizo un poco más larga, hacia el interior del taller. La puerta empezó a cerrarse lentamente."
+          "narration": "Raspó el cemento al detenerse. La línea pulida se hizo un poco más larga, hacia el interior del taller. La puerta empezó a cerrarse lentamente.",
+          "visible_cast": [],
+          "character_framing": null
         },
         {
           "action": "Metal tool tilted over oak wedge",
@@ -3859,27 +3868,38 @@
             "object"
           ],
           "narration": "Coloqué una herramienta encima para impedir que avanzara. La cuña levantó la herramienta sin esfuerzo y volvió a detenerse. El hueco de salida era estrechísimo.",
+          "visible_cast": [],
+          "character_framing": null,
           "reveal_cue": "La cuña levantó"
         },
         {
-          "action": "Oak wedge on the extended groove pointing at two boots outside",
-          "camera": "ground-level closeup",
-          "prompt": "Oak wedge on the extended groove pointing at two boots outside, ground-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "action": "Man recoils as tapered oak wedge approaches boots",
+          "camera": "low full shot",
+          "prompt": "Man recoils as tapered oak wedge approaches boots, low full shot, empty workshop doorway, oak door wedge, dark-haired stubbled man, charcoal jacket with rust-orange left shoulder patch, warm sidelamp, realistic horror film still, no text",
           "references": [
             "place",
-            "object"
+            "object",
+            "jose"
           ],
-          "narration": "Conseguí salir de lado antes de que cerrara la hoja. Desde fuera vi el surco bajo la puerta. Ahora seguía hasta mis zapatos y la cuña avanzaba por él.",
+          "narration": "Conseguí salir de lado antes de que cerrara la hoja. Desde fuera vi el surco bajo la puerta. Ahora seguía hasta mis zapatos y la cuña avanzaba por él. Retrocedí aterrorizado.",
+          "visible_cast": [
+            "jose"
+          ],
+          "character_framing": "full",
           "reveal_cue": "Desde fuera"
         }
+      ],
+      "cast": [
+        "jose"
       ]
     },
     "image_seed_base": 164576468,
     "editorial_engine": "causal-v1",
+    "protagonist": "jose-v1",
     "publish_date": "2027-01-03",
     "editorial_protocol": "scene-first-v1",
     "cover_scene_index": 0,
-    "visual_pack": "cuna-roble"
+    "visual_pack": "jose-cuna-roble"
   },
   {
     "title": "El cajón de las muestras",

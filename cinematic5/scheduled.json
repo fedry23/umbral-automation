@@ -8318,21 +8318,22 @@
   "2027-01-03_09": {
     "title": "La cuña de roble",
     "hook": "La cuña se movió bajo la puerta.",
-    "caption": "Un calzo de madera deja de obedecer al peso de una puerta.\n\n¿Lo retirarías sin saber qué hay detrás?\n\nSigue a Umbral si te gustan los finales que cambian una pista.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
-    "narration": "La cuña se movió bajo la puerta. Limpiaba el taller. Una muesca de la madera coincidía con el surco del suelo. La cambié de sitio. Volvió a deslizarse a la derecha. El surco creció y la puerta empezó a cerrarse. Intenté frenarla con una herramienta. No sirvió. Salí de lado. El surco llegaba hasta mis zapatos.",
+    "caption": "José solo quería vaciar el taller de su abuelo. Una cuña empieza a seguirlo.\n\n¿Te atreverías a retirar la cuña?\n\nSigue a Umbral para descubrir qué persigue a José.\n\n#RelatosDeTerror #TerrorPsicologico #UmbralTerror",
+    "narration": "La cuña se movió bajo la puerta. Soy José. Limpiaba el taller. Una muesca de la madera coincidía con el surco del suelo. La cambié de sitio. Volvió a deslizarse a la derecha. El surco creció y la puerta empezó a cerrarse. Intenté frenarla con una herramienta. No sirvió. Salí de lado. El surco llegaba hasta mis zapatos. Retrocedí.",
     "scenes": [
       "Oak wedge shifted below timber door, floor-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
       "Notched wedge beside worn floor groove, overhead closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
       "Oak wedge slides along concrete groove, fixed low closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
       "Wedge at fresh scrape beneath descending door shadow, low angle closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
       "Metal tool tilted over oak wedge, side closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
-      "Oak wedge on the extended groove pointing at two boots outside, ground-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text"
+      "Man recoils as tapered oak wedge approaches boots, low full shot, empty workshop doorway, oak door wedge, dark-haired stubbled man, charcoal jacket with rust-orange left shoulder patch, warm sidelamp, realistic horror film still, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "empty workshop doorway",
-        "object": "oak door wedge"
+        "object": "oak door wedge",
+        "jose": "dark-haired stubbled man, charcoal jacket with rust-orange left shoulder patch"
       },
       "shots": [
         {
@@ -8343,7 +8344,9 @@
             "place",
             "object"
           ],
-          "narration": "La cuña se movió bajo la puerta. Limpiaba el taller.",
+          "narration": "La cuña se movió bajo la puerta. Soy José. Limpiaba el taller.",
+          "visible_cast": [],
+          "character_framing": null,
           "location": "empty workshop doorway",
           "lighting": "warm sidelamp",
           "emotion": "dread",
@@ -8361,6 +8364,8 @@
             "object"
           ],
           "narration": "Una muesca de la madera coincidía con el surco del suelo.",
+          "visible_cast": [],
+          "character_framing": null,
           "location": "empty workshop doorway",
           "lighting": "warm sidelamp",
           "emotion": "dread",
@@ -8378,6 +8383,8 @@
             "object"
           ],
           "narration": "La cambié de sitio. Volvió a deslizarse a la derecha.",
+          "visible_cast": [],
+          "character_framing": null,
           "location": "empty workshop doorway",
           "lighting": "warm sidelamp",
           "emotion": "dread",
@@ -8395,6 +8402,8 @@
             "object"
           ],
           "narration": "El surco creció y la puerta empezó a cerrarse.",
+          "visible_cast": [],
+          "character_framing": null,
           "location": "empty workshop doorway",
           "lighting": "warm sidelamp",
           "emotion": "dread",
@@ -8412,6 +8421,8 @@
             "object"
           ],
           "narration": "Intenté frenarla con una herramienta. No sirvió.",
+          "visible_cast": [],
+          "character_framing": null,
           "location": "empty workshop doorway",
           "lighting": "warm sidelamp",
           "emotion": "dread",
@@ -8421,29 +8432,38 @@
           "objects": "oak door wedge"
         },
         {
-          "action": "Oak wedge on the extended groove pointing at two boots outside",
-          "camera": "ground-level closeup",
-          "prompt": "Oak wedge on the extended groove pointing at two boots outside, ground-level closeup, empty workshop doorway, oak door wedge, warm sidelamp, realistic single film still, no text",
+          "action": "Man recoils as tapered oak wedge approaches boots",
+          "camera": "low full shot",
+          "prompt": "Man recoils as tapered oak wedge approaches boots, low full shot, empty workshop doorway, oak door wedge, dark-haired stubbled man, charcoal jacket with rust-orange left shoulder patch, warm sidelamp, realistic horror film still, no text",
           "references": [
             "place",
-            "object"
+            "object",
+            "jose"
           ],
-          "narration": "Salí de lado. El surco llegaba hasta mis zapatos.",
+          "narration": "Salí de lado. El surco llegaba hasta mis zapatos. Retrocedí.",
+          "visible_cast": [
+            "jose"
+          ],
+          "character_framing": "full",
           "location": "empty workshop doorway",
           "lighting": "warm sidelamp",
           "emotion": "dread",
-          "framing": "ground-level closeup",
-          "wardrobe": "not visible",
-          "characters": "none visible",
+          "framing": "low full shot",
+          "wardrobe": "charcoal jacket, rust-orange shoulder, dark trousers",
+          "characters": "José",
           "objects": "oak door wedge"
         }
+      ],
+      "cast": [
+        "jose"
       ]
     },
     "image_seed_base": 96897122,
     "editorial_engine": "causal-v1",
+    "protagonist": "jose-v1",
     "format": "cinematic-5",
     "episode_number": 0,
-    "visual_pack": "cuna-roble"
+    "visual_pack": "jose-cuna-roble"
   },
   "2027-01-03_21": {
     "title": "La rejilla de inspección",
