@@ -1,7 +1,7 @@
 {
   "title": "La rejilla de inspección",
   "hook": "La rejilla se levantó sin corriente.",
-  "caption": "La rejilla de un conducto seco se abre al escuchar un golpe.\n\n¿Repetirías el golpe para comprobarlo?\n\nComparte la historia con alguien que no soporte los ruidos de casa.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+  "caption": "José creyó que el miedo se había quedado en el taller. Una rejilla del sótano empezó a devolverle los golpes.\n\n¿Repetirías el golpe para comprobarlo?\n\nSigue a Umbral para descubrir qué le espera a José.\n\n#RelatosDeTerror #TerrorPsicologico #UmbralTerror",
   "place": "basement concrete floor",
   "object": "ribbed steel vent flap",
   "lighting": "cold side light",
@@ -15,8 +15,8 @@
       "stage": "anomaly",
       "cause": "inventario",
       "effect": "movimiento",
-      "long": "La rejilla se levantó sin corriente. Estaba vaciando el sótano de un supermercado y debía fotografiar los conductos antes de que los albañiles cubrieran el suelo.",
-      "short": "La rejilla se levantó sin corriente. Fotografiaba los conductos vacíos del sótano.",
+      "long": "La rejilla se levantó sin corriente. Soy José, técnico de mantenimiento. Tras lo del taller, me encargaron fotografiar los conductos del sótano de un supermercado antes de que cubrieran el suelo.",
+      "short": "La rejilla se levantó sin corriente. Soy José. Tras lo del taller, fotografiaba los conductos del sótano.",
       "action": "Steel vent flap lifting slightly from floor",
       "camera": "low closeup"
     },
@@ -53,11 +53,13 @@
       "stage": "decision",
       "cause": "tres",
       "effect": "silencio",
-      "long": "Me alejé despacio para no hacer ruido. La rejilla se cerró. Pensé que aquello solo podía repetir lo que oyera mientras estuviera levantada.",
-      "short": "Me alejé sin ruido. La rejilla se cerró.",
-      "action": "Closed vent flap flush with concrete floor",
-      "camera": "medium closeup",
-      "reveal_cue": "La rejilla se cerró"
+      "long": "Me alejé despacio para no hacer ruido. La rejilla se cerró. Retrocedí otro paso. Pensé que aquello solo podía repetir lo que oyera mientras estuviera levantada.",
+      "short": "Me alejé sin ruido. La rejilla se cerró. Retrocedí.",
+      "action": "Man recoils from closed steel vent flap",
+      "camera": "low full shot",
+      "reveal_cue": "La rejilla se cerró",
+      "show_jose": true,
+      "character_framing": "full"
     },
     {
       "stage": "payoff",
@@ -69,5 +71,6 @@
       "camera": "tight closeup",
       "reveal_cue": "Se levantó igualmente"
     }
-  ]
+  ],
+  "protagonist": "jose-v1"
 }

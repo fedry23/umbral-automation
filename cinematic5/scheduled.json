@@ -8468,21 +8468,22 @@
   "2027-01-03_21": {
     "title": "La rejilla de inspección",
     "hook": "La rejilla se levantó sin corriente.",
-    "caption": "La rejilla de un conducto seco se abre al escuchar un golpe.\n\n¿Repetirías el golpe para comprobarlo?\n\nComparte la historia con alguien que no soporte los ruidos de casa.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
-    "narration": "La rejilla se levantó sin corriente. Fotografiaba los conductos vacíos del sótano. Vi tres abolladuras. Golpeé una con el mango de la escoba. Se levantó. El conducto devolvió exactamente mi golpe. Di dos golpes. Regresó un tercero y otra abolladura. Me alejé sin ruido. La rejilla se cerró. Se abrió con mi latido. El sonido empezó a ralentizarse.",
+    "caption": "José creyó que el miedo se había quedado en el taller. Una rejilla del sótano empezó a devolverle los golpes.\n\n¿Repetirías el golpe para comprobarlo?\n\nSigue a Umbral para descubrir qué le espera a José.\n\n#RelatosDeTerror #TerrorPsicologico #UmbralTerror",
+    "narration": "La rejilla se levantó sin corriente. Soy José. Tras lo del taller, fotografiaba los conductos del sótano. Vi tres abolladuras. Golpeé una con el mango de la escoba. Se levantó. El conducto devolvió exactamente mi golpe. Di dos golpes. Regresó un tercero y otra abolladura. Me alejé sin ruido. La rejilla se cerró. Retrocedí. Se abrió con mi latido. El sonido empezó a ralentizarse.",
     "scenes": [
       "Steel vent flap lifting slightly from floor, low closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
       "Three dents on ribbed steel vent flap, macro closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
       "Hinged vent flap opens above dark recess, fixed side closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
       "Fourth fresh dent in a row on the open steel flap, overhead closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
-      "Closed vent flap flush with concrete floor, medium closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Man recoils from closed steel vent flap, low full shot, basement concrete floor, ribbed steel vent flap, dark-haired stubbled man, charcoal jacket with rust-orange left shoulder patch, cold side light, realistic horror film still, no text",
       "Deepening dent in raised steel flap, tight closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "basement concrete floor",
-        "object": "ribbed steel vent flap"
+        "object": "ribbed steel vent flap",
+        "jose": "dark-haired stubbled man, charcoal jacket with rust-orange left shoulder patch"
       },
       "shots": [
         {
@@ -8493,7 +8494,9 @@
             "place",
             "object"
           ],
-          "narration": "La rejilla se levantó sin corriente. Fotografiaba los conductos vacíos del sótano.",
+          "narration": "La rejilla se levantó sin corriente. Soy José. Tras lo del taller, fotografiaba los conductos del sótano.",
+          "visible_cast": [],
+          "character_framing": null,
           "location": "basement concrete floor",
           "lighting": "cold side light",
           "emotion": "dread",
@@ -8511,6 +8514,8 @@
             "object"
           ],
           "narration": "Vi tres abolladuras. Golpeé una con el mango de la escoba.",
+          "visible_cast": [],
+          "character_framing": null,
           "location": "basement concrete floor",
           "lighting": "cold side light",
           "emotion": "dread",
@@ -8528,6 +8533,8 @@
             "object"
           ],
           "narration": "Se levantó. El conducto devolvió exactamente mi golpe.",
+          "visible_cast": [],
+          "character_framing": null,
           "location": "basement concrete floor",
           "lighting": "cold side light",
           "emotion": "dread",
@@ -8545,6 +8552,8 @@
             "object"
           ],
           "narration": "Di dos golpes. Regresó un tercero y otra abolladura.",
+          "visible_cast": [],
+          "character_framing": null,
           "location": "basement concrete floor",
           "lighting": "cold side light",
           "emotion": "dread",
@@ -8554,20 +8563,25 @@
           "objects": "ribbed steel vent flap"
         },
         {
-          "action": "Closed vent flap flush with concrete floor",
-          "camera": "medium closeup",
-          "prompt": "Closed vent flap flush with concrete floor, medium closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "action": "Man recoils from closed steel vent flap",
+          "camera": "low full shot",
+          "prompt": "Man recoils from closed steel vent flap, low full shot, basement concrete floor, ribbed steel vent flap, dark-haired stubbled man, charcoal jacket with rust-orange left shoulder patch, cold side light, realistic horror film still, no text",
           "references": [
             "place",
-            "object"
+            "object",
+            "jose"
           ],
-          "narration": "Me alejé sin ruido. La rejilla se cerró.",
+          "narration": "Me alejé sin ruido. La rejilla se cerró. Retrocedí.",
+          "visible_cast": [
+            "jose"
+          ],
+          "character_framing": "full",
           "location": "basement concrete floor",
           "lighting": "cold side light",
           "emotion": "dread",
-          "framing": "medium closeup",
-          "wardrobe": "not visible",
-          "characters": "none visible",
+          "framing": "low full shot",
+          "wardrobe": "charcoal jacket, rust-orange shoulder, dark trousers",
+          "characters": "José",
           "objects": "ribbed steel vent flap"
         },
         {
@@ -8579,6 +8593,8 @@
             "object"
           ],
           "narration": "Se abrió con mi latido. El sonido empezó a ralentizarse.",
+          "visible_cast": [],
+          "character_framing": null,
           "location": "basement concrete floor",
           "lighting": "cold side light",
           "emotion": "dread",
@@ -8587,13 +8603,17 @@
           "characters": "none visible",
           "objects": "ribbed steel vent flap"
         }
+      ],
+      "cast": [
+        "jose"
       ]
     },
     "image_seed_base": 217473605,
     "editorial_engine": "causal-v1",
+    "protagonist": "jose-v1",
     "format": "cinematic-5",
     "episode_number": 0,
-    "visual_pack": "rejilla-inspeccion"
+    "visual_pack": "jose-rejilla-inspeccion"
   },
   "2027-01-04_09": {
     "title": "El cajón de las muestras",

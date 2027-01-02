@@ -1,0 +1,352 @@
+{
+  "slot": "2027-01-03_21",
+  "reason": "Owner-authorized recurring protagonist transition; not a publishable catalog.",
+  "original_full": {
+    "title": "La rejilla de inspección",
+    "hook": "La rejilla se levantó sin corriente.",
+    "caption": "La rejilla de un conducto seco se abre al escuchar un golpe.\n\n¿Repetirías el golpe para comprobarlo?\n\nComparte la historia con alguien que no soporte los ruidos de casa.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+    "narration": "La rejilla se levantó sin corriente. Estaba vaciando el sótano de un supermercado y debía fotografiar los conductos antes de que los albañiles cubrieran el suelo. Debajo no había ventilador, solo un conducto seco. Una de las nervaduras tenía tres pequeñas abolladuras alineadas. Golpeé una de ellas con el mango de la escoba. La rejilla se levantó sobre su bisagra. Del conducto llegó un golpe idéntico al mío. La cerré y el sonido cesó de golpe. Probé con dos golpes juntos. Volvieron dos golpes. Entonces oí un tercero sin haber tocado el metal. La rejilla quedó abierta y apareció otra abolladura. Me alejé despacio para no hacer ruido. La rejilla se cerró. Pensé que aquello solo podía repetir lo que oyera mientras estuviera levantada. Al pasar junto a ella contuve la respiración. Se levantó igualmente. Desde el conducto llegó el sonido de mi corazón, cada vez más lento. Otra abolladura empezó a hundirse.",
+    "scenes": [
+      "Steel vent flap lifting slightly from floor, low closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Three dents on ribbed steel vent flap, macro closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Hinged vent flap opens above dark recess, fixed side closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Fourth fresh dent in a row on the open steel flap, overhead closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Closed vent flap flush with concrete floor, medium closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Deepening dent in raised steel flap, tight closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "basement concrete floor",
+        "object": "ribbed steel vent flap"
+      },
+      "shots": [
+        {
+          "action": "Steel vent flap lifting slightly from floor",
+          "camera": "low closeup",
+          "prompt": "Steel vent flap lifting slightly from floor, low closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La rejilla se levantó sin corriente. Estaba vaciando el sótano de un supermercado y debía fotografiar los conductos antes de que los albañiles cubrieran el suelo."
+        },
+        {
+          "action": "Three dents on ribbed steel vent flap",
+          "camera": "macro closeup",
+          "prompt": "Three dents on ribbed steel vent flap, macro closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Debajo no había ventilador, solo un conducto seco. Una de las nervaduras tenía tres pequeñas abolladuras alineadas. Golpeé una de ellas con el mango de la escoba.",
+          "reveal_cue": "Una de las nervaduras"
+        },
+        {
+          "action": "Hinged vent flap opens above dark recess",
+          "camera": "fixed side closeup",
+          "prompt": "Hinged vent flap opens above dark recess, fixed side closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La rejilla se levantó sobre su bisagra. Del conducto llegó un golpe idéntico al mío. La cerré y el sonido cesó de golpe."
+        },
+        {
+          "action": "Fourth fresh dent in a row on the open steel flap",
+          "camera": "overhead closeup",
+          "prompt": "Fourth fresh dent in a row on the open steel flap, overhead closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Probé con dos golpes juntos. Volvieron dos golpes. Entonces oí un tercero sin haber tocado el metal. La rejilla quedó abierta y apareció otra abolladura.",
+          "reveal_cue": "La rejilla quedó abierta"
+        },
+        {
+          "action": "Closed vent flap flush with concrete floor",
+          "camera": "medium closeup",
+          "prompt": "Closed vent flap flush with concrete floor, medium closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Me alejé despacio para no hacer ruido. La rejilla se cerró. Pensé que aquello solo podía repetir lo que oyera mientras estuviera levantada.",
+          "reveal_cue": "La rejilla se cerró"
+        },
+        {
+          "action": "Deepening dent in raised steel flap",
+          "camera": "tight closeup",
+          "prompt": "Deepening dent in raised steel flap, tight closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Al pasar junto a ella contuve la respiración. Se levantó igualmente. Desde el conducto llegó el sonido de mi corazón, cada vez más lento. Otra abolladura empezó a hundirse.",
+          "reveal_cue": "Se levantó igualmente"
+        }
+      ]
+    },
+    "image_seed_base": 62926336,
+    "editorial_engine": "causal-v1",
+    "publish_date": "2027-01-03",
+    "editorial_protocol": "scene-first-v1",
+    "cover_scene_index": 0,
+    "visual_pack": "rejilla-inspeccion"
+  },
+  "original_short": {
+    "title": "La rejilla de inspección",
+    "hook": "La rejilla se levantó sin corriente.",
+    "caption": "La rejilla de un conducto seco se abre al escuchar un golpe.\n\n¿Repetirías el golpe para comprobarlo?\n\nComparte la historia con alguien que no soporte los ruidos de casa.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+    "narration": "La rejilla se levantó sin corriente. Fotografiaba los conductos vacíos del sótano. Vi tres abolladuras. Golpeé una con el mango de la escoba. Se levantó. El conducto devolvió exactamente mi golpe. Di dos golpes. Regresó un tercero y otra abolladura. Me alejé sin ruido. La rejilla se cerró. Se abrió con mi latido. El sonido empezó a ralentizarse.",
+    "scenes": [
+      "Steel vent flap lifting slightly from floor, low closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Three dents on ribbed steel vent flap, macro closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Hinged vent flap opens above dark recess, fixed side closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Fourth fresh dent in a row on the open steel flap, overhead closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Closed vent flap flush with concrete floor, medium closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Deepening dent in raised steel flap, tight closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text"
+    ],
+    "storyboard": {
+      "version": 1,
+      "continuity": {
+        "place": "basement concrete floor",
+        "object": "ribbed steel vent flap"
+      },
+      "shots": [
+        {
+          "action": "Steel vent flap lifting slightly from floor",
+          "camera": "low closeup",
+          "prompt": "Steel vent flap lifting slightly from floor, low closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "La rejilla se levantó sin corriente. Fotografiaba los conductos vacíos del sótano.",
+          "location": "basement concrete floor",
+          "lighting": "cold side light",
+          "emotion": "dread",
+          "framing": "low closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "ribbed steel vent flap"
+        },
+        {
+          "action": "Three dents on ribbed steel vent flap",
+          "camera": "macro closeup",
+          "prompt": "Three dents on ribbed steel vent flap, macro closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Vi tres abolladuras. Golpeé una con el mango de la escoba.",
+          "location": "basement concrete floor",
+          "lighting": "cold side light",
+          "emotion": "dread",
+          "framing": "macro closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "ribbed steel vent flap"
+        },
+        {
+          "action": "Hinged vent flap opens above dark recess",
+          "camera": "fixed side closeup",
+          "prompt": "Hinged vent flap opens above dark recess, fixed side closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Se levantó. El conducto devolvió exactamente mi golpe.",
+          "location": "basement concrete floor",
+          "lighting": "cold side light",
+          "emotion": "dread",
+          "framing": "fixed side closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "ribbed steel vent flap"
+        },
+        {
+          "action": "Fourth fresh dent in a row on the open steel flap",
+          "camera": "overhead closeup",
+          "prompt": "Fourth fresh dent in a row on the open steel flap, overhead closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Di dos golpes. Regresó un tercero y otra abolladura.",
+          "location": "basement concrete floor",
+          "lighting": "cold side light",
+          "emotion": "dread",
+          "framing": "overhead closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "ribbed steel vent flap"
+        },
+        {
+          "action": "Closed vent flap flush with concrete floor",
+          "camera": "medium closeup",
+          "prompt": "Closed vent flap flush with concrete floor, medium closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Me alejé sin ruido. La rejilla se cerró.",
+          "location": "basement concrete floor",
+          "lighting": "cold side light",
+          "emotion": "dread",
+          "framing": "medium closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "ribbed steel vent flap"
+        },
+        {
+          "action": "Deepening dent in raised steel flap",
+          "camera": "tight closeup",
+          "prompt": "Deepening dent in raised steel flap, tight closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "references": [
+            "place",
+            "object"
+          ],
+          "narration": "Se abrió con mi latido. El sonido empezó a ralentizarse.",
+          "location": "basement concrete floor",
+          "lighting": "cold side light",
+          "emotion": "dread",
+          "framing": "tight closeup",
+          "wardrobe": "not visible",
+          "characters": "none visible",
+          "objects": "ribbed steel vent flap"
+        }
+      ]
+    },
+    "image_seed_base": 217473605,
+    "editorial_engine": "causal-v1",
+    "format": "cinematic-5",
+    "episode_number": 0,
+    "visual_pack": "rejilla-inspeccion"
+  },
+  "original_draft": {
+    "title": "La rejilla de inspección",
+    "hook": "La rejilla se levantó sin corriente.",
+    "caption": "La rejilla de un conducto seco se abre al escuchar un golpe.\n\n¿Repetirías el golpe para comprobarlo?\n\nComparte la historia con alguien que no soporte los ruidos de casa.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
+    "place": "basement concrete floor",
+    "object": "ribbed steel vent flap",
+    "lighting": "cold side light",
+    "motion": {
+      "shot": 3,
+      "cue": "La rejilla se levantó sobre su bisagra.",
+      "asset": "nocturno-shutter.mp4"
+    },
+    "beats": [
+      {
+        "stage": "anomaly",
+        "cause": "inventario",
+        "effect": "movimiento",
+        "long": "La rejilla se levantó sin corriente. Estaba vaciando el sótano de un supermercado y debía fotografiar los conductos antes de que los albañiles cubrieran el suelo.",
+        "short": "La rejilla se levantó sin corriente. Fotografiaba los conductos vacíos del sótano.",
+        "action": "Steel vent flap lifting slightly from floor",
+        "camera": "low closeup"
+      },
+      {
+        "stage": "clue",
+        "cause": "movimiento",
+        "effect": "eco",
+        "long": "Debajo no había ventilador, solo un conducto seco. Una de las nervaduras tenía tres pequeñas abolladuras alineadas. Golpeé una de ellas con el mango de la escoba.",
+        "short": "Vi tres abolladuras. Golpeé una con el mango de la escoba.",
+        "action": "Three dents on ribbed steel vent flap",
+        "camera": "macro closeup",
+        "reveal_cue": "Una de las nervaduras"
+      },
+      {
+        "stage": "test",
+        "cause": "eco",
+        "effect": "sube",
+        "long": "La rejilla se levantó sobre su bisagra. Del conducto llegó un golpe idéntico al mío. La cerré y el sonido cesó de golpe.",
+        "short": "Se levantó. El conducto devolvió exactamente mi golpe.",
+        "action": "Hinged vent flap opens above dark recess",
+        "camera": "fixed side closeup"
+      },
+      {
+        "stage": "consequence",
+        "cause": "sube",
+        "effect": "tres",
+        "long": "Probé con dos golpes juntos. Volvieron dos golpes. Entonces oí un tercero sin haber tocado el metal. La rejilla quedó abierta y apareció otra abolladura.",
+        "short": "Di dos golpes. Regresó un tercero y otra abolladura.",
+        "action": "Fourth fresh dent in a row on the open steel flap",
+        "camera": "overhead closeup",
+        "reveal_cue": "La rejilla quedó abierta"
+      },
+      {
+        "stage": "decision",
+        "cause": "tres",
+        "effect": "silencio",
+        "long": "Me alejé despacio para no hacer ruido. La rejilla se cerró. Pensé que aquello solo podía repetir lo que oyera mientras estuviera levantada.",
+        "short": "Me alejé sin ruido. La rejilla se cerró.",
+        "action": "Closed vent flap flush with concrete floor",
+        "camera": "medium closeup",
+        "reveal_cue": "La rejilla se cerró"
+      },
+      {
+        "stage": "payoff",
+        "cause": "silencio",
+        "effect": "latido",
+        "long": "Al pasar junto a ella contuve la respiración. Se levantó igualmente. Desde el conducto llegó el sonido de mi corazón, cada vez más lento. Otra abolladura empezó a hundirse.",
+        "short": "Se abrió con mi latido. El sonido empezó a ralentizarse.",
+        "action": "Deepening dent in raised steel flap",
+        "camera": "tight closeup",
+        "reveal_cue": "Se levantó igualmente"
+      }
+    ]
+  },
+  "original_motion": {
+    "version": 1,
+    "clips": [
+      {
+        "shot": 3,
+        "cue": "La rejilla se levantó sobre su bisagra.",
+        "action": "Hinged vent flap opens above dark recess",
+        "asset": "nocturno-shutter.mp4",
+        "sha256": "2ca8ccc292df4769c91b1d5dc9c3213332416a7a8d7fbb1309827a2de0c5d16f"
+      }
+    ]
+  },
+  "original_pack_manifest": {
+    "version": 2,
+    "title": "La rejilla de inspección",
+    "scripts": {
+      "full": "5363114922432708bd8feafc10f511906a6b043e8b319170799e04d725652e6a",
+      "short": "3c487c894ab7f2d9cfe35a81e7e6f90916da1f2740c6e243fe94927708459d4d"
+    },
+    "assets": [
+      {
+        "file": "01.jpg",
+        "action": "Steel vent flap lifting slightly from floor",
+        "sha256": "ed264e73fc3b9af5afdc7e339a4ec30e204da5fd18a82b50728f4a4859b74d35"
+      },
+      {
+        "file": "02.jpg",
+        "action": "Three dents on ribbed steel vent flap",
+        "sha256": "2cfa358f99372619857dcfa29754ebd924d4895b2809405c63df939261ac62d1"
+      },
+      {
+        "file": "03.jpg",
+        "action": "Hinged vent flap opens above dark recess",
+        "sha256": "7be4d5a24d41d168dd28ab91e276f3104822b24d5dca327bf580f8148606ad5c"
+      },
+      {
+        "file": "04.jpg",
+        "action": "Fourth fresh dent in a row on the open steel flap",
+        "sha256": "913f0137b547e275c5e4c462526f51920ae838de5529bbc30eac23b47908138b"
+      },
+      {
+        "file": "05.jpg",
+        "action": "Closed vent flap flush with concrete floor",
+        "sha256": "7999d436ad9db43a96ba27dd76d81527eea603e1f946108b50cd16bb5539d78b"
+      },
+      {
+        "file": "06.jpg",
+        "action": "Deepening dent in raised steel flap",
+        "sha256": "639e98b56069efcac67bb3c0f7f5e1869759935a869710d77e8f0c55528a5504"
+      }
+    ]
+  }
+}

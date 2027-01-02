@@ -4084,21 +4084,22 @@
   {
     "title": "La rejilla de inspección",
     "hook": "La rejilla se levantó sin corriente.",
-    "caption": "La rejilla de un conducto seco se abre al escuchar un golpe.\n\n¿Repetirías el golpe para comprobarlo?\n\nComparte la historia con alguien que no soporte los ruidos de casa.\n\n#RelatosDeTerror #HorrorCotidiano #UmbralTerror",
-    "narration": "La rejilla se levantó sin corriente. Estaba vaciando el sótano de un supermercado y debía fotografiar los conductos antes de que los albañiles cubrieran el suelo. Debajo no había ventilador, solo un conducto seco. Una de las nervaduras tenía tres pequeñas abolladuras alineadas. Golpeé una de ellas con el mango de la escoba. La rejilla se levantó sobre su bisagra. Del conducto llegó un golpe idéntico al mío. La cerré y el sonido cesó de golpe. Probé con dos golpes juntos. Volvieron dos golpes. Entonces oí un tercero sin haber tocado el metal. La rejilla quedó abierta y apareció otra abolladura. Me alejé despacio para no hacer ruido. La rejilla se cerró. Pensé que aquello solo podía repetir lo que oyera mientras estuviera levantada. Al pasar junto a ella contuve la respiración. Se levantó igualmente. Desde el conducto llegó el sonido de mi corazón, cada vez más lento. Otra abolladura empezó a hundirse.",
+    "caption": "José creyó que el miedo se había quedado en el taller. Una rejilla del sótano empezó a devolverle los golpes.\n\n¿Repetirías el golpe para comprobarlo?\n\nSigue a Umbral para descubrir qué le espera a José.\n\n#RelatosDeTerror #TerrorPsicologico #UmbralTerror",
+    "narration": "La rejilla se levantó sin corriente. Soy José, técnico de mantenimiento. Tras lo del taller, me encargaron fotografiar los conductos del sótano de un supermercado antes de que cubrieran el suelo. Debajo no había ventilador, solo un conducto seco. Una de las nervaduras tenía tres pequeñas abolladuras alineadas. Golpeé una de ellas con el mango de la escoba. La rejilla se levantó sobre su bisagra. Del conducto llegó un golpe idéntico al mío. La cerré y el sonido cesó de golpe. Probé con dos golpes juntos. Volvieron dos golpes. Entonces oí un tercero sin haber tocado el metal. La rejilla quedó abierta y apareció otra abolladura. Me alejé despacio para no hacer ruido. La rejilla se cerró. Retrocedí otro paso. Pensé que aquello solo podía repetir lo que oyera mientras estuviera levantada. Al pasar junto a ella contuve la respiración. Se levantó igualmente. Desde el conducto llegó el sonido de mi corazón, cada vez más lento. Otra abolladura empezó a hundirse.",
     "scenes": [
       "Steel vent flap lifting slightly from floor, low closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
       "Three dents on ribbed steel vent flap, macro closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
       "Hinged vent flap opens above dark recess, fixed side closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
       "Fourth fresh dent in a row on the open steel flap, overhead closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
-      "Closed vent flap flush with concrete floor, medium closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+      "Man recoils from closed steel vent flap, low full shot, basement concrete floor, ribbed steel vent flap, dark-haired stubbled man, charcoal jacket with rust-orange left shoulder patch, cold side light, realistic horror film still, no text",
       "Deepening dent in raised steel flap, tight closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text"
     ],
     "storyboard": {
       "version": 1,
       "continuity": {
         "place": "basement concrete floor",
-        "object": "ribbed steel vent flap"
+        "object": "ribbed steel vent flap",
+        "jose": "dark-haired stubbled man, charcoal jacket with rust-orange left shoulder patch"
       },
       "shots": [
         {
@@ -4109,7 +4110,9 @@
             "place",
             "object"
           ],
-          "narration": "La rejilla se levantó sin corriente. Estaba vaciando el sótano de un supermercado y debía fotografiar los conductos antes de que los albañiles cubrieran el suelo."
+          "narration": "La rejilla se levantó sin corriente. Soy José, técnico de mantenimiento. Tras lo del taller, me encargaron fotografiar los conductos del sótano de un supermercado antes de que cubrieran el suelo.",
+          "visible_cast": [],
+          "character_framing": null
         },
         {
           "action": "Three dents on ribbed steel vent flap",
@@ -4120,6 +4123,8 @@
             "object"
           ],
           "narration": "Debajo no había ventilador, solo un conducto seco. Una de las nervaduras tenía tres pequeñas abolladuras alineadas. Golpeé una de ellas con el mango de la escoba.",
+          "visible_cast": [],
+          "character_framing": null,
           "reveal_cue": "Una de las nervaduras"
         },
         {
@@ -4130,7 +4135,9 @@
             "place",
             "object"
           ],
-          "narration": "La rejilla se levantó sobre su bisagra. Del conducto llegó un golpe idéntico al mío. La cerré y el sonido cesó de golpe."
+          "narration": "La rejilla se levantó sobre su bisagra. Del conducto llegó un golpe idéntico al mío. La cerré y el sonido cesó de golpe.",
+          "visible_cast": [],
+          "character_framing": null
         },
         {
           "action": "Fourth fresh dent in a row on the open steel flap",
@@ -4141,17 +4148,24 @@
             "object"
           ],
           "narration": "Probé con dos golpes juntos. Volvieron dos golpes. Entonces oí un tercero sin haber tocado el metal. La rejilla quedó abierta y apareció otra abolladura.",
+          "visible_cast": [],
+          "character_framing": null,
           "reveal_cue": "La rejilla quedó abierta"
         },
         {
-          "action": "Closed vent flap flush with concrete floor",
-          "camera": "medium closeup",
-          "prompt": "Closed vent flap flush with concrete floor, medium closeup, basement concrete floor, ribbed steel vent flap, cold side light, realistic single film still, no text",
+          "action": "Man recoils from closed steel vent flap",
+          "camera": "low full shot",
+          "prompt": "Man recoils from closed steel vent flap, low full shot, basement concrete floor, ribbed steel vent flap, dark-haired stubbled man, charcoal jacket with rust-orange left shoulder patch, cold side light, realistic horror film still, no text",
           "references": [
             "place",
-            "object"
+            "object",
+            "jose"
           ],
-          "narration": "Me alejé despacio para no hacer ruido. La rejilla se cerró. Pensé que aquello solo podía repetir lo que oyera mientras estuviera levantada.",
+          "narration": "Me alejé despacio para no hacer ruido. La rejilla se cerró. Retrocedí otro paso. Pensé que aquello solo podía repetir lo que oyera mientras estuviera levantada.",
+          "visible_cast": [
+            "jose"
+          ],
+          "character_framing": "full",
           "reveal_cue": "La rejilla se cerró"
         },
         {
@@ -4163,16 +4177,22 @@
             "object"
           ],
           "narration": "Al pasar junto a ella contuve la respiración. Se levantó igualmente. Desde el conducto llegó el sonido de mi corazón, cada vez más lento. Otra abolladura empezó a hundirse.",
+          "visible_cast": [],
+          "character_framing": null,
           "reveal_cue": "Se levantó igualmente"
         }
+      ],
+      "cast": [
+        "jose"
       ]
     },
     "image_seed_base": 62926336,
     "editorial_engine": "causal-v1",
+    "protagonist": "jose-v1",
     "publish_date": "2027-01-03",
     "editorial_protocol": "scene-first-v1",
     "cover_scene_index": 0,
-    "visual_pack": "rejilla-inspeccion"
+    "visual_pack": "jose-rejilla-inspeccion"
   },
   {
     "title": "El rodillo de la cinta",
